@@ -49,15 +49,12 @@ static func icon(unit: UnitData) -> Texture2D:
 	if _icons.has(file):
 		return _icons[file]
 	var image: Image = load_image(file)
-	if image:
-		image.generate_mipmaps()
-		_icons[file] = ImageTexture.create_from_image(image)
-	else:
+	if image == null:
 		var art: BattleArt = battle(unit, false)
-		var atlas := AtlasTexture.new()
-		atlas.atlas = art.texture
-		atlas.region = art.face()
-		_icons[file] = atlas
+		image = art.texture.get_image().get_region(Rect2i(art.face()))
+		image.clear_mipmaps()
+	image.generate_mipmaps()
+	_icons[file] = ImageTexture.create_from_image(image)
 	return _icons[file]
 
 

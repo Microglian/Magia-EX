@@ -7,6 +7,10 @@ const TILTS: PackedFloat32Array = [22.0, 34.0, 48.0]
 const NEAREST: float = 9.0
 const FARTHEST: float = 44.0
 const SMOOTH: float = 9.0
+## A battle starts close enough to see the characters well.
+const START: float = 15.0
+## From farther away than this, units are shown as pins with their faces.
+const PIN_DISTANCE: float = 21.0
 
 var camera := Camera3D.new()
 ## Quarter turns from the starting direction.
@@ -30,8 +34,7 @@ func _init() -> void:
 
 func start(map_size: Vector3i, at: Vector3) -> void:
 	bounds = AABB(Vector3.ZERO, Vector3(map_size))
-	var widest: float = maxf(maxf(map_size.x, map_size.z), map_size.y * 1.4)
-	distance = clampf(widest * 1.6, NEAREST, FARTHEST)
+	distance = START
 	_distance = distance
 	focus = at
 	position = at
@@ -69,6 +72,10 @@ func pan(pixels: Vector2) -> void:
 	var back: Vector3 = Vector3.BACK.rotated(Vector3.UP, _yaw)
 	look(focus - right * pixels.x * world - back * pixels.y * world / sin(_pitch))
 	position = focus
+
+
+func shows_pins() -> bool:
+	return _distance > PIN_DISTANCE
 
 
 func yaw() -> float:

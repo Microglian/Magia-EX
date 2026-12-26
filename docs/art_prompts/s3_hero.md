@@ -66,6 +66,56 @@ Negative prompt:
 lowres, worst quality, low quality, bad anatomy, explicit, revealing clothes, extra limbs, extra fingers, multiple people, cropped, text, watermark, background scenery, dark skin, grey hair
 ```
 
+### Run 3
+
+- **Model:** Tsubaki 3.5, pro mode, prompt helper off
+- **Size:** 768 x 1280
+- **Seed:** 5917187707193615
+- **Reference pictures:** form_1/battle_front:2
+- **Credits:** 4900
+- **Date:** 2026-12-26
+- **Result:** Too much. Under three heads tall, thick mascot-like outlines, flat hair, mitten hands. The words super-deformed, bold and simplified caused it.
+
+Prompt:
+
+```
+Redraw the same girl from the reference picture as a small battle sprite for a Japanese tactics game, in the same art style, costume and colours, but with super-deformed proportions: about three and a half heads tall. Her head is large, about two sevenths of her whole height, with big expressive eyes. Her body, arms and legs are short and simplified, with slightly large hands and boots. Not a baby and not a toddler: she is still a lively high-school girl, only stylised like a game sprite.
+
+View: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright with her feet together. Her whole body is visible from the top of her hair to the soles of her boots, with empty space on every side.
+
+Keep: light chestnut hair with orange-gold outward-flicking tips, one curved ahoge, golden sunburst hair ornament, large round amber eyes, thick chestnut eyebrows, warm bright smile, short orange capelet with gold trim, orange ribbon and sun brooch at the chest, modest white dress with a three-layered knee-length skirt in white, pale apricot and orange with gold edges, orange bow at the back, white gloves with gold cuffs, white boots with small gold wings.
+
+In the hand on the left side of the picture she holds a white and gold staff, perfectly vertical, its foot level with her boots and its top level with the top of her head, no higher. A small glowing glass lantern hangs from its curved top. Her other hand is open at her side.
+
+Bold clean outlines and simple clear shapes that read well at a small size. Background: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.
+```
+
+### Run 4
+
+- **Model:** Tsubaki 3.5, pro mode, prompt helper off
+- **Size:** 768 x 1280
+- **Seed:** 8318668143206771
+- **Reference pictures:** form_1/battle_front:2
+- **Credits:** 4900
+- **Date:** 2026-12-26
+- **Result:** Bigger head, with the same fine lines and shading as run 2. Not used: the user prefers the normal proportions of run 2.
+
+Prompt:
+
+```
+Redraw the same girl from the reference picture with slightly stylised proportions for a Japanese tactics RPG: about four and a half heads tall, like a character model in a high-quality anime game. Her head and eyes are moderately larger than in the reference, and her torso, arms and legs are a little shorter, but she still has a natural slim teenage figure, a delicate face with a small chin, and properly drawn hands with separate fingers. Not chibi, not a mascot.
+
+Keep exactly the same art style as the reference: thin, elegant outlines of varying width, detailed glossy hair with fine strands and highlights, soft anime cel shading with folds in the cloth.
+
+View: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright with her feet together. Her whole body is visible from the top of her hair to the soles of her boots, with empty space on every side.
+
+Keep the same design: light chestnut hair with orange-gold outward-flicking tips, one curved ahoge, golden sunburst hair ornament, large round amber eyes, thick chestnut eyebrows, warm bright smile, short orange capelet with gold trim, orange ribbon and sun brooch at the chest, modest white dress with a three-layered knee-length skirt in white, pale apricot and orange with gold edges, orange bow at the back, white gloves with gold cuffs, tall white boots with gold trim and small gold wings.
+
+In the hand on the left side of the picture she holds the same white and gold staff, perfectly vertical, its foot level with her boots and its curved top just above her head, with the small glowing glass lantern hanging from it. The staff stands clear of her head and hair. Her other hand is open at her side.
+
+Background: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.
+```
+
 ## form_1/battle_back.png
 
 ### Run 1 (in the game)

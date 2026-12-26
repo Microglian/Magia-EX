@@ -528,6 +528,7 @@ func _clear_marks() -> void:
 	if _ghost:
 		_ghost.queue_free()
 		_ghost = null
+		badges.ghost = null
 	badges.forecast.clear()
 	badges.target_ids.clear()
 	badges.selected_id = -1
@@ -597,6 +598,7 @@ func _show_move(unit: BattleUnit) -> void:
 	_ghost.is_ghost = true
 	_ghost.position = UnitView.place(picked, unit.data.body)
 	add_child(_ghost)
+	badges.ghost = _ghost
 	_ghost.update_ground(battle.grid)
 
 

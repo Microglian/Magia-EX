@@ -337,7 +337,6 @@ Depends on: none
 
 The user chose PixAI. Follow "Making pictures with PixAI" in `docs/ART_GUIDE.md`, including the user's credit limits.
 
-- [ ] Finish the test character, `s3_hero` `form_1`, front and back (`docs/art_prompts/s3_hero.md` has the runs so far), and show the user before making more
 - [ ] Define line, colour, proportions and shading for magical girls, and the contrasting style for enemies
 - [ ] Define the look of battles: 2D anime sprites in a 3D world (Concept 15), and how terrain is shaded so that sprites and 3D scenery belong together
 - [ ] Define the look of the interface, logo, manga and dialogue portraits
