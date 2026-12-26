@@ -62,29 +62,6 @@ Do not start mass content production (M5) before the user has approved M1 and M4
 
 ## M0 Foundation
 
-### SETUP-01: Create the Godot project
-Depends on: none
-
-The repository contains only documents. Concept 15 lists the proposed engine version, language, renderer and architecture.
-
-- [ ] Create the project in the repository root with Godot 4.8, using the Mobile renderer and landscape orientation
-- [ ] Add `.gitignore` and `.gitattributes` for Godot, with Git LFS rules for large binary files
-- [ ] Create folders: `core/` (rules without nodes), `game/` (scenes and display), `ui/`, `data/` (content resources), `assets/`, `tests/`, `tools/`
-- [ ] Turn on warnings for untyped GDScript
-- [ ] Create `docs/ASSET_LICENCES.md` with columns for file, source, author, licence and date
-- [ ] Add a title scene that shows the version number
-- [ ] Explain in `README.md` how to open and run the project
-- **Done when:** a fresh clone opens in Godot 4.8 with no errors or warnings and runs the title scene
-
-### SETUP-02: Add automated tests
-Depends on: SETUP-01
-
-- [ ] Compare the GUT and gdUnit4 test frameworks for Godot 4.8 support, and add one
-- [ ] Add one example test for `core/`
-- [ ] Add one script that runs all tests without graphics and returns a failing exit code when a test fails
-- [ ] Document the command in `README.md` and `CLAUDE.md`
-- **Done when:** the command passes on a clean clone, and fails when a test is deliberately broken
-
 ### SETUP-03: Export to Windows, Linux and Android
 Depends on: SETUP-01
 
@@ -141,6 +118,7 @@ Depends on: SETUP-01
 Use simple flat sprites as placeholders for characters and plain blocks for terrain. The purpose is to prove that a 3D grid battle is fun and easy to read before making art.
 
 ### GRID-01: Build the 3D grid model
+**In progress:** claude/project-thread-ihiut4, 2026-12-26
 Depends on: SETUP-02
 
 See Concept 6. This is pure logic in `core/`. Cells are `Vector3i`, and Y is up.
@@ -172,12 +150,12 @@ Depends on: GRID-01
 ### BATTLE-01: Build turn order and the command system
 Depends on: GRID-02, SETUP-06
 
-Q4 asks whether turns use a timeline. The working assumption is yes. Keep turn order replaceable.
+The user chose an initiative system based on speed, following *Honkai: Star Rail*'s action value. Concept 6, "Turns", has the exact rules.
 
 - [ ] Hold the whole battle in one state object that can be copied and saved
 - [ ] Accept commands: move, use ability, wait
 - [ ] Give out ordered events for the display to animate
-- [ ] Build the speed timeline, including effects that move a unit along it
+- [ ] Build the action value timeline: speed changes during a cycle, advance, delay, act immediately, extra turns and tie-breaking
 - [ ] Support undoing a move
 - **Done when:** a scripted battle runs from start to finish without graphics, and replaying its commands gives an identical result
 

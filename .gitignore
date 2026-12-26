@@ -1,0 +1,17 @@
+# Godot
+.godot/
+.android/
+/android/
+export_credentials.cfg
+
+# Builds and test output
+/build/
+/screenshots/
+
+# Signing keys
+*.keystore
+*.jks
+
+# Systems
+.DS_Store
+Thumbs.db
