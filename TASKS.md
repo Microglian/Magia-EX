@@ -447,7 +447,8 @@ The purpose is to set the quality level for all later content.
 ### ART-01: Create the style guide
 Depends on: none (Q13 must be answered to finish)
 
-- [ ] Ask the user how final art will be produced (Q13)
+- [ ] Get the user's choice of AI image generator (Q13). They have been asked, with Google Nano Banana 3, NovelAI V5 and Animagine XL 4.0 as the options. The key must never be committed or pasted into a chat
+- [ ] Generate one test character, front and back, and show the user before making more
 - [ ] Define line, colour, proportions and shading for magical girls, and the contrasting style for enemies
 - [ ] Define the look of battles: 2D anime sprites in a 3D world (Concept 15), and how terrain is shaded so that sprites and 3D scenery belong together
 - [ ] Define the look of the interface, logo, manga and dialogue portraits
@@ -459,10 +460,12 @@ Depends on: none (Q13 must be answered to finish)
 Depends on: ART-01, SETUP-05
 
 - [ ] Make one test sprite with moving layered parts and one drawn frame by frame, compare their look and cost, and have the user choose
-- [ ] Set sprite size, pixel density, pivot point, file format and memory budget for Android
+- [ ] Set a memory budget for Android. File names, format, sizes and pivot are already in `docs/ART_GUIDE.md`
 - [ ] Build a reusable sprite scene with front and back views and mirroring, sharing animations between units where possible
 - [ ] Define the animations: idle hover, fly, attack, cast, hit, defeat, victory, EX technique
-- [ ] Define the 2D art each unit needs: portrait, expressions, gacha art, icon, cut-in
+- [ ] List the expressions and battle poses every unit needs, and add them to `docs/ART_GUIDE.md`
+- [ ] Save the prompt, generator, seed and reference images for each picture beside the character's sheet, so that a picture can be made again in the same style
+- [ ] Run `tools/art/check_art.gd` (see `docs/ART_GUIDE.md`) with the automated tests
 - [ ] Add a scene for checking one character's complete set
 - [ ] Write the steps and file naming in `docs/CONTENT_GUIDE.md`
 - **Done when:** one character has gone through every step and appears properly in a battle on Android
