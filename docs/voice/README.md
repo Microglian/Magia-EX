@@ -17,7 +17,7 @@ This checks the scripts and builds a workbook with one page per character, inclu
 python3 tools/voice/voice_scripts.py --xlsx voice_scripts.xlsx
 ```
 
-Do not edit the workbook and expect the game to change. The CSV files are the originals.
+Add `--only s1` for one school, or `--only s1_lead` for one character. Do not edit the workbook and expect the game to change. The CSV files are the originals.
 
 ## Adding recordings [Proposal]
 

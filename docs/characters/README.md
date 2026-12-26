@@ -33,3 +33,33 @@ Read across: the speaker is on the left.
 ### School uniform
 
 White long-sleeved button-up shirt, beige sleeveless knitted sweater, navy pleated skirt to just above the knee, brown loafers. No tie or ribbon is required, so each girl's choice shows her personality.
+
+## School 1: Hōmeikan Girls' Academy [Proposal]
+
+**私立鳳鳴館女学院** (*Shiritsu Hōmeikan Jogakuin*), "Hōmeikan" for short. The name means "hall where the phoenix sings". It is an elite private school with a clock tower, a rose garden and a rulebook of 412 articles. Its students top the national written examinations in the laws of magic every year. Their practical results are kept off the school pamphlet.
+
+| ID | Name | Year | Pronoun | Element | Role | Colour |
+| --- | --- | --- | --- | --- | --- | --- |
+| [S1-LEAD](S1-LEAD.md) | 九重礼佳, Kokonoe Reika | 2 | わたくし | Light | Declares plans and rewards following them | White and navy |
+| [S1-PRESIDENT](S1-PRESIDENT.md) | 財前嵐, Zaizen Ran | 3 | ウチ | Thunder | Shares resources, reshuffles the plan | Gold |
+| [S1-C](S1-C.md) | 田中花, Tanaka Hana | 2 | 我 (*ware*) | Dark | Delayed spells and traps | Black and purple |
+| [S1-D](S1-D.md) | 月夜野うたた, Tsukiyono Utata | 3 | うたた | Water | Sees enemy intentions early, puts enemies to sleep | Pale moon blue |
+| [S1-E](S1-E.md) | 風祭ふみ, Kazamatsuri Fumi | 1 | 自分 (*jibun*) | Wind | Finds weaknesses and scouts ahead | Olive and red |
+
+**What holds them together.** Reika makes the plan, and nobody follows it. But Hana has foreseen it, Utata has dreamed it, Fumi has leaked it, and Ran has broken it exactly where it was weak. The report Reika files afterwards says "All proceeded according to procedure", and is rewritten four times.
+
+**Why Reika stays polite.** A proper lady does not raise her voice, Ran is her senior, and Ran's father paid for the building. So her complaints come out as ever more formal language. The politer she becomes, the closer she is to her limit.
+
+### What they call each other
+
+| | Reika | Ran | Hana | Utata | Fumi |
+| --- | --- | --- | --- | --- | --- |
+| **Reika** | | 財前会長 | 田中さん | 月夜野先輩 | 風祭さん |
+| **Ran** | レイちゃん | | ノクス | うーちゃん | ふみっち |
+| **Hana** | 秩序の番人 (九重さん when she forgets) | 嵐の女王 | | 微睡みの巫女 | 風の耳目 |
+| **Utata** | れいかちゃん | らんちゃん | はなちゃん | | ふみちゃん |
+| **Fumi** | 委員長 | 会長 | ノクス先輩 | うたた先輩 | |
+
+### School uniform
+
+Tailored navy blazer with gold buttons and a phoenix crest, white shirt, burgundy tie, grey checked pleated skirt to the knee, black knee socks and polished black shoes. Only Reika wears it exactly as the rules say.
