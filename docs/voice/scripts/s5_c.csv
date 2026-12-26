@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s5_c_form_1_transform_01,みなさん、整列してくださいね。蒼嶺の鬼頭のどかです。……さあ、楽しい訓練の、お時間ですよ♪,整列＝せいれつ、蒼嶺＝そうれい、鬼頭＝きとう、楽しい＝たのしい、訓練＝くんれん、時間＝じかん,"Everyone, please line up. I'm Kitō Nodoka of Sōrei. ...Now, it's time for some lovely training♪",A nursery teacher's warmth.
+s5_c_form_1_transform_02,変身しますね。はい、深呼吸〜。,変身＝へんしん、深呼吸＝しんこきゅう,I'll transform now. And a deep breath~,Soothing.
+s5_c_form_1_battle_start_01,準備運動は、済みましたか？ では、怪我のないように、全力でまいりましょうね。,準備＝じゅんび、運動＝うんどう、済み＝すみ、怪我＝けが、全力＝ぜんりょく,"Have you done your warm-up? Then let's take care not to get hurt, and give it everything.",Soft smile. Also addressed to the enemy.
+s5_c_form_1_battle_start_02,まあ、大きくて、鍛えがいのある方ですね。……ふふ。何周、していただきましょうか。,大きくて＝おおきくて、鍛え＝きたえ、方＝かた、何周＝なんしゅう,"My, how big, and how well worth training. ...Fufu. How many laps shall we ask of you?",Sweetly. The monster takes a step back.
+s5_c_form_1_turn_start_01,はい、私の番ですね。,私＝わたし、番＝ばん,"Yes, it's my turn, isn't it.",Calm.
+s5_c_form_1_turn_start_02,お手本を、お見せしますね。,手本＝てほん、見せ＝みせ,Let me show you how it's done.,"To the soldiers, kindly."
+s5_c_form_1_move_01,軽く、走りましょうか。,軽く＝かるく、走り＝はしり,Shall we have a light run?,Already at a terrifying speed.
+s5_c_form_1_attack_01,えい。,,Ei.,Very gentle voice. Very loud impact.
+s5_c_form_1_attack_02,背筋を、伸ばして。,背筋＝せすじ、伸ばして＝のばして,Straighten your back.,Correcting the enemy's posture by force.
+s5_c_form_1_skill_1_01,立つ場所は、そちらですよ。愛の、指導♪,立つ＝たつ、場所＝ばしょ、愛＝あい、指導＝しどう,Your place is over there. Ai no Shidō♪,As if showing someone to a seat.
+s5_c_form_1_skill_2_01,あなたなら、できます。私が、保証します。特別訓練！,私＝わたし、保証＝ほしょう、特別＝とくべつ、訓練＝くんれん,You can do it. I guarantee it. Tokubetsu Kunren!,Wholehearted belief. A grown man sobs with joy.
+s5_c_form_1_skill_3_01,はい、みなさん、集まってください。整列の笛。,集まって＝あつまって、整列＝せいれつ、笛＝ふえ,"All right, everyone, gather round. Seiretsu no Fue.","Followed by one clear whistle note, added by the game."
+s5_c_form_1_ex_ready_01,そろそろ、仕上げに、まいりましょうか。,仕上げ＝しあげ,Shall we move on to the finishing touches?,Her smile deepens slightly.
+s5_c_form_1_ex_01,長い間、よく頑張りましたね。……これが、最後の、試験ですよ。,長い間＝ながいあいだ、頑張り＝がんばり、最後＝さいご、試験＝しけん,You have worked so hard for so long. ...This is the final examination.,"Tender, as at a graduation."
+s5_c_form_1_ex_02,卒業検定。……鬼の、微笑。,卒業＝そつぎょう、検定＝けんてい、鬼＝おに、微笑＝びしょう,Sotsugyō Kentei. ...Oni no Bishō.,"She does not raise her voice. It gets softer, and colder air follows."
+s5_c_form_1_kill_01,はい、よくできました。,,"There, well done.",Pats it on the head as it vanishes.
+s5_c_form_1_hit_01,あら。,,Oh.,Mild.
+s5_c_form_1_hit_02,んっ……！ ……いい一撃です。もう一本、お願いします。,一撃＝いちげき、一本＝いっぽん、願い＝ねがい,"Nn! ...A fine blow. Once more, please.",It hurt. She means it anyway.
+s5_c_form_1_low_hp_01,はぁ……はぁ……。ここからが、いちばん、伸びるんですよ……♪,伸びる＝のびる,Haa... haa... This is where... one improves the most...♪,Smiling through real exhaustion.
+s5_c_form_1_healed_01,ありがとうございます。これで、あと百周、できますね。,百周＝ひゃくしゅう,Thank you very much. Now I can do another hundred laps.,Delighted. The healer looks nervous.
+s5_c_form_1_ally_down_01,よく頑張りました。今日は、もう、休んでいいですよ。……はい、花丸です。,頑張り＝がんばり、今日＝きょう、休んで＝やすんで、花丸＝はなまる,"You did very well. You may rest for today. ...Here, a gold star for you.",Pure kindness. Hanamaru is the flower mark drawn on good schoolwork.
+s5_c_form_1_ally_last_form_01,止まりなさい。……その子から、離れなさい。……聞こえませんでしたか。離れろと、言ったんです。,止まり＝とまり、子＝こ、離れ＝はなれ、聞こえ＝きこえ、言った＝いった,Stop. ...Get away from that girl. ...Did you not hear me? I told you to get away.,"The smile is gone. Low, flat, without any softness. Everything on the battlefield freezes."
+s5_c_form_1_defeated_01,すみません……少しだけ……休憩に、しますね……。,少し＝すこし、休憩＝きゅうけい,I'm sorry... let's take... just a short break...,Embarrassed to be resting.
+s5_c_form_1_defeated_last_01,みんなに……まだ、お手紙、書き終わって……。卒業式……行くって、約束……。,手紙＝てがみ、書き終わって＝かきおわって、卒業式＝そつぎょうしき、行く＝いく、約束＝やくそく,I haven't finished... writing everyone's letters... The graduation... I promised I'd be there...,"Very quiet. Tears, but not for herself."
+s5_c_form_1_revived_01,お待たせしました。いい、お昼寝でした。……では、最初から♪,待たせ＝またせ、昼寝＝ひるね、最初＝さいしょ,"Thank you for waiting. That was a nice nap. ...Now then, from the very beginning♪",Refreshed. Groans all round.
+s5_c_form_1_victory_01,みなさん、とっても立派でしたよ。では、整理運動に、二十周だけ♪,立派＝りっぱ、整理＝せいり、運動＝うんどう、二十周＝にじゅっしゅう,"You were all simply wonderful. Now, to cool down, just twenty laps♪",Glowing with pride.
+s5_c_form_1_victory_02,もう……だめかと思った子は、手を挙げて。……はい、私も、です。みんなで、反省しましょうね。,思った＝おもった、子＝こ、手＝て、挙げて＝あげて、私＝わたし、反省＝はんせい,"Hands up, anyone who thought it was all over. ...Yes, so did I. Let's all think it over together.","Laughs softly, hand raised."
+s5_c_form_1_gacha_01,蒼嶺防衛高校三年、鬼頭のどかです。お会いできて嬉しいです。……よい足腰を、していらっしゃいますね♪,蒼嶺＝そうれい、防衛＝ぼうえい、三年＝さんねん、鬼頭＝きとう、会い＝あい、嬉しい＝うれしい、足腰＝あしこし,"I'm Kitō Nodoka, third year at Sōrei Defence High. I'm so happy to meet you. ...You have a good strong pair of legs, I see♪",Friendly. A chill runs down the spine.
+s5_c_form_1_constellation_01,まあ、きれい。……あそこまで、走れるでしょうか。,走れる＝はしれる,"My, how beautiful. ...I wonder if one could run that far.",Dreamy. She is estimating the distance.
+s5_c_form_1_upgrade_01,昨日の自分に、勝ちました♪,昨日＝きのう、自分＝じぶん、勝ち＝かち,I've beaten yesterday's me♪,"Small, happy fist."
+s5_c_civilian_home_first_01,はじめまして、のどかと申します。お茶をどうぞ。……飲み終わったら、軽く十キロ、ご一緒しませんか？,申し＝もうし、茶＝ちゃ、飲み終わったら＝のみおわったら、軽く＝かるく、十キロ＝じゅっきろ、一緒＝いっしょ,"How do you do, my name is Nodoka. Please have some tea. ...When you've finished, won't you join me for a light ten kilometres?",A sincere invitation to become friends.
+s5_c_civilian_home_morning_01,おはようございます。日の出がきれいでしたよ。……はい、山の上で、見てきました。走って。,日の出＝ひので、山＝やま、上＝うえ、見て＝みて、走って＝はしって,"Good morning. The sunrise was beautiful. ...Yes, I saw it from the top of the mountain. I ran there.",It is six in the morning.
+s5_c_civilian_home_day_01,お昼寝ですか？ いいですね。……では、起きたら始めましょう。寝る子は、育ちますから♪,昼寝＝ひるね、起きたら＝おきたら、始め＝はじめ、寝る＝ねる、子＝こ、育ち＝そだち,"Are you taking a nap? How nice. ...Then we'll start when you wake up. Sleep makes children grow, after all♪",She will wait right there.
+s5_c_civilian_home_evening_01,訓練生さんから、お手紙が届きました。「教官のおかげで、階段が怖くなくなりました」。……ふふ、嬉しい。,訓練生＝くんれんせい、手紙＝てがみ、届き＝とどき、教官＝きょうかん、階段＝かいだん、怖く＝こわく、嬉しい＝うれしい,"A letter came from one of my trainees. ""Thanks to you, Instructor, stairs no longer frighten me."" ...Fufu, I'm so happy.",Holds the letter to her heart.
+s5_c_civilian_home_night_01,司さんは、寝ましたか？ ……ちょっと、見てきますね。……廊下の足音、急に、消えましたね♪,司＝つかさ、寝ました＝ねました、見て＝みて、廊下＝ろうか、足音＝あしおと、急に＝きゅうに、消え＝きえ,"Is Tsukasa-san asleep? ...I'll just go and have a look. ...Oh, the footsteps in the corridor suddenly stopped♪",Affectionate hunter.
+s5_c_civilian_home_spring_01,新しい訓練生さんたち、みんな、かわいいですね。……今のうちに、笑顔を、覚えておかないと♪,新しい＝あたらしい、訓練生＝くんれんせい、今＝いま、笑顔＝えがお、覚えて＝おぼえて,The new trainees are all so sweet. ...I must remember their smiles while they still have them♪,No threat intended.
+s5_c_civilian_home_summer_01,海です！ 泳ぎましょう。あの島まで。……お弁当は、向こう岸に、置いてきました♪,海＝うみ、泳ぎ＝およぎ、島＝しま、弁当＝べんとう、向こう＝むこう、岸＝ぎし、置いて＝おいて,The sea! Let's swim. As far as that island. ...I've left our lunches on the other side♪,A happy surprise she arranged at dawn.
+s5_c_civilian_home_autumn_01,食欲の秋、運動の秋。……両方やれば、二倍、楽しいですよね。はい、お芋と、重りです。,食欲＝しょくよく、秋＝あき、運動＝うんどう、両方＝りょうほう、二倍＝にばい、楽しい＝たのしい、芋＝いも、重り＝おもり,"Autumn is for eating, and autumn is for exercise. ...If we do both, it's twice the fun, isn't it. Here, a sweet potato, and some weights.",One in each hand.
+s5_c_civilian_home_winter_01,寒い日は、くっつくと温かいですよ。……はい、おしくらまんじゅう、百本勝負♪,寒い＝さむい、日＝ひ、温かい＝あたたかい、百本＝ひゃっぽん、勝負＝しょうぶ,"On cold days, it's warm if we huddle together. ...Here we go, a hundred rounds of oshikura manjū♪",It started as a romantic moment.
+s5_c_civilian_home_touch_01,はい、なんでしょう？,,"Yes, what is it?",Turns with a smile.
+s5_c_civilian_home_touch_02,肩、こっていませんか？ ……力を抜いて。……はい、いい音がしましたね♪,肩＝かた、力＝ちから、抜いて＝ぬいて、音＝おと,"Aren't your shoulders stiff? ...Relax. ...There, that made a nice sound♪",She has turned it round and is massaging yours.
+s5_c_civilian_about_self_01,できなかったことが、できた瞬間のお顔。……あれより素敵なものを、私は知りません。だから、教官になったんです。,瞬間＝しゅんかん、顔＝かお、素敵＝すてき、私＝わたし、知り＝しり、教官＝きょうかん,The look on someone's face the moment they manage what they couldn't do before. ...I know of nothing lovelier. That's why I became an instructor.,Simple happiness. Everything she does comes from here.
+s5_c_civilian_about_lead_01,司さんは、一年生のとき、私の訓練を最後まで走りきった、最初の方なんです。……ゴールで、寝てしまいましたけど。,司＝つかさ、一年生＝いちねんせい、私＝わたし、訓練＝くんれん、最後＝さいご、走り＝はしり、最初＝さいしょ、方＝かた、寝て＝ねて,"When we were first years, Tsukasa-san was the first person ever to run my training to the very end. ...She did fall asleep at the finish, though.",A treasured memory.
+s5_c_civilian_about_b_01,みのりさんの腕、見ましたか？ お米で鍛えた、本物の筋肉です。……はぁ、うっとりしてしまいます。,腕＝うで、見ました＝みました、米＝こめ、鍛えた＝きたえた、本物＝ほんもの、筋肉＝きんにく,"Have you seen Minori-san's arms? Real muscle, built with rice. ...Haa, they're simply enchanting.",A connoisseur of fitness.
+s5_c_civilian_about_d_01,ほたるさんは、すぐ隠れるんですよ。かくれんぼが、お好きなんですね。……昨日は、床下でした♪,隠れる＝かくれる、好き＝すき、昨日＝きのう、床下＝ゆかした,"Hotaru-san hides from me all the time. She must love hide-and-seek. ...Yesterday, it was under the floorboards♪",Charmed. Hotaru was fleeing for her life.
+s5_c_civilian_about_e_01,かなめさんの足場、すばらしいんです。訓練生さんが、落ちても、落ちても、また登れる高さで♪,足場＝あしば、訓練生＝くんれんせい、落ちて＝おちて、登れる＝のぼれる、高さ＝たかさ,"Kaname-san's scaffolding is wonderful. Just the right height for trainees to fall, and fall, and climb up again♪",Professional appreciation.
+s5_c_civilian_run_start_01,忘れ物は、ありませんか？ ハンカチ、水筒、それから、強い気持ち。……はい、駆け足で♪,忘れ物＝わすれもの、水筒＝すいとう、強い＝つよい、気持ち＝きもち、駆け足＝かけあし,"Have you forgotten anything? Handkerchief, flask, and a strong heart. ...Now, at a run♪",A school outing at military speed.
+s5_c_civilian_run_win_01,みなさん、卒業です。……ぐすっ……お、おめでとう、ございます……。だめですね、私、泣かないって……。,卒業＝そつぎょう、私＝わたし、泣かない＝なかない,"Everyone, you have graduated. ...Sniff... C-Congratulations... Oh dear, and I said I wouldn't cry...",Weeping happily. She has said this every year.
+s5_c_civilian_run_loss_01,転んだ場所を、よく見ておきましょうね。次は、そこを、跳び越えるんですから。……大丈夫。私が、一緒に跳びます。,転んだ＝ころんだ、場所＝ばしょ、見て＝みて、次＝つぎ、跳び越える＝とびこえる、大丈夫＝だいじょうぶ、私＝わたし、一緒＝いっしょ、跳び＝とび,"Let's take a good look at the place where we fell. Next time, we're going to leap over it. ...It's all right. I'll leap with you.","Real comfort, no comedy."
+s5_c_civilian_camp_01,星空の下で腹筋をすると、星が、近づいたり、離れたりするんですよ。……素敵でしょう？,星空＝ほしぞら、下＝した、腹筋＝ふっきん、星＝ほし、近づいた＝ちかづいた、離れた＝はなれた、素敵＝すてき,"When you do sit-ups under a starry sky, the stars come nearer, and go away again. ...Isn't it lovely?","Romantic, in her own way. She has done three hundred."
+s5_c_civilian_memory_01,私の記録を……？ では、走り書きですが、お手紙を。……読むのは、ひとりのときに、してくださいね。,私＝わたし、記録＝きろく、走り書き＝はしりがき、手紙＝てがみ、読む＝よむ,"A record of me? Then, it's only a hasty note, but here's a letter. ...Please read it when you're alone.",Her voice trembles. It is eleven pages long.

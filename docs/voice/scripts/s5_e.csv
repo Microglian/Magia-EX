@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s5_e_form_1_transform_01,てやんでぇ！ 蒼嶺の石動かなめ、三分で城をおっ建ててやらぁ！ 目ぇかっぽじって、よく見とけ！,蒼嶺＝そうれい、石動＝いするぎ、三分＝さんぷん、城＝しろ、建てて＝たてて、目ぇ＝めぇ、見とけ＝みとけ,Teyandē! Isurugi Kaname of Sōrei. I'll throw up a castle in three minutes! Open your eyes wide and watch!,"Master carpenter at a festival. The usual phrase is about ears, not eyes, and she does not care."
+s5_e_form_1_transform_02,変身、棟上げだぁ！,変身＝へんしん、棟上げ＝むねあげ,"Transform, raise the roof beam!",A building-site cheer.
+s5_e_form_1_battle_start_01,いい地面じゃねぇか。……何が建つか、楽しみに待ってな！,地面＝じめん、何＝なに、建つ＝たつ、楽しみ＝たのしみ、待って＝まって,Now that's good ground. ...Just you wait and see what goes up on it!,Stamps twice to test the soil.
+s5_e_form_1_battle_start_02,でけぇな。……へっ、基礎のしっかりした相手だ。解体しがいが、あるってもんよ！,基礎＝きそ、相手＝あいて、解体＝かいたい,"It's a big one. ...Heh, solid foundations, I'll give it that. Worth the trouble of taking down!",Professional respect.
+s5_e_form_1_turn_start_01,おう、オレの出番だな！,出番＝でばん,"Right, my turn!",Shoulders the hammer.
+s5_e_form_1_turn_start_02,墨は打った。あとは、建てるだけよ！,墨＝すみ、打った＝うった、建てる＝たてる,The lines are drawn. Now I just have to build it!,Ink lines are a carpenter's markings.
+s5_e_form_1_move_01,どいたどいた、親方のお通りだぁ！,親方＝おやかた、通り＝とおり,"Out of the way, out of the way, master builder coming through!",Charging.
+s5_e_form_1_attack_01,おらよっと！,,Orayo!,Easy swing.
+s5_e_form_1_attack_02,どっせぇい！,,Dossei!,From the hips.
+s5_e_form_1_skill_1_01,夜が明ける前に、いっちょ建てるぜ！ 一夜城！,夜＝よ、明ける＝あける、前＝まえ、建てる＝たてる、一夜城＝いちやじょう,Let's get one up before the night's out! Ichiyajō!,Hearty.
+s5_e_form_1_skill_2_01,足元は任せな、のぼってけ！ 足場、組みぃ！,足元＝あしもと、任せ＝まかせ、足場＝あしば、組み＝ぐみ,"Leave the footing to me, up you go! Ashiba-gumi!",Calling to people above.
+s5_e_form_1_skill_3_01,いい造りだが、寿命だな。……解体！,造り＝つくり、寿命＝じゅみょう、解体＝かいたい,"Well made, but it's had its day. ...Kaitai!","A moment of respect, then the blow."
+s5_e_form_1_ex_ready_01,木の匂いが、しやがる……。こいつぁ、一世一代の、大仕事だ！,木＝き、匂い＝におい、一世一代＝いっせいちだい、大仕事＝おおしごと,I can smell the timber... This is gonna be the job of a lifetime!,Trembling with excitement.
+s5_e_form_1_ex_01,設計図？ んなもん、ここに入ってらぁ！ 見さらせ、オレの、いちばん建てたかったやつだ！,設計図＝せっけいず、入って＝はいって、見さらせ＝みさらせ、建てたかった＝たてたかった,"Plans? I've got them right in here! Feast your eyes, it's the one I've always wanted to build!",Thumps her chest.
+s5_e_form_1_ex_02,天守――建立ぅっ！,天守＝てんしゅ、建立＝こんりゅう,Tenshu... Konryū!,From the soles of the feet.
+s5_e_form_1_kill_01,更地、一丁上がり！,更地＝さらち、一丁＝いっちょう、上がり＝あがり,"One empty plot, all done!",Dusting off her hands.
+s5_e_form_1_hit_01,ってぇな！,,"Ow, damn it!",Annoyed.
+s5_e_form_1_hit_02,ぐあっ……！ へっ、安普請とは、出来が違わぁ……！,安普請＝やすぶしん、出来＝でき、違わぁ＝ちがわぁ,"Guah! Heh, I'm not some cheap piece of work, you know!","Holding her ribs, grinning."
+s5_e_form_1_low_hp_01,柱が一本……残ってりゃあ……家は、立ってんだよ……。,柱＝はしら、一本＝いっぽん、残ってりゃあ＝のこってりゃあ、家＝いえ、立って＝たって,As long as... there's one pillar left... the house still stands...,Leaning on the hammer.
+s5_e_form_1_healed_01,おっ、いい補修だ！ 継ぎ目が、わかんねぇや！,補修＝ほしゅう、継ぎ目＝つぎめ,"Oh, that's a fine repair! Can't even see the join!",High praise between craftsmen.
+s5_e_form_1_ally_down_01,お疲れさん。日陰で、休んでな。……おめぇが寝てる間に、屋根、つけといてやる。,疲れ＝つかれ、日陰＝ひかげ、休んで＝やすんで、寝てる＝ねてる、間＝あいだ、屋根＝やね,"Good work. Go and rest in the shade. ...While you're asleep, I'll put a roof over you.",Gruff kindness.
+s5_e_form_1_ally_last_form_01,壁！ 壁だ、壁だ！ 飾りなんか、いらねぇ！ 何枚でも建てる！ 頼む、その子に、届くんじゃねぇ！！,壁＝かべ、飾り＝かざり、何枚＝なんまい、建てる＝たてる、頼む＝たのむ、子＝こ、届く＝とどく,"A wall! A wall, a wall! Never mind the decorations! I'll build any number of them! Please, don't let it reach her!",She has never once skipped the decorations.
+s5_e_form_1_defeated_01,ちっ……今日は、雨天中止、か……。,今日＝きょう、雨天＝うてん、中止＝ちゅうし,"Tch... No work today... on account of rain, huh...","Dry humour, eyes closing."
+s5_e_form_1_defeated_last_01,まだ……あいつらの家、建ててねぇ……。五人で、住むやつ……図面、引いて、あんのに……。,家＝いえ、建てて＝たてて、五人＝ごにん、住む＝すむ、図面＝ずめん、引いて＝ひいて,I still haven't... built their house... The one for the five of us... I've got the plans all drawn...,A secret she had never told anyone.
+s5_e_form_1_revived_01,増築完了！ 前より、二階建てだ！,増築＝ぞうちく、完了＝かんりょう、前＝まえ、二階建て＝にかいだて,Extension complete! Now I've got an extra storey!,Nobody knows what that means.
+s5_e_form_1_victory_01,よぉし、落成式だ！ 餅まくぞ、餅ぃ！,落成式＝らくせいしき、餅＝もち,"Right, time for the opening ceremony! I'm throwing the rice cakes, come and get 'em!",Rice cakes are thrown from new roofs in celebration.
+s5_e_form_1_victory_02,はぁ、はぁ……ぜんぶ、壊されちまった。……見事な、壊れっぷりだったなぁ。よし、次は、もっとでけぇの建てるぞ！,壊され＝こわされ、見事＝みごと、壊れ＝こわれ、次＝つぎ、建てる＝たてる,"Haa, haa... They broke every last one. ...What a beautiful collapse, though. Right, I'll build a bigger one next time!","Exhausted, eyes sparkling."
+s5_e_form_1_gacha_01,蒼嶺防衛高校二年、石動かなめだ！ 雨漏り、要塞、犬小屋、何でも来いってんだ！,蒼嶺＝そうれい、防衛＝ぼうえい、二年＝にねん、石動＝いするぎ、雨漏り＝あまもり、要塞＝ようさい、犬小屋＝いぬごや、何でも＝なんでも、来い＝こい,"I'm Isurugi Kaname, second year at Sōrei Defence High! Leaky roofs, fortresses, dog houses, I'll take on anything!",Thumb to her chest.
+s5_e_form_1_constellation_01,星か。……釘にしちゃあ、いい位置に打ってあらぁ。,星＝ほし、釘＝くぎ、位置＝いち、打って＝うって,"A star, eh? ...As nails go, that one's been put in just the right place.",Squinting with one eye.
+s5_e_form_1_upgrade_01,おう、いい道具だ！ 腕が鳴るぜ！,道具＝どうぐ、腕＝うで、鳴る＝なる,"Oh, that's a good tool! I can't wait to use it!",Rolls her shoulder.
+s5_e_civilian_home_first_01,石動かなめだ、よろしくな！ おめぇの部屋、欄間が寂しかったんで、龍、彫っといたぜ。,石動＝いするぎ、部屋＝へや、欄間＝らんま、寂しかった＝さびしかった、龍＝りゅう、彫っと＝ほっと,"I'm Isurugi Kaname, good to meet you! The panel over your door looked lonely, so I carved you a dragon.",A welcoming present. You arrived ten minutes ago.
+s5_e_civilian_home_morning_01,おう、早ぇな！ 朝の現場は、空気がうめぇぞ。,早ぇ＝はえぇ、朝＝あさ、現場＝げんば、空気＝くうき,"Oh, you're early! The air on a building site tastes good in the morning.",Deep breath.
+s5_e_civilian_home_day_01,昼飯にすっか。……お、この弁当箱、木組みが甘ぇな。貸しな、直してやる。,昼飯＝ひるめし、弁当箱＝べんとうばこ、木組み＝きぐみ、甘ぇ＝あめぇ、貸し＝かし、直して＝なおして,"Let's have lunch. ...Hm, the joints on this lunch box are loose. Give it here, I'll fix it.",Lunch is forgotten.
+s5_e_civilian_home_evening_01,夕焼けが、いちばん映える角度で、窓、つけたんだ。……見張り台に、だけどよ。,夕焼け＝ゆうやけ、映える＝はえる、角度＝かくど、窓＝まど、見張り台＝みはりだい,"I put the window in just where the sunset looks its best. ...On a watchtower, mind you.",Quietly proud.
+s5_e_civilian_home_night_01,夜中の金槌は、のどか姐さんに叱られるからな。……今は、紙やすりだ。静かだろ？,夜中＝よなか、金槌＝かなづち、姐さん＝ねえさん、叱られる＝しかられる、今＝いま、紙＝かみ、静か＝しずか,"Nodoka-nēsan scolds me if I hammer in the middle of the night. ...So now it's sandpaper. Quiet, right?",Whispering. Rasping sounds may be added.
+s5_e_civilian_home_spring_01,桜は、切るのは野暮ってもんだ。だから、桜の方をよけて、砦を曲げた。,桜＝さくら、切る＝きる、野暮＝やぼ、方＝ほう、砦＝とりで、曲げた＝まげた,Only a boor would cut down a cherry tree. So I bent the fortress round it.,As if it were obvious.
+s5_e_civilian_home_summer_01,祭りだ、祭りだぁ！ 山車はオレが組んだ。……去年より、三階、高ぇぞ！,祭り＝まつり、山車＝だし、組んだ＝くんだ、去年＝きょねん、三階＝さんがい、高ぇ＝たけぇ,It's festival time! I put the float together myself. ...It's three storeys higher than last year's!,Pure happiness.
+s5_e_civilian_home_autumn_01,台風が来るってんで、兵舎を補強しといた。……ついでに、紅葉の透かし彫りも、入れといた。,台風＝たいふう、来る＝くる、兵舎＝へいしゃ、補強＝ほきょう、紅葉＝もみじ、透かし彫り＝すかしぼり、入れと＝いれと,"There's a typhoon coming, so I strengthened the barracks. ...While I was at it, I put in some openwork carvings of maple leaves.","""While I was at it"" took the whole night."
+s5_e_civilian_home_winter_01,雪が積もったな。……よし、かまくら建てるぞ。二階と、離れも、つける。,雪＝ゆき、積もった＝つもった、建てる＝たてる、二階＝にかい、離れ＝はなれ,"The snow's settled. ...Right, let's build a snow hut. With an upstairs, and a guest house.",Rolling up her sleeves.
+s5_e_civilian_home_touch_01,おう、どうした！ 雨漏りか？,雨漏り＝あまもり,"Yo, what's up! Is the roof leaking?",Ready for work.
+s5_e_civilian_home_touch_02,か、髪？ きれいだぁ？ ……ば、ばっきゃろう……。そ、そういうのは……屋根に、言ってやれよ……。,髪＝かみ、屋根＝やね、言って＝いって,M-My hair? Pretty? ...Y-You idiot... S-Say that sort of thing... to a roof or something...,Volume falls to a mumble. Hides behind the towel.
+s5_e_civilian_about_self_01,壊れるもんを、なんで飾るかって？ ……怖ぇ夜によ、壁に花でも彫ってありゃ、ちったぁ、笑えんだろ。,壊れる＝こわれる、飾る＝かざる、怖ぇ＝こえぇ、夜＝よる、壁＝かべ、花＝はな、彫って＝ほって、笑えん＝わらえん,"Why do I decorate things that'll get broken? ...On a scary night, if there's a flower carved on the wall, you can smile a bit, right?","Rough, a little embarrassed. This is her whole philosophy."
+s5_e_civilian_about_lead_01,大将はな、オレの最初の塹壕に、一礼してから入ったんだ。……あの人の城は、オレが建てる。図面は、もう七枚目よ。,大将＝たいしょう、最初＝さいしょ、塹壕＝ざんごう、一礼＝いちれい、入った＝はいった、人＝ひと、城＝しろ、建てる＝たてる、図面＝ずめん、七枚目＝ななまいめ,"The boss bowed before she stepped into the first trench I ever dug. ...When that woman gets a castle, I'm the one who'll build it. I'm on my seventh set of plans.",Absolute loyalty.
+s5_e_civilian_about_b_01,みのりの奴、瓦を値切りやがる！ 瓦は、一枚一枚、顔が違うんだぞ！ ……まあ、あいつの飯は、うめぇ。,奴＝やつ、瓦＝かわら、値切り＝ねぎり、一枚＝いちまい、顔＝かお、違う＝ちがう、飯＝めし,"That Minori, haggling over my roof tiles! Every single tile has its own face, you know! ...Well, her cooking is good.","Fury, a pause, honesty."
+s5_e_civilian_about_c_01,のどか姐さんに「もう少し、高くできますか？」って言われてよ。……訓練塔が、雲に入った。,姐さん＝ねえさん、少し＝すこし、高く＝たかく、言われて＝いわれて、訓練塔＝くんれんとう、雲＝くも、入った＝はいった,"Nodoka-nēsan asked me, ""Could you make it a little higher?"" ...The training tower's in the clouds now.",Proud and frightened in equal parts.
+s5_e_civilian_about_d_01,軍師先生の図面はな、すげぇんだ。上と下が、逆に描いてある。……そのまま建てたら、敵が、目ぇ回して帰ってった。,軍師＝ぐんし、先生＝せんせい、図面＝ずめん、上＝うえ、下＝した、逆＝ぎゃく、描いて＝かいて、建てたら＝たてたら、敵＝てき、目ぇ＝めぇ、回して＝まわして、帰って＝かえって,"The strategist's drawings are really something. She draws them upside down. ...I built one just as it was, and the enemy got dizzy and went home.",Sincere admiration. Hotaru had held the paper the wrong way up.
+s5_e_civilian_run_start_01,道具よし、足袋よし、気合よし！ 今日も一日、安全第一で、暴れるぞ！,道具＝どうぐ、足袋＝たび、気合＝きあい、今日＝きょう、一日＝いちにち、安全＝あんぜん、第一＝だいいち、暴れる＝あばれる,"Tools, check. Boots, check. Spirit, check! Safety first, and let's go wild today, too!",Building-site morning call. The two halves do not fit together.
+s5_e_civilian_run_win_01,見ろよ、町が、ちゃんと残ってる。……へへっ。こんな気分のいい眺めは、ねぇや。,見ろ＝みろ、町＝まち、残って＝のこって、気分＝きぶん、眺め＝ながめ,"Look, the town's still standing. ...Hehe. There's no better view than this.","Hands on hips, soft voice."
+s5_e_civilian_run_loss_01,崩れたか。……なに、土台は残ってらぁ。土台ってのは、おめぇらのことだぜ。……さ、建て直すぞ。,崩れた＝くずれた、土台＝どだい、残って＝のこって、建て直す＝たてなおす,"So it fell down. ...Well, the foundations are still there. By foundations, I mean you lot. ...Come on, we're rebuilding.","Solid, warm, certain."
+s5_e_civilian_camp_01,天幕？ んな味気ねぇもん、張るなよ。……ほら、風呂つきの、離れ、建てといた。,天幕＝てんまく、味気＝あじけ、張る＝はる、風呂＝ふろ、離れ＝はなれ、建てと＝たてと,"A tent? Don't put up anything so dreary. ...Here, I've built you a cottage with a bath.",They are staying for one night.
+s5_e_civilian_memory_01,オレを、残すってか。……じゃあ、いつもんとこに、名前、彫っとくわ。……どこかは、内緒だ。……探して、くれよな。,残す＝のこす、名前＝なまえ、彫っと＝ほっと、内緒＝ないしょ、探して＝さがして,"You're keeping me, huh? ...Then I'll carve my name in the usual sort of place. ...Where is a secret. ...You'll look for it, won't you?",The last sentence is small and hopeful.

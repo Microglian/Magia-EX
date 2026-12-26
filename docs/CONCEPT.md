@@ -290,7 +290,7 @@ Every character needs: ID, name in kanji and romaji, school, year, archetype, fi
 
 ### Naming
 
-Schools 1, 2 and 3 and their characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
+Schools 1 to 4 and their characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
 
 ## 8. Schools and protagonists
 
@@ -365,10 +365,10 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **Uniform note:** similar in style to *YuruYuri*. The final design must be original.
 - **`S4-LEAD`, protagonist 4:** a kind, enthusiastic, airheaded girl who has assembled a magical girl idol team, because she believes livestreaming their battles will inspire hope in civilians.
 - **Four more idols** (`S4-B` to `S4-E`).
-- [Proposal] The school is Saion Academy of Arts (彩音芸術学園), and the idol unit is **ハレノチ** (*Harenochi*), from the forecast phrase "cloudy, then sunny". Full sheets are in [characters/](characters/README.md):
-  - [Proposal] Lead: Harumi Kanata, who sings slightly off key, and started streaming because a battle she broadcast by accident cheered somebody up. Light, builds stages and gives allies extra actions.
+- The school is Saion Academy of Arts (彩音芸術学園), and the idol unit is **ハレノチ** (*Harenochi*), from the forecast phrase "cloudy, then sunny". Full sheets are in [characters/](characters/README.md):
+  - Lead: Harumi Kanata, who sings slightly off key, and started streaming because a battle she broadcast by accident cheered somebody up. Light, builds stages and gives allies extra actions.
   - `S4-B`: Aizawa Yume, a retired child star, sugar on camera, dry but kind and good company off it. Dark, switches between support and attack.
-  - [Proposal] `S4-C`: Mikage Akira, a dazzling prince who is hopeless at daily life, became a prince by walking into the wrong audition, and never gets lost in the sky. Wind, carries allies into position.
+  - `S4-C`: Mikage Akira, a dazzling prince who is hopeless at daily life, became a prince by walking into the wrong audition, and never gets lost in the sky. Wind, carries allies into position.
   - `S4-D`: Todoroki Kotori, a tiny Kansai drummer who does all the *tsukkomi* and secretly writes the love songs. Thunder, rhythm and follow-up attacks.
   - `S4-E`: Oshiage Hikaru, an idol otaku who worships her own teammates and cannot believe she is popular. Flame, makes one ally shine.
 - [Proposal] Kanata's floating stages let allies stay in the air without spending mana, and Akira can take off for free.
@@ -379,7 +379,13 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 
 - **Image:** draws many students who want to contribute to the war effort beyond their work as magical girls. As well as fighting witches and such, they help with all sorts of military tasks, such as training, logistics and planning.
 - **`S5-LEAD`, protagonist 5:** level-headed, patriotic, a charismatic leader who runs her team like a well-oiled machine.
-- **Four more members** (`S5-B` to `S5-E`). Undecided.
+- **Four more members** (`S5-B` to `S5-E`).
+- [Proposal] The school is Sōrei National Defence High School (蒼嶺防衛高校), and the team is the Special Duty Seventh Platoon: five specialists whom other platoons found impossible to work with. Full sheets are in [characters/](characters/README.md), with a second option for each of the four:
+  - Lead: Higano Tsukasa, calm and adored by every soldier, whose patriotism is a deep and serious love of the country's people, rice fields and station lunches. Flame, commands soldiers and marks targets.
+  - `S5-B`: Yonekura Minori, a merchant quartermaster who traded one pencil up to a truck. Wind, drops supplies, heals and swaps units' places.
+  - `S5-C`: Kitō Nodoka, a sweet, soft-spoken demon instructor who truly thinks a hundred laps are fun. Light, promotes soldiers and sends enemies to where they are waiting.
+  - `S5-D`: Gunji Hotaru, a tiny strategist who talks like an old man, and whose plans always fail and always win. Dark, lures, pits and ambushes.
+  - `S5-E`: Isurugi Kaname, a hot-blooded master builder who raises a fortress in three minutes and spends two of them on decoration. Thunder, builds and demolishes terrain.
 - **Gameplay:** especially good access to soldier allies. All routes have events that add soldiers, but this one gets more of them and can upgrade them. Abilities manipulate the battlefield, terrain and positioning so that soldiers, who the player cannot directly control, are useful.
 - **Example from the brief:** "deals damage, also any soldier able to attack the target will make it priority target during their next turns".
 - [Proposal] Mechanics: build or destroy cover and platforms, lift soldiers to rooftops, pull enemies down to where soldiers can reach them, and call in barrages.
@@ -546,7 +552,7 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | --- | --- | --- |
 | Q3 | Which three protagonists are available at first? | Protagonists 1, 2 and 3 |
 | Q5 | Is on-screen text English in fan-subtitle style? Is a Japanese text option wanted too? | English with honorifics, built so Japanese text can be added |
-| Q6 | What are the names of the country, schools 4 to 6, and their characters? | Use IDs until names are approved |
+| Q6 | What are the names of the country, schools 5 and 6, and their characters? | Use IDs until names are approved |
 | Q7 | Where does magic come from, what do witches want, and how are witches, demons and ghouls related? | Leave unexplained in any writing |
 | Q8 | Is the game free of real-money purchases and fully offline? | Yes to both |
 | Q9 | Does the run end if the protagonist is defeated? | No |
@@ -554,7 +560,7 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | Q11 | Can another form of a defeated character join later in the same battle? | No, only from the next battle |
 | Q12 | How are new magical girls unlocked as possible starting units, and can the in-run gacha drop girls not yet unlocked? | First out-of-run copy unlocks her. The in-run gacha can drop units not yet unlocked |
 | Q14 | How large should the cast be at release? | 5 per school plus 6 lone operatives, 36 characters, about 50 units |
-| Q15 | What are the personalities of the 12 undecided team members in schools 4, 5 and 6? | None yet. Agents propose, the user approves |
+| Q15 | What are the personalities of the 8 undecided team members in schools 5 and 6? | None yet. Agents propose, the user approves |
 
 ## 17. Glossary
 

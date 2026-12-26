@@ -2,7 +2,7 @@
 
 One sheet per character, named by ID. The fields come from section 7 of the [concept document](../CONCEPT.md).
 
-**Status:** the user has approved schools 1, 2 and 3, and Yume, Kotori and Hikaru of school 4. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
+**Status:** the user has approved schools 1 to 4. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
 
 ## School 3: Hiyorizaka High School
 
@@ -94,7 +94,7 @@ Tailored navy blazer with gold buttons and a phoenix crest, white shirt, burgund
 
 The classic sailor uniform: white top, navy sailor collar with white lines, red scarf, navy pleated skirt to just above the knee.
 
-## School 4: Saion Academy of Arts [Proposal]
+## School 4: Saion Academy of Arts
 
 **私立彩音芸術学園** (*Shiritsu Saion Geijutsu Gakuen*), "Saion" for short. The name joins "colour" and "sound". Everyone here is making something, loudly, at all hours: corridors are half painted, somebody is always rehearsing on the stairs, and the magical girl course sits between Theatre and Oil Painting. Other schools do not take its teams seriously. Their viewers do.
 
@@ -129,3 +129,33 @@ The name is from weather forecasts, where くもりのち晴れ means "cloudy, t
 ### School uniform
 
 A long-sleeved, pleated cream dress to the knee, worn under a short-sleeved sailor-style over-dress in dusty teal with a square collar, two rows of small buttons and a paint-splash school badge. A narrow ribbon at the collar is in each student's own colour. It must look original, not like any existing series.
+
+## School 5: Sōrei National Defence High School [Proposal]
+
+**国立蒼嶺防衛高等学校** (*Kokuritsu Sōrei Bōei Kōtō Gakkō*), "Sōrei" for short. The name means "blue mountain ridge". The day starts with a bugle and radio exercises, and the timetable has lessons in cooking for four hundred. Many students also train soldiers, move supplies or plan operations. It is a proud, busy and oddly cosy place, where the army and the school festival use the same tents.
+
+| ID | Name | Year | Pronoun | Element | Role | Colour |
+| --- | --- | --- | --- | --- | --- | --- |
+| [S5-LEAD](S5-LEAD.md) | 日向野司, Higano Tsukasa | 3 | 私 (*watashi*) | Flame | Commands soldiers and marks targets | Dawn red |
+| [S5-B](S5-B.md) | 米倉みのり, Yonekura Minori | 2 | あたし | Wind | Supplies, healing and swapping places | Rice-ear gold |
+| [S5-C](S5-C.md) | 鬼頭のどか, Kitō Nodoka | 3 | 私 (*watashi*) | Light | Trains soldiers and pushes enemies into place | Cherry pink |
+| [S5-D](S5-D.md) | 軍司ほたる, Gunji Hotaru | 1 | わし | Dark | Lures, pits and ambushes | Firefly green |
+| [S5-E](S5-E.md) | 石動かなめ, Isurugi Kaname | 2 | オレ | Thunder | Builds and demolishes terrain | Safety orange |
+
+**What holds them together.** They are 特務第七小隊 (*Tokumu Dai-nana Shōtai*, Special Duty Seventh Platoon), five specialists whom other platoons found impossible to work with. Tsukasa read their files, saw a complete machine with its parts lying in different boxes, and asked for all four on the same day.
+
+**The platoon's dog.** 大福 (*Daifuku*), a round white dog who lives at the gate. Every soldier in the country obeys Tsukasa. Daifuku never has.
+
+### What they call each other
+
+| | Tsukasa | Minori | Nodoka | Hotaru | Kaname |
+| --- | --- | --- | --- | --- | --- |
+| **Tsukasa** | | みのり | のどか | ほたる | かなめ |
+| **Minori** | 隊長 | | のどか先輩 | ほたるちゃん | かなめ |
+| **Nodoka** | 司さん | みのりさん | | ほたるさん | かなめさん |
+| **Hotaru** | 隊長殿 | みのり殿 | のどか殿 | | かなめ殿 |
+| **Kaname** | 大将 | みのり | のどか姐さん | 軍師先生 | |
+
+### School uniform
+
+A short, fitted military jacket in slate blue with a stand collar, silver buttons and a braided cord at one shoulder, a matching peaked cap, and a pleated skirt in darker blue to just above the knee. Each girl's armband shows her branch in her own colour. The design and the badges must be original, and must not resemble any real army's uniform.

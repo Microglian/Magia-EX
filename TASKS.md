@@ -414,23 +414,15 @@ Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
 
 ### Design and writing (can begin at any time)
 
-### CHAR-13: Write school 4's character sheets
-Depends on: none
-
-Schools 1, 2 and 3 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
-
-The five sheets and scripts are written. The user likes Yume, Kotori and Hikaru, and asked for Kanata and Akira without traumatic pasts and for Yume's off-screen side to stay likeable. Those changes are made. The new Kanata and Akira, the school's name and the unit's name still need the user's approval.
-
-- [ ] Get the user's decision on the new Kanata and Akira, the school's name and the unit's name, and make the changes they ask for
-- [ ] After approval, remove the [Proposal] marks in `docs/characters/`, and update Concept 7 and 8, Q6 and Q15
-- **Done when:** the user has approved all five
-
 ### CHAR-14: Write school 5's character sheets
 Depends on: none
 
-- [ ] Write the level-headed, patriotic, charismatic leader
-- [ ] Propose the four other members, at least 2 options for each, covering areas such as logistics, planning and training
-- [ ] Propose forms and combat roles based on terrain, positioning and supporting soldiers
+Schools 1 to 4 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6. Follow the writing rules in Concept 2: no traumatic pasts, and sharp characters must stay likeable.
+
+The five sheets and scripts are written and marked [Proposal], with a second option for each of the four undecided members. Only the user's approval is missing.
+
+- [ ] Get the user's decision on the five characters, their names and the school's name, and make the changes they ask for
+- [ ] After approval, remove the [Proposal] marks and second options in `docs/characters/`, and update Concept 7 and 8, Q6 and Q15
 - **Done when:** the user has approved all five
 
 ### CHAR-15: Write school 6's character sheets
@@ -498,7 +490,7 @@ Depends on: QA-01
 - **Done when:** the route can be won, and its results vary more than other routes without feeling unfair
 
 ### CHAR-22: Produce school 4
-Depends on: QA-01, CHAR-13
+Depends on: QA-01
 
 - [ ] Build songs, 3D formations, follow-up attacks and the Cheer gauge
 - [ ] Create all units with abilities, constellations, art, voice slots and tests

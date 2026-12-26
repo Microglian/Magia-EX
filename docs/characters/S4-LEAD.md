@@ -1,4 +1,4 @@
-# S4-LEAD: 晴海かなた (Harumi Kanata) [Proposal]
+# S4-LEAD: 晴海かなた (Harumi Kanata)
 
 - **School and year:** Saion Academy of Arts, second year, 16
 - **Archetype:** the kind, enthusiastic, airheaded idol leader who moves everyone by sheer sincerity

@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s5_b_form_1_transform_01,まいど！ 蒼嶺の米倉みのり、天下の台所、開店っすよ！ さあ、何でも揃ってるっす！,蒼嶺＝そうれい、米倉＝よねくら、天下＝てんか、台所＝だいどころ、開店＝かいてん、何でも＝なんでも、揃ってる＝そろってる,"Welcome! Yonekura Minori of Sōrei. The kitchen of the realm is open! Come on, I've got everything!",A market call at full volume.
+s5_b_form_1_transform_02,変身、一丁上がりっす！,変身＝へんしん、一丁＝いっちょう、上がり＝あがり,"One transformation, coming right up!",Like an order from the kitchen.
+s5_b_form_1_battle_start_01,補給よし、弁当よし、おつりよし！ 稼ぎに行くっすよ！,補給＝ほきゅう、弁当＝べんとう、稼ぎ＝かせぎ、行く＝いく,"Supplies, check. Lunches, check. Small change, check! Let's go and earn our keep!",Snapping abacus beads.
+s5_b_form_1_battle_start_02,うわ、大口のお客さんっすね……。値切りは、一切、受けつけないっすよ！,大口＝おおぐち、客＝きゃく、値切り＝ねぎり、一切＝いっさい、受けつけ＝うけつけ,"Whoa, that's a big customer... And I don't accept any haggling at all!",Nerves turned into cheek.
+s5_b_form_1_turn_start_01,へい、お待ち！,待ち＝まち,Here you are!,Brisk.
+s5_b_form_1_turn_start_02,えーっと、ご破算で願いましては……よし！,破算＝はさん、願い＝ねがい,"Let's see, clearing the beads, and starting from... right!",The traditional opening call of an abacus class.
+s5_b_form_1_move_01,配達、行ってくるっす！,配達＝はいたつ、行って＝いって,Off on a delivery!,Already gone.
+s5_b_form_1_attack_01,そりゃ！,,Sorya!,Light and quick.
+s5_b_form_1_attack_02,まとめて、どうぞ！,,Have the whole lot!,Bulk sale.
+s5_b_form_1_skill_1_01,頭上注意っす！ 空中投下！,頭上＝ずじょう、注意＝ちゅうい、空中＝くうちゅう、投下＝とうか,Watch your heads! Kūchū Tōka!,"Cheerful warning, far too late."
+s5_b_form_1_skill_2_01,腹が減っては戦はできぬ！ 特盛弁当っす！,腹＝はら、減って＝へって、戦＝いくさ、特盛＝とくもり、弁当＝べんとう,You can't fight on an empty stomach! Tokumori Bentō!,Generous.
+s5_b_form_1_skill_3_01,そっちとこっち、交換っす！ わらしべ、交換！,交換＝こうかん,"You there and you here, a trade! Warashibe Kōkan!",A dealer's glee.
+s5_b_form_1_ex_ready_01,在庫、満杯。……大安売りの、鐘が鳴るっすよ！,在庫＝ざいこ、満杯＝まんぱい、大安売り＝おおやすうり、鐘＝かね、鳴る＝なる,The storehouse is full. ...I can hear the bell for the great sale!,Barely held back.
+s5_b_form_1_ex_01,前線の皆さん、お待たせしました！ あったかいもの、山ほど持ってきたっすよ！,前線＝ぜんせん、皆さん＝みなさん、待たせ＝またせ、山＝やま、持って＝もって,"Everyone at the front, thank you for waiting! I've brought mountains of hot food!",Joy at being able to feed people.
+s5_b_form_1_ex_02,大補給！ 天空、市場ーっ！,大補給＝だいほきゅう、天空＝てんくう、市場＝いちば,Daihokyū! Tenkū Ichiba!,Ringing across the whole market.
+s5_b_form_1_kill_01,毎度あり！,毎度＝まいど,Thank you for your custom!,Click of an abacus bead.
+s5_b_form_1_hit_01,あだっ！,,Ow!,Comic.
+s5_b_form_1_hit_02,うぐっ……！ い、今の、高くつくっすよ……！,今＝いま、高く＝たかく,Ugh! Th-That one's going on your bill!,"Real pain, merchant's spirit."
+s5_b_form_1_low_hp_01,赤字……大赤字っす……。でも、店は、閉めないっすよ……。,赤字＝あかじ、大赤字＝おおあかじ、店＝みせ、閉めない＝しめない,In the red... deep in the red... But I'm not closing the shop...,"Swaying, still smiling."
+s5_b_form_1_healed_01,うわ、ただでいいんすか！？ ……あとで、大盛りにして返すっす！,大盛り＝おおもり、返す＝かえす,"Whoa, for free?! ...I'll pay you back with an extra-large helping!",Moved more than she lets on.
+s5_b_form_1_ally_down_01,お代は、いいっす。ゆっくり休んで。……温かいの、とっとくっすから。,代＝だい、休んで＝やすんで、温かい＝あたたかい,No charge. Take a good rest. ...I'll keep something warm for you.,"Soft, no salesmanship."
+s5_b_form_1_ally_last_form_01,全部やる！ 倉庫の中身、全部やるから！ だから、その子だけは……その子だけは、返して！！,全部＝ぜんぶ、倉庫＝そうこ、中身＝なかみ、子＝こ、返して＝かえして,"You can have it all! Everything in the storehouse, take it all! But not that girl... Give that girl back!",The merchant offers everything she has. No 〜っす.
+s5_b_form_1_defeated_01,本日……売り切れ、っす……。,本日＝ほんじつ、売り切れ＝うりきれ,"We're... sold out, for today...","A small, tired laugh."
+s5_b_form_1_defeated_last_01,あ……釜の火、つけたまま、だ……。みんなの、ご飯……まだ……。,釜＝かま、火＝ひ、飯＝はん,Ah... I left the rice pot on the fire... Everybody's dinner... isn't...,Small and ordinary. She is thinking of dinner.
+s5_b_form_1_revived_01,新装開店っす！ 前より、おまけするっすよ！,新装＝しんそう、開店＝かいてん、前＝まえ,Newly refitted and open for business! With even more extras than before!,Bounces up.
+s5_b_form_1_victory_01,本日も、大黒字っす！ さあ、おかわり自由っすよー！,本日＝ほんじつ、大黒字＝おおくろじ、自由＝じゆう,"Another day of great profits! Come on, second helpings for everyone!",Banging a ladle on a pot.
+s5_b_form_1_victory_02,はぁ……計算、合わないっす。こんなに危なかったのに……誰も欠けてない。……最高の、誤差っすね。,計算＝けいさん、合わない＝あわない、危なかった＝あぶなかった、誰も＝だれも、欠けて＝かけて、最高＝さいこう、誤差＝ごさ,"Haa... The sums don't add up. It was that close, and yet... nobody's missing. ...That's the best error I've ever had.",Flat on her back beside the abacus.
+s5_b_form_1_gacha_01,蒼嶺防衛高校二年、米倉みのりっす！ お客さん、お目が高い！ ……で、その石、いくつ余ってるんすか？,蒼嶺＝そうれい、防衛＝ぼうえい、二年＝にねん、米倉＝よねくら、客＝きゃく、目＝め、高い＝たかい、石＝いし、余ってる＝あまってる,"I'm Yonekura Minori, second year at Sōrei Defence High! You've got a good eye, my friend! ...So, how many of those stones have you got left?",Rubbing her hands.
+s5_b_form_1_constellation_01,星っすか！？ これは……相場が、わかんないっすね……。,星＝ほし、相場＝そうば,A star?! This... I've no idea what the going rate is...,A merchant's awe.
+s5_b_form_1_upgrade_01,設備投資、感謝っす！ 倍にして返すっすよ！,設備＝せつび、投資＝とうし、感謝＝かんしゃ、倍＝ばい、返す＝かえす,Thanks for investing in me! I'll pay you back double!,Sincere promise.
+s5_b_civilian_home_first_01,まいど、米倉っす！ お近づきのしるしに、この鉛筆を。……三か月後には、それ、家になってるっすよ。,米倉＝よねくら、近づき＝ちかづき、鉛筆＝えんぴつ、三か月後＝さんかげつご、家＝いえ,"Hello there, I'm Yonekura! As a token of our meeting, have this pencil. ...In three months, that'll be a house.",She is not joking.
+s5_b_civilian_home_morning_01,おはようっす！ 今朝は米を四百合、研いだっす。いい運動っすよ！,今朝＝けさ、米＝こめ、四百合＝よんひゃくごう、研いだ＝といだ、運動＝うんどう,Morning! I've washed four hundred cups of rice already. It's good exercise!,Rolling her shoulders.
+s5_b_civilian_home_day_01,この玉ねぎ、一個まけてもらうのに、一時間かかったっす。……お店の人と、親友になったっす。,玉ねぎ＝たまねぎ、一個＝いっこ、一時間＝いちじかん、店＝みせ、人＝ひと、親友＝しんゆう,It took me an hour to get one of these onions thrown in for free. ...The shopkeeper and I are best friends now.,Proud of both results.
+s5_b_civilian_home_evening_01,晩ご飯っすよー！ ……あ、つまみ食いは有料っす。……うそっす。はい、あーん。,晩＝ばん、飯＝はん、食い＝ぐい、有料＝ゆうりょう,"Dinner's ready! ...Ah, there's a charge for sneaking a taste. ...I'm kidding. Here, say ahh.",Teasing and natural.
+s5_b_civilian_home_night_01,帳簿、一円合わないんす……。寝られないっす……。あ、あたしの、お茶代だ。,帳簿＝ちょうぼ、一円＝いちえん、合わない＝あわない、寝られない＝ねられない、茶＝ちゃ、代＝だい,"The books are off by one yen... I can't sleep... Oh, it's what I paid for my tea.",Three hours of worry vanish.
+s5_b_civilian_home_spring_01,花見の場所、最初はゴザ一枚だったんすけど、交換してったら、山になったっす。,花見＝はなみ、場所＝ばしょ、最初＝さいしょ、一枚＝いちまい、交換＝こうかん、山＝やま,"For hanami, I started with one straw mat, but after a few trades, I've ended up with a mountain.",Mild surprise at the hill behind her.
+s5_b_civilian_home_summer_01,かき氷、一杯五十円！ 隊長は、ただっす。……だって、食べると、ちょっとだけ笑うんすよ。,氷＝ごおり、一杯＝いっぱい、五十円＝ごじゅうえん、隊長＝たいちょう、食べる＝たべる、笑う＝わらう,"Shaved ice, fifty yen a bowl! Free for the captain. ...'Cause when she eats it, she smiles just a little.",Whispered like a trade secret.
+s5_b_civilian_home_autumn_01,新米の季節っす！ 蔵の前で寝てるのは、見張りっす。……匂いがいいからとかじゃ、ないっす。,新米＝しんまい、季節＝きせつ、蔵＝くら、前＝まえ、寝てる＝ねてる、見張り＝みはり、匂い＝におい,It's the season for new rice! I'm sleeping in front of the storehouse to guard it. ...Not because it smells good or anything.,Not convincing.
+s5_b_civilian_home_winter_01,炊き出しの豚汁、できたっすよ。寒い日は、代金いらないっす。……って決めたら、毎日寒いって言われるんすよね。,炊き出し＝たきだし、豚汁＝とんじる、寒い＝さむい、日＝ひ、代金＝だいきん、決めたら＝きめたら、毎日＝まいにち、言われる＝いわれる,"The pork miso soup is ready. On cold days, there's no charge. ...Ever since I made that rule, people tell me every day is cold.",Complaining with a grin.
+s5_b_civilian_home_touch_01,はい、いらっしゃい！,,"Yes, welcome!",Shopkeeper's reflex.
+s5_b_civilian_home_touch_02,あ、頭のほこり？ 取ってくれたんすか。……おいくらっすか？ え、ただ？ ……そ、そっすか。,頭＝あたま、取って＝とって,"Oh, dust on my head? You got it off for me? ...How much do I owe you? Eh, nothing? ...O-Oh. Okay.",Free kindness defeats her. Fidgets with the abacus.
+s5_b_civilian_about_self_01,物々交換って、いいっすよ。どっちも「得した」って思うんす。……世の中、ぜんぶそうなったら、戦なんて、いらないっすよね。,物々交換＝ぶつぶつこうかん、得した＝とくした、思う＝おもう、世の中＝よのなか、戦＝いくさ,"Bartering's a wonderful thing. Both sides think ""I came out ahead"". ...If the whole world worked like that, nobody would need wars, right?","Bright, and entirely serious."
+s5_b_civilian_about_lead_01,隊長に値段つけるなら？ ……無理っすね。あの人、「ありがとう」って、まっすぐ言うんすよ。値切りようが、ないっす。,隊長＝たいちょう、値段＝ねだん、無理＝むり、人＝ひと、言う＝いう、値切り＝ねぎり,"If I had to put a price on the captain? ...Can't be done. She says ""thank you"" straight to your face, see. You can't haggle with that.","Admiration, a merchant's way."
+s5_b_civilian_about_c_01,のどか先輩の合宿におにぎり届けたら、「みのりさんも、ご一緒に」って……。……あたし、二日、記憶がないっす。,先輩＝せんぱい、合宿＝がっしゅく、届けたら＝とどけたら、一緒＝いっしょ、二日＝ふつか、記憶＝きおく,"When I delivered rice balls to Nodoka-senpai's training camp, she said, ""Do join us, Minori-san""... ...I've got no memory of the next two days.",Hollow. Her arms have become stronger.
+s5_b_civilian_about_d_01,ほたるちゃんに売ってる軍略の巻物、あれ、あたしが書いてるんすよ。……え、知ってて買ってる！？ い、いつから！？,売ってる＝うってる、軍略＝ぐんりゃく、巻物＝まきもの、書いてる＝かいてる、知ってて＝しってて、買ってる＝かってる,"Those strategy scrolls I sell Hotaru-chan, I write those myself. ...Eh, she knows, and still buys them?! S-Since when?!","Con artist discovered, and flattered."
+s5_b_civilian_about_e_01,かなめの請求書、見てくださいよ。「金箔、二百枚」。塹壕に！ 塹壕にっすよ！？ ……まあ、買ってきたっすけど。,請求書＝せいきゅうしょ、見て＝みて、金箔＝きんぱく、二百枚＝にひゃくまい、塹壕＝ざんごう、買って＝かって,"Look at this bill from Kaname. ""Gold leaf, two hundred sheets"". For a trench! A trench! ...Well, I bought it for her.",Outrage collapsing into fondness.
+s5_b_civilian_run_start_01,弁当持ったっすか？ 水筒は？ おやつは？ ……よし、じゃあ、世界を仕入れに行くっすよ！,弁当＝べんとう、持った＝もった、水筒＝すいとう、世界＝せかい、仕入れ＝しいれ、行く＝いく,"Got your lunch? Your flask? Your snacks? ...Right, then let's go and stock up on the world!",Ticks each off on her fingers.
+s5_b_civilian_run_win_01,商売繁盛、千客万来！ 今夜は、店じまいなしっす！,商売＝しょうばい、繁盛＝はんじょう、千客万来＝せんきゃくばんらい、今夜＝こんや、店＝みせ,"Good business and a thousand guests! Tonight, we don't close!",Party voice.
+s5_b_civilian_run_loss_01,商売は、損した日のほうが、よく覚えるもんっす。……ほら、おにぎり。中身は、開けてのお楽しみ。,商売＝しょうばい、損した＝そんした、日＝ひ、覚える＝おぼえる、中身＝なかみ、開けて＝あけて、楽しみ＝たのしみ,"In business, you learn the most on the days you lose. ...Here, a rice ball. What's inside is a surprise.",Gentle. It is the other person's favourite filling.
+s5_b_civilian_camp_01,野営飯は、あたしに任せるっす！ 今夜のお品書き、十二品。……え、多い？,野営＝やえい、飯＝めし、任せる＝まかせる、今夜＝こんや、品書き＝しながき、十二品＝じゅうにひん、多い＝おおい,"Leave the camp cooking to me! Tonight's menu has twelve dishes. ...Eh, that's a lot?",No idea of moderation.
+s5_b_civilian_memory_01,あたしを、っすか？ ……いくら出されても、売らないつもりだったんすけど。……お客さんになら、ただで、いいっす。,出されて＝だされて、売らない＝うらない、客＝きゃく,"Me? ...I wasn't going to sell, whatever anyone offered. ...But for you, there's no charge.",The greatest sentence a merchant can say. Shy smile.
