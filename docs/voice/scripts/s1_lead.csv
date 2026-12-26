@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s1_lead_form_1_transform_01,校則第一条、鳳鳴館の生徒は、人々の盾たるべし。風紀委員長、九重礼佳。これより、規律を執行いたします。,盾＝たて、九重礼佳＝ここのえれいか、執行＝しっこう,"Article one: a student of Hōmeikan shall be a shield for the people. Kokonoe Reika, head of the morals committee. I shall now enforce discipline.",Ceremonial and perfectly even.
+s1_lead_form_1_transform_02,変身の許可を申請……いえ、承認済みです。参ります！,申請＝しんせい、承認済み＝しょうにんずみ,"Requesting permission to transf... No, it has already been approved. Here I go!",Catches herself.
+s1_lead_form_1_battle_start_01,手順どおりに参りましょう。……皆さん？ 聞いていらっしゃいますか？,皆さん＝みなさん,Let us proceed according to procedure. ...Everyone? Are you listening?,"Confident, then the first crack."
+s1_lead_form_1_battle_start_02,想定を超える相手です。ですが、退却の手順は、まだ必要ありません。,想定＝そうてい、退却＝たいきゃく,"This opponent exceeds our assumptions. However, the retreat procedure is not yet needed.",Fear held behind good manners.
+s1_lead_form_1_turn_start_01,わたくしの番ですね。確認いたします。,,It is my turn. I shall confirm the situation.,Orderly.
+s1_lead_form_1_turn_start_02,作戦に変更はありません。……ありませんよね？,作戦＝さくせん,"There is no change to the plan. ...There isn't, is there?",Glances nervously at Ran.
+s1_lead_form_1_move_01,廊下は走りません。空は……規定にありませんね。,廊下＝ろうか、規定＝きてい,One does not run in the corridors. As for the sky... there is no regulation.,Considering it seriously.
+s1_lead_form_1_attack_01,はっ！,,Ha!,"Neat, trained."
+s1_lead_form_1_attack_02,お静かに！,,"Quiet, please!",Like silencing a classroom.
+s1_lead_form_1_skill_1_01,正します。規律の一閃！,正します＝ただします、一閃＝いっせん,I shall correct you. Kiritsu no Issen!,Crisp.
+s1_lead_form_1_skill_2_01,作戦要綱、第一条！ 皆さん、今度こそ、このとおりに！,要綱＝ようこう,"Sakusen Yōkō, Dai Ichi Jō! Everyone, just as written, this time at least!",Command turning into a plea.
+s1_lead_form_1_skill_3_01,是正勧告です。その行動、お考え直しいただけますでしょうか。,是正勧告＝ぜせいかんこく,This is a Zesei Kankoku. Might I ask you to reconsider that action?,Icily polite.
+s1_lead_form_1_ex_ready_01,すべての手続きが、整いました。,手続き＝てつづき、整いました＝ととのいました,Every formality is now in order.,Quiet satisfaction.
+s1_lead_form_1_ex_01,再三のご注意にもかかわらず、改善が見られませんでしたので――,再三＝さいさん、改善＝かいぜん,As no improvement has been seen in spite of repeated warnings...,Terribly calm. The calm is the threat.
+s1_lead_form_1_ex_02,校則全条！ 一斉、執行！,校則全条＝こうそくぜんじょう、一斉＝いっせい、執行＝しっこう,Kōsoku Zenjō! Issei Shikkō!,Everything she has held in all day comes out at once.
+s1_lead_form_1_kill_01,処分完了です。記録をお願いいたします。,処分＝しょぶん,Disciplinary action complete. Please record it.,Official.
+s1_lead_form_1_hit_01,きゃっ……し、失礼しました。,失礼＝しつれい,Kya... I-I beg your pardon.,Apologises for the noise.
+s1_lead_form_1_hit_02,くうっ……！ お、お構いなく……！,お構いなく＝おかまいなく,Kuuh! P-Please don't mind me!,"Severe pain, impeccable manners."
+s1_lead_form_1_low_hp_01,姿勢を……崩しては、なりません……。皆さんが、見て、います……。,姿勢＝しせい、崩して＝くずして,I must not... let my posture fall... Everyone... is watching...,Trembling with effort.
+s1_lead_form_1_healed_01,お心遣い、痛み入ります。,お心遣い＝おこころづかい、痛み入ります＝いたみいります,I am most grateful for your consideration.,"Formal, sincerely moved."
+s1_lead_form_1_ally_down_01,負傷者一名、後方へ！ ……お礼は、のちほど必ず。どうか休んでください。,負傷者＝ふしょうしゃ、後方＝こうほう,"One injured, to the rear! ...I shall thank you properly later. Please rest.","Procedure first, then warmth."
+s1_lead_form_1_ally_last_form_01,変身が、残っていない……？ 作戦は中止です！ 規則も、手順も、もう結構！ 誰か、早くあの方を！,中止＝ちゅうし、結構＝けっこう、方＝かた,"She has no forms left? The plan is cancelled! Rules, procedure, enough of them! Somebody, get her to safety!",The only time she throws the rules away. Raw fear.
+s1_lead_form_1_defeated_01,申し訳、ございません……。報告書は、あとで、必ず……。,報告書＝ほうこくしょ,I am... terribly sorry... The report... I will submit it later... without fail...,Dutiful to the end.
+s1_lead_form_1_defeated_last_01,こんな手順、どこにも……書いて、ない……。いや……まだ、帰りたい……。,手順＝てじゅん,This isn't... written in any procedure... No... I want to go home...,Polite language gone. A frightened girl.
+s1_lead_form_1_revived_01,お見苦しいところを。……作戦を、再開いたします。,お見苦しい＝おみぐるしい、再開＝さいかい,Forgive that unsightly display. ...I shall resume the plan.,Straightens her cap.
+s1_lead_form_1_victory_01,作戦終了です。皆さん、整列を……整列を！ ああ、もう帰ってしまわれた……。,整列＝せいれつ,"The operation is complete. Everyone, line up... Line up! Ah, they have already gone home...",Dignity collapsing in stages.
+s1_lead_form_1_victory_02,か、勝ちました……。作戦の原形は、ございませんでしたけれど……。,原形＝げんけい,W-We won... Although nothing remained of the original plan...,Hollow with exhaustion.
+s1_lead_form_1_gacha_01,鳳鳴館女学院二年、風紀委員長の九重礼佳と申します。ふつつか者ではございますが、規律正しくお願いいたします。,鳳鳴館＝ほうめいかん、九重礼佳＝ここのえれいか、ふつつか者＝ふつつかもの,"I am Kokonoe Reika, second year at Hōmeikan Girls' Academy and head of the morals committee. I am still inexperienced, but I ask for your orderly cooperation.",A perfect bow in sound.
+s1_lead_form_1_constellation_01,新たな条文が、加わりました。,条文＝じょうぶん、加わりました＝くわわりました,A new article has been added.,Pleased.
+s1_lead_form_1_upgrade_01,日々の積み重ねの成果です。……少しだけ、誇らしいですわ。,積み重ね＝つみかさね、誇らしい＝ほこらしい,This is the result of daily effort. ...I am just a little proud.,Allows herself a small smile.
+s1_lead_civilian_home_first_01,はじめまして。九重礼佳と申します。まずは、こちらの同意書にご署名をお願いいたします。全四十二枚ございます。,同意書＝どういしょ、署名＝しょめい、四十二枚＝よんじゅうにまい,"How do you do. I am Kokonoe Reika. First, please sign this consent form. There are forty-two pages.",Sees nothing strange in this.
+s1_lead_civilian_home_morning_01,おはようございます。始業十五分前。すばらしい心がけですね。,始業＝しぎょう,Good morning. Fifteen minutes before the first bell. An admirable attitude.,Warm approval.
+s1_lead_civilian_home_day_01,昼食は三十回噛んで……会長、ここで湯切りをなさらないでください！,噛んで＝かんで、湯切り＝ゆぎり,"One should chew one's lunch thirty times... President, please do not drain your noodles here!","Teacherly, then a cry."
+s1_lead_civilian_home_evening_01,下校時刻です。……あの、今日はもう少しだけ、残っていただけませんか。いえ、書類の件で。,下校時刻＝げこうじこく、書類＝しょるい、件＝けん,"It is time to go home. ...Um, could you stay just a little longer today? No, it is about paperwork.","Lonely, and hiding it badly."
+s1_lead_civilian_home_night_01,夜更かしは、第百二条に……。いえ。眠れない夜くらい、誰にでもございますね。,夜更かし＝よふかし、第百二条＝だいひゃくにじょう,Staying up late is against article 102... No. Everyone has nights when they cannot sleep.,Rule gives way to kindness.
+s1_lead_civilian_home_spring_01,新入生の皆さんに、校則を暗唱して差し上げました。……なぜか、泣かれてしまいました。,暗唱＝あんしょう,"I recited the school rules for the new students. ...For some reason, they cried.",Truly puzzled.
+s1_lead_civilian_home_summer_01,水着は学校指定のものを。……会長！ それは浮き輪ではなく、噴水です！,水着＝みずぎ、浮き輪＝うきわ、噴水＝ふんすい,"Swimsuits must be the school-approved kind. ...President! That is not a swimming ring, that is the fountain!","Calm notice, then despair."
+s1_lead_civilian_home_autumn_01,鳳凰祭の進行表です。分刻みで作成いたしました。ええ、一つも守られませんでしたわ。,鳳凰祭＝ほうおうさい、分刻み＝ふんきざみ,"This is the timetable for our school festival. I planned it to the minute. Yes, not one line of it was kept.",Smiling with empty eyes.
+s1_lead_civilian_home_winter_01,雪合戦は、事前の届け出が……きゃっ！？ ……今、投げた方。正直に、お名前を。,雪合戦＝ゆきがっせん、届け出＝とどけで,"A snowball fight requires prior notice... Kya?! ...Whoever threw that. Your name, honestly, please.",The last line is dangerously gentle.
+s1_lead_civilian_home_touch_01,ひゃい！？ ……こほん。何かご用でしょうか。,,Hyai?! ...Ahem. May I help you?,"Squeak, then instant recovery."
+s1_lead_civilian_home_touch_02,頭髪検査は、わたくしがする側です……！,頭髪検査＝とうはつけんさ,I am the one who conducts hair inspections!,Flustered protest.
+s1_lead_civilian_about_self_01,規則は、誰かが悲しい思いをしたあとに、生まれるものです。ですから、わたくしは守りたいのです。,,Rules are born after somebody has been made sad. That is why I wish to keep them.,Quiet conviction. The heart of her character.
+s1_lead_civilian_about_president_01,財前会長？ たいへん、個性的で、自由で、独創的で……申し訳ございません、お薬をいただいても？,財前＝ざいぜん、独創的＝どくそうてき、お薬＝おくすり,"President Zaizen? She is most individual, and free, and original... I am sorry, may I take my medicine?",Each compliment costs her something.
+s1_lead_civilian_about_c_01,田中さんの「預言」は、数式に直すと、いつも正しいのです。報告書には、数式だけを書いております。,田中＝たなか、預言＝よげん、数式＝すうしき,"When I turn Tanaka-san's ""prophecies"" into formulas, they are always correct. I write only the formulas in my reports.","Respect, carefully filed."
+s1_lead_civilian_about_d_01,月夜野先輩に校則をお読みすると、必ず眠ってしまわれます。……最後の条まで、聞いていただきたいのですけれど。,月夜野＝つきよの、条＝じょう,"Whenever I read the school rules to Tsukiyono-senpai, she falls asleep. ...I do wish she would hear them to the last article.",A little hurt.
+s1_lead_civilian_about_e_01,風祭さんの記事は、裏付けが丁寧で……ところで、わたくしの写真が千枚あるというのは、本当でしょうか。,風祭＝かざまつり、裏付け＝うらづけ、丁寧＝ていねい、千枚＝せんまい,"Kazamatsuri-san's articles are carefully verified... By the way, is it true that she has a thousand photographs of me?","Praise, then alarm."
+s1_lead_civilian_run_start_01,点呼を取ります。……四名、行方不明。まだ校門の前なのですが。,点呼＝てんこ、四名＝よんめい、行方不明＝ゆくえふめい,I shall take roll call. ...Four people missing. We are still in front of the school gate.,Flat despair.
+s1_lead_civilian_run_win_01,任務完了です。……皆さんが無事で、本当に、よかった。,無事＝ぶじ,Mission complete. ...I am truly glad that everyone is safe.,The formality slips at the end.
+s1_lead_civilian_run_loss_01,責任は、すべてわたくしに。……次の作戦は、もう書き始めております。,責任＝せきにん,The responsibility is entirely mine. ...I have already begun writing the next plan.,Upright in defeat.
+s1_lead_civilian_camp_01,休憩は十五分……。いえ。……三十分に、いたしましょう。,休憩＝きゅうけい,A fifteen-minute rest... No. ...Let us make it thirty.,Sees how tired they are.
+s1_lead_civilian_memory_01,永久保存の、判を。……はい。これで、わたくしも規則どおりに、ずっとおそばに。,永久保存＝えいきゅうほぞん、判＝はん,"The seal for permanent keeping. ...There. Now I too can stay by your side, according to the rules.","Shy, hiding behind paperwork."
