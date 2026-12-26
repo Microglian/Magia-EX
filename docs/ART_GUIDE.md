@@ -1,6 +1,6 @@
-# Art guide: swapping character pictures
+# Art guide: swapping character and enemy pictures
 
-Every character picture is an ordinary PNG file with a fixed name in a fixed place. To use a different picture, put your file there with the same name. No code changes are needed, and the new picture does not have to be the same size as the old one.
+Every character and enemy picture is an ordinary PNG file with a fixed name in a fixed place. To use a different picture, put your file there with the same name. No code changes are needed, and the new picture does not have to be the same size as the old one.
 
 ## Where the pictures are
 
@@ -28,6 +28,8 @@ Character folders use the IDs from the concept document in lowercase, with `_` i
 | `gacha.png` | Large illustration for the gacha | Optional |
 | `icon.png` | Small square face picture | Optional |
 | `cutin.png` | Wide picture for her EX technique | Optional |
+
+**Enemies** use the same file names, but have no form folders: `assets/enemies/ghoul_crawler/battle_front.png`.
 
 Not every picture has to exist. A missing pose uses the normal front or back picture, a missing back uses the front, and a missing front shows a simple placeholder.
 
@@ -67,4 +69,4 @@ This finds wrong names, missing transparency and files that are not really PNGs:
 godot --headless --script res://tools/art/check_art.gd
 ```
 
-Agents run it after adding or changing any character picture. Errors must be fixed. Warnings are judgement calls.
+Agents run it after adding or changing any of these pictures. The automated tests check them too. Errors must be fixed. Warnings are judgement calls.

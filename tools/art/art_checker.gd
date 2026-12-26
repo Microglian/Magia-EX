@@ -1,5 +1,5 @@
 extends RefCounted
-## Checks the pictures in assets/characters against docs/ART_GUIDE.md.
+## Checks character and enemy pictures against docs/ART_GUIDE.md.
 ##
 ## Errors are pictures the game would not find or would show wrongly.
 ## Warnings are pictures that work but could look bad or run slowly.
@@ -20,28 +20,44 @@ var _portrait_name: RegEx = RegEx.create_from_string("^portrait(_[a-z0-9]+)*\\.p
 var _other_name: RegEx = RegEx.create_from_string("^(gacha|icon|cutin)\\.png$")
 
 
-func check(root: String) -> void:
-	errors.clear()
-	warnings.clear()
-	picture_count = 0
+## Checks a folder laid out as <character>/<form>/<picture>.
+func check_characters(root: String) -> void:
 	if not DirAccess.dir_exists_absolute(root):
 		errors.append("%s: this folder does not exist" % root)
 		return
 	_reject_loose_files(root)
 	for character: String in DirAccess.get_directories_at(root):
 		var character_path: String = root.path_join(character)
-		if _character_name.search(character) == null:
-			errors.append("%s: use only lowercase letters, numbers and _ in the folder name" % character_path)
+		_check_id(character_path)
 		_reject_loose_files(character_path)
 		for form: String in DirAccess.get_directories_at(character_path):
 			_check_form(character_path.path_join(form))
 
 
+## Checks a folder laid out as <enemy>/<picture>. Enemies have no forms.
+func check_enemies(root: String) -> void:
+	if not DirAccess.dir_exists_absolute(root):
+		return
+	_reject_loose_files(root)
+	for enemy: String in DirAccess.get_directories_at(root):
+		_check_id(root.path_join(enemy))
+		_check_pictures(root.path_join(enemy))
+
+
+func _check_id(path: String) -> void:
+	if _character_name.search(path.get_file()) == null:
+		errors.append("%s: use only lowercase letters, numbers and _ in the folder name" % path)
+
+
 func _check_form(path: String) -> void:
 	if _form_name.search(path.get_file()) == null:
 		errors.append("%s: name the folder civilian, form_1, form_2 and so on" % path)
+	_check_pictures(path)
+
+
+func _check_pictures(path: String) -> void:
 	for folder: String in DirAccess.get_directories_at(path):
-		errors.append("%s: put pictures directly in the form's folder" % path.path_join(folder))
+		errors.append("%s: put pictures directly in %s" % [path.path_join(folder), path])
 	var sizes: Dictionary[String, Vector2i] = {}
 	for file: String in _files(path):
 		var size: Vector2i = _check_picture(path.path_join(file))
@@ -92,7 +108,7 @@ func _compare_poses(path: String, sizes: Dictionary[String, Vector2i]) -> void:
 
 func _reject_loose_files(path: String) -> void:
 	for file: String in _files(path):
-		errors.append("%s: put pictures inside a form's folder, such as form_1" % path.path_join(file))
+		errors.append("%s: put pictures inside a character's form folder or an enemy's folder" % path.path_join(file))
 
 
 func _files(path: String) -> Array[String]:
