@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s1_c_form_1_transform_01,闇よ、我が真名を思い出せ！ 黒翼の預言者ノクス、ここに顕現せり！ ……できた！ 羽、出た！,真名＝まな、黒翼＝こくよく、預言者＝よげんしゃ、顕現＝けんげん、羽＝はね,"Darkness, remember my true name! Nox, Prophet of the Black Wings, is manifest! ...It worked! I've got wings!","Full theatre, then a delighted ordinary girl."
+s1_c_form_1_transform_02,ククク……刻は満ちた。変身！,刻＝とき、満ちた＝みちた,Kukuku... The hour has come. Transform!,Low laugh.
+s1_c_form_1_battle_start_01,この戦いの結末、我はすでに視ている。,視て＝みて,I have already seen how this battle ends.,Deep and calm.
+s1_c_form_1_battle_start_02,ほう……これほどの闇とは。……え、ほんとに大きい。えっ。,闇＝やみ,"Ho... Such darkness. ...Eh, it's really big. Eh?",The voice climbs an octave.
+s1_c_form_1_turn_start_01,我が刻が来た。,刻＝とき,My hour has come.,Dramatic.
+s1_c_form_1_turn_start_02,運命の歯車は、我が手の中だ。,歯車＝はぐるま,The gears of fate lie in my hand.,Slow relish.
+s1_c_form_1_move_01,舞え、我が翼よ！,舞え＝まえ、翼＝つばさ,"Soar, my wings!",She has waited all her life to say this.
+s1_c_form_1_attack_01,散れ！,散れ＝ちれ,Scatter!,Sharp.
+s1_c_form_1_attack_02,闇に沈め！,沈め＝しずめ,Sink into darkness!,Grand.
+s1_c_form_1_skill_1_01,穿て、黒羽の楔！,穿て＝うがて、黒羽＝こくう、楔＝くさび,"Pierce, Kokuu no Kusabi!",Strong attack call.
+s1_c_form_1_skill_2_01,刻限の預言！ その場所に立てば、汝は滅ぶ。……計算、合ってるはず。,刻限＝こくげん、汝＝なんじ、滅ぶ＝ほろぶ,Kokugen no Yogen! Stand in that place and thou shalt perish. ...The calculation should be right.,"The last part is a small, natural mutter."
+s1_c_form_1_skill_3_01,因果の罠。踏み出したが最後、逃れる術はない。,因果＝いんが、罠＝わな、術＝すべ,"Inga no Wana. Take one step, and there is no escape.",Whispered menace.
+s1_c_form_1_ex_ready_01,封印が、解ける……！ 右腕が、うずく……！,封印＝ふういん、解ける＝とける、右腕＝みぎうで,The seal is breaking! My right arm... it aches!,Enjoying every second.
+s1_c_form_1_ex_01,聞け、終焉の鐘を！ すべての預言は、今この時のためにあった！,終焉＝しゅうえん、鐘＝かね,Hear the bell of the end! Every prophecy existed for this very moment!,Rising steadily.
+s1_c_form_1_ex_02,終焉預言！ 黒翼、葬送ーっ！,終焉＝しゅうえん、黒翼＝こくよく、葬送＝そうそう,Shūen Yogen! Kokuyoku Sōsō!,Shouted from the soul.
+s1_c_form_1_kill_01,預言は、成就した。,預言＝よげん、成就＝じょうじゅ,The prophecy is fulfilled.,Closes her eye.
+s1_c_form_1_hit_01,いたっ……く、くはない！,,Ow... d-does not hurt!,Fixes the sentence halfway.
+s1_c_form_1_hit_02,ああっ……！ こ、この程度……よ、預言どおり、だもん……！,程度＝ていど,Aah! Th-This much is... j-just as I foretold!,Natural speech leaking through the pain.
+s1_c_form_1_low_hp_01,ま、まだだ……。預言者が、自分の終わりを、見誤るものか……！,見誤る＝みあやまる,N-Not yet... Would a prophet mistake her own ending?!,Using Nox to keep standing.
+s1_c_form_1_healed_01,ふっ、礼を言おう。……あ、ありがとうございます。,礼＝れい,"Hmph, I offer thanks. ...Th-Thank you very much.","Grand, then a shop girl's courtesy."
+s1_c_form_1_ally_down_01,闇に抱かれて眠るがよい。……ほんとに、ちゃんと寝ててね？,抱かれて＝いだかれて,"Sleep in the embrace of darkness. ...Really, do rest properly, okay?","Role, then real worry."
+s1_c_form_1_ally_last_form_01,うそ、やだ、もう変身できないって……！ だめ、死んじゃう！ お願い、誰か助けてあげて！,,"No, no, she can't transform any more! She'll die! Please, somebody help her!",Nox is completely gone. Only Hana.
+s1_c_form_1_defeated_01,これも……預言の、一節……。ごめ、なさい……。,一節＝いっせつ,This too... is a verse... of the prophecy... I'm... sorry...,The role slips away on the apology.
+s1_c_form_1_defeated_last_01,ノクス、消えないで……。わたし、ひとりじゃ……なんにも、できない……。,,"Nox, don't disappear... On my own, I... can't do anything...",A small voice. Her deepest fear.
+s1_c_form_1_revived_01,我は不滅！ 黒翼は、ふたたび舞い上がる！ ……よ、よかったぁ。,不滅＝ふめつ、黒翼＝こくよく,I am undying! The black wings rise again! ...Th-Thank goodness.,"Triumph, then knees giving way."
+s1_c_form_1_victory_01,ククク……アーッハッハッハ！ げほっ、ごほっ。,,"Kukuku... Aah hahaha! *cough, cough*",Three-stage villain's laugh that ends in choking.
+s1_c_form_1_victory_02,わ、我が預言に、狂いなど……。うう、変数ひとつ、間違えてた……。,狂い＝くるい、変数＝へんすう,"M-My prophecy has no error... Uu, I got one variable wrong...",Shaken.
+s1_c_form_1_gacha_01,我が名はノクス。黒翼の預言者なり。……え、名簿？ た、田中花です……。,黒翼＝こくよく、預言者＝よげんしゃ、名簿＝めいぼ、田中花＝たなかはな,"My name is Nox. I am the Prophet of the Black Wings. ...Eh, the register? I-I'm Tanaka Hana...","Collapses at the word ""register""."
+s1_c_form_1_constellation_01,新たな封印が、またひとつ解かれた……。,封印＝ふういん、解かれた＝とかれた,Yet another seal has been undone...,Solemn delight.
+s1_c_form_1_upgrade_01,力が……満ちてくる……！ これ、ノートに書いとこ。,満ちて＝みちて,Power... is filling me! I'll write this in my notebook.,"Grand, then practical."
+s1_c_civilian_home_first_01,よくぞ我が領域に踏み込んだ、迷える魂よ。……あ、お茶、飲みますか？,領域＝りょういき、迷える＝まよえる、魂＝たましい,"You have done well to enter my domain, lost soul. ...Ah, would you like some tea?",Shop manners win.
+s1_c_civilian_home_morning_01,くっ、陽の光が……。四時から起きてるから、眠い……な、なんでもない！,陽＝ひ,"Kuh, the sunlight... I've been up since four, so I'm sleepy... I-It's nothing!",Nearly gives away the tofu shop.
+s1_c_civilian_home_day_01,今日の供物は、冷奴に、厚揚げに、おからの……み、見るなぁ！,供物＝くもつ、冷奴＝ひややっこ、厚揚げ＝あつあげ,"Today's offering is cold tofu, fried tofu, okara... D-Don't look!",Covers her lunch box.
+s1_c_civilian_home_evening_01,逢魔が時……。あ、タイムセール始まる！ さらばだ！,逢魔が時＝おうまがとき,"The hour when demons are met... Ah, the time sale's starting! Farewell!","Runs off, cape flying."
+s1_c_civilian_home_night_01,闇こそ、我が故郷。……廊下の電気、つけたまま寝てもいいかな。,故郷＝ふるさと、廊下＝ろうか,Darkness is my homeland. ...Is it all right if I sleep with the corridor light on?,The prophet is afraid of the dark.
+s1_c_civilian_home_spring_01,桜の樹の下には、な……。いや、怖いからこの話はやめよう。,樹＝き,"Beneath the cherry trees, you see... No, that's scary, so let's stop this story.",Frightens herself.
+s1_c_civilian_home_summer_01,この暑さ、煉獄か……。マント？ ぬ、脱がぬ！ 脱いだら、負けだ……！,煉獄＝れんごく、脱がぬ＝ぬがぬ,"This heat, is it purgatory? My cape? I-I won't take it off! If I do, I lose!",Melting with dignity.
+s1_c_civilian_home_autumn_01,文化祭は占いの館だ。……三日で列が校門まで。なんで？ なんでみんな来るの？,館＝やかた、列＝れつ,"For the festival, I'm running a house of fortune-telling. ...In three days the queue reached the school gate. Why? Why is everyone coming?",Panicking at her own popularity.
+s1_c_civilian_home_winter_01,白き闇が、世界を覆う……。うちの湯豆腐、あったまるよ。……あっ。,覆う＝おおう、湯豆腐＝ゆどうふ,A white darkness covers the world... My family's yudōfu will warm you up. ...Ah.,"Kind first, horrified second."
+s1_c_civilian_home_touch_01,我に触れるな、呪われるぞ。……あの、ほんとに呪ったりは、しないです。,触れる＝ふれる、呪われる＝のろわれる,"Do not touch me, or be cursed. ...Um, I won't really curse you.",Worried that she frightened you.
+s1_c_civilian_home_touch_02,が、眼帯はやめて！ あっ、左右、逆だった……？,眼帯＝がんたい、左右＝さゆう、逆＝ぎゃく,"N-Not the eyepatch! Ah, was it on the wrong side?",Mortified.
+s1_c_civilian_about_self_01,ノクスは、強いの。人前でも、ちゃんとしゃべれるの。……わたしが、なりたかった人。,人前＝ひとまえ,Nox is strong. She can speak properly in front of people. ...She's who I wanted to be.,Completely natural voice. Very gentle.
+s1_c_civilian_about_lead_01,秩序の番人は、我が預言を一字残らず書き留めるのだ。……九重さん、字、きれいなんだよね。,秩序＝ちつじょ、番人＝ばんにん、一字＝いちじ、九重＝ここのえ、字＝じ,The Guardian of Order writes down my every word. ...Kokonoe-san has pretty handwriting.,"Grand, then fond."
+s1_c_civilian_about_president_01,嵐の女王は、初対面で我を「ノクス」と呼んだ。笑わずに、だ。……それだけで、ついていくと決めた。,嵐＝あらし、女王＝じょおう、初対面＝しょたいめん,"The Queen of Storms called me ""Nox"" when we first met. And she did not laugh. ...That alone made me decide to follow her.","For once, Nox and Hana speak as one."
+s1_c_civilian_about_d_01,微睡みの巫女だけは、我を「はなちゃん」と呼ぶ。……訂正したら、寝てた。,微睡み＝まどろみ、巫女＝みこ、訂正＝ていせい,"Only the Shrine Maiden of Slumber calls me ""Hana-chan"". ...When I corrected her, she was asleep.",Defeated.
+s1_c_civilian_about_e_01,風の耳目が、我の預言を連載しているのだ。打ち切り？ え、うそ、来週まで？,耳目＝じもく、連載＝れんさい、打ち切り＝うちきり,"The Eyes and Ears of the Wind is publishing my prophecies as a serial. Cancelled? Eh, no way, next week is the last?",Pride to dread.
+s1_c_civilian_run_start_01,今宵、闇がざわめいている……。ハンカチ持った、ちり紙持った。よし。,今宵＝こよい、ちり紙＝ちりがみ,"Tonight, the darkness is stirring... Handkerchief, yes. Tissues, yes. Good.","Prophet, then well-raised daughter."
+s1_c_civilian_run_win_01,これにて一つの章が閉じた。……や、やったね！ やったよね、わたしたち！,章＝しょう,"With this, one chapter closes. ...W-We did it! We did it, didn't we!",Bursts into joy.
+s1_c_civilian_run_loss_01,……預言は、書き直す。何度でも。だって、わたしが書いてるんだから。,預言＝よげん,...I'll rewrite the prophecy. As many times as it takes. Because I'm the one writing it.,"Hana's own strength, without the mask."
+s1_c_civilian_camp_01,焚き火……闇を照らす、原初の炎……。おもち、焼けたよ。,焚き火＝たきび、原初＝げんしょ、炎＝ほのお,A campfire... the primal flame that lights the dark... The mochi is ready.,"Two sentences, two different girls."
+s1_c_civilian_memory_01,我が名を、永遠に刻め。……どっちの名前でも、いいよ。,永遠＝とわ、刻め＝きざめ,Engrave my name for eternity. ...Either name is fine.,"Quiet, brave, a little shy."

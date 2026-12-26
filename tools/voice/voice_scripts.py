@@ -132,6 +132,7 @@ def build_workbook(scripts, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--xlsx", type=Path, help="build the workbook at this path")
+    parser.add_argument("--only", default="", help="limit the workbook and recordings to IDs starting with this, such as s1")
     parser.add_argument("--recordings", action="store_true", help="list lines that have no audio file")
     options = parser.parse_args()
     scripts, errors = load()
@@ -140,6 +141,10 @@ def main():
     if errors:
         return 1
     print(f"{sum(map(len, scripts.values()))} lines for {len(scripts)} characters, no errors")
+    scripts = {name: rows for name, rows in scripts.items() if name.startswith(options.only)}
+    if not scripts:
+        print("ERROR no scripts start with", options.only)
+        return 1
     if options.recordings:
         for character, rows in scripts.items():
             missing = [row["id"] for row in rows if not audio_path(character, row["id"]).exists()]

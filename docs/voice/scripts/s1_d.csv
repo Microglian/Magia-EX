@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s1_d_form_1_transform_01,おつきさま、おつきさま……うたたを、ゆめのなかへ……。……すぅ……あ、できてるぅ。,,"Moon, moon... take Utata into the dream... suu... ah, it's done~.",A lullaby. Falls asleep in the middle.
+s1_d_form_1_transform_02,へんしん……むにゃ。,,Transform... munya.,Barely awake.
+s1_d_form_1_battle_start_01,このたたかい……もう、ゆめでみたよぉ。かってたの。,,This battle... I already saw it in a dream~. We were winning.,Drowsy comfort.
+s1_d_form_1_battle_start_02,……これ、だめなほうの、ゆめのやつ。だから、ちゃんと、おきてるね。,,...This is the one from the bad dream. So I'll stay awake properly.,"Slow, but her eyes are open. A chill."
+s1_d_form_1_turn_start_01,ふわぁ……うたたの、ばん？,,Fuwaa... Utata's turn?,Real yawn.
+s1_d_form_1_turn_start_02,あとごふん……だめぇ？,,Five more minutes... No?,Pleading.
+s1_d_form_1_move_01,ふわふわ〜……。,,Fuwa fuwa~...,Drifting.
+s1_d_form_1_attack_01,えぃ〜。,,Ei~.,No force whatsoever.
+s1_d_form_1_attack_02,まくら、とんでけぇ。,,"Pillow, fly away~.",Gentle throw.
+s1_d_form_1_skill_1_01,ゆめみ……。あのこ、つぎは、みぎにいくよぉ。,,Yumemi... That one will go right next~.,Calm certainty.
+s1_d_form_1_skill_2_01,ねむれないの？ じゃあ、まどろみのしずく、あげるね。,,Can't you sleep? Then I'll give you Madoromi no Shizuku.,"Kind, even to a monster."
+s1_d_form_1_skill_3_01,まさゆめに、なぁれ。,,Become a Masayume~.,A child's wishing charm.
+s1_d_form_1_ex_ready_01,おつきさま、まんまるだぁ……。,,The moon is perfectly round~...,Wonder.
+s1_d_form_1_ex_01,よいこも、わるいこも、みぃんな、おなじゆめのなか……。,,"Good children and bad children, everyone in the same dream...",Lullaby with something vast beneath it.
+s1_d_form_1_ex_02,まんげつ……ゆめわたり。おやすみなさぁい。,,Mangetsu... Yumewatari. Good ni~ght.,Not shouted. The quietest EX in the game.
+s1_d_form_1_kill_01,おやすみぃ。,,Good night~.,Tucking it in.
+s1_d_form_1_hit_01,あぅ。,,Au.,Mildly surprised.
+s1_d_form_1_hit_02,いたぁっ……！ ……これ、ゆめじゃ、ないんだぁ……。,,"Ow! ...This isn't... a dream, huh...","Dazed, hurt."
+s1_d_form_1_low_hp_01,ねちゃ、だめ……。いまねたら、みんなを、みててあげられない……。,,"I mustn't sleep... If I sleep now, I can't watch over everyone...",Fighting to keep her eyes open.
+s1_d_form_1_healed_01,あったかぁい……おふとんみたい……。,,So warm~... Like a futon...,Melting.
+s1_d_form_1_ally_down_01,いいこ、いいこ。うたたのまくら、かしてあげるね。,,"Good girl, good girl. I'll lend you Utata's pillow.","Her greatest treasure, offered at once."
+s1_d_form_1_ally_last_form_01,――起きて、みんな。この先は、あの夢と同じになる。あの子を今すぐ逃がして。早く！,起きて＝おきて、先＝さき、逃がして＝にがして,"Wake up, everyone. From here it becomes the same as that dream. Get her away right now. Hurry!","Fully awake voice: fast, clear, adult. Must shock."
+s1_d_form_1_defeated_01,ちょっとだけ……おひるね、するね……。,,I'll just... take a little nap...,Pretending it is an ordinary nap.
+s1_d_form_1_defeated_last_01,このゆめ……しってる……。やだ、な……さめないの、やだ……。,,This dream... I know it... No... I don't want one I can't wake from...,Tiny and frightened.
+s1_d_form_1_revived_01,んぅ……おはよぉ。みんな、いる？ いち、にぃ、さん……よかったぁ。,,"Nn... Good morning~. Is everyone here? One, two, three... Thank goodness.",Counts them. This matters to her.
+s1_d_form_1_victory_01,ほらね、ゆめのとおり……すぅ……。,,"See, just like the dream... suu...",Asleep before the end.
+s1_d_form_1_victory_02,……ゆめと、ちがったよ。もっと、いいほうに。みんな、すごいねぇ。,,...It was different from the dream. In a better way. Everyone's amazing~.,Awed and grateful.
+s1_d_form_1_gacha_01,ほうめいかん、さんねん……つきよの、うたた……。このまくらは、もちづき……。,,"Hōmeikan, third year... Tsukiyono Utata... This pillow is Mochizuki...",Introduces the pillow with equal care.
+s1_d_form_1_constellation_01,おほしさま、またひとつ、ついたぁ。,,Another star has lit up~.,Sleepy delight.
+s1_d_form_1_upgrade_01,おきたら、つよくなってたぁ。,,"When I woke up, I was stronger~.",Entirely satisfied.
+s1_d_civilian_home_first_01,はじめまして……じゃ、ないよぉ。ゆめで、なんかいも、あってるもん。,,"Nice to meet you... No, it isn't~. We've met lots of times, in dreams.","Mysterious, friendly."
+s1_d_civilian_home_morning_01,おはよぉ……おやすみなさぁい。,,Good morning~... Good ni~ght.,One breath between the two.
+s1_d_civilian_home_day_01,ここ、ひなたで、ぽかぽかなの。はんぶん、どうぞぉ。,,It's sunny and toasty here. Have half~.,Pats the floor beside her.
+s1_d_civilian_home_evening_01,ゆうがたのひるねは、なんていうのかなぁ……ゆうね？,,I wonder what you call an afternoon nap in the evening... An evening nap?,Philosophical.
+s1_d_civilian_home_night_01,よるは、めが、さえちゃうの。……ねえ、おはなし、しよ。こわいゆめ、みたくないから。,,"At night I end up wide awake. ...Hey, let's talk. I don't want to have a scary dream.",Slightly clearer than usual. Honest.
+s1_d_civilian_home_spring_01,はるは、ねむいよねぇ。……なつも、あきも、ふゆも、ねむいけどぉ。,,"Spring makes you sleepy, doesn't it~. ...So do summer, autumn and winter, though~.",Simple truth.
+s1_d_civilian_home_summer_01,れいぼうと、おふとん。いちばん、ぜいたくな、くみあわせ……。,,Air conditioning and a futon. The most luxurious combination...,Bliss.
+s1_d_civilian_home_autumn_01,おちばのおふとん、つくったのぉ。……れいかちゃん、はいちゃった……。,,I made a futon of fallen leaves~. ...Reika-chan swept it up...,Heartbroken.
+s1_d_civilian_home_winter_01,らんちゃんのもうふ、あったかぁい。ごにんで、ぎゅうぎゅう……しあわせぇ。,,"Ran-chan's blanket is so warm~. All five of us, packed tight... Happiness~.","The dream she likes best, and it is real."
+s1_d_civilian_home_touch_01,んぅ……まくら、かえしてぇ……。,,Nn... Give back my pillow~...,Reaching blindly.
+s1_d_civilian_home_touch_02,なでなで……もっとぉ……すぅ……。,,Pat pat... More~... suu...,Like a cat in the sun.
+s1_d_civilian_about_self_01,うたたね、わるいゆめをみると、もういっかい、ねるの。みんながわらってるゆめが、でるまで。,,"You know, when Utata has a bad dream, she goes back to sleep. Until there's a dream where everyone's smiling.",Said as if it were nothing. It is everything.
+s1_d_civilian_about_lead_01,れいかちゃんのこえ、すき。こうそく、だいひゃくじょうまで、おきてたこと、ないけどぉ。,,"I love Reika-chan's voice. I've never stayed awake as far as article one hundred, though~.",High praise.
+s1_d_civilian_about_president_01,らんちゃんはねぇ、いちばんさきに、おきててくれるひと。みんながねるまで、ねないの。,,Ran-chan is the one who stays awake for us. She doesn't sleep until everyone's asleep.,A secret only Utata has noticed.
+s1_d_civilian_about_c_01,はなちゃんはねぇ、いつか、じぶんのなまえ、すきになるよ。ゆめで、みたもん。,,Hana-chan will come to like her own name one day. I saw it in a dream.,Tender certainty.
+s1_d_civilian_about_e_01,ふみちゃんに、あしたのニュース、おしえてあげたの。……あさってのだったかもぉ。,,I told Fumi-chan tomorrow's news. ...It might have been the day after's~.,Not very sorry.
+s1_d_civilian_run_start_01,いってきまぁす……。らんちゃん、おんぶぅ……。,,"We're off~... Ran-chan, carry me~...",Arms out.
+s1_d_civilian_run_win_01,みんな、いる？ いち、にぃ、さん、し……うたたで、ご。ぜんいん、かえれるねぇ。,,"Is everyone here? One, two, three, four... and Utata makes five. We can all go home~.",Counting is her prayer.
+s1_d_civilian_run_loss_01,……ごめんね。うたた、もっと、ねるね。かてるゆめ、みつけてくるから。,,...I'm sorry. Utata will sleep more. I'll go and find the dream where we win.,"Sad resolve that sounds silly, and is not."
+s1_d_civilian_camp_01,みはり、うたたが、するぅ……すぅ……。……みぎに、さんびき。すぅ……。,,"Utata will keep watch~... suu... ...Three of them, on the right. Suu...",Reports perfectly while asleep.
+s1_d_civilian_memory_01,ここなら、ずぅっと、いっしょのゆめ、みられるね。,,"Here, we can have the same dream forever and ever.",Perfect peace.

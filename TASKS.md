@@ -513,10 +513,10 @@ Depends on: none
 
 School 3 is finished and shows the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
 
-- [ ] Write the student morals committee head and the student council president in full
-- [ ] Propose the three weirdos the president brought, at least 2 options for each
-- [ ] Show the protagonist's suffering politeness, and why the team works in spite of itself
-- [ ] Propose names, forms and combat roles based on information and planned synergy
+The five sheets and scripts are written and marked [Proposal], with a second option for each of the three weirdos. Only the user's approval is missing.
+
+- [ ] Get the user's decision on the five characters, their names and the school's name, and make the changes they ask for
+- [ ] After approval, remove the [Proposal] marks in `docs/characters/` and Concept 8, remove the second options, and update Concept 7, Q6 and Q15
 - **Done when:** the user has approved all five
 
 ### CHAR-12: Write school 2's character sheets

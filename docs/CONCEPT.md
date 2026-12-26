@@ -284,6 +284,12 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **`S1-PRESIDENT`:** the student council president, the curviest curveball of all. As the daughter of the school's largest donor, she is largely immune to criticism of her uncouth behaviour. She forced herself into protagonist 1's battle team.
 - **Three more weirdos** (`S1-C`, `S1-D`, `S1-E`), brought along by the president. Their personalities are undecided.
 - **Dynamic:** they make protagonist 1's missions tiresome, although she is too polite to complain.
+- [Proposal] The school is Hōmeikan Girls' Academy (鳳鳴館女学院). Full sheets are in [characters/](characters/README.md), each weirdo with a second option:
+  - Lead: Kokonoe Reika, whose politeness rises with her irritation. Light, declares plans and rewards following them.
+  - President: Zaizen Ran, a rich, lazy *gyaru* who is sharper than she looks. She chose Reika because Reika was the first person ever to scold her. Thunder, shares resources and reshuffles plans.
+  - `S1-C`: Tanaka Hana, a *chūnibyō* "prophet" and scholarship genius from a tofu shop. Dark, delayed spells and traps.
+  - `S1-D`: Tsukiyono Utata, always asleep, who searches her dreams for a future that ends well. Water, sees enemy intentions early.
+  - `S1-E`: Kazamatsuri Fumi, a *kōhai* reporter with a strict conscience. Wind, scout who finds weaknesses.
 - **Gameplay:** more strategic. The main cast has relatively weak powers but more access to information, and tools that help create and carry out synergistic plans.
 - [Proposal] Mechanics: reveal enemy intents further ahead, mark weaknesses, set up delayed or conditional spells, see upcoming nodes and gacha contents, and gain bonuses when a declared plan is carried out. The president's kit breaks plans in helpful ways.
 
@@ -502,7 +508,7 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | Q12 | How are new magical girls unlocked as possible starting units, and can the in-run gacha drop girls not yet unlocked? | First out-of-run copy unlocks her. The in-run gacha can drop units not yet unlocked |
 | Q13 | Which AI image generator makes the art? The user has decided that art is AI-generated, that agents write the voice lines and the user finds the voice acting, and that music waits until later | Google Nano Banana 3, once the user provides a key. Placeholders until then |
 | Q14 | How large should the cast be at release? | 5 per school plus 6 lone operatives, 36 characters, about 50 units |
-| Q15 | What are the personalities of the 15 undecided team members in schools 1, 4, 5 and 6? | None. Agents propose, the user approves |
+| Q15 | What are the personalities of the 15 undecided team members in schools 1, 4, 5 and 6? | School 1's three are proposed in [characters/](characters/README.md). None yet for the others. Agents propose, the user approves |
 
 ## 17. Glossary
 
