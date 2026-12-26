@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_d6lc1"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_w4onc"]
+
+[sub_resource type="Resource" id="Resource_xmr3n"]
+script = ExtResource("1_d6lc1")
+kind = 1
+to = 3
+power = 200
+stat = 1
+
+[sub_resource type="Resource" id="Resource_xjv6b"]
+script = ExtResource("1_d6lc1")
+kind = 9
+to = 3
+
+[sub_resource type="Resource" id="Resource_6u7bh"]
+script = ExtResource("1_d6lc1")
+kind = 4
+to = 2
+when = 6
+distance = 4
+
+[resource]
+script = ExtResource("2_w4onc")
+id = "nagomi_ex"
+name_key = "ABILITY_NAGOMI_EX"
+aim = 0
+affects = 2
+shape = 7
+reach = 5
+is_ex = true
+is_spell = true
+effects = Array[ExtResource("1_d6lc1")]([SubResource("Resource_xmr3n"), SubResource("Resource_xjv6b"), SubResource("Resource_6u7bh")])

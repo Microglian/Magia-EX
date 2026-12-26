@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_37yyf"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_g6sbb"]
+
+[sub_resource type="Resource" id="Resource_von3e"]
+script = ExtResource("1_37yyf")
+power = 110
+
+[resource]
+script = ExtResource("2_g6sbb")
+id = "sae_strike"
+name_key = "ABILITY_SAE_STRIKE"
+effects = Array[ExtResource("1_37yyf")]([SubResource("Resource_von3e")])

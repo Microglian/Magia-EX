@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_i3msd"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_lqoer"]
+
+[sub_resource type="Resource" id="Resource_1mcqi"]
+script = ExtResource("1_i3msd")
+kind = 2
+power = 130
+stat = 1
+
+[resource]
+script = ExtResource("2_lqoer")
+id = "koharu_hidamari"
+name_key = "ABILITY_KOHARU_HIDAMARI"
+affects = 1
+attack_range = 5
+mana_cost = 20
+cooldown = 1
+is_spell = true
+effects = Array[ExtResource("1_i3msd")]([SubResource("Resource_1mcqi")])

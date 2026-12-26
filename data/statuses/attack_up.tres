@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StatusData" format=3]
+
+[ext_resource type="Script" path="res://core/data/status_data.gd" id="1_x358a"]
+
+[resource]
+script = ExtResource("1_x358a")
+id = "attack_up"
+name_key = "STATUS_ATTACK_UP"
+stat_percent = Dictionary[String, int]({
+"attack": 25,
+"magic": 25
+})

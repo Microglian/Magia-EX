@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_xyqm2"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_3rpjv"]
+
+[sub_resource type="Resource" id="Resource_ciakc"]
+script = ExtResource("1_xyqm2")
+power = 110
+stat = 1
+
+[resource]
+script = ExtResource("2_3rpjv")
+id = "demon_pillar"
+name_key = "ABILITY_DEMON_PILLAR"
+aim = 2
+attack_range = 7
+needs_sight = false
+shape = 3
+reach = 5
+mana_cost = 30
+cooldown = 1
+is_spell = true
+effects = Array[ExtResource("1_xyqm2")]([SubResource("Resource_ciakc")])

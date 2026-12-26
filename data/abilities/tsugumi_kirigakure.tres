@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_2u4ol"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_4q15o"]
+
+[sub_resource type="Resource" id="Resource_f26fk"]
+script = ExtResource("1_2u4ol")
+kind = 3
+status_id = "mist"
+turns = 2
+
+[resource]
+script = ExtResource("2_4q15o")
+id = "tsugumi_kirigakure"
+name_key = "ABILITY_TSUGUMI_KIRIGAKURE"
+aim = 2
+affects = 1
+attack_range = 5
+shape = 7
+reach = 2
+mana_cost = 25
+cooldown = 3
+is_spell = true
+effects = Array[ExtResource("1_2u4ol")]([SubResource("Resource_f26fk")])

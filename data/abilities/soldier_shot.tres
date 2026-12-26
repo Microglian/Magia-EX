@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_o2ihi"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_gl63k"]
+
+[sub_resource type="Resource" id="Resource_sum81"]
+script = ExtResource("1_o2ihi")
+
+[resource]
+script = ExtResource("2_gl63k")
+id = "soldier_shot"
+name_key = "ABILITY_SOLDIER_SHOT"
+attack_range = 6
+effects = Array[ExtResource("1_o2ihi")]([SubResource("Resource_sum81")])

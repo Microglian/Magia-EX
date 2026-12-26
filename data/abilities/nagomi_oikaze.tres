@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_omw1u"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_elmmw"]
+
+[sub_resource type="Resource" id="Resource_uqhu6"]
+script = ExtResource("1_omw1u")
+kind = 5
+power = 40
+
+[resource]
+script = ExtResource("2_elmmw")
+id = "nagomi_oikaze"
+name_key = "ABILITY_NAGOMI_OIKAZE"
+affects = 1
+attack_range = 5
+mana_cost = 25
+cooldown = 2
+is_spell = true
+effects = Array[ExtResource("1_omw1u")]([SubResource("Resource_uqhu6")])

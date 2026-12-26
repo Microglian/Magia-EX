@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_pdc24"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_yecwr"]
+
+[sub_resource type="Resource" id="Resource_g2pun"]
+script = ExtResource("1_pdc24")
+power = 200
+power_per_height = 35
+
+[sub_resource type="Resource" id="Resource_u7a1j"]
+script = ExtResource("1_pdc24")
+kind = 4
+push = 4
+
+[resource]
+script = ExtResource("2_yecwr")
+id = "sae_ex"
+name_key = "ABILITY_SAE_EX"
+attack_range = 9
+is_ex = true
+effects = Array[ExtResource("1_pdc24")]([SubResource("Resource_g2pun"), SubResource("Resource_u7a1j")])

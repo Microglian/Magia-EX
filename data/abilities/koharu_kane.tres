@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_6c27y"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_64uhw"]
+
+[sub_resource type="Resource" id="Resource_gd0rg"]
+script = ExtResource("1_6c27y")
+kind = 11
+
+[resource]
+script = ExtResource("2_64uhw")
+id = "koharu_kane"
+name_key = "ABILITY_KOHARU_KANE"
+aim = 0
+affects = 1
+mana_cost = 30
+once_per_battle = true
+is_spell = true
+effects = Array[ExtResource("1_6c27y")]([SubResource("Resource_gd0rg")])

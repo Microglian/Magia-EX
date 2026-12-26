@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_kotw7"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_gsh85"]
+
+[sub_resource type="Resource" id="Resource_fft1u"]
+script = ExtResource("1_kotw7")
+power = 120
+
+[sub_resource type="Resource" id="Resource_rb38t"]
+script = ExtResource("1_kotw7")
+kind = 4
+distance = 3
+
+[resource]
+script = ExtResource("2_gsh85")
+id = "himeka_seiken"
+name_key = "ABILITY_HIMEKA_SEIKEN"
+mana_cost = 15
+effects = Array[ExtResource("1_kotw7")]([SubResource("Resource_fft1u"), SubResource("Resource_rb38t")])

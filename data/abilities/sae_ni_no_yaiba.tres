@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_ybkkt"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_r4wut"]
+
+[sub_resource type="Resource" id="Resource_n8uim"]
+script = ExtResource("1_ybkkt")
+kind = 3
+status_id = "ni_no_yaiba"
+turns = 2
+
+[resource]
+script = ExtResource("2_r4wut")
+id = "sae_ni_no_yaiba"
+name_key = "ABILITY_SAE_NI_NO_YAIBA"
+attack_range = 6
+mana_cost = 15
+cooldown = 1
+effects = Array[ExtResource("1_ybkkt")]([SubResource("Resource_n8uim")])

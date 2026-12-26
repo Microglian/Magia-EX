@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_irfl2"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_1k1na"]
+
+[sub_resource type="Resource" id="Resource_b03jb"]
+script = ExtResource("1_irfl2")
+power = 120
+
+[sub_resource type="Resource" id="Resource_ki4yl"]
+script = ExtResource("1_irfl2")
+kind = 4
+distance = 3
+
+[resource]
+script = ExtResource("2_1k1na")
+id = "demon_crush"
+name_key = "ABILITY_DEMON_CRUSH"
+effects = Array[ExtResource("1_irfl2")]([SubResource("Resource_b03jb"), SubResource("Resource_ki4yl")])

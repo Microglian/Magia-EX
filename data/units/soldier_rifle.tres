@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1_wsmd3"]
+
+[resource]
+script = ExtResource("1_wsmd3")
+id = "soldier_rifle"
+name_key = "UNIT_SOLDIER_RIFLE"
+family = 1
+character_id = "soldier_rifle"
+form_id = "base"
+rarity = 1
+movement = 1
+max_hp = 90
+attack = 28
+magic = 5
+defence = 18
+resistance = 10
+speed = 96
+move = 4
+ability_ids = PackedStringArray("soldier_shot")
+passive_ids = PackedStringArray()

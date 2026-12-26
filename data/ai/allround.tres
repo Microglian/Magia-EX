@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AiData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ai_data.gd" id="1_uafr3"]
+
+[resource]
+script = ExtResource("1_uafr3")
+id = "allround"
+support = 1.1
+liked_distance = 3
+keep_distance = 1.0

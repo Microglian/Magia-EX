@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_tsor3"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_tsjd0"]
+
+[sub_resource type="Resource" id="Resource_pqlto"]
+script = ExtResource("1_tsor3")
+power = 140
+
+[resource]
+script = ExtResource("2_tsjd0")
+id = "sae_shiden"
+name_key = "ABILITY_SAE_SHIDEN"
+aim = 3
+shape = 1
+reach = 4
+mana_cost = 20
+effects = Array[ExtResource("1_tsor3")]([SubResource("Resource_pqlto")])

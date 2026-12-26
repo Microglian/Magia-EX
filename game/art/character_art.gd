@@ -1,0 +1,68 @@
+class_name CharacterArt
+extends RefCounted
+## The only place that knows where character and enemy pictures are.
+##
+## docs/ART_GUIDE.md explains the folders and file names to the user. A missing pose
+## uses the normal picture, a missing back uses the front, and a missing front uses a
+## simple placeholder.
+
+const CHARACTERS: String = "res://assets/characters/"
+const ENEMIES: String = "res://assets/enemies/"
+## Larger pictures are made smaller in memory, to suit phones.
+const MAX_SIDE: int = 1024
+
+static var _cache: Dictionary[String, BattleArt] = {}
+
+
+static func folder(unit: UnitData) -> String:
+	if unit.family == UnitData.Family.MAGICAL_GIRL:
+		return CHARACTERS + "%s/%s/" % [unit.character_id, unit.form_id]
+	return ENEMIES + "%s/" % unit.id
+
+
+## `pose` is "" for the normal picture, or a name such as "attack" or "hit".
+static func battle(unit: UnitData, is_back: bool, pose: String = "") -> BattleArt:
+	var view: String = "battle_back" if is_back else "battle_front"
+	var file: String = folder(unit) + view + ("_" + pose if pose != "" else "") + ".png"
+	if _cache.has(file):
+		return _cache[file]
+	var art: BattleArt
+	var image: Image = load_image(file)
+	if pose != "":
+		var base: BattleArt = battle(unit, is_back)
+		art = BattleArt.from_image(image, base) if image else base
+	elif image:
+		art = BattleArt.from_image(image)
+	elif is_back and ResourceLoader.exists(folder(unit) + "battle_front.png"):
+		art = battle(unit, false)
+	else:
+		art = BattleArt.from_image(PlaceholderArt.draw(unit, is_back))
+		art.is_placeholder = true
+	_cache[file] = art
+	return art
+
+
+static func clear_cache() -> void:
+	_cache.clear()
+
+
+## The picture's pixels, or null if there is no such file.
+static func load_image(file: String) -> Image:
+	if not ResourceLoader.exists(file):
+		return null
+	var texture: Texture2D = load(file)
+	if texture == null:
+		return null
+	var image: Image = texture.get_image()
+	if image.is_compressed():
+		image.decompress()
+	image.clear_mipmaps()
+	image.convert(Image.FORMAT_RGBA8)
+	var longest: int = maxi(image.get_width(), image.get_height())
+	if longest > MAX_SIDE:
+		var scale: float = float(MAX_SIDE) / longest
+		image.resize(
+			maxi(1, roundi(image.get_width() * scale)),
+			maxi(1, roundi(image.get_height() * scale)), Image.INTERPOLATE_LANCZOS
+		)
+	return image

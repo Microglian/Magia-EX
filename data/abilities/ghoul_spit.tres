@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_wkgw1"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_soal6"]
+
+[sub_resource type="Resource" id="Resource_87kwh"]
+script = ExtResource("1_wkgw1")
+power = 85
+
+[resource]
+script = ExtResource("2_soal6")
+id = "ghoul_spit"
+name_key = "ABILITY_GHOUL_SPIT"
+attack_range = 6
+effects = Array[ExtResource("1_wkgw1")]([SubResource("Resource_87kwh")])

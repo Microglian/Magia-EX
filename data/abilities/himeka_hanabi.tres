@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_5n2dr"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_1tae8"]
+
+[sub_resource type="Resource" id="Resource_0l2km"]
+script = ExtResource("1_5n2dr")
+power = 80
+
+[sub_resource type="Resource" id="Resource_wthvi"]
+script = ExtResource("1_5n2dr")
+kind = 4
+push = 2
+distance = 4
+
+[resource]
+script = ExtResource("2_1tae8")
+id = "himeka_hanabi"
+name_key = "ABILITY_HIMEKA_HANABI"
+mana_cost = 20
+cooldown = 1
+effects = Array[ExtResource("1_5n2dr")]([SubResource("Resource_0l2km"), SubResource("Resource_wthvi")])

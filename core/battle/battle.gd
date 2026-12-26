@@ -1,0 +1,1076 @@
+class_name Battle
+extends RefCounted
+## The rules of a battle, with no graphics.
+##
+## Send commands to execute(), which returns what happened as a list of events in
+## order. The display animates those events. Nothing here is random, so the same
+## commands always give the same battle.
+##
+## Commands are dictionaries:
+##   {"type": "move", "to": Vector3i}
+##   {"type": "ability", "id": String, "target": Vector3i, "direction": Vector3i}
+##   {"type": "wait"}
+##
+## Every event has a "type". Events about a unit have its ID in "unit".
+
+enum Result { ONGOING, WON, LOST }
+
+const PLAYER: int = 0
+const ENEMY: int = 1
+
+const EX_FOR_ACTING: int = 15
+const EX_FOR_BEING_HIT: int = 10
+const EX_FOR_DEFEATING: int = 15
+
+const STRONG_PERCENT: int = 125
+const WEAK_PERCENT: int = 80
+const COVER_PERCENT: int = 70
+## A flying unit that comes down at least this far before attacking hits harder.
+const DIVE_CELLS: int = 2
+const DIVE_PERCENT: int = 130
+## Hitting something while being pushed: percent of the pusher's better attacking
+## stat, for each cell of the push that was left.
+const IMPACT_PERCENT: int = 35
+## Percent of maximum HP lost for each cell fallen after the first.
+const FALL_PERCENT: int = 8
+const HAZARD_PERCENT: int = 12
+## A cooldown longer than any battle.
+const NEVER_AGAIN: int = 1000000
+
+const STRONG_AGAINST: Dictionary[UnitData.Element, UnitData.Element] = {
+	UnitData.Element.WATER: UnitData.Element.FLAME,
+	UnitData.Element.FLAME: UnitData.Element.WIND,
+	UnitData.Element.WIND: UnitData.Element.THUNDER,
+	UnitData.Element.THUNDER: UnitData.Element.WATER,
+	UnitData.Element.LIGHT: UnitData.Element.DARK,
+	UnitData.Element.DARK: UnitData.Element.LIGHT,
+}
+
+var grid: BattleGrid
+var timeline: Timeline
+var units: Array[BattleUnit] = []
+var objective_kind: BattleObjective.Kind = BattleObjective.Kind.DEFEAT_ALL
+var objective_rounds: int = 0
+var result: Result = Result.ONGOING
+## The unit whose turn it is, or -1.
+var active_id: int = -1
+var can_move: bool = false
+var can_act: bool = false
+## Every command so far. Undone moves are left out.
+var history: Array[Dictionary] = []
+## Why the last command was refused, or "".
+var last_error: String = ""
+
+var _events: Array[Dictionary] = []
+var _before_move: Battle = null
+## Passive effects do not set off more passive effects.
+var _in_passive: bool = false
+## Each side as it was when the current and the previous turn started.
+## These copies are never changed, so copies of the battle can share them.
+var _turn_start: Array[BattleUnit] = []
+var _previous_turn_start: Array[BattleUnit] = []
+
+
+## Sets up a battle on a map. `team` fills the map's starting places in order.
+static func create(map: MapData, team: Array[UnitData]) -> Battle:
+	var battle := Battle.new()
+	battle.grid = BattleGrid.new(map.size)
+	battle.grid.has_floor = map.has_floor
+	for block: MapBlock in map.blocks:
+		for y: int in range(block.from.y, block.to.y + 1):
+			for z: int in range(block.from.z, block.to.z + 1):
+				for x: int in range(block.from.x, block.to.x + 1):
+					battle.grid.set_cell(Vector3i(x, y, z), block.kind, block.durability)
+	battle.timeline = Timeline.new()
+	battle.objective_kind = map.objective.kind
+	battle.objective_rounds = map.objective.rounds
+	for i: int in mini(team.size(), map.player_cells.size()):
+		battle.add_unit(team[i], PLAYER, map.player_cells[i], true)
+	for placed: MapUnit in map.enemies:
+		var enemy: BattleUnit = battle.add_unit(
+			Content.unit(placed.unit_id), ENEMY, placed.cell, false
+		)
+		enemy.is_target = placed.is_target
+	return battle
+
+
+## Why this team cannot be deployed, or "".
+static func team_problem(team: Array[UnitData]) -> String:
+	var characters: Dictionary[String, bool] = {}
+	for data: UnitData in team:
+		if data.family != UnitData.Family.MAGICAL_GIRL:
+			continue
+		if characters.has(data.character_id):
+			return "ERROR_SAME_CHARACTER"
+		characters[data.character_id] = true
+	return ""
+
+
+func add_unit(data: UnitData, side: int, cell: Vector3i, controlled: bool) -> BattleUnit:
+	var unit: BattleUnit = BattleUnit.create(data, side, controlled)
+	unit.id = units.size()
+	unit.cell = cell
+	unit.slot = side_units(side).size()
+	unit.facing = Vector3i(0, 0, -1) if side == PLAYER else Vector3i(0, 0, 1)
+	units.append(unit)
+	grid.place_unit(unit.id, cell, data.body)
+	timeline.add(unit.id, unit.speed(), side * 100 + unit.slot)
+	return unit
+
+
+func copy() -> Battle:
+	var other := Battle.new()
+	other.grid = grid.copy()
+	other.timeline = timeline.copy()
+	for unit: BattleUnit in units:
+		other.units.append(unit.copy())
+	other.objective_kind = objective_kind
+	other.objective_rounds = objective_rounds
+	other.result = result
+	other.active_id = active_id
+	other.can_move = can_move
+	other.can_act = can_act
+	other.history = history.duplicate()
+	other._turn_start = _turn_start
+	other._previous_turn_start = _previous_turn_start
+	return other
+
+
+## Everything needed to continue the battle later. A move can no longer be undone.
+func to_dict() -> Dictionary:
+	return {
+		"version": 1,
+		"size": grid.size, "has_floor": grid.has_floor, "kinds": grid.kinds.duplicate(),
+		"durability": grid.durability.duplicate(), "timeline": timeline.to_dict(),
+		"units": units.map(func(unit: BattleUnit) -> Dictionary: return unit.to_dict()),
+		"objective_kind": objective_kind, "objective_rounds": objective_rounds,
+		"result": result, "active_id": active_id, "can_move": can_move, "can_act": can_act,
+		"history": history.duplicate(true),
+		"turn_start": _turn_start.map(func(unit: BattleUnit) -> Dictionary: return unit.to_dict()),
+		"previous_turn_start": _previous_turn_start.map(
+			func(unit: BattleUnit) -> Dictionary: return unit.to_dict()),
+	}
+
+
+static func from_dict(source: Dictionary) -> Battle:
+	var battle := Battle.new()
+	var size: Vector3i = source["size"]
+	battle.grid = BattleGrid.new(size)
+	battle.grid.has_floor = source["has_floor"]
+	battle.grid.kinds = source["kinds"]
+	battle.grid.durability = source["durability"]
+	var saved_timeline: Dictionary = source["timeline"]
+	battle.timeline = Timeline.from_dict(saved_timeline)
+	for saved: Dictionary in source["units"]:
+		var unit: BattleUnit = BattleUnit.from_dict(saved)
+		battle.units.append(unit)
+		if not unit.defeated:
+			battle.grid.place_unit(unit.id, unit.cell, unit.data.body)
+	battle.objective_kind = source["objective_kind"]
+	battle.objective_rounds = source["objective_rounds"]
+	battle.result = source["result"]
+	battle.active_id = source["active_id"]
+	battle.can_move = source["can_move"]
+	battle.can_act = source["can_act"]
+	battle.history.assign(source["history"])
+	for saved: Dictionary in source["turn_start"]:
+		battle._turn_start.append(BattleUnit.from_dict(saved))
+	for saved: Dictionary in source["previous_turn_start"]:
+		battle._previous_turn_start.append(BattleUnit.from_dict(saved))
+	return battle
+
+
+# --- Questions about the battle ---------------------------------------------
+
+
+func active_unit() -> BattleUnit:
+	return units[active_id] if active_id != -1 else null
+
+
+func unit_at(cell: Vector3i) -> BattleUnit:
+	var id: int = grid.unit_at(cell)
+	return units[id] if id != BattleGrid.NO_UNIT else null
+
+
+## Units of one side that are still fighting.
+func side_units(side: int) -> Array[BattleUnit]:
+	return units.filter(
+		func(unit: BattleUnit) -> bool: return unit.side == side and not unit.defeated
+	)
+
+
+func move_map(unit: BattleUnit, move: int = -1) -> MoveMap:
+	var friends: Dictionary[int, bool] = {}
+	for friend: BattleUnit in side_units(unit.side):
+		friends[friend.id] = true
+	return MoveMap.build(
+		grid, unit.id, unit.cell, unit.data.body, unit.data.movement,
+		unit.move() if move < 0 else move, friends
+	)
+
+
+## True where the unit could hit somebody with her basic attack next turn. Walls are
+## not considered, so some of these cells may turn out to be safe.
+func threatens(unit: BattleUnit) -> Callable:
+	var attack_range: int = 1
+	if not unit.data.ability_ids.is_empty():
+		var basic: AbilityData = Content.ability(unit.data.ability_ids[0])
+		attack_range = basic.reach if basic.aim == AbilityData.Aim.DIRECTION else basic.attack_range
+	if unit.is_flying():
+		var total: int = unit.move() + attack_range
+		return func(cell: Vector3i) -> bool: return unit.distance_to_cell(cell) <= total
+	# Walkers cannot simply go up, so look at where they can really stand.
+	var stands: Array[Vector3i] = move_map(unit).cells
+	var top: Vector3i = unit.data.body - Vector3i.ONE
+	return func(cell: Vector3i) -> bool:
+		for stand: Vector3i in stands:
+			var nearest: Vector3i = cell.clamp(stand, stand + top)
+			if GridShapes.distance_between(nearest, cell) <= attack_range:
+				return true
+		return false
+
+
+## Why the unit cannot use the ability now, as a text key, or "".
+func ability_problem(unit: BattleUnit, ability: AbilityData) -> String:
+	if ability.id not in unit.data.ability_ids:
+		return "ERROR_UNKNOWN_ABILITY"
+	if ability.is_ex and unit.ex < BattleUnit.FULL_EX:
+		return "ERROR_EX_NOT_FULL"
+	if unit.cooldowns.get(ability.id, 0) > 0:
+		return "ERROR_ONCE" if ability.once_per_battle else "ERROR_COOLDOWN"
+	if unit.mana < ability.mana_cost:
+		return "ERROR_NO_MANA"
+	return ""
+
+
+## True if the ability can be aimed at this cell from where the unit is.
+func can_target(unit: BattleUnit, ability: AbilityData, target: Vector3i) -> bool:
+	match ability.aim:
+		AbilityData.Aim.SELF, AbilityData.Aim.DIRECTION:
+			return true
+		AbilityData.Aim.UNIT:
+			var other: BattleUnit = unit_at(target)
+			if other == null or not can_affect(unit, ability, other):
+				return false
+		AbilityData.Aim.CELL:
+			if not grid.contains(target) or grid.is_solid(target):
+				return false
+			# These need somewhere to stand.
+			if ability.effects.any(func(effect: EffectData) -> bool:
+				return (
+					effect.kind == EffectData.Kind.REVIVE
+					or (effect.kind == EffectData.Kind.MOVE and effect.push == EffectData.Push.CASTER_TO_CELL)
+				)
+			) and unit_at(target) != null:
+				return false
+	return unit.distance_to_cell(target) <= ability.attack_range and (
+		not ability.needs_sight or can_unit_see(unit, target)
+	)
+
+
+func can_unit_see(unit: BattleUnit, target: Vector3i) -> bool:
+	for cell: Vector3i in unit.cells():
+		if GridSight.can_see(grid, cell, target):
+			return true
+	return false
+
+
+static func can_affect(unit: BattleUnit, ability: AbilityData, other: BattleUnit) -> bool:
+	match ability.affects:
+		AbilityData.Affects.ENEMIES:
+			return other.side != unit.side
+		AbilityData.Affects.ALLIES:
+			return other.side == unit.side
+	return true
+
+
+## Every cell the ability would touch.
+func affected_cells(
+	unit: BattleUnit, ability: AbilityData, target: Vector3i, direction: Vector3i
+) -> Array[Vector3i]:
+	if ability.shape == GridShapes.Shape.CHAIN:
+		var candidates: Array[Vector3i] = []
+		for other: BattleUnit in units:
+			if not other.defeated and can_affect(unit, ability, other) and target not in other.cells():
+				candidates.append(other.cell)
+		return GridShapes.chain(grid, target, candidates, ability.reach, ability.chain_count)
+	var origin: Vector3i = target
+	if ability.aim == AbilityData.Aim.SELF or GridShapes.starts_at_caster(ability.shape):
+		origin = unit.cell
+	return GridShapes.cells(grid, ability.shape, origin, direction, ability.reach, ability.width)
+
+
+## Units the ability would touch.
+func affected_units(
+	unit: BattleUnit, ability: AbilityData, cells: Array[Vector3i]
+) -> Array[BattleUnit]:
+	var found: Array[BattleUnit] = []
+	for cell: Vector3i in cells:
+		var other: BattleUnit = unit_at(cell)
+		if other and other not in found and can_affect(unit, ability, other):
+			found.append(other)
+	return found
+
+
+## What would happen if the active unit stood on `stand` and used an ability now.
+## Uses the real rules on a copy, so it always matches the real result.
+func forecast(stand: Vector3i, command: Dictionary) -> Array[Dictionary]:
+	var trial: Battle = copy()
+	var unit: BattleUnit = trial.active_unit()
+	unit.descended += maxi(0, unit.cell.y - stand.y)
+	trial._place(unit, stand)
+	trial._events = []
+	trial.last_error = trial._use_ability(command)
+	return trial._events
+
+
+## Damage before shields, for one damage effect.
+func damage_for(
+	source: BattleUnit, target: BattleUnit, effect: EffectData, is_spell: bool
+) -> int:
+	var guard: int = target.resistance() if is_spell else target.defence()
+	var height: int = maxi(0, source.cell.y - target.cell.y)
+	var power: int = effect.power + effect.power_per_height * height
+	var amount: float = _stat(source, effect.stat) * power / 100.0
+	amount *= 100.0 / (100.0 + guard)
+	if STRONG_AGAINST.get(source.data.element, -1) == target.data.element:
+		amount *= STRONG_PERCENT / 100.0
+	elif STRONG_AGAINST.get(target.data.element, -1) == source.data.element:
+		amount *= WEAK_PERCENT / 100.0
+	if in_cover(source, target):
+		amount *= COVER_PERCENT / 100.0
+	if is_diving(source):
+		amount *= DIVE_PERCENT / 100.0
+	return maxi(1, roundi(amount))
+
+
+static func is_diving(unit: BattleUnit) -> bool:
+	return unit.is_flying() and unit.descended >= DIVE_CELLS
+
+
+## Large units are too big to hide.
+func in_cover(source: BattleUnit, target: BattleUnit) -> bool:
+	if target.has_status_cover():
+		return true
+	return target.data.body == Vector3i.ONE and GridSight.has_cover(grid, source.cell, target.cell)
+
+
+# --- Playing the battle -----------------------------------------------------
+
+
+## Starts the first turn. Call once, after create().
+func begin() -> Array[Dictionary]:
+	_events = []
+	_start_next_turn()
+	return _events
+
+
+## Carries out a command for the active unit. A refused command changes nothing,
+## returns no events and sets `last_error`.
+func execute(command: Dictionary) -> Array[Dictionary]:
+	_events = []
+	if result != Result.ONGOING or active_id == -1:
+		last_error = "ERROR_BATTLE_OVER"
+		return _events
+	match command["type"]:
+		"move":
+			last_error = _move(command)
+		"ability":
+			last_error = _use_ability(command)
+			if last_error == "":
+				_before_move = null
+		"wait":
+			last_error = ""
+			can_move = false
+			can_act = false
+		_:
+			last_error = "ERROR_UNKNOWN_COMMAND"
+	if last_error != "":
+		return _events
+	history.append(command.duplicate())
+	_check_result()
+	if result == Result.ONGOING:
+		var is_done: bool = not can_act and not can_move
+		if active_unit().defeated:
+			_start_next_turn()
+		elif is_done:
+			_end_turn()
+	return _events
+
+
+func can_undo() -> bool:
+	return _before_move != null
+
+
+## Takes back the last move. Not possible once the unit has acted.
+func undo_move() -> bool:
+	if _before_move == null:
+		return false
+	var earlier: Battle = _before_move
+	grid = earlier.grid
+	timeline = earlier.timeline
+	units = earlier.units
+	active_id = earlier.active_id
+	can_move = earlier.can_move
+	can_act = earlier.can_act
+	history = earlier.history
+	_before_move = null
+	return true
+
+
+func _emit(type: String, details: Dictionary = {}) -> void:
+	details["type"] = type
+	_events.append(details)
+
+
+func _move(command: Dictionary) -> String:
+	if not can_move:
+		return "ERROR_ALREADY_MOVED"
+	var unit: BattleUnit = active_unit()
+	var to: Vector3i = command["to"]
+	var map: MoveMap = move_map(unit)
+	if to == unit.cell or not map.can_stop(to):
+		return "ERROR_CANNOT_REACH"
+	_before_move = copy() if can_act else null
+	var path: Array[Vector3i] = map.path_to(to)
+	unit.descended += maxi(0, unit.cell.y - to.y)
+	_place(unit, to)
+	_face(unit, path[-2], to)
+	can_move = false
+	_emit("moved", {"unit": unit.id, "path": path, "facing": unit.facing})
+	_trigger(PassiveData.Trigger.ALLY_MOVED, unit)
+	return ""
+
+
+func _use_ability(command: Dictionary) -> String:
+	if not can_act:
+		return "ERROR_ALREADY_ACTED"
+	var unit: BattleUnit = active_unit()
+	var ability_id: String = command["id"]
+	if not Content.has_ability(ability_id):
+		return "ERROR_UNKNOWN_ABILITY"
+	var ability: AbilityData = Content.ability(ability_id)
+	var problem: String = ability_problem(unit, ability)
+	if problem != "":
+		return problem
+	var target: Vector3i = command.get("target", unit.cell)
+	var direction: Vector3i = command.get("direction", Vector3i.UP)
+	if not can_target(unit, ability, target):
+		return "ERROR_BAD_TARGET"
+
+	can_act = ability.is_quick
+	unit.mana -= ability.mana_cost
+	if ability.is_ex:
+		unit.ex = 0
+	else:
+		_gain_ex(unit, EX_FOR_ACTING)
+	if ability.once_per_battle:
+		unit.cooldowns[ability.id] = NEVER_AGAIN
+	elif ability.cooldown > 0:
+		# The rest of this turn does not count towards the wait.
+		unit.cooldowns[ability.id] = ability.cooldown + 1
+	var cells: Array[Vector3i] = affected_cells(unit, ability, target, direction)
+	if ability.aim == AbilityData.Aim.DIRECTION:
+		_face(unit, unit.cell, unit.cell + direction)
+	elif ability.aim != AbilityData.Aim.SELF:
+		_face(unit, unit.cell, target)
+	_emit("ability_used", {
+		"unit": unit.id, "ability": ability.id, "target": target, "cells": cells,
+		"facing": unit.facing, "mana": unit.mana, "ex": unit.ex,
+	})
+	var targets: Array[BattleUnit] = affected_units(unit, ability, cells)
+	if ability.is_spell:
+		targets = _without_nullified(unit, targets)
+	for effect: EffectData in ability.effects:
+		_apply_effect(unit, targets, cells, effect, ability.is_spell, target)
+	_emit("ability_finished", {"unit": unit.id})
+	if ability.is_spell:
+		_trigger(PassiveData.Trigger.SPELL_CAST, unit)
+	return ""
+
+
+func _start_next_turn() -> void:
+	while result == Result.ONGOING:
+		var round_before: int = timeline.round_number()
+		active_id = timeline.start_next_turn()
+		if active_id == -1:
+			return
+		var round_now: int = timeline.round_number()
+		if round_now != round_before:
+			_emit("round_started", {"round": round_now})
+			_check_result()
+			if result != Result.ONGOING:
+				return
+		_before_move = null
+		can_move = true
+		can_act = true
+		var unit: BattleUnit = active_unit()
+		_previous_turn_start = _turn_start
+		_turn_start = []
+		for each: BattleUnit in units:
+			_turn_start.append(each.copy())
+		_emit("turn_started", {"unit": unit.id})
+		_begin_unit_turn(unit)
+		_check_result()
+		if result != Result.ONGOING:
+			return
+		if unit.defeated:
+			continue
+		if not unit.loses_turn():
+			return
+		_emit("turn_lost", {"unit": unit.id})
+		_finish_unit_turn(unit)
+		_check_result()
+
+
+func _begin_unit_turn(unit: BattleUnit) -> void:
+	if unit.airborne:
+		unit.airborne = false
+		_drop(unit)
+	for status: BattleUnit.Status in unit.statuses.duplicate():
+		if status.data.damage_percent > 0 and not unit.defeated:
+			@warning_ignore("integer_division")
+			var amount: int = unit.data.max_hp * status.data.damage_percent * status.stacks / 100
+			_hurt(null, unit, maxi(1, amount), {"cause": "status", "status": status.data.id})
+	if unit.defeated:
+		return
+	for ability_id: String in unit.cooldowns.keys():
+		unit.cooldowns[ability_id] -= 1
+		if unit.cooldowns[ability_id] <= 0:
+			unit.cooldowns.erase(ability_id)
+	unit.mana = mini(unit.data.max_mana, unit.mana + unit.data.mana_regen)
+	_trigger(PassiveData.Trigger.TURN_STARTED, unit)
+
+
+func _end_turn() -> void:
+	_finish_unit_turn(active_unit())
+	_check_result()
+	_start_next_turn()
+
+
+func _finish_unit_turn(unit: BattleUnit) -> void:
+	_before_move = null
+	for cell: Vector3i in unit.cells():
+		if grid.kind(cell) == BattleGrid.Cell.HAZARD:
+			@warning_ignore("integer_division")
+			_hurt(null, unit, unit.data.max_hp * HAZARD_PERCENT / 100, {"cause": "hazard"})
+			break
+	for status: BattleUnit.Status in unit.statuses.duplicate():
+		if status.fresh:
+			status.fresh = false
+			continue
+		status.turns -= 1
+		if status.turns <= 0:
+			_remove_status(unit, status)
+	unit.descended = 0
+	_emit("turn_ended", {"unit": unit.id})
+	timeline.finish_turn()
+	active_id = -1
+
+
+func _check_result() -> void:
+	if result != Result.ONGOING:
+		return
+	var girls: Array[BattleUnit] = units.filter(func(unit: BattleUnit) -> bool:
+		return unit.controlled and not unit.defeated)
+	var has_controlled: bool = units.any(func(unit: BattleUnit) -> bool: return unit.controlled)
+	# Battles between two computer teams have no controlled units.
+	if side_units(PLAYER).is_empty() or (has_controlled and girls.is_empty()):
+		result = Result.LOST
+	else:
+		var enemies: Array[BattleUnit] = side_units(ENEMY)
+		var is_won: bool = enemies.is_empty()
+		match objective_kind:
+			BattleObjective.Kind.DEFEAT_TARGET:
+				is_won = is_won or not enemies.any(
+					func(unit: BattleUnit) -> bool: return unit.is_target
+				)
+			BattleObjective.Kind.SURVIVE:
+				is_won = is_won or timeline.round_number() > objective_rounds
+		if is_won:
+			result = Result.WON
+	if result != Result.ONGOING:
+		_emit("battle_ended", {"result": result})
+
+
+# --- Effects ----------------------------------------------------------------
+
+
+func _apply_effect(
+	source: BattleUnit, targets: Array[BattleUnit], cells: Array[Vector3i],
+	effect: EffectData, is_spell: bool, aimed_at: Vector3i = Vector3i.ZERO
+) -> void:
+	match effect.kind:
+		EffectData.Kind.TERRAIN:
+			_change_terrain(cells, effect)
+			return
+		EffectData.Kind.SUMMON:
+			_summon(source, cells, effect.summon_id)
+			return
+		EffectData.Kind.REVIVE:
+			_revive(source, aimed_at, effect.power)
+			return
+		EffectData.Kind.REWIND:
+			_rewind(source)
+			return
+		EffectData.Kind.MOVE:
+			if effect.push == EffectData.Push.CASTER_TO_CELL:
+				_warp(source, aimed_at)
+				return
+	var receivers: Array[BattleUnit] = targets
+	match effect.to:
+		EffectData.To.SELF:
+			receivers = [source]
+		EffectData.To.ENEMIES:
+			receivers = targets.filter(func(unit: BattleUnit) -> bool: return unit.side != source.side)
+		EffectData.To.ALLIES:
+			receivers = targets.filter(func(unit: BattleUnit) -> bool: return unit.side == source.side)
+	for target: BattleUnit in receivers:
+		if target.defeated or not _condition_holds(source, target, effect):
+			continue
+		match effect.kind:
+			EffectData.Kind.DAMAGE:
+				_hurt(source, target, damage_for(source, target, effect, is_spell), {
+					"cause": "ability", "cover": in_cover(source, target),
+					"dive": is_diving(source),
+				})
+			EffectData.Kind.HEAL:
+				_heal(target, roundi(_stat(source, effect.stat) * effect.power / 100.0))
+			EffectData.Kind.SHIELD:
+				# Shields do not add up. The larger one stays.
+				var shield: int = roundi(_stat(source, effect.stat) * effect.power / 100.0)
+				target.shield = maxi(target.shield, shield)
+				_emit("shielded", {"unit": target.id, "shield": target.shield})
+			EffectData.Kind.STATUS:
+				_add_status(source, target, Content.status(effect.status_id), effect.turns)
+			EffectData.Kind.CLEANSE:
+				for status: BattleUnit.Status in target.statuses.duplicate():
+					if not status.data.helpful:
+						_remove_status(target, status)
+			EffectData.Kind.MOVE:
+				_push(source, target, effect)
+			EffectData.Kind.TIMELINE:
+				_shift_turn(target, effect)
+			EffectData.Kind.RESOURCE:
+				if effect.gauge == EffectData.Gauge.EX:
+					_gain_ex(target, effect.power)
+				else:
+					target.mana = clampi(target.mana + effect.power, 0, target.data.max_mana)
+				_emit("gauges_changed", {"unit": target.id, "mana": target.mana, "ex": target.ex})
+
+
+func _condition_holds(source: BattleUnit, target: BattleUnit, effect: EffectData) -> bool:
+	match effect.when:
+		EffectData.When.CASTER_IS_ABOVE:
+			return source.cell.y > target.cell.y + target.data.body.y - 1
+		EffectData.When.CASTER_IS_BELOW:
+			return source.cell.y + source.data.body.y - 1 < target.cell.y
+		EffectData.When.TARGET_IS_AIRBORNE:
+			return target.airborne
+		EffectData.When.TARGET_BELOW_HALF_HP:
+			return target.hp * 2 < target.data.max_hp
+		EffectData.When.TARGET_HAS_STATUS:
+			return target.find_status(effect.when_status) != null
+		EffectData.When.TARGET_IS_GROUNDED:
+			return not target.is_flying()
+	return true
+
+
+func _without_nullified(source: BattleUnit, targets: Array[BattleUnit]) -> Array[BattleUnit]:
+	var remaining: Array[BattleUnit] = []
+	for target: BattleUnit in targets:
+		var is_nullified: bool = false
+		if target.side != source.side:
+			for status: BattleUnit.Status in target.statuses:
+				if status.data.nullifies_spell:
+					_emit("nullified", {"unit": target.id})
+					_remove_status(target, status)
+					is_nullified = true
+					break
+		if not is_nullified:
+			remaining.append(target)
+	return remaining
+
+
+static func _stat(unit: BattleUnit, stat: EffectData.Stat) -> int:
+	match stat:
+		EffectData.Stat.MAGIC:
+			return unit.magic()
+		EffectData.Stat.DEFENCE:
+			return unit.defence()
+		EffectData.Stat.MAX_HP:
+			return unit.data.max_hp
+	return unit.attack()
+
+
+func _hurt(source: BattleUnit, target: BattleUnit, amount: int, details: Dictionary) -> void:
+	if target.defeated:
+		return
+	var absorbed: int = mini(target.shield, amount)
+	target.shield -= absorbed
+	target.hp = maxi(0, target.hp - (amount - absorbed))
+	_gain_ex(target, EX_FOR_BEING_HIT)
+	details.merge({
+		"unit": target.id, "amount": amount, "absorbed": absorbed, "hp": target.hp,
+		"shield": target.shield, "ex": target.ex, "source": source.id if source else -1,
+	})
+	_emit("damaged", details)
+	if target.hp == 0:
+		_defeat(target)
+		if source and source.side != target.side:
+			_gain_ex(source, EX_FOR_DEFEATING)
+			_trigger(PassiveData.Trigger.DEFEATED_OPPONENT, source, target)
+		return
+	_trigger(PassiveData.Trigger.WAS_HIT, target, source)
+	if source and details["cause"] == "ability":
+		_follow_up(source, target)
+
+
+## Lets units that prepared a strike on the target join in.
+func _follow_up(source: BattleUnit, target: BattleUnit) -> void:
+	for status: BattleUnit.Status in target.statuses.duplicate():
+		if status.data.follow_up_power == 0 or status.source in [-1, source.id] or target.defeated:
+			continue
+		var striker: BattleUnit = units[status.source]
+		if striker.defeated or striker.side != source.side:
+			continue
+		_remove_status(target, status)
+		var strike := EffectData.new()
+		strike.power = status.data.follow_up_power
+		_emit("follow_up", {"unit": striker.id, "target": target.id, "status": status.data.id})
+		_hurt(striker, target, damage_for(striker, target, strike, false), {
+			"cause": "follow_up", "cover": in_cover(striker, target),
+		})
+
+
+func _heal(target: BattleUnit, amount: int) -> void:
+	var healed: int = mini(amount, target.data.max_hp - target.hp)
+	target.hp += healed
+	_emit("healed", {"unit": target.id, "amount": healed, "hp": target.hp})
+
+
+## A magical girl's transformation breaks and she is evacuated, out of the battle.
+func _defeat(unit: BattleUnit, fell: bool = false) -> void:
+	unit.defeated = true
+	unit.defeat_order = units.filter(func(each: BattleUnit) -> bool: return each.defeated).size()
+	unit.hp = 0
+	unit.shield = 0
+	unit.statuses.clear()
+	grid.remove_unit(unit.id, unit.cell, unit.data.body)
+	timeline.remove(unit.id)
+	_emit("defeated", {"unit": unit.id, "fell": fell})
+
+
+func _gain_ex(unit: BattleUnit, amount: int) -> void:
+	unit.ex = clampi(unit.ex + amount, 0, BattleUnit.FULL_EX)
+
+
+func _revive(source: BattleUnit, cell: Vector3i, hp_percent: int) -> void:
+	var fallen: BattleUnit = null
+	for unit: BattleUnit in units:
+		var is_ally: bool = unit.defeated and unit.side == source.side and unit.controlled
+		if is_ally and (fallen == null or unit.defeat_order > fallen.defeat_order):
+			fallen = unit
+	if fallen == null or not grid.fits(fallen.id, cell, fallen.data.body):
+		return
+	fallen.cell = cell
+	@warning_ignore("integer_division")
+	_bring_back(fallen, maxi(1, fallen.data.max_hp * hp_percent / 100))
+
+
+func _bring_back(unit: BattleUnit, hp: int) -> void:
+	unit.defeated = false
+	unit.airborne = false
+	unit.hp = hp
+	grid.place_unit(unit.id, unit.cell, unit.data.body)
+	timeline.add(unit.id, unit.speed(), unit.side * 100 + unit.slot)
+	_emit("revived", {"unit": unit.id, "cell": unit.cell, "hp": unit.hp})
+
+
+## Restores HP, shields, statuses and places to what they were before the previous
+## turn, and brings back allies defeated in it. Enemies and turn order do not change.
+func _rewind(source: BattleUnit) -> void:
+	for earlier: BattleUnit in _previous_turn_start:
+		var unit: BattleUnit = units[earlier.id]
+		if unit.side != source.side or earlier.defeated:
+			continue
+		var place: Vector3i = unit.cell
+		if grid.fits(unit.id, earlier.cell, unit.data.body):
+			place = earlier.cell
+		elif unit.defeated:
+			# Someone stands there now, so she returns to the nearest free cell.
+			place = _nearest_free_cell(unit, earlier.cell)
+		if unit.defeated:
+			unit.cell = place
+			_bring_back(unit, earlier.hp)
+		else:
+			_place(unit, place)
+		unit.hp = earlier.hp
+		unit.shield = earlier.shield
+		unit.statuses.clear()
+		for status: BattleUnit.Status in earlier.statuses:
+			unit.statuses.append(status.copy())
+		timeline.set_speed(unit.id, unit.speed())
+		_emit("rewound", {
+			"unit": unit.id, "cell": unit.cell, "hp": unit.hp, "shield": unit.shield,
+		})
+
+
+func _nearest_free_cell(unit: BattleUnit, around: Vector3i) -> Vector3i:
+	var best: Vector3i = around
+	var best_distance: int = 1000
+	for i: int in grid.kinds.size():
+		var cell: Vector3i = grid.cell_at(i)
+		var apart: int = GridShapes.distance_between(cell, around)
+		if apart < best_distance and grid.fits(unit.id, cell, unit.data.body):
+			best = cell
+			best_distance = apart
+	return best
+
+
+func _add_status(source: BattleUnit, target: BattleUnit, data: StatusData, turns: int) -> void:
+	var status: BattleUnit.Status = target.find_status(data.id)
+	if status:
+		status.stacks = mini(status.stacks + 1, data.max_stacks)
+		status.turns = maxi(status.turns, turns)
+	else:
+		status = BattleUnit.Status.new()
+		status.data = data
+		status.turns = turns
+		target.statuses.append(status)
+	status.fresh = target.id == active_id
+	status.source = source.id
+	timeline.set_speed(target.id, target.speed())
+	_emit("status_added", {
+		"unit": target.id, "status": data.id, "turns": status.turns, "stacks": status.stacks,
+	})
+
+
+func _remove_status(unit: BattleUnit, status: BattleUnit.Status) -> void:
+	unit.statuses.erase(status)
+	timeline.set_speed(unit.id, unit.speed())
+	_emit("status_removed", {"unit": unit.id, "status": status.data.id})
+
+
+func _shift_turn(target: BattleUnit, effect: EffectData) -> void:
+	match effect.shift:
+		EffectData.Shift.ADVANCE:
+			timeline.advance(target.id, effect.power / 100.0)
+		EffectData.Shift.DELAY:
+			timeline.delay(target.id, effect.power / 100.0)
+		EffectData.Shift.IMMEDIATE:
+			timeline.act_immediately(target.id)
+		EffectData.Shift.EXTRA_TURN:
+			timeline.add_extra_turn(target.id)
+	_emit("turn_shifted", {"unit": target.id, "shift": effect.shift, "power": effect.power})
+
+
+func _summon(source: BattleUnit, cells: Array[Vector3i], unit_id: String) -> void:
+	var data: UnitData = Content.unit(unit_id)
+	for cell: Vector3i in cells:
+		if grid.fits(BattleGrid.NO_UNIT, cell, data.body):
+			var unit: BattleUnit = add_unit(data, source.side, cell, false)
+			_emit("summoned", {"unit": unit.id, "cell": cell})
+			if not unit.is_flying():
+				_drop(unit)
+
+
+func _trigger(
+	trigger: PassiveData.Trigger, subject: BattleUnit, other: BattleUnit = null
+) -> void:
+	if _in_passive:
+		return
+	_in_passive = true
+	var is_about_others: bool = trigger in [
+		PassiveData.Trigger.ALLY_MOVED, PassiveData.Trigger.SPELL_CAST,
+	]
+	for bearer: BattleUnit in units:
+		if bearer.defeated:
+			continue
+		if is_about_others:
+			if bearer == subject:
+				continue
+			if trigger == PassiveData.Trigger.ALLY_MOVED and bearer.side != subject.side:
+				continue
+		elif bearer != subject:
+			continue
+		for passive_id: String in bearer.data.passive_ids:
+			var passive: PassiveData = Content.passive(passive_id)
+			if passive.trigger != trigger:
+				continue
+			var cause: BattleUnit = subject if is_about_others else other
+			if passive.within > 0 and cause and bearer.distance_to(cause) > passive.within:
+				continue
+			_emit("passive_used", {"unit": bearer.id, "passive": passive.id})
+			var targets: Array[BattleUnit] = []
+			if cause:
+				targets.append(cause)
+			for effect: EffectData in passive.effects:
+				_apply_effect(bearer, targets, [], effect, false)
+	_in_passive = false
+
+
+# --- Moving units and terrain -----------------------------------------------
+
+
+func _place(unit: BattleUnit, to: Vector3i) -> void:
+	grid.remove_unit(unit.id, unit.cell, unit.data.body)
+	unit.cell = to
+	grid.place_unit(unit.id, to, unit.data.body)
+
+
+func _face(unit: BattleUnit, from: Vector3i, to: Vector3i) -> void:
+	var delta: Vector3i = to - from
+	if delta.x == 0 and delta.z == 0:
+		return
+	if absi(delta.x) >= absi(delta.z):
+		unit.facing = Vector3i(signi(delta.x), 0, 0)
+	else:
+		unit.facing = Vector3i(0, 0, signi(delta.z))
+
+
+func _push(source: BattleUnit, target: BattleUnit, effect: EffectData) -> void:
+	if effect.push == EffectData.Push.CASTER_TO_TARGET:
+		_leap(source, target)
+		return
+	if target.data.body != Vector3i.ONE:
+		_emit("push_resisted", {"unit": target.id})
+		return
+	var direction: Vector3i = _push_direction(source, target, effect.push)
+	if direction == Vector3i.ZERO:
+		return
+	var path: Array[Vector3i] = [target.cell]
+	var left: int = effect.distance
+	while left > 0 and grid.fits(target.id, target.cell + direction, target.data.body):
+		_place(target, target.cell + direction)
+		path.append(target.cell)
+		left -= 1
+	if direction == Vector3i.UP:
+		target.airborne = path.size() > 1 and not target.is_flying() or target.airborne
+	elif direction == Vector3i.DOWN and grid.body_has_footing(target.cell, target.data.body):
+		target.airborne = false
+	if path.size() > 1:
+		_emit("pushed", {"unit": target.id, "path": path})
+	if left > 0:
+		_impact(source, target, target.cell + direction, left)
+	_settle(target)
+
+
+static func _push_direction(
+	source: BattleUnit, target: BattleUnit, push: EffectData.Push
+) -> Vector3i:
+	match push:
+		EffectData.Push.UP:
+			return Vector3i.UP
+		EffectData.Push.DOWN:
+			return Vector3i.DOWN
+	var delta: Vector3i = target.cell - source.cell
+	var away: Vector3i = source.facing
+	if delta.x != 0 or delta.z != 0:
+		if absi(delta.x) >= absi(delta.z):
+			away = Vector3i(signi(delta.x), 0, 0)
+		else:
+			away = Vector3i(0, 0, signi(delta.z))
+	return away if push == EffectData.Push.AWAY else -away
+
+
+## A pushed unit hits terrain, the ground or another unit. The edge of the map is
+## open air, so nothing is hit there.
+func _impact(source: BattleUnit, target: BattleUnit, obstacle: Vector3i, left: int) -> void:
+	var strength: int = maxi(source.attack(), source.magic())
+	@warning_ignore("integer_division")
+	var amount: int = maxi(1, strength * IMPACT_PERCENT * left / 100)
+	var details: Dictionary = {"cause": "impact"}
+	if not grid.contains(obstacle):
+		if obstacle.y < 0 and grid.has_floor:
+			_hurt(source, target, amount, details)
+		return
+	var other: BattleUnit = unit_at(obstacle)
+	if other:
+		# The one that is hit takes half.
+		@warning_ignore("integer_division")
+		_hurt(source, other, maxi(1, amount / 2), details.duplicate())
+	_hurt(source, target, amount, details)
+	if grid.is_solid(obstacle):
+		_damage_terrain(obstacle, amount)
+		_settle_everyone()
+
+
+func _leap(source: BattleUnit, target: BattleUnit) -> void:
+	var best: Vector3i = source.cell
+	var best_distance: int = source.distance_to(target)
+	for cell: Vector3i in target.cells():
+		for direction: Vector3i in BattleGrid.DIRECTIONS:
+			var beside: Vector3i = cell + direction
+			var apart: int = GridShapes.distance_between(source.cell, beside)
+			if apart < best_distance and grid.fits(source.id, beside, source.data.body):
+				best = beside
+				best_distance = apart
+	if best == source.cell:
+		return
+	var path: Array[Vector3i] = [source.cell, best]
+	_place(source, best)
+	_emit("leaped", {"unit": source.id, "path": path})
+	_settle(source)
+
+
+func _warp(source: BattleUnit, to: Vector3i) -> void:
+	if not grid.fits(source.id, to, source.data.body):
+		return
+	var path: Array[Vector3i] = [source.cell, to]
+	_place(source, to)
+	_emit("warped", {"unit": source.id, "path": path})
+	_settle(source)
+
+
+## Drops a grounded unit that has nothing under it.
+func _settle(unit: BattleUnit) -> void:
+	if not unit.defeated and not unit.is_flying() and not unit.airborne:
+		_drop(unit)
+
+
+func _settle_everyone() -> void:
+	for unit: BattleUnit in units:
+		_settle(unit)
+
+
+func _drop(unit: BattleUnit) -> void:
+	var from: Vector3i = unit.cell
+	var to: Vector3i = grid.landing_cell(unit.id, from, unit.data.body)
+	if to == from:
+		return
+	if to.y < 0:
+		_emit("fell", {"unit": unit.id, "path": [from, to]})
+		_defeat(unit, true)
+		return
+	_place(unit, to)
+	_emit("fell", {"unit": unit.id, "path": [from, to]})
+	var height: int = from.y - to.y
+	if height > 1:
+		@warning_ignore("integer_division")
+		var amount: int = unit.data.max_hp * FALL_PERCENT * (height - 1) / 100
+		_hurt(null, unit, maxi(1, amount), {"cause": "fall"})
+
+
+func _change_terrain(cells: Array[Vector3i], effect: EffectData) -> void:
+	for cell: Vector3i in cells:
+		match effect.terrain:
+			EffectData.Terrain.DAMAGE:
+				_damage_terrain(cell, effect.power)
+			EffectData.Terrain.MAKE_PLATFORM:
+				if grid.kind(cell) == BattleGrid.Cell.OPEN:
+					_set_terrain(cell, BattleGrid.Cell.PLATFORM, effect.power)
+			EffectData.Terrain.MAKE_WALL:
+				if grid.kind(cell) == BattleGrid.Cell.OPEN and unit_at(cell) == null:
+					_set_terrain(cell, BattleGrid.Cell.SOLID, effect.power)
+	_settle_everyone()
+
+
+func _damage_terrain(cell: Vector3i, amount: int) -> void:
+	if grid.damage_cell(cell, amount):
+		_emit("terrain_changed", {"cell": cell, "kind": BattleGrid.Cell.OPEN})
+
+
+func _set_terrain(cell: Vector3i, kind: BattleGrid.Cell, durability: int) -> void:
+	grid.set_cell(cell, kind, durability)
+	_emit("terrain_changed", {"cell": cell, "kind": kind})

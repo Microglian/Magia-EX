@@ -1,3 +1,224 @@
 keys,en
 TITLE_NAME,Magia EX
 TITLE_VERSION,Version {version}
+UNIT_GHOUL_CRAWLER,Crawling Ghoul
+UNIT_GHOUL_SPITTER,Bile Ghoul
+UNIT_DEMON_STALKER,Winged Demon
+UNIT_DEMON_COLOSSUS,Hell Colossus
+UNIT_SOLDIER_RIFLE,Rifle Soldier
+MAP_ROOFTOPS,Rooftops at Night
+MAP_TOWER_STREET,The Tower Street
+MAP_OPEN_SKY,Floating Ruins
+STATUS_ATTACK_UP,Power Up
+STATUS_DEFENCE_UP,Guard Up
+STATUS_SPEED_UP,Haste
+STATUS_SPEED_DOWN,Slow
+STATUS_WEAKENED,Weakened
+STATUS_MARKED,Marked
+STATUS_GUARDIAN,Guardian
+STATUS_NULLIFY,Nullify
+STATUS_STUNNED,Stunned
+STATUS_ROOTED,Bound
+STATUS_BURNING,Burning
+ABILITY_GHOUL_CLAW,Claw
+ABILITY_GHOUL_DRAG,Drag Down
+ABILITY_GHOUL_SPIT,Spit
+ABILITY_GHOUL_BILE,Burning Bile
+ABILITY_DEMON_RAKE,Rake
+ABILITY_DEMON_SCREECH,Screech
+ABILITY_DEMON_CRUSH,Crush
+ABILITY_DEMON_SHOCKWAVE,Shockwave
+ABILITY_DEMON_PILLAR,Hellfire Pillar
+ABILITY_SOLDIER_SHOT,Rifle Shot
+UNIT_S3_HERO_FORM_1,Asumi Koharu
+UNIT_S3_LANCER_FORM_1,Naruse Sae
+UNIT_S3_BRAINS_FORM_1,Minase Tsugumi
+UNIT_S3_BRAWN_FORM_1,Kumagai Himeka
+UNIT_S3_HEART_FORM_1,Yuzuhara Nagomi
+STATUS_REVEALED,Weakness Revealed
+STATUS_MIST,Hidden in Mist
+STATUS_NI_NO_YAIBA,Ni no Yaiba
+PASSIVE_KOHARU_RESOLVE,Tomorrow Will Come
+PASSIVE_SAE_BESIDE,Always Beside Her
+PASSIVE_TSUGUMI_NOTES,Observation Notes
+PASSIVE_HIMEKA_GUTS,Guts
+PASSIVE_NAGOMI_WARMTH,Warm Tea
+ABILITY_KOHARU_STRIKE,Lantern Staff
+ABILITY_KOHARU_TOMOSHIBI,Tomoshibi-dan
+ABILITY_KOHARU_HIDAMARI,Hidamari no Mamori
+ABILITY_KOHARU_KANE,Mō Ichido no Kane
+ABILITY_KOHARU_EX,Gyōkō: Hajimari no Asa
+ABILITY_SAE_STRIKE,Naginata
+ABILITY_SAE_SHIDEN,Shiden-zuki
+ABILITY_SAE_RAIHO,Raiho
+ABILITY_SAE_NI_NO_YAIBA,Ni no Yaiba
+ABILITY_SAE_EX,Ōgi: Narukami Otoshi
+ABILITY_TSUGUMI_BOLT,Water Sphere
+ABILITY_TSUGUMI_MIZUKAGAMI,Mizukagami
+ABILITY_TSUGUMI_SUIRO,Suirō
+ABILITY_TSUGUMI_KIRIGAKURE,Kirigakure
+ABILITY_TSUGUMI_EX,Zen Kansoku: Daibakufu
+ABILITY_HIMEKA_STRIKE,Gauntlet
+ABILITY_HIMEKA_SEIKEN,Bakuen Seiken
+ABILITY_HIMEKA_NIODACHI,Niōdachi
+ABILITY_HIMEKA_HANABI,Uchiage Hanabi
+ABILITY_HIMEKA_EX,Guren: Hyakka Ryōran
+ABILITY_NAGOMI_BREEZE,Leaf Wind
+ABILITY_NAGOMI_TEATE,Soyokaze no Teate
+ABILITY_NAGOMI_OIKAZE,Oikaze
+ABILITY_NAGOMI_OKAERINASAI,Okaerinasai
+ABILITY_NAGOMI_EX,Haru Arashi: Hana no Utage
+TITLE_CHOOSE,Choose a battle
+TITLE_CONTROLS,"Drag to look around. Pinch or use the wheel to zoom. Tap a cell to choose it, and tap it again to confirm.
+Keyboard: arrows, R and F for altitude, Q and E to turn the view, Tab for abilities, Enter to confirm."
+UI_ROUND,Round {round}
+UI_NOW,Now
+UI_HP,HP
+UI_MANA,Mana
+UI_EX,EX
+UI_FREE,No cost
+UI_WAIT,Ready in {turns}
+UI_MOVE,Move
+UI_UNDO,Undo
+UI_END_TURN,"End
+turn"
+UI_CONFIRM,Confirm
+UI_CANCEL,Cancel
+UI_TURN_SHAPE,Turn area
+UI_BACK,Back
+UI_VICTORY,Mission complete
+UI_LOSS,Mission failed
+UI_DEFEAT,Defeat
+UI_DEFEATED,Defeated
+UI_TRANSFORMATION_BROKEN,Transformation broken!
+UI_SHIELD,Shield
+UI_NULLIFIED,Nullified!
+UI_TOO_HEAVY,Too heavy
+UI_TURN_LATER,Turn delayed
+UI_TURN_SOONER,Turn sooner
+UI_TURN_LOST,Cannot act
+UI_REVIVED,Okaeri!
+UI_COVER,Cover
+UI_DIVE,Dive!
+UI_IMPACT,Impact
+TIP_LEFT,Turn the view left
+TIP_RIGHT,Turn the view right
+TIP_TILT,Change the viewing angle
+TIP_LEAVE,Leave the battle
+OBJECTIVE_DEFEAT_ALL,Defeat all enemies
+OBJECTIVE_DEFEAT_TARGET,Defeat the Hell Colossus
+OBJECTIVE_SURVIVE,Survive {rounds} rounds
+HINT_MOVE,"Choose where to fly, then an altitude. Enemies can attack the striped cells."
+HINT_MOVED,She has moved. Choose an ability or end the turn.
+HINT_MOVE_CONFIRM,"Change the altitude, or confirm. Coming down 2 or more before attacking adds 30% damage."
+HINT_DANGER,Enemies can attack her there.
+HINT_NO_TARGET,No target in range.
+HINT_PICK_TARGET,Choose a marked target.
+HINT_PICK_CELL,Choose a cell. Change the altitude for others.
+HINT_PICK_DIRECTION,Choose a direction.
+INFO_STATS,"{element}  HP {hp}/{max}
+Attack {attack}  Magic {magic}
+Defence {defence}  Resistance {resistance}
+Speed {speed}  Move {move}"
+INFO_FLYING,Flies
+INFO_GROUNDED,Walks on surfaces
+INFO_INTENT,Next action: {ability}
+INFO_INTENT_TARGET,"Next action: {ability}, aimed at {target}"
+INFO_INTENT_MOVE,Next action: moves closer
+ELEMENT_NONE,No element
+ELEMENT_FLAME,Flame
+ELEMENT_WATER,Water
+ELEMENT_WIND,Wind
+ELEMENT_THUNDER,Thunder
+ELEMENT_LIGHT,Light
+ELEMENT_DARK,Dark
+ERROR_EX_NOT_FULL,EX not full
+ERROR_COOLDOWN,Not ready
+ERROR_ONCE,Already used
+ERROR_NO_MANA,Low mana
+ERROR_BAD_TARGET,That cannot be targeted.
+ERROR_CANNOT_REACH,She cannot reach that cell.
+ERROR_ALREADY_MOVED,She has already moved.
+ERROR_ALREADY_ACTED,She has already acted.
+ERROR_UNKNOWN_ABILITY,She does not have that ability.
+ERROR_UNKNOWN_COMMAND,That is not possible.
+ERROR_BATTLE_OVER,The battle is over.
+ERROR_SAME_CHARACTER,Two forms of one girl cannot fight together.
+AFFECTS_ENEMIES,enemies
+AFFECTS_ALLIES,allies
+AFFECTS_EVERYONE,enemies and allies
+AIM_SELF,Herself
+AIM_AROUND,"{shape} around her, {affects}"
+AIM_DIRECTION,"{shape} in one of six directions, {affects}"
+AIM_CELL,"One open cell, range {range}"
+AIM_ONE_ENEMIES,"One enemy, range {range}"
+AIM_ONE_ALLIES,"One ally, range {range}"
+AIM_ONE_EVERYONE,"Anyone, range {range}"
+AIM_AREA,"{shape}, range {range}, {affects}"
+SHAPE_SINGLE,One cell
+SHAPE_LINE,Line of {reach}
+SHAPE_BEAM,Wide beam of {reach}
+SHAPE_COLUMN,Column {width} wide
+SHAPE_PLANE,Flat square of {reach}
+SHAPE_CONE,Cone of {reach}
+SHAPE_CUBE,Cube of {reach}
+SHAPE_SPHERE,Sphere of {reach}
+SHAPE_CROSS,Six arms of {reach}
+SHAPE_RING,Ring of {reach}
+SHAPE_CHAIN,Jumps to {count} targets
+STAT_ATTACK,Attack
+STAT_MAGIC,Magic
+STAT_DEFENCE,Defence
+STAT_RESISTANCE,Resistance
+STAT_SPEED,Speed
+STAT_MOVE,Move
+STAT_MAX_HP,maximum HP
+EFFECT_DAMAGE,Damage: {power}% of {stat}
+EFFECT_DAMAGE_BY_HEIGHT,"Damage: {power}% of {stat}, and {height}% more for each cell she is above the target"
+EFFECT_HEAL,Healing: {power}% of {stat}
+EFFECT_SHIELD,Shield: {power}% of {stat}
+EFFECT_STATUS,{status} for {turns} turns: {details}
+EFFECT_MOVE_AWAY,Pushes away {distance}
+EFFECT_MOVE_TOWARDS,Pulls closer {distance}
+EFFECT_MOVE_UP,Launches up {distance}
+EFFECT_MOVE_DOWN,Slams down {distance}
+EFFECT_MOVE_CASTER_TO_TARGET,Flies to the target
+EFFECT_MOVE_CASTER_TO_CELL,Appears in the chosen cell
+EFFECT_TIMELINE_ADVANCE,Next turn {power}% sooner
+EFFECT_TIMELINE_DELAY,Next turn {power}% later
+EFFECT_TIMELINE_IMMEDIATE,Acts immediately
+EFFECT_TIMELINE_EXTRA_TURN,Takes an extra turn
+EFFECT_TERRAIN_DAMAGE,{power} damage to terrain
+EFFECT_TERRAIN_MAKE_PLATFORM,Creates platforms
+EFFECT_TERRAIN_MAKE_WALL,Creates walls
+EFFECT_SUMMON,Calls {unit}
+EFFECT_RESOURCE_MANA,Mana {power}
+EFFECT_RESOURCE_EX,EX {power}
+EFFECT_CLEANSE,Removes harmful effects
+EFFECT_REVIVE,Revives the last fallen ally with {power}% HP
+EFFECT_REWIND,Restores all allies to how they were before the previous turn
+TO_SELF,Herself: {effect}
+TO_ENEMIES,Enemies: {effect}
+TO_ALLIES,Allies: {effect}
+WHEN_CASTER_IS_ABOVE,From above: {effect}
+WHEN_CASTER_IS_BELOW,From below: {effect}
+WHEN_TARGET_IS_AIRBORNE,Launched targets: {effect}
+WHEN_TARGET_BELOW_HALF_HP,Below half HP: {effect}
+WHEN_TARGET_HAS_STATUS,With {status}: {effect}
+WHEN_TARGET_IS_GROUNDED,Grounded targets: {effect}
+DETAIL_BLOCKS_MOVE,cannot move
+DETAIL_BLOCKS_TURN,loses her turn
+DETAIL_NULLIFIES,cancels one enemy spell
+DETAIL_DRAWS_ATTACKS,attacked first
+DETAIL_COVER,always in cover
+DETAIL_FOLLOW_UP,struck for {power}% Attack when an ally hits it
+DETAIL_DAMAGE,loses {power}% HP each turn
+NOTE_QUICK,She can still act afterwards.
+NOTE_ONCE,Once per battle.
+NOTE_COOLDOWN,Waits {turns} turns after use.
+NOTE_NO_SIGHT,Ignores walls.
+ABILITY_KOHARU_EX_KANJI,暁光・はじまりの朝
+ABILITY_SAE_EX_KANJI,奥義・鳴神落とし
+ABILITY_TSUGUMI_EX_KANJI,全観測・大瀑布
+ABILITY_HIMEKA_EX_KANJI,紅蓮・百花繚乱
+ABILITY_NAGOMI_EX_KANJI,春嵐・花の宴

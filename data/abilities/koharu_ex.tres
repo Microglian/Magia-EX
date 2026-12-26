@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_l36bg"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_rvkrg"]
+
+[sub_resource type="Resource" id="Resource_lvrl1"]
+script = ExtResource("1_l36bg")
+to = 2
+power = 230
+stat = 1
+
+[sub_resource type="Resource" id="Resource_47ha3"]
+script = ExtResource("1_l36bg")
+kind = 1
+to = 3
+power = 120
+stat = 1
+
+[resource]
+script = ExtResource("2_rvkrg")
+id = "koharu_ex"
+name_key = "ABILITY_KOHARU_EX"
+aim = 2
+affects = 2
+attack_range = 6
+shape = 7
+reach = 3
+is_ex = true
+is_spell = true
+effects = Array[ExtResource("1_l36bg")]([SubResource("Resource_lvrl1"), SubResource("Resource_47ha3")])

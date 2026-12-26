@@ -63,12 +63,14 @@ Do not start mass content production (M5) before the user has approved M1 and M4
 ## M0 Foundation
 
 ### SETUP-03: Export to Windows, Linux and Android
-Depends on: SETUP-01
+Depends on: none
 
-- [ ] Add export presets for the three platforms, with no signing secrets in the repository
-- [ ] Choose the Android package name with the user, because it cannot change after release
+`export_presets.cfg` holds presets for all three platforms, and the README has the build steps. The Linux build has been started. The Windows build has been made but not started, because no Windows computer was available.
+
+- [ ] Choose the Android package name with the user, because it cannot change after release. `com.microglian.magiaex` is provisional
 - [ ] Decide the minimum Android version from Godot 4.8's requirements, and record it in Concept 15
-- [ ] Document the build steps for each platform
+- [ ] Build for Android, with a debug key kept outside the repository
+- [ ] Start the Windows and Android builds on real devices, or ask the user to
 - **Done when:** all three builds are produced, and each has been started on a real device or emulator, or the README says which was not tested
 
 ### SETUP-04: Run tests and builds on GitHub
@@ -81,37 +83,35 @@ The user wants pull requests merged automatically once appropriate tests and che
 - [ ] Cache Godot and its export templates
 - **Done when:** a pull request shows a test result, and the main branch gives three downloadable builds
 
-### SETUP-05: Build the content data system
-Depends on: SETUP-02
+### SETUP-05: Finish the content data system
+Depends on: none
 
-Characters, units, abilities, items and events are data, so that most content can be added without code.
+Most content is data, so that it can be added without code. The resource types are in `core/data/`, the entries in `data/`, `Content` finds entries by ID, and `ContentValidator` runs with the tests. Units, abilities, statuses, passives, enemy behaviours and maps are done.
 
-- [ ] Define typed resources: Character, Unit, Ability, StatusEffect, Item, Enemy, Event, GachaTable, MapTemplate, StoryChapter
-- [ ] Follow the character, form and unit definitions in Concept 7
-- [ ] Give each entry a stable string ID, and create a registry that finds entries by ID in exported builds too
-- [ ] Write a validator that reports duplicate IDs, missing references and missing translation keys, and run it with the tests
-- [ ] Document how to add a piece of content in `docs/CONTENT_GUIDE.md`
-- **Done when:** sample entries of each type load in an exported build, and the validator catches deliberate mistakes
+- [ ] Add typed resources for Character, Item, Event, GachaTable and StoryChapter as the tasks that use them are built, following Concept 7
+- [ ] Extend `ContentValidator` to each new type
+- [ ] Document how to add a piece of content in `docs/CONTENT_GUIDE.md`, starting with a magical girl, an ability and a map
+- **Done when:** sample entries of each type load in an exported build, the validator catches deliberate mistakes, and the guide has been followed to add one new ability
 
-### SETUP-06: Build seeded randomness and saving
-Depends on: SETUP-02
+### SETUP-06: Build saving
+Depends on: none
 
-- [ ] Create a random service with separate streams for map, battle, gacha and events, all from one run seed
-- [ ] Make stream positions saveable, so a resumed run continues identically
+Seeded randomness is done in `core/random/random_streams.gd`, including saving the position of each stream. `Battle` can already turn itself into plain data and back exactly.
+
 - [ ] Create versioned saves: one for permanent progress, one for the suspended run, one for settings
 - [ ] Write to a temporary file then replace, and keep a backup
 - [ ] Add a migration path between versions, with a test
 - **Done when:** the same seed gives the same results before and after a save and load, and a damaged save falls back to its backup
 
-### SETUP-07: Build translation, input and settings foundations
-Depends on: SETUP-01
+### SETUP-07: Finish the settings and interface foundations
+Depends on: SETUP-06
 
-- [ ] Set up translation files, with English first and room for Japanese (Q5)
-- [ ] Choose openly licensed fonts that cover English, kanji and kana
-- [ ] Define input actions for mouse, keyboard, touch and gamepad
-- [ ] Create a UI theme that scales from phones to large monitors and respects screen cut-outs
+Text keys (`data/text/text.csv`), the font, the interface theme (`ui/game_theme.gd`) and controls (`game/input/input_actions.gd`) exist.
+
 - [ ] Add settings for volume, text speed, battle speed, graphics quality and window mode
-- **Done when:** a sample screen is usable with mouse and touch at 1280 × 720, 2400 × 1080 and 2560 × 1440
+- [ ] Keep buttons clear of camera cut-outs and rounded corners on phones
+- [ ] Let the player change the keyboard and gamepad controls, and test with a real gamepad
+- **Done when:** settings are kept after a restart, and the battle screen is usable at 1280 × 720, 2400 × 1080 with a cut-out, and 2560 × 1440
 
 ---
 
@@ -119,117 +119,45 @@ Depends on: SETUP-01
 
 Use simple flat sprites as placeholders for characters and plain blocks for terrain. The purpose is to prove that a 3D grid battle is fun and easy to read before making art.
 
-### GRID-01: Build the 3D grid model
-**In progress:** claude/project-thread-ihiut4, 2026-12-26
-Depends on: SETUP-02
+### BATTLE-03: Get the user's opinion of the prototype battle
+Depends on: none
 
-See Concept 6. This is pure logic in `core/`. Cells are `Vector3i`, and Y is up.
+The prototype is playable from the title screen: 3 maps, the five girls of school 3, 4 enemies, and placeholder drawings. The numbers, basic attack names and passives were made up for the prototype.
 
-- [ ] Store map size and cell contents: open, solid, platform, hazard
-- [ ] Track units, including those that fill several cells
-- [ ] Support terrain with durability, and make grounded units fall when their footing is destroyed
-- [ ] Load a map from a data file
-- **Done when:** tests cover bounds, occupancy, multi-cell units, destruction and falling
-
-### GRID-02: Build 3D movement and pathfinding
-Depends on: GRID-01
-
-- [ ] Find reachable cells and shortest paths through the 6 face-adjacent directions
-- [ ] Support flying, grounded and huge movement
-- [ ] Support forced movement: push, pull, launch and slam, with collision damage
-- [ ] Measure speed on an 18 × 12 × 18 map
-- **Done when:** tests cover each movement type, and finding all reachable cells on the largest map takes under 5 ms on desktop
-
-### GRID-03: Build 3D line of sight, cover and area shapes
-Depends on: GRID-01
-
-- [ ] Work out line of sight between any two cells, giving the same answer in both directions
-- [ ] Work out cover according to the direction of attack, including above and below
-- [ ] Build the shapes in Concept 6: line, beam, column, plane, cone, cube, sphere, cross, ring, chain
-- [ ] Support aiming shapes along all axes
-- **Done when:** tests cover every shape on all axes, and cover from above, below and the side
-
-### BATTLE-01: Build turn order and the command system
-Depends on: GRID-02, SETUP-06
-
-The user chose an initiative system based on speed, following *Honkai: Star Rail*'s action value. Concept 6, "Turns", has the exact rules.
-
-- [ ] Hold the whole battle in one state object that can be copied and saved
-- [ ] Accept commands: move, use ability, wait
-- [ ] Give out ordered events for the display to animate
-- [ ] Build the action value timeline: speed changes during a cycle, advance, delay, act immediately, extra turns and tie-breaking
-- [ ] Support undoing a move
-- **Done when:** a scripted battle runs from start to finish without graphics, and replaying its commands gives an identical result
-
-### BATTLE-02: Build damage, status effects and defeat
-Depends on: BATTLE-01, GRID-03
-
-- [ ] Implement the stats and resources in Concept 6, including mana and the EX gauge
-- [ ] Implement damage, healing, shields, and the elements (Q10)
-- [ ] Implement status effects with duration, stacking and triggers
-- [ ] When a magical girl is defeated, break her transformation, remove her from the map and mark her as retired
-- [ ] Prevent two forms of the same character from being deployed together
-- [ ] Implement win and loss conditions as data, starting with "defeat all" and "defeat the target"
-- **Done when:** tests cover each rule, and the predicted damage always equals the damage dealt
-
-### ABIL-01: Build the ability system
-Depends on: BATTLE-02, SETUP-05
-
-Abilities are combinations of reusable parts, defined as data.
-
-- [ ] Define parts: targeting, shape, cost, cooldown, conditions and a list of effects
-- [ ] Create effects: damage, heal, shield, status, move, timeline shift, terrain change, summon, resource change
-- [ ] Create triggers for passives, such as "when an ally moves" or "when a spell is cast"
-- [ ] Make a preview of any ability without changing the battle
-- [ ] Produce ability descriptions from the data so that text and numbers always agree
-- **Done when:** 12 varied test abilities work from data alone, including one that nullifies a spell and one that makes soldiers prioritise a target
-
-### AI-01: Build enemy behaviour
-Depends on: ABIL-01
-
-- [ ] Score possible actions, with weights stored in data for each enemy type
-- [ ] Create behaviours: swarming melee, ranged, flying hunter, protector, spell caster
-- [ ] Show each enemy's intended target and area where the rules allow
-- [ ] Keep each decision under 100 ms on a mid-range phone
-- **Done when:** two computer-controlled teams can finish 100 battles without errors or endless loops
-
-### UI-01: Build the battle camera and grid display
-Depends on: GRID-02, SETUP-07
-
-This is the largest usability risk. See "Showing 3D space clearly" in Concept 6.
-
-- [ ] Create a camera that turns in 90° steps, tilts within limits, zooms and focuses, with mouse, keyboard, touch and gamepad
-- [ ] Show units as 2D sprites that face the camera, choosing the front or back drawing, and mirroring, from the unit's facing and the camera angle (Concept 15)
-- [ ] Sort and light sprites correctly against 3D terrain, transparent effects and each other
-- [ ] Keep sprites readable when units are stacked at different altitudes in the same column
-- [ ] Add the altitude slider that highlights one layer and fades the others
-- [ ] Give each flying unit a drop line, a ground shadow and an altitude number
-- [ ] Fade walls that hide the selected unit
-- [ ] Do not rely on colour alone to show information
-- **Done when:** in screenshots from several angles, the exact cell of each unit can be identified, on a phone-sized screen too
-
-### UI-02: Build battle controls and information
-Depends on: UI-01, ABIL-01
-
-- [ ] Select a movement cell in two steps, column then altitude, with a direct shortcut for mouse users
-- [ ] Preview path, area, damage, line of sight and threatened cells
-- [ ] Aim shapes on all axes
-- [ ] Show the timeline, unit panel, ability bar and status effects with explanations
-- [ ] Add confirm, cancel, undo, and end turn
-- [ ] Add battle speed and skip options
-- **Done when:** a full battle can be played using only touch, and using only a mouse
-
-### BATTLE-03: Make the prototype battle and get the user's opinion
-Depends on: AI-01, UI-02
-
-- [ ] Build 3 maps: rooftops, a street with a tall tower, and an open sky with floating platforms
-- [ ] Create 5 placeholder magical girls with different roles, and 4 enemies
-- [ ] Animate flying, attacks and hits with placeholder sprites, drawn from the front and back
-- [ ] Compare a few camera tilt limits and record the best in Concept 6
-- [ ] Check that altitude matters: in simulated battles, teams that ignore it should win clearly less often
-- [ ] Give the user a build, with a short list of what to try and what is still a placeholder
+- [ ] Give the user builds, with a short list of what to try and what is still a placeholder
+- [ ] Ask in particular: is the 3D space readable, does flying feel useful, should EX techniques be usable outside the girl's own turn, and are battles the right length
 - [ ] Record the user's feedback in the concept document and as new tasks
 - **Done when:** the user has played it and approved the direction of the battle system
+
+### BATTLE-04: Make altitude matter more
+Depends on: none
+
+Flying up and down should be a real decision. It isn't yet. In computer-only matches between two copies of school 3's team, one free to change altitude and one kept at its starting altitude, the free team won 28 to 11 on `open_sky`, but only 21 to 19 on `rooftops` and 20 to 20 on `tower_street`. Against the normal enemies, teams that ignored altitude did about as well as teams that used it. The dive bonus (Concept 6) was added for this and was not enough on its own.
+
+- [ ] Write a repeatable measurement in `tools/`, with both teams taking each side equally often
+- [ ] Find out whether the rules or `BattleAi` are at fault: the computer may simply not use altitude well
+- [ ] Try changes one at a time, such as enemy attacks that sweep one altitude, stronger cover, or objectives at different heights
+- [ ] Offer the user the best options before making a large change to the rules
+- **Done when:** the free team wins at least 60% of 100 or more decided matches on every map, and the concept document has the new rules
+
+### AI-03: Improve computer-controlled turns
+Depends on: none
+
+`core/battle/battle_ai.gd` scores each possible action with the battle's own forecast.
+
+- [ ] Measure the longest decision on a mid-range Android phone. The limit is 100 ms. It is about 70 ms on the desktop machine used for development, so it is probably too slow on a phone
+- [ ] If so, spread the work over several frames or run it on another thread
+- [ ] Teach it to value reviving an ally and warping, which it never chooses now
+- **Done when:** the battle never visibly stops while an enemy decides, on a mid-range phone
+
+### UI-04: Finish the battle screen
+Depends on: BATTLE-03
+
+- [ ] Shorten status names on the badges in a way that can be understood, or use icons with explanations. They are two letters now
+- [ ] Add skipping an animation by tapping. Only ×1, ×2 and ×4 speed exist now
+- [ ] Ask for confirmation before leaving a battle
+- [ ] Fade the altitudes that are not chosen, if the user finds the highlighted layer hard to follow
+- **Done when:** each item works by touch and by mouse, and the user agrees that the screen is easy to follow
 
 ---
 

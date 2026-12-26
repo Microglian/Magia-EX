@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PassiveData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_7le6k"]
+[ext_resource type="Script" path="res://core/data/passive_data.gd" id="2_65erc"]
+
+[sub_resource type="Resource" id="Resource_ob3cq"]
+script = ExtResource("1_7le6k")
+kind = 8
+to = 1
+power = 20
+gauge = 1
+
+[resource]
+script = ExtResource("2_65erc")
+id = "koharu_resolve"
+name_key = "PASSIVE_KOHARU_RESOLVE"
+trigger = 4
+effects = Array[ExtResource("1_7le6k")]([SubResource("Resource_ob3cq")])
