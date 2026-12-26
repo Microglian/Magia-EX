@@ -1,4 +1,4 @@
-# S1-E: 風祭ふみ (Kazamatsuri Fumi) [Proposal]
+# S1-E: 風祭ふみ (Kazamatsuri Fumi)
 
 - **School and year:** Hōmeikan Girls' Academy, first year, 16
 - **Archetype:** the peculiar, obsessive reporter who must have the whole story, and forgets that she can be hurt

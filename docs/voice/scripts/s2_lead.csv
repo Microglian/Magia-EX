@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s2_lead_form_1_transform_01,ふぁ〜……よし、起きた。恋ヶ浦の桃瀬まひる、かわいい子のためなら、がんばっちゃうよ。,恋ヶ浦＝こいがうら、桃瀬＝ももせ,"Fuwaa... Right, I'm awake. Momose Mahiru of Koigaura. For cute girls, I'll do my best.",Real yawn. The last phrase is warm and confident.
+s2_lead_form_1_transform_02,変身〜。……あと五分、寝てからじゃだめ？,五分＝ごふん,Transform~. ...Can't it wait until I've slept five more minutes?,Lazy.
+s2_lead_form_1_battle_start_01,みんな、今日もかわいいねぇ。じゃ、怪我しないうちに終わらせよっか。,怪我＝けが,"Everyone's so cute today, too. Well, let's finish this before anyone gets hurt.",Relaxed. Causes chaos behind her.
+s2_lead_form_1_battle_start_02,……うわぁ、強そう。みんな、わたしの後ろにいて。魔法なら、ぜんぶ受け止めるから。,後ろ＝うしろ,"...Wow, it looks strong. Everyone, stay behind me. If it's magic, I'll catch all of it.",Half-asleep to wide awake.
+s2_lead_form_1_turn_start_01,わたし？ はぁい。,,Me? Okaay.,Unhurried.
+s2_lead_form_1_turn_start_02,んー……動きたくないけど、動くねぇ。,,"Hmm... I don't want to move, but I'll move.",Stretching.
+s2_lead_form_1_move_01,ふわ〜っと、ね。,,"Floating along, like so.",Drifting.
+s2_lead_form_1_attack_01,そぉれ。,,Soore.,Soft swing.
+s2_lead_form_1_attack_02,えーいっ。,,Eei!,A little more effort.
+s2_lead_form_1_skill_1_01,ちょっと、風が強くなるよ。桃色旋風！,桃色旋風＝ももいろせんぷう,The wind's going to pick up a little. Momoiro Senpū!,"Mild warning, then a clear call."
+s2_lead_form_1_skill_2_01,その魔法、なかったことにしよっか。,,Shall we say that spell never happened?,"Gentle smile, arms open. Quietly very cool."
+s2_lead_form_1_skill_3_01,つかまえた。ごめんね、ちょっとだけ、お姫様だっこ。,お姫様＝おひめさま,"Got you. Sorry, just for a moment, Ohimesama Dakko.",Close and soft. She has no idea of the effect.
+s2_lead_form_1_ex_ready_01,なんか、今ならなんでも消せちゃいそう。,消せ＝けせ,I feel like I could erase anything right now.,Mildly surprised.
+s2_lead_form_1_ex_01,こわいのも、痛いのも、もういらないよ。みんなの分、ぜんぶわたしにちょうだい。,痛い＝いたい、分＝ぶん,"No more fear and no more pain. Give me all of it, everyone's share.",Tender and steady.
+s2_lead_form_1_ex_02,全部、なかったことに！ 桃源郷ーっ！,全部＝ぜんぶ、桃源郷＝とうげんきょう,Zenbu Nakatta Koto ni! Tōgenkyō!,The one time she gives everything.
+s2_lead_form_1_kill_01,おやすみ〜。いいなぁ。,,Good night~. I'm jealous.,Truly envious.
+s2_lead_form_1_hit_01,わわっ。,,Wawa.,Soft surprise.
+s2_lead_form_1_hit_02,うあっ……！ ……よかった、わたしで。,,Uah! ...I'm glad it was me.,"In pain, honestly relieved that it was not the others."
+s2_lead_form_1_low_hp_01,はぁ……あはは、ひざまくら、してほしいかも……。,,"Haa... Ahaha, I could really use a lap pillow...",Joking so nobody cries.
+s2_lead_form_1_healed_01,ありがと。わたし、効きづらいのに……やさしいね。,効きづらい＝ききづらい,"Thanks. It doesn't work well on me, but you did it... You're kind.","Quiet, touched."
+s2_lead_form_1_ally_down_01,がんばったね。ほら、寝てていいよ。わたしの特等席、貸してあげる。,特等席＝とくとうせき、貸して＝かして,"You did well. Here, you can sleep. I'll lend you my best seat.","Softly, stroking her hair."
+s2_lead_form_1_ally_last_form_01,……もう変身、できないの？ ――離れないで。わたしから、一歩も。指一本、触れさせないから。,一歩＝いっぽ、指一本＝ゆびいっぽん、触れ＝ふれ,...You can't transform any more? Don't leave my side. Not one step. I won't let it touch even a finger of yours.,"All laziness gone. Low, quick and afraid."
+s2_lead_form_1_defeated_01,あー……ごめん、ちょっと、おひるね……。かりん、起こしてね……。,起こして＝おこして,"Ah... Sorry, just a little nap... Karin, wake me up, okay...",As if it were an ordinary morning.
+s2_lead_form_1_defeated_last_01,やだな……。まだ、みんなの、そばに……いたかったのに……。,,I don't like this... I still wanted... to be beside everyone...,Small and lonely. The girl who ate lunch alone.
+s2_lead_form_1_revived_01,んん〜……おはよ。誰が起こしてくれたの？ かわいい声だったなぁ。,誰＝だれ、声＝こえ,Mmm... Morning. Who woke me? It was such a cute voice.,Everyone looks away at once.
+s2_lead_form_1_victory_01,勝った〜。みんな、なでなでしてあげるから、並んで〜。,並んで＝ならんで,"We won~. I'll pat everyone's head, so line up~.",Four girls hesitate in four different ways.
+s2_lead_form_1_victory_02,はぁ〜……よかったぁ。……あれ、足、力はいんない。誰か、手、つないで？,誰か＝だれか、手＝て,"Haa... Thank goodness. ...Huh, I've got no strength in my legs. Somebody, hold my hand?",Innocent request. Terrible consequences.
+s2_lead_form_1_gacha_01,恋ヶ浦高校二年、桃瀬まひるだよ。……わ、かわいい。ねえ、となり、座ってもいい？,恋ヶ浦＝こいがうら、桃瀬＝ももせ、座って＝すわって,"I'm Momose Mahiru, second year at Koigaura High. ...Wow, cute. Hey, may I sit next to you?",The introduction is forgotten halfway.
+s2_lead_form_1_constellation_01,なんか、ひらめいた。……昼寝の新しい姿勢。,昼寝＝ひるね、姿勢＝しせい,I just thought of something. ...A new position for naps.,Very satisfied.
+s2_lead_form_1_upgrade_01,強くなったら、もっとたくさん抱きとめられるかなぁ。,抱きとめ＝だきとめ,"If I get stronger, I wonder if I can catch even more people in my arms.","A dreamy, sincere wish."
+s2_lead_civilian_home_first_01,はじめまして、まひるだよ。……ふふ、緊張してる？ かわいいね。,緊張＝きんちょう,"Nice to meet you, I'm Mahiru. ...Fufu, are you nervous? That's cute.",Easy charm.
+s2_lead_civilian_home_morning_01,んん……あと五時間……。,,Mmm... Five more hours...,Face in the pillow.
+s2_lead_civilian_home_day_01,おはよ〜。……え、お昼休み？ じゃあ、二度寝にちょうどいいね。,昼休み＝ひるやすみ、二度寝＝にどね,"Morning~. ...Eh, it's the lunch break? Then it's just right for going back to sleep.",Perfect logic.
+s2_lead_civilian_home_evening_01,傘、一本しかないや。……ほら、もっと寄らないと、肩ぬれちゃうよ？,傘＝かさ、一本＝いっぽん、肩＝かた,"I've only got one umbrella. ...Come on, if you don't move closer, your shoulder will get wet.",Natural and kind.
+s2_lead_civilian_home_night_01,夜はね、目が冴えちゃうんだ。……昼にいっぱい寝てるから。,冴え＝さえ,"I end up wide awake at night, you know. ...Because I sleep so much in the day.",Confesses the obvious.
+s2_lead_civilian_home_spring_01,桜の下で寝てたら、花びらだらけになっちゃった。……取ってくれる？,,I fell asleep under the cherry blossoms and got covered in petals. ...Will you pick them off?,Leaning forward with closed eyes.
+s2_lead_civilian_home_summer_01,浴衣、みんな似合いすぎて……どこ見ればいいのか、わかんないよぉ。,浴衣＝ゆかた、似合い＝にあい,Everyone looks so good in a yukata... I don't know where to look.,Happily overwhelmed.
+s2_lead_civilian_home_autumn_01,うちのクラス、メイド喫茶なんだって。わたし？ 看板娘。寝てるだけでいいって言われた。,喫茶＝きっさ、看板娘＝かんばんむすめ,Our class is doing a maid café. Me? I'm the poster girl. They said I only have to sleep.,Proud of her fine position.
+s2_lead_civilian_home_winter_01,バレンタイン、四つもらったの。……どれから食べても、なんだか空気がこわいんだよねぇ。,四つ＝よっつ、空気＝くうき,"I got four boxes of chocolate for Valentine's. ...Whichever one I eat first, the air feels scary somehow.",Puzzled. Surrounded.
+s2_lead_civilian_home_touch_01,ん？ 甘えたいの？ いいよ、おいで。,甘え＝あまえ,"Hm? Do you want some attention? Sure, come here.",Pats the seat next to her.
+s2_lead_civilian_home_touch_02,そこ、寝ぐせ。かりんが毎朝直してくれるんだけど、勝てないの。,直して＝なおして、勝て＝かて,"That's my bed hair. Karin fixes it every morning, but she can't win.",Amused.
+s2_lead_civilian_about_self_01,前の学校だとね、わたしの近くにいると魔法が消えるからって、みんな離れてったの。……だから今、すごくにぎやかで、うれしいんだ。,離れて＝はなれて,"At my last school, everyone moved away from me, because magic vanishes when I'm near. ...So I'm really happy it's so lively now.",Light voice. The pause carries the weight.
+s2_lead_civilian_about_tsundere_01,かりんはね、窓から起こしに来るの。……ほんとは、起きてるときもあるんだけど。内緒ね。,窓＝まど、内緒＝ないしょ,Karin comes in through the window to wake me. ...Some days I'm really already awake. Keep it a secret.,"Private, fond."
+s2_lead_civilian_about_kuudere_01,澪先輩の腕時計、わたしといるとよく鳴るんだ。電池、替えてあげようかなぁ。,澪＝みお、腕時計＝うでどけい、電池＝でんち、替えて＝かえて,Mio-senpai's watch often beeps when she's with me. Maybe I should change the battery for her.,Is she really that dense? A tiny smile leaves it open.
+s2_lead_civilian_about_airhead_01,くるみちゃん、一日四回はころぶの。だからわたし、一日四回は受け止めるの。いい運動だよねぇ。,一日＝いちにち、受け止める＝うけとめる,Kurumi-chan falls over at least four times a day. So I catch her at least four times a day. It's good exercise.,Content.
+s2_lead_civilian_about_bookworm_01,図書室で寝てるとね、いつのまにか、しおりちゃんのショールがかかってるの。……あったかいんだぁ。,図書室＝としょしつ,"When I sleep in the library, I find Shiori-chan's shawl over me before I know it. ...It's so warm.",Soft gratitude.
+s2_lead_civilian_run_start_01,じゃ、行こっか。……ねえ、誰と手つなげばいい？ 二本しかないんだけど。,誰＝だれ、二本＝にほん,"Well, shall we go? ...Hey, whose hands should I hold? I've only got two.",Sincere problem.
+s2_lead_civilian_run_win_01,おつかれさま。みんなで帰ろ。寄り道して、たい焼き食べよ。,寄り道＝よりみち、たい焼き＝たいやき,Good work. Let's all go home together. Let's stop on the way and eat taiyaki.,Exactly the life she wanted.
+s2_lead_civilian_run_loss_01,……泣かないで。負けたのは、なかったことにできないけど……となりには、いられるから。,,...Don't cry. I can't make the defeat not have happened... but I can be beside you.,"Gentle, no jokes."
+s2_lead_civilian_camp_01,毛布、二枚しかないんだって。……なんでみんな、じゃんけん始めたの？,毛布＝もうふ、二枚＝にまい,They say there are only two blankets. ...Why did everyone start playing janken?,Innocent. Deadly janken in the background.
+s2_lead_civilian_memory_01,……え、わたしを、選んでくれたの？ え、あ、その……み、見ないで！,選んで＝えらんで,"...Eh, you chose me? Eh, ah, um... D-Don't look!",Total collapse. Somebody finally meant it.

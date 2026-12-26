@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s2_bookworm_form_1_transform_01,栞を、ここに。……宵町しおりの物語は、いつも、夜から始まるんです。……ふふ。,栞＝しおり、宵町＝よいまち、物語＝ものがたり,I place my bookmark here. ...The story of Yoimachi Shiori always begins at night. ...Fufu.,Whispered like a ghost story.
+s2_bookworm_form_1_transform_02,頁を、めくりますね。変身。,頁＝ぺーじ,I'll turn the page. Transform.,Soft paper-thin voice.
+s2_bookworm_form_1_battle_start_01,まひるさん、安心してください。あなたに触れるものは、すべて……消しておきますから。,触れる＝ふれる、消して＝けして,"Mahiru-san, please don't worry. Anything that touches you... I'll erase it all.",Tender. That is the problem.
+s2_bookworm_form_1_battle_start_02,あなた……今、まひるさんを、見ましたね？,見ました＝みました,"You there... You looked at Mahiru-san just now, didn't you?",To the boss. Very polite. The boss should be worried.
+s2_bookworm_form_1_turn_start_01,私の章ですね。,章＝しょう,This is my chapter.,Calm.
+s2_bookworm_form_1_turn_start_02,……呼びましたか？ ずっと、後ろにいましたけれど。,呼び＝よび、後ろ＝うしろ,...Did you call me? I was right behind you all along.,Barely above a breath.
+s2_bookworm_form_1_move_01,影から、影へ。,影＝かげ,From shadow to shadow.,Fading in and out.
+s2_bookworm_form_1_attack_01,ふふっ。,,Fufu.,A laugh as an attack.
+s2_bookworm_form_1_attack_02,消えて。,消えて＝きえて,Vanish.,Quiet and flat.
+s2_bookworm_form_1_skill_1_01,足もとに、お気をつけて。……影の頁。,影＝かげ、頁＝ぺーじ,Do mind your step. ...Kage no Pēji.,"Courteous warning, given too late on purpose."
+s2_bookworm_form_1_skill_2_01,赤い糸で、結んであげます。……もう、離れられませんね。,赤い糸＝あかいいと、結んで＝むすんで、離れ＝はなれ,I'll tie you together with an Akai Ito. ...Now you can never be parted.,"Romantic words, chilling warmth."
+s2_bookworm_form_1_skill_3_01,近い……近い、近い、近いです……！ ……三、四、五……。嫉妬の、余白！,近い＝ちかい、嫉妬＝しっと、余白＝よはく,"Too close... too close, too close, too close! ...Three, four, five... Shitto no Yohaku!","Quieter and faster, counting to calm herself, and failing."
+s2_bookworm_form_1_ex_ready_01,物語が、いちばんいいところに来ました。,物語＝ものがたり,The story has reached its best part.,Stroking the page.
+s2_bookworm_form_1_ex_01,この本には、あなたと私、二人だけ。……出口は、書いていません。,二人＝ふたり、出口＝でぐち,"In this book, there are only you and I. ...I haven't written an exit.",Closing the cover slowly.
+s2_bookworm_form_1_ex_02,最終頁！ ふたりだけの……結末ぅ！,最終頁＝さいしゅうぺーじ、結末＝けつまつ,Saishū Pēji! Futari dake no... Ketsumatsu!,"Everything she keeps in, let out once. A true scream."
+s2_bookworm_form_1_kill_01,おしまい。,,The end.,Shuts the book.
+s2_bookworm_form_1_hit_01,ひっ……。,,Hi...,Small intake of breath.
+s2_bookworm_form_1_hit_02,あっ……！ ……痛い。……覚えましたよ、あなたの顔。,痛い＝いたい、覚え＝おぼえ、顔＝かお,Ah! ...That hurts. ...I've memorised your face.,"Pain, then a dreadful politeness."
+s2_bookworm_form_1_low_hp_01,まだ、閉じないで……。私、この続きが、読みたいの……。,閉じ＝とじ、続き＝つづき,Don't close yet... I want to read what comes next...,Speaking to the book of her life.
+s2_bookworm_form_1_healed_01,……あたたかい。私なんかに……ありがとう、ございます。,,...So warm. For someone like me... Thank you very much.,Unused to kindness.
+s2_bookworm_form_1_ally_down_01,よく、戦いましたね。……その方の頁は、私が破っておきます。,戦い＝たたかい、方＝かた、破って＝やぶって,"You fought well. ...As for the one who did this, I'll tear out its page.","Gentle to her friend, black to the enemy."
+s2_bookworm_form_1_ally_last_form_01,いや……いや、そんな頁、認めない！ この人が死ぬ話なんて、私、絶対に読まない！,頁＝ぺーじ、認めない＝みとめない、死ぬ＝しぬ、絶対＝ぜったい,"No... No, I won't accept that page! I will never read a story where she dies!","Loud and raw. Not jealousy, only fear for a friend."
+s2_bookworm_form_1_defeated_01,栞だけ……挟んで、おいて……。また、ここから……。,栞＝しおり、挟んで＝はさんで,Just leave... a bookmark in place... I'll start again... from here...,Trusting there is more to read.
+s2_bookworm_form_1_defeated_last_01,やっぱり……私は、脇役、でしたね……。でも……すてきな、お話、でした……。,脇役＝わきやく,I was... only a side character after all... But... it was a lovely story...,Smiling through tears.
+s2_bookworm_form_1_revived_01,……続編が、あるんですね。うれしい。,続編＝ぞくへん,...So there's a sequel. I'm happy.,Quiet wonder.
+s2_bookworm_form_1_victory_01,めでたし、めでたし。……まひるさん、頬に傷が。……ふふ、私が、手当てしますね。,頬＝ほお、傷＝きず、手当て＝てあて,"And so it all ended happily. ...Mahiru-san, there's a scratch on your cheek. ...Fufu, I'll take care of it.",Already holding the ointment. She had it ready.
+s2_bookworm_form_1_victory_02,結末を……書き直すところでした……。何度でも、書き直しますけれど……。,結末＝けつまつ、書き直す＝かきなおす,"I almost had to... rewrite the ending... I'd rewrite it as many times as I must, though...","Out of breath, frighteningly determined."
+s2_bookworm_form_1_gacha_01,恋ヶ浦高校二年、図書委員の宵町しおりです。……ふふ。ずっと、待っていましたよ。あなたが、来るのを。,恋ヶ浦＝こいがうら、図書委員＝としょいいん、宵町＝よいまち、待って＝まって,"I'm Yoimachi Shiori, second year at Koigaura High, on the library committee. ...Fufu. I've been waiting for you to come, all this time.",A welcome that feels like a trap.
+s2_bookworm_form_1_constellation_01,新しい章が、開きました。……一緒に、読みますか？,章＝しょう、開き＝ひらき、一緒＝いっしょ,A new chapter has opened. ...Shall we read it together?,Shy invitation.
+s2_bookworm_form_1_upgrade_01,頁が、増えました。……これで、もっと、見ていられます。,頁＝ぺーじ、増え＝ふえ,"I have more pages now. ...With this, I can watch even longer.","Pleased. Leaves ""whom"" unsaid."
+s2_bookworm_civilian_home_first_01,はじめまして……ではないんです。あなたが借りた本、ぜんぶ、知っていますから。,借りた＝かりた,"Nice to meet you... but in fact, it isn't the first time. I know every book you've borrowed.",She is only a very good librarian.
+s2_bookworm_civilian_home_morning_01,おはようございます……。朝日は、本が傷むので、苦手です……。溶けそう……。,朝日＝あさひ、傷む＝いたむ、苦手＝にがて、溶け＝とけ,"Good morning... I'm not fond of the morning sun, it damages books... I may melt...",A vampire with a good excuse.
+s2_bookworm_civilian_home_day_01,この赤いのですか？ ……いちごジャムです。……本当ですよ？ ……どうして、逃げるんですか？,赤い＝あかい、逃げる＝にげる,This red stain? ...It's strawberry jam. ...It's true. ...Why are you running away?,Puzzled and a little hurt. It is really jam.
+s2_bookworm_civilian_home_evening_01,閉館の時間です。……もう、鍵は、かけてしまいましたけれど。……あ、ごめんなさい、今開けます。,閉館＝へいかん、鍵＝かぎ、開け＝あけ,"It's closing time. ...I've already locked the door. ...Ah, I'm sorry, I'll open it now.","Terror for three seconds, then an apologetic girl with a key."
+s2_bookworm_civilian_home_night_01,「そして五人は、いつまでも……」……っ！？ よ、読みましたか？ 今の、読みましたか……！？,五人＝ごにん、読み＝よみ,"""And the five of them, for ever after..."" ...?! D-Did you read it? Did you read that just now?!","Tender reading voice, then mortal panic."
+s2_bookworm_civilian_home_spring_01,春は、出会いの季節……。まひるさんに、また、知らない子が声を……。……三、四、五……。,出会い＝であい、季節＝きせつ、声＝こえ,"Spring is the season of meetings... Another girl I don't know is talking to Mahiru-san... ...Three, four, five...",Watching from behind a pillar. Breathing exercises.
+s2_bookworm_civilian_home_summer_01,百物語、しませんか？ ……百話、ぜんぶ、覚えてきました。,百物語＝ひゃくものがたり、百話＝ひゃくわ、覚えて＝おぼえて,Shall we tell a hundred ghost stories? ...I've memorised all one hundred.,The most excited she ever sounds.
+s2_bookworm_civilian_home_autumn_01,まひるさんの読んだ本を、同じ順番で、読んでいるんです。……絵本ばかりで、かわいい……。,同じ＝おなじ、順番＝じゅんばん、絵本＝えほん,"I'm reading the books Mahiru-san has read, in the same order. ...They're all picture books, how cute...","Creepy fact, soft heart."
+s2_bookworm_civilian_home_winter_01,手編みの手袋です。……片方ずつ、つけませんか。もう片方の手は……つなげば、寒くないので。,手編み＝てあみ、手袋＝てぶくろ、片方＝かたほう、寒く＝さむく,I knitted some gloves. ...Shall we wear one each? As for the other hand... it won't be cold if we hold them.,She has rehearsed this for a week. Almost inaudible at the end.
+s2_bookworm_civilian_home_touch_01,……ふふ。つかまえた、のは、どちらでしょう。,,"...Fufu. Which one of us has been caught, I wonder.","Playful, from the dark."
+s2_bookworm_civilian_home_touch_02,ま、前髪は……だめです。目が合うと……私、どうしていいか……。,前髪＝まえがみ、目＝め、合う＝あう,N-Not my fringe... If our eyes meet... I don't know what to do...,Every bit of menace gone.
+s2_bookworm_civilian_about_self_01,私、自分は、誰かの物語の、隅っこにいる人だと思っていたんです。……最近は、少しだけ、違う気がして。,隅っこ＝すみっこ、最近＝さいきん、違う＝ちがう,"I thought I was someone in the corner of other people's stories. ...Recently, I feel that may be a little wrong.",Shy hope.
+s2_bookworm_civilian_about_lead_01,「ここ、あったかいね」って、隣に座ってくれたんです。去年の、十月九日、午後三時十二分に。,隣＝となり、座って＝すわって、去年＝きょねん、十月九日＝じゅうがつここのか、十二分＝じゅうにふん,"She sat down beside me and said, ""It's warm here."" Last year, on the ninth of October, at twelve minutes past three in the afternoon.","A beautiful memory, alarmingly exact."
+s2_bookworm_civilian_about_tsundere_01,緋山さんは、敵です。……でも、あの人が泣いた日は、私の右の席を、貸してあげました。一日だけです。,緋山＝ひやま、敵＝てき、泣いた＝ないた、貸して＝かして、一日＝いちにち,"Hiyama-san is my enemy. ...But on the day she cried, I lent her my seat on the right. Only for one day.",Grudging respect.
+s2_bookworm_civilian_about_kuudere_01,早瀬先輩とは、よく話します。……沈黙が、とても、お上手なんです。,早瀬＝はやせ、沈黙＝ちんもく、お上手＝おじょうず,I often talk with Hayase-senpai. ...She's very good at silence.,The highest compliment she has.
+s2_bookworm_civilian_about_airhead_01,綿貫さんを、怖がらせようとしたら……クッキーを、もらいました。毎週木曜日、絵本を、読んであげています。……なぜでしょう。,綿貫＝わたぬき、怖がらせ＝こわがらせ、毎週＝まいしゅう、木曜日＝もくようび,"I tried to frighten Watanuki-san... and was given a biscuit. Every Thursday, I read her picture books. ...I wonder why.",Honestly does not know how it came to this.
+s2_bookworm_civilian_run_start_01,お守りの髪の毛を……いえ、私のです。……それも、だめですか？,お守り＝おまもり、髪の毛＝かみのけ,"I've put a hair in this charm for you... No, it's my own. ...Is that not allowed, either?",Meant kindly. Every sentence makes it worse.
+s2_bookworm_civilian_run_win_01,今日の頁は……花丸です。……ノートの話です。なんでもありません。,頁＝ぺーじ、花丸＝はなまる,Today's page gets... a flower mark. ...I mean my notebook. It's nothing.,Happiness she nearly explains.
+s2_bookworm_civilian_run_loss_01,悲しい章も、必要なんです。……次の章で、笑うために。,悲しい＝かなしい、章＝しょう、必要＝ひつよう、笑う＝わらう,"Sad chapters are necessary, too. ...So that we can smile in the next one.",A reader's wisdom. Calm comfort.
+s2_bookworm_civilian_camp_01,焚き火……落ち着きますね。……まひるさんの寝顔も、よく、見えますし。,焚き火＝たきび、落ち着き＝おちつき、寝顔＝ねがお,"A campfire... it's calming, isn't it? ...And I can see Mahiru-san's sleeping face so well, too.",Content sigh. Slight chill.
+s2_bookworm_civilian_memory_01,私を、最後の頁まで……連れていって、くれるんですか？ ……ふふ。もう、返しませんよ。,最後＝さいご、頁＝ぺーじ、連れて＝つれて、返し＝かえし,You'll take me with you... to the very last page? ...Fufu. I won't be giving you back.,"Joyful tears, and one last shiver."
