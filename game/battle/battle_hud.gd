@@ -288,11 +288,8 @@ func _timeline_entry(unit: BattleUnit, av: float, is_active: bool) -> Button:
 		var style: StyleBoxFlat = GameTheme.box(fill, 10, color, 4 if is_active else 2)
 		button.add_theme_stylebox_override(state, style)
 	var face := TextureRect.new()
-	var atlas := AtlasTexture.new()
-	var art: BattleArt = CharacterArt.battle(unit.data, false)
-	atlas.atlas = art.texture
-	atlas.region = art.face()
-	face.texture = atlas
+	face.texture = CharacterArt.icon(unit.data)
+	face.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	face.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	face.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	face.position = Vector2(5, 4)

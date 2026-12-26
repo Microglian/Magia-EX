@@ -1,0 +1,70 @@
+{
+  "form_1/battle_front": {
+    "chosen_run": 2,
+    "sha256": "c8296993a8dbd629e1b506e350e85179b0bbbd51d8065275403053f5da375dac",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "5506492479731691",
+        "prompt": "Full-body character art of one cheerful high-school-age magical girl for a Japanese anime game, crisp clean anime cel shading, bright clear colours, clean dark outlines.\n\nView: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright with her feet together, light and ready, as if about to take off. Her whole body is visible from the top of her hair to the soles of her boots, with empty space on every side. Slightly enlarged head, slim everyday anime proportions.\n\nFace: round amber eyes, thick expressive eyebrows, warm confident smile, slightly tanned skin.\nHair: shoulder-length light chestnut hair flicking outward, turning bright orange-gold at the tips, one stubborn curved ahoge on top. A golden sunburst hair ornament on the left side of her head.\nOutfit: modest white short-sleeved dress with a high collar and a layered knee-length skirt shading from white at the waist to sunrise orange at the hem. A short orange capelet over her shoulders, gold trim, a large orange ribbon bow at the back of her waist, white gloves, tall white boots with small gold wings at the ankles.\nWeapon: she holds upright in one hand a long white staff, a little taller than she is, with a curved head like a shepherd's crook. A small glowing glass lantern hangs from the curve.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text.",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, explicit, revealing clothes, extra limbs, extra fingers, multiple people, cropped, text, watermark, background scenery",
+        "references": [],
+        "task_id": "2093586184468805607",
+        "media_id": "803286688754455641",
+        "credits": 4000,
+        "note": "Good: clean cel shading, correct pose and direction, whole body, lantern staff, capelet and winged boots. Wrong: skin and hair darker and greyer than her sheet, the skirt is one plain layer, the outfit is a little plain, and the staff is held at a slant."
+      },
+      {
+        "run": 2,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "2709398612672088",
+        "prompt": "Full-body character art of one cheerful high-school-age magical girl for a Japanese anime game, crisp clean anime cel shading, bright clear colours, clean dark outlines.\n\nView: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright with her feet together, light and ready. Her whole body is visible from the top of her hair to the soles of her boots, with empty space on every side. Slightly enlarged head, slim everyday anime proportions.\n\nFace: large round amber eyes, thick expressive chestnut eyebrows, warm bright smile, fair peach skin with only a light healthy sun-kissed glow.\nHair: shoulder-length warm light chestnut-brown hair flicking outward, turning vivid orange-gold at the tips, one stubborn curved ahoge on top. A golden sunburst hair ornament on the side of her head.\nOutfit: an elegant, elaborate magical girl costume. Modest white short-sleeved dress with a high collar and gold trim, an orange ribbon and a small sun brooch at the chest. The knee-length skirt has three clearly separate layers of ruffles: white at the top, pale apricot in the middle, sunrise orange at the bottom, each edged with thin gold. A short orange capelet with gold trim over her shoulders, a large orange ribbon bow at the back of her waist, white gloves with gold cuffs, tall white boots with gold trim and small gold wings at the ankles.\nWeapon: in the hand on the left side of the picture she holds a long white and gold staff perfectly vertical beside her, its foot level with her boots and its top above her head. The top curves like a shepherd's crook, and a small glowing glass lantern hangs from the curve. Her other hand is relaxed and open at her side.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text.",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, explicit, revealing clothes, extra limbs, extra fingers, multiple people, cropped, text, watermark, background scenery, dark skin, grey hair",
+        "references": [],
+        "task_id": "2093661377918655469",
+        "media_id": "803361870965788868",
+        "credits": 4000,
+        "note": "Best. Matches her sheet: chestnut hair with orange tips, amber eyes, three-layered skirt, capelet, winged boots, upright lantern staff."
+      }
+    ]
+  },
+  "form_1/battle_back": {
+    "chosen_run": 1,
+    "sha256": "41b6555598101e96b166c240c36605625dcdf070966fb0dcb901527aa02c815f",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "3730107209952677",
+        "prompt": "Draw the same girl from the reference picture, in exactly the same art style, costume, colours and proportions, now seen from behind.\n\nView: three-quarter back view. Her back is toward the viewer and she faces away toward the left side of the picture. Only a little of her left cheek is visible, not her eyes. She stands upright with her feet together. Her whole body is visible from the top of her hair to the soles of her boots, with empty space on every side.\n\nFrom behind we see: shoulder-length light chestnut hair with orange-gold outward-flicking tips and one curved ahoge, the orange capelet with gold trim, the large orange ribbon bow at the back of her waist with two long ribbon ends, the modest knee-length skirt with three layers in white, pale apricot and orange with gold edges, white gloves with gold cuffs, and tall white boots with small gold wings.\n\nIn the hand on the left side of the picture she holds the same long white and gold staff, perfectly vertical, its foot level with her boots, with the small glowing glass lantern hanging from the curved top.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "",
+        "references": [
+          "form_1/battle_front:2"
+        ],
+        "task_id": "2093661462442051929",
+        "media_id": "803361992012476426",
+        "credits": 4900,
+        "note": "Good on the first run. Same girl, costume and staff as the front. The sun ornament is hidden from this side."
+      }
+    ]
+  },
+  "form_1/icon": {
+    "chosen_run": null,
+    "sha256": "286310f6eb91a3a13fe1a7c5bcb89ec35e8d8bbe175134ab3c82e630941adf8e",
+    "runs": [],
+    "cut_from": "form_1/battle_front.png at 222,75, 330 pixels wide"
+  }
+}
