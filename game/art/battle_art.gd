@@ -17,7 +17,7 @@ var visible_part: Rect2i
 static func from_image(image: Image, base: BattleArt = null) -> BattleArt:
 	var art := BattleArt.new()
 	var canvas: Vector2i = image.get_size()
-	var visible: Rect2i = image.get_used_rect()
+	var visible: Rect2i = visible_rect(image)
 	if visible.size == Vector2i.ZERO:
 		visible = Rect2i(Vector2i.ZERO, canvas)
 	art.visible_part = visible
@@ -33,6 +33,16 @@ static func from_image(image: Image, base: BattleArt = null) -> BattleArt:
 	image.generate_mipmaps()
 	art.texture = ImageTexture.create_from_image(image)
 	return art
+
+
+## The part of a picture that people can see. Background removers often leave specks
+## that are almost invisible, which must not change a character's size or position.
+static func visible_rect(image: Image) -> Rect2i:
+	var copy: Image = image.duplicate() as Image
+	copy.clear_mipmaps()
+	# With only 16 levels of transparency, anything under about 7% becomes fully clear.
+	copy.convert(Image.FORMAT_RGBA4444)
+	return copy.get_used_rect()
 
 
 ## Roughly where the face is, for small round pictures.
