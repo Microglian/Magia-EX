@@ -465,7 +465,6 @@ Depends on: ART-01, SETUP-05
 - [ ] Define the animations: idle hover, fly, attack, cast, hit, defeat, victory, EX technique
 - [ ] List the expressions and battle poses every unit needs, and add them to `docs/ART_GUIDE.md`
 - [ ] Save the prompt, generator, seed and reference images for each picture beside the character's sheet, so that a picture can be made again in the same style
-- [ ] Run `tools/art/check_art.gd` (see `docs/ART_GUIDE.md`) with the automated tests
 - [ ] Add a scene for checking one character's complete set
 - [ ] Write the steps and file naming in `docs/CONTENT_GUIDE.md`
 - **Done when:** one character has gone through every step and appears properly in a battle on Android
