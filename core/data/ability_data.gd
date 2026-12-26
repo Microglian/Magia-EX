@@ -32,6 +32,9 @@ enum Affects { ENEMIES, ALLIES, EVERYONE }
 ## The unit's turns before it can be used again.
 @export var cooldown: int = 0
 @export var once_per_battle: bool = false
+## The caster marks the area now, and it strikes when her next turn starts, so that
+## everyone can see it coming.
+@export var winds_up: bool = false
 ## Leaves the unit free to use another ability in the same turn.
 @export var is_quick: bool = false
 ## Spells use magical damage and can be nullified. Other abilities are physical.

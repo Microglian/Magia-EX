@@ -2,7 +2,7 @@ extends MapBattleTest
 
 
 func map_id() -> String:
-	return "open_sky"
+	return "riverside"
 
 
 func test_forecasts_replays_and_saves_are_exact() -> void:

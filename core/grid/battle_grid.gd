@@ -12,6 +12,9 @@ enum Cell {
 	PLATFORM,
 	## Open, but hurts a unit that ends her turn inside.
 	HAZARD,
+	## A river or lake, only at the bottom of a map. Nobody can stand on it, so it is
+	## crossed by flying or over a bridge.
+	WATER,
 }
 
 const NO_UNIT: int = -1
@@ -135,7 +138,7 @@ func has_footing(cell: Vector3i) -> bool:
 	if kinds[index(cell)] == Cell.PLATFORM:
 		return true
 	if cell.y == 0:
-		return has_floor
+		return has_floor and kinds[index(cell)] != Cell.WATER
 	return kinds[index(cell + Vector3i.DOWN)] == Cell.SOLID
 
 

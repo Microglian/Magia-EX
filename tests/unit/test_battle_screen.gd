@@ -3,7 +3,7 @@ extends GutTest
 ## positions: once with a finger and once with a mouse.
 
 const SCREEN := Vector2i(1280, 720)
-const TURN_LIMIT: int = 60
+const TURN_LIMIT: int = 150
 
 var scene: BattleScene
 var _uses_touch: bool = false
@@ -94,8 +94,20 @@ func _set_altitude(altitude: int) -> void:
 
 
 func _press_cell(cell: Vector3i) -> void:
-	await _set_altitude(cell.y)
-	var at: Vector2 = _show_point(func() -> Vector3: return Vector3(cell) + Vector3(0.5, 0.04, 0.5))
+	var is_flight: bool = scene.mode == BattleScene.Mode.MOVE and scene._reach.needs_flight(cell)
+	if is_flight and not scene._is_flying_shown():
+		await _press_button(scene.hud._fly)
+	if is_flight or scene.mode == BattleScene.Mode.AIM:
+		await _set_altitude(cell.y)
+	var middle: Callable = func() -> Vector3: return Vector3(cell) + Vector3(0.5, 0.04, 0.5)
+	var at: Vector2 = _show_point(middle)
+	# If a building stands in front, turn the view and try again.
+	for i: int in 3:
+		if scene.cell_under(at) == cell:
+			break
+		scene.camera.rotate_view(1)
+		at = _show_point(middle)
+	assert_eq(scene.cell_under(at), cell, "the cell can be pressed")
 	await _press(at)
 
 
@@ -170,7 +182,12 @@ func test_a_battle_can_be_played_by_touch() -> void:
 
 func test_a_battle_can_be_played_by_mouse() -> void:
 	_uses_touch = false
-	await _play_whole_battle("open_sky")
+	await _play_whole_battle("riverside")
+
+
+func test_a_boss_battle_can_be_played_by_mouse() -> void:
+	_uses_touch = false
+	await _play_whole_battle("tower_street")
 
 
 func test_undo_button_takes_back_a_move() -> void:

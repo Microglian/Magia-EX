@@ -108,12 +108,11 @@ func update_view(camera: CameraRig, delta: float) -> void:
 	# amount keeps her proportions, and keeps her inside her own cell.
 	var height: float = data.body.y * 0.97
 	_sprite.scale = Vector3(height * cos(camera.pitch()), height, 1.0)
-	var is_flying: bool = data.movement == MoveMap.Mode.FLY
-	_sprite.position.y = (sin(_time * 2.2) * 0.5 + 0.6) * HOVER if is_flying else 0.0
 	var shown: Color = _tint
 	shown.a = (0.8 if is_ghost else 1.0) * (1.0 - fade * 0.65)
 	_sprite.modulate = shown
 	var gap: float = position.y - _ground
+	_sprite.position.y = (sin(_time * 2.2) * 0.5 + 0.6) * HOVER if gap > 0.1 else 0.0
 	_shadow.visible = _ground >= 0.0 and not is_ghost
 	_shadow.position.y = -gap + 0.03
 	_line.visible = gap > 0.1

@@ -4,6 +4,7 @@ extends Control
 ## It only shows things and reports presses. BattleScene decides what they do.
 
 signal move_pressed
+signal fly_pressed
 signal ability_pressed(id: String)
 signal confirm_pressed
 signal cancel_pressed
@@ -44,6 +45,8 @@ var _objective := GameTheme.label("", 17, true)
 var _slider := VSlider.new()
 var _up := Button.new()
 var _down := Button.new()
+var _altitude_box := PanelContainer.new()
+var _fly := Button.new()
 var _altitude := GameTheme.label("", 22, true)
 var _pad := GridContainer.new()
 var _pad_buttons: Dictionary[Vector2i, Button] = {}
@@ -117,6 +120,7 @@ func hide_unit() -> void:
 	_actions.visible = false
 	show_confirm(false, false)
 	show_directions(false)
+	show_flight(false, false, false)
 	show_hint("")
 
 
@@ -135,6 +139,19 @@ func show_directions(is_visible_now: bool, chosen: Vector2i = Vector2i.ZERO) -> 
 func show_hint(text: String) -> void:
 	_hint_box.visible = text != ""
 	_hint.text = text
+
+
+## `cost` is the mana that the choice on the screen would take.
+func show_mana_cost(unit: BattleUnit, cost: int) -> void:
+	var number: Label = _bars["mana"].get_node("Number")
+	number.text = "%d / %d" % [unit.mana, unit.data.max_mana] + (" −%d" % cost if cost > 0 else "")
+
+
+## The altitude slider, or the button to start flying in its place.
+func show_flight(has_altitude: bool, can_take_off: bool, is_offered: bool) -> void:
+	_altitude_box.visible = has_altitude
+	_fly.visible = is_offered and not has_altitude
+	_fly.disabled = not can_take_off
 
 
 func show_altitude(altitude: int, height: int) -> void:
@@ -314,10 +331,9 @@ func _icon_button(icon: String, action: Callable) -> Button:
 
 
 func _build_altitude() -> void:
-	var box := PanelContainer.new()
 	var column := VBoxContainer.new()
 	column.alignment = BoxContainer.ALIGNMENT_CENTER
-	box.add_child(column)
+	_altitude_box.add_child(column)
 	column.add_child(_set_up(_up, "▲", altitude_pressed.emit.bind(1), Vector2(64, 56)))
 	_slider.custom_minimum_size = Vector2(64, 130)
 	_slider.min_value = 0
@@ -330,7 +346,11 @@ func _build_altitude() -> void:
 	column.add_child(_set_up(_down, "▼", altitude_pressed.emit.bind(-1), Vector2(64, 56)))
 	_altitude.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	column.add_child(_altitude)
-	_pin(box, Vector2(1, 0.5), Vector2(-12, -40))
+	_pin(_altitude_box, Vector2(1, 0.5), Vector2(-12, -40))
+	var fly_text: String = tr("UI_FLY").format({"cost": Battle.TAKE_OFF_COST})
+	_pin(_set_up(_fly, fly_text, fly_pressed.emit, Vector2(104, 84)), Vector2(1, 0.5), Vector2(-12, -10))
+	for state: String in ["normal", "hover"]:
+		_fly.add_theme_stylebox_override(state, GameTheme.box(Color("ddd0ff"), 14, BattleColors.FLIGHT, 4))
 
 
 func _build_bottom() -> void:

@@ -10,6 +10,8 @@ static func describe(ability: AbilityData) -> String:
 	var notes: PackedStringArray = []
 	if ability.is_quick:
 		notes.append(_text("NOTE_QUICK"))
+	if ability.winds_up:
+		notes.append(_text("NOTE_WINDS_UP"))
 	if ability.once_per_battle:
 		notes.append(_text("NOTE_ONCE"))
 	if ability.cooldown > 0:

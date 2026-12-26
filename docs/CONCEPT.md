@@ -41,7 +41,7 @@ The player plays many **runs** of a procedurally generated roguelike. Each run c
 
 **Pillars.** Use these to settle small design choices.
 
-1. **It feels like flying.** Battles should feel like magical girls flying around fighting monsters. X, Y and Z all matter in every battle.
+1. **It feels like flying.** Battles should feel like magical girls flying around fighting monsters. Flight is a powerful choice that costs mana: a help in normal battles, and essential against bosses.
 2. **Every run is a fresh gacha account.** The player works with a different, limited set of characters each time, instead of always using the same ones. A perfectly synergistic team is possible in a run but quite rare.
 3. **Characters come first.** There is a large cast of unique and interesting magical girls, each with proper appeal to hardcore anime fans.
 4. **Bright girls, dark world.** Light-hearted school life stands in stark contrast to terrifying enemies.
@@ -157,24 +157,37 @@ The overall loop:
 - [Proposal] Sizes range from about 8 × 5 × 8 cells for small fights to 18 × 12 × 18 for bosses. The middle number is height.
 - [Proposal] Code uses Godot's axes, so **Y is up**, and cells are `Vector3i`. In player-facing text, say "altitude" instead of naming an axis.
 
-### Flight and height [Proposal]
+### Flight and height
 
-- Magical girls fly. They can stop in any open cell, including mid-air, and do not fall.
-- Movement uses the 6 face-adjacent directions. A move range of 5 means a path of up to 5 cells. Diagonals come from taking several steps.
-- Most ghouls and all soldiers are **grounded**. They stand on surfaces, climb a limited height, and fall if their footing is destroyed.
-- Enemies come in grounded, flying and huge (multi-cell) kinds, so altitude changes who can reach whom.
-- Altitude is not simply "higher is better". Each layer has reasons to be there:
-  - Low cells offer cover from buildings and let girls protect soldiers and civilians.
-  - High cells are out of reach of grounded enemies but exposed to flying ones and anti-air attacks.
-  - Knocking a target down into a surface deals collision damage. Knocking it up exposes it.
-- Line of sight and cover are worked out in full 3D, so attacks from above or below can get around cover.
-- **Dive:** a flying unit that comes down 2 or more cells with its move before attacking deals 30% more damage that turn. It rewards starting high and committing to an attack.
-- Cover lowers damage by 30%. It counts when something solid stands beside the target on the attacker's side.
-- Grounded units climb 1 cell and drop 3 at most when walking.
+The user's decision, after playing the first prototype: using the third dimension fully in every fight is taxing, so **flight costs mana**.
+
+- Taking off costs a significant amount of mana. Ending a turn in the air costs a little, and more at higher altitudes.
+- **In normal battles, flying often should feel wasteful.** It is mostly for crossing terrain, such as rivers and walls, and for getting the best angle for a big attack.
+- **In boss battles, flight is a major feature.** The extra freedom is critical for hitting weak spots and avoiding attacks.
+
+How it works [Proposal]:
+
+- Girls walk for free: up to their Move, climbing 1 cell and dropping 3 at most. Walls of 2 or more cells and water need flight or a way around.
+- Taking off costs **25 mana**. A girl has 60 mana and regains 15 each turn, so this is close to two turns of recovery.
+- Ending a turn in the air costs **4 mana, and 2 more for each level of altitude**. At altitude 3 that is 10.
+- Flying uses the 6 face-adjacent directions, and a Move of 5 means a path of up to 5 cells. Landing is free, and so is crossing something and landing in the same move, apart from taking off. After landing, she must pay to take off again.
+- A girl without the mana to stay up glides down unhurt when her turn ends.
+- A girl who is pushed off a ledge takes off by herself if she has 25 mana. Otherwise she falls. Slamming her into the ground ends her flight.
+- Winged enemies follow the same rules, so they land when they run out of mana. Other enemies and all soldiers cannot fly.
+- Water washes units ashore and hurts them like a fall of 4 cells. In open sky with nothing below, those who can fly return to solid ground, hurt in the same way, and others are defeated.
+- **Dive:** coming down 2 or more cells in flight before attacking adds 30% damage that turn.
+- Cover lowers damage by 30%. It counts when something solid stands beside the target on the attacker's side. Line of sight and cover are worked out in full 3D.
 - A unit pushed into terrain or another unit takes damage for the distance it had left, and a unit hit this way is hurt too. Falling costs 8% of maximum HP for each cell after the first.
-- A grounded unit launched into the air **stays there until its own turn**, then falls. Teammates can use that time to attack it.
+- A unit launched into the air that cannot fly **stays there until its own turn**, then falls. Teammates can use that time to attack it.
 - Units that fill several cells cannot be pushed, and an area attack hits them once.
-- The computer-only tests show that altitude decides little outside open maps so far. BATTLE-04 in the task list continues this.
+
+Bosses [Proposal]:
+
+- **Weak spots** are high on the body and take double damage, while the rest is heavily armoured. An attack on one cell reaches a weak spot only from the same altitude or above. An area attack reaches it by covering it.
+- **Attacks that wind up** mark their cells one turn ahead, for everyone to see, and strike when the boss's next turn starts. The Hell Colossus marks almost the whole ground, so the girls must take off, climb something or hide behind a building.
+- Boss maps have a few high places to land, where hovering costs nothing.
+
+`tools/measure_flight.gd` checks the balance with computer-controlled girls. In 40 battles for each case, girls who may not fly won all normal battles, as girls who may fly did. Against the Hell Colossus they won 21, and girls who may fly won 40. Ending turns in the air was rare: 4% of turns on The Riverbank, 18% on Rooftops at Night and 14% against the boss.
 
 ### Area shapes [Proposal]
 
@@ -211,8 +224,8 @@ What a unit does with her turn [Proposal]:
 | Attack / Magic | Strength of physical and magical abilities |
 | Defence / Resistance | Reduces physical and magical damage |
 | Speed | How often she acts (see Turns) |
-| Move | Cells she can fly in a turn |
-| Mana | Spent on abilities, partly regained each turn |
+| Move | Cells she can walk or fly in a turn |
+| Mana | Spent on abilities and flight, partly regained each turn |
 | EX gauge | Fills through fighting, spent on her **EX technique**, a flashy ultimate with a cut-in |
 
 Damage shown before confirming is exact. Attacks do not randomly miss, except where randomness is a character's identity, as at school 2.
@@ -239,7 +252,7 @@ This is the largest usability risk, especially on phones. The first prototype mu
 - A camera that rotates, tilts and zooms by mouse, keyboard, gamepad or touch. Because characters are 2D sprites, it turns in 90° steps with a smooth movement between them, and its tilt is limited so that sprites never look flat from directly above or below.
 - An altitude slider that highlights one layer and fades the others.
 - A drop line and ground shadow below each flying unit, with an altitude number.
-- Movement selected in two steps: choose a column, then an altitude.
+- Walking takes one step: every place she can walk to is shown at once. Flying starts with its own button, then takes two steps: choose a column, then an altitude. The mana cost is shown before confirming.
 - A confirm step for touch input, and touch targets large enough for a finger.
 - Previews of path, line of sight, area, damage and enemy threat range.
 
@@ -247,7 +260,7 @@ What the prototype settled on:
 
 - The camera has three tilts: 22°, 34° (the starting one) and 48°. The middle one shows both the cells and the sprites well. The low one hides more cells, and the high one makes sprites look flatter.
 - The ground, walls and units in the way of the chosen unit or target become see-through dots in a circle around it.
-- Tapping a cell chooses it and tapping it again confirms. The altitude slider, or R and F, moves the choice up and down.
+- Tapping a cell chooses it and tapping it again confirms. The Fly button, or R and F, starts choosing an altitude. Tapping a place that can only be reached by flying chooses it and shows the cost.
 - Girls have a blue circle and enemies a red triangle, so that sides never depend on colour alone.
 - Looking at an enemy shows what it intends to do next.
 
