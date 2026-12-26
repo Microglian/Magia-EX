@@ -1,0 +1,488 @@
+# Magia EX: concept document
+
+This is the shared vision for the game. Every agent reads it before starting work and updates it whenever a design decision is made or changed. The work itself is listed in [`TASKS.md`](../TASKS.md).
+
+## How to read and maintain this document
+
+- **Unmarked text is the user's decision.** Do not change its meaning without asking the user.
+- **[Proposal]** marks something an agent filled in. Build on it so work can continue, but keep it easy to change. When the user approves it, remove the mark. When they reject it, replace it.
+- **Q-numbers** (such as Q3) refer to [section 16](#16-open-questions). Each has a working assumption to use until the user answers.
+- When you aren't sure what design the user wants, ask the user. Do not silently invent canon.
+- When a question is answered, write the answer into the relevant section, delete the question, and fix any task in `TASKS.md` that it affects.
+- Numbers marked [Proposal] are starting points for balancing. They belong in data files, never in code.
+
+## Contents
+
+1. [Premise and pillars](#1-premise-and-pillars)
+2. [Audience, tone and cultural rules](#2-audience-tone-and-cultural-rules)
+3. [World](#3-world)
+4. [Game structure](#4-game-structure)
+5. [The run](#5-the-run)
+6. [Tactical battles](#6-tactical-battles)
+7. [Characters, forms and units](#7-characters-forms-and-units)
+8. [Schools and protagonists](#8-schools-and-protagonists)
+9. [Lone operatives, soldiers and civilians](#9-lone-operatives-soldiers-and-civilians)
+10. [Enemies](#10-enemies)
+11. [Gacha](#11-gacha)
+12. [Progression between runs](#12-progression-between-runs)
+13. [Memory modes](#13-memory-modes)
+14. [Story and manga](#14-story-and-manga)
+15. [Presentation and technology](#15-presentation-and-technology)
+16. [Open questions](#16-open-questions)
+17. [Glossary](#17-glossary)
+
+---
+
+## 1. Premise and pillars
+
+Magia EX is a single-player roguelite gacha tactics RPG. Teams of magical girls fly around a three-dimensional grid, fighting witches, demons and associated monsters to protect a futuristic world from evil. It is made in Godot for Windows, Linux and Android.
+
+The player plays many **runs** of a procedurally generated roguelike. Each run can change how future runs play, by upgrading characters, adding new potential characters or drops, unlocking new areas, and so on.
+
+**Pillars.** Use these to settle small design choices.
+
+1. **It feels like flying.** Battles should feel like magical girls flying around fighting monsters. X, Y and Z all matter in every battle.
+2. **Every run is a fresh gacha account.** The player works with a different, limited set of characters each time, instead of always using the same ones. A perfectly synergistic team is possible in a run but quite rare.
+3. **Characters come first.** There is a large cast of unique and interesting magical girls, each with proper appeal to hardcore anime fans.
+4. **Bright girls, dark world.** Light-hearted school life stands in stark contrast to terrifying enemies.
+5. **Made by a weeb, for weebs.** It should feel like something made by a hardcore, subs-only anime fan.
+
+## 2. Audience, tone and cultural rules
+
+### Audience
+
+People who have been watching subbed anime for a few years and know its tropes.
+
+### Tone
+
+Think around the level of *A Certain Scientific Railgun*. There is plenty of room for light-hearted scenes, slice of life and comedy, but the girls are also protecting civilisation from the forces of evil, and that matters. When it needs to feel dark, it should feel dark.
+
+### Rules for all writing
+
+- Use Japanese anime tropes freely. Popular niche tropes have their place too.
+- Nothing may feel localised to western sensibilities or understandings. Do not use English expressions, jokes, memes or references.
+- Any voice lines are in Japanese.
+- [Proposal] On-screen text is English in the style of faithful fan subtitles: honorifics are kept (-san, -chan, -senpai, -sama), names are family name first, and culture-specific words such as *senpai*, *bento* and *bunkasai* are not replaced with western equivalents. See Q5.
+- [Proposal] Jokes should be structured as Japanese comedy: *boke* and *tsukkomi*, running gags, exaggerated reactions, misunderstandings, and characters slipping into chibi expressions.
+- [Proposal] Everyday scenes use Japanese school life: seasonal events, club activities, student council, cultural and sports festivals, school trips, shrine visits, cram sessions, convenience store stops on the way home.
+
+### Romance and fanservice
+
+- Yuri-bait and harem romcom energy are wanted, especially at school 2, within yuri norms and never too explicit.
+- The cast are school students, so this side of the game is played through comedy, blushing, jealousy, hand-holding, accidental closeness and ambiguous feelings. It is always non-sexual, in writing, art, animation and camera work.
+- [Proposal] Transformation scenes use light, ribbons and motifs. They show no nudity.
+
+### Rules for the cast
+
+- All characters are female, except soldier NPCs, ghouls and civilian NPCs, who can be anyone.
+- Tomboys are welcome. They like being female, and they have feminine and vulnerable moments as well.
+
+## 3. World
+
+- The setting is a futuristic world under constant threat from witches, demons and other monsters.
+- The country has to train many magical girls to defend itself, so there are dedicated **magical girl training schools**. Each fields its own magical girl teams.
+- A run is, in the story, a **mission to search for and defeat an important monster**. Missions are a routine part of life. Most teams do around one a month, more in-demand teams do several a month, or even a couple a week.
+- Magical girls very rarely die, but they can suffer significant injuries, enough to stop them using certain magical girl forms for a while.
+- **How characters feel about losing forms:** losing one form is a concern but not a cause for great fear. A girl with *no* forms left is seen as a vulnerable civilian at genuine risk of death. Dialogue must reflect this difference.
+- The military fights alongside magical girls, and ordinary soldiers help on missions.
+- [Proposal] The country is a near-future Japan-like nation with real seasons and school customs. Cities mix familiar neighbourhoods with sky-rails, holographic signs, barrier towers and floating districts, which also gives battle maps good vertical terrain. See Q6 for its name.
+
+Undecided and important to the story: where magic comes from, what witches want, and how witches, demons and ghouls are related. See Q7.
+
+## 4. Game structure
+
+| Mode | What it is | Units used |
+| --- | --- | --- |
+| **Main runs** | The main roguelite mode | Units gathered during that run |
+| **Memory arena** | Single battles at full team strength | Saved memory units |
+| **Memory runs** | Higher-difficulty roguelike runs | Saved memory units |
+| **Manga library** | Reads unlocked story chapters | None |
+
+The overall loop:
+
+1. Choose a protagonist and start a run.
+2. Fight battles, resolve events, and spend tickets on the in-run gacha to build a team.
+3. Win or lose, earn out-of-run resources, out-of-run gacha tickets and story chapters. After a win, also save one magical girl to memory.
+4. Improve magical girls, pull on the out-of-run gacha, read new chapters, and unlock protagonists, areas and drops.
+5. Start another run, or take the saved units into the memory modes.
+
+[Proposal] The home screen is the chosen protagonist's school life hub, with her on screen in uniform.
+
+[Proposal] The game is fully offline, has no real-money purchases and no timers that make the player wait. The gacha is a game mechanic only. See Q8.
+
+## 5. The run
+
+### Starting a run
+
+- The player chooses which protagonist to start as. At first, 3 protagonists are available, and more are unlocked through gameplay.
+- [Proposal] The first three are protagonists 1, 2 and 3, because the brief numbers them in that order and protagonist 3's route is meant for learning. The game suggests protagonist 3 to new players. See Q3.
+- The run starts with the chosen protagonist plus **two random magical girls from the same school**, drawn from those the player has unlocked. These two are always different characters from each other. [Proposal] They are also never another form of the protagonist.
+- The choice of protagonist affects what can happen. Examples: her personal nemesis can show up, and characters from her school are more likely to appear.
+
+### During a run
+
+- The player faces a series of tactics battles of varying difficulty, deploying magical girls to win.
+- The player also meets many other events that add new options: equipment, stat bonuses, extra abilities, extra magical girls, soldiers and so on.
+- Tickets accumulate and are spent on the [in-run gacha](#11-gacha). They last for that run only.
+- **Defeated magical girls are retired for the run** unless the player finds a way to revive them. Other magical girls (forms) of the same character can still be deployed if the player has them.
+- Dialogue scenes happen during runs. They are like filler episodes and typically change nothing permanently.
+
+### Map and pacing [Proposal]
+
+- A run is a branching route across 3 areas. Each area has about 7 steps and ends with a boss. The last boss is the monster the mission was sent to defeat.
+- A run takes 60 to 90 minutes and can be suspended and resumed at any moment, which matters on Android.
+- The player sees the type of the next few nodes, and chooses a path.
+
+| Node | Contents |
+| --- | --- |
+| Battle | A normal fight that gives tickets and a small reward |
+| Elite battle | A harder fight that gives better rewards |
+| Boss | A witch or major demon at the end of an area |
+| Event | A dialogue scene with a choice and a consequence |
+| Camp | Heal, swap equipment, or watch a team conversation |
+| Shop | Spend run money on items and equipment |
+| Rescue | A battle with civilians to protect |
+| Reinforcements | Soldiers or a lone operative may join |
+
+### Ending a run
+
+- A run is won by defeating the mission target.
+- [Proposal] A run is lost when a battle is lost, meaning every deployed magical girl is defeated. If the protagonist is defeated but the battle is won, the run goes on without her. See Q9.
+
+## 6. Tactical battles
+
+### The grid
+
+- Battles take place on a **three-dimensional cuboid grid** of varying size. Moving in three dimensions is a given.
+- [Proposal] Sizes range from about 8 × 5 × 8 cells for small fights to 18 × 12 × 18 for bosses. The middle number is height.
+- [Proposal] Code uses Godot's axes, so **Y is up**, and cells are `Vector3i`. In player-facing text, say "altitude" instead of naming an axis.
+
+### Flight and height [Proposal]
+
+- Magical girls fly. They can stop in any open cell, including mid-air, and do not fall.
+- Movement uses the 6 face-adjacent directions. A move range of 5 means a path of up to 5 cells. Diagonals come from taking several steps.
+- Most ghouls and all soldiers are **grounded**. They stand on surfaces, climb a limited height, and fall if their footing is destroyed.
+- Enemies come in grounded, flying and huge (multi-cell) kinds, so altitude changes who can reach whom.
+- Altitude is not simply "higher is better". Each layer has reasons to be there:
+  - Low cells offer cover from buildings and let girls protect soldiers and civilians.
+  - High cells are out of reach of grounded enemies but exposed to flying ones and anti-air attacks.
+  - Knocking a target down into a surface deals collision damage. Knocking it up exposes it.
+- Line of sight and cover are worked out in full 3D, so attacks from above or below can get around cover.
+
+### Area shapes [Proposal]
+
+Abilities use shapes that make all three axes matter: line, beam, column, plane, cone, cube, sphere, cross (all 6 directions), ring and chain. Every shape can be rotated or aimed on all axes unless its description says otherwise.
+
+### Turns [Proposal]
+
+- Units act one at a time in a visible **timeline** ordered by speed. Some abilities move units along the timeline. See Q4.
+- On her turn a magical girl can move and use one action, in either order. Some abilities allow extra movement or actions.
+- Enemies show their **intent** (target and affected cells) where possible, so that planning matters.
+- Moves can be undone until something has been revealed or an action has been used.
+
+### Stats and resources [Proposal]
+
+| Stat | Use |
+| --- | --- |
+| HP | Reaching 0 means defeat |
+| Attack / Magic | Strength of physical and magical abilities |
+| Defence / Resistance | Reduces physical and magical damage |
+| Speed | Position in the timeline |
+| Move | Cells she can fly in a turn |
+| Mana | Spent on abilities, partly regained each turn |
+| EX gauge | Fills through fighting, spent on her **EX technique**, a flashy ultimate with a cut-in |
+
+Damage shown before confirming is exact. Attacks do not randomly miss, except where randomness is a character's identity, as at school 2.
+
+### Elements [Proposal]
+
+Use few enough elements that a new player remembers them. A starting set is Flame, Water, Wind, Thunder, Light and Dark. Light and Dark are strong against each other, and the rest form a cycle: Water beats Flame, Flame beats Wind, Wind beats Thunder, Thunder beats Water. See Q10.
+
+### Deployment and defeat
+
+- [Proposal] Up to 5 magical girls are deployed at once, chosen from everyone recruited in the run. Soldiers use separate slots.
+- **Two forms of the same character can never be in the team at once.**
+- Reading used here: *team* means the girls deployed in a battle. The run's roster may hold several forms of one character, because the brief says that after one form is defeated, another form of her can still be deployed. [Proposal] Not in that same battle, only from the next one. See Q11.
+- [Proposal] When a girl reaches 0 HP her transformation breaks. She drops to her civilian form and is evacuated, so nobody appears to die through ordinary play. If it was her last form, allies react with real fear for her.
+
+### Objectives [Proposal]
+
+Defeat all, defeat the target, survive for a number of turns, protect civilians, protect a structure, reach or escape an altitude, destroy a ritual before it completes, escort soldiers.
+
+### Showing 3D space clearly [Proposal]
+
+This is the largest usability risk, especially on phones. The first prototype must prove these:
+
+- A camera that rotates, tilts and zooms by mouse, keyboard, gamepad or touch.
+- An altitude slider that highlights one layer and fades the others.
+- A drop line and ground shadow below each flying unit, with an altitude number.
+- Movement selected in two steps: choose a column, then an altitude.
+- A confirm step for touch input, and touch targets large enough for a finger.
+- Previews of path, line of sight, area, damage and enemy threat range.
+
+## 7. Characters, forms and units
+
+Three terms are used exactly, in code and in documents:
+
+- **Character:** a girl, with a name, personality, school and civilian form.
+- **Form:** one of her magical girl forms. Each character has a civilian form and one or more magical girl forms.
+- **Unit:** the playable version of one form. Each form is treated as a separate unit for things like the gacha, with its own rarity, stats and abilities.
+
+[Proposal] A unit has:
+
+- a rarity of 4★ or 5★
+- a role, an element and a weapon or motif
+- a basic attack, 3 ability slots, 1 passive and 1 EX technique
+- alternative abilities, unlocked between runs, that can go in those slots
+- 3 equipment slots
+- 6 constellations
+- a transformation scene, a victory pose, and Japanese voice lines
+
+### Character sheet
+
+Every character needs: ID, name in kanji and romaji, school, year, archetype, first impression, hidden side, vulnerable moment, relationships, likes and dislikes, speech style (pronoun, sentence endings, what she calls others), civilian design, forms, and what makes her appealing to anime fans.
+
+### Naming
+
+No names have been chosen yet for the characters, schools or country. Documents use IDs such as `S1-LEAD` until the user approves names. Do not treat any invented name as canon before then. See Q6.
+
+## 8. Schools and protagonists
+
+Every school is a magical girl training school. Each has its own uniform, its own team, core storylines and side stories. Each has a protagonist whose route has a distinct playstyle.
+
+| # | School | Uniform | Route playstyle |
+| --- | --- | --- | --- |
+| 1 | Elite private girls' school | Smart blazer, pleated skirt, tie | Strategy, information and planned synergy |
+| 2 | Run-of-the-mill anime school | Classic sailor uniform | Strong, strange and unpredictable |
+| 3 | Fairly ordinary school | White shirt, pleated skirt, beige sleeveless sweater | Straightforward, forgiving, later mixes schools |
+| 4 | Arts school | Long-sleeved pleated dress under a short-sleeved sailor over-dress | Teamwork and buffs |
+| 5 | Military school | Military jacket, cap, pleated skirt | Soldiers and battlefield control |
+| 6 | Unusual sci-fi school | Slim sleeveless one-piece dress, wide shoulder-covering collar | Resource management and combos |
+
+[Proposal] Each school's core team has 5 members, as the brief describes for schools 1, 2 and 3.
+
+### School 1: elite private girls' school
+
+- **Image:** elite, but this comes largely from higher formal test scores and high tuition fees. Students understand the laws of magic better, but are not necessarily better at wielding it.
+- **`S1-LEAD`, protagonist 1:** head of the student morals committee. A proper young lady who always tries to follow correct procedure and is bad at handling curveballs.
+- **`S1-PRESIDENT`:** the student council president, the curviest curveball of all. As the daughter of the school's largest donor, she is largely immune to criticism of her uncouth behaviour. She forced herself into protagonist 1's battle team.
+- **Three more weirdos** (`S1-C`, `S1-D`, `S1-E`), brought along by the president. Their personalities are undecided.
+- **Dynamic:** they make protagonist 1's missions tiresome, although she is too polite to complain.
+- **Gameplay:** more strategic. The main cast has relatively weak powers but more access to information, and tools that help create and carry out synergistic plans.
+- [Proposal] Mechanics: reveal enemy intents further ahead, mark weaknesses, set up delayed or conditional spells, see upcoming nodes and gacha contents, and gain bonuses when a declared plan is carried out. The president's kit breaks plans in helpful ways.
+
+### School 2: run-of-the-mill anime school
+
+- **Image:** a fairly ordinary school that hams up every anime stereotype. It should feel like a harem romcom. The uniform is the whole stereotype: white top, navy skirt, navy collar and red sailor scarf.
+- **`S2-LEAD`, protagonist 2:** a pink-haired girl, somewhat lazy, who really likes cute things and is a bit of a womaniser within yuri norms. She joined her magical girl team because she thought the other girls in it were very attractive. She has the incredibly stereotypical unique power to **nullify some magic attacks**.
+- **`S2-TSUNDERE`:** a twintailed tsundere.
+- **`S2-KUUDERE`:** an athletic kuudere.
+- **`S2-AIRHEAD`:** an extremely stereotypical, hyper-feminine airhead.
+- **`S2-BOOKWORM`:** a gloomy bookworm who always seems on the verge of going a bit yandere.
+- **Dynamic:** protagonist 2 has an ambiguous yuri-bait relationship with each of the four.
+- **Gameplay:** the school produces quite strong magical girls, but the unusual narrative powers around it make them all strange people. Powers tend to be more unpredictable, with larger effects and greater weaknesses.
+- [Proposal] Mechanics: abilities with several possible results, all shown in advance; strong effects with a drawback; jealousy effects based on who is next to the protagonist; and a nullify that cancels the next eligible spell in an area, including allied ones.
+
+### School 3: fairly ordinary school
+
+- **Team:** a standard five-man band.
+  - **`S3-HERO`, protagonist 3:** the hero.
+  - **`S3-LANCER`:** trusts the hero but challenges her way of doing things.
+  - **`S3-BRAINS`**, **`S3-BRAWN`** and **`S3-HEART`**.
+- **Gameplay:** more straightforward and easier to grasp than the other routes, with good tools for recovering from mistakes.
+- **Early game:** the easy route for learning.
+- **Later:** once those options open up and the player has a good few runs behind them, this route has the greatest access to characters from other schools. Its unique function is combining the most unusual teams.
+- [Proposal] Mechanics: healing, shields, revival, taking a turn back once per battle, simple clear numbers, and later a bond bonus for each different school in the team.
+
+### School 4: arts school
+
+- **Uniform note:** similar in style to *YuruYuri*. The final design must be original.
+- **`S4-LEAD`, protagonist 4:** a kind, enthusiastic, airheaded girl who has assembled a magical girl idol team, because she believes livestreaming their battles will inspire hope in civilians.
+- **Four more idols** (`S4-B` to `S4-E`). Undecided.
+- **Gameplay:** leans towards teamwork effects. Even damage-oriented characters might occasionally cast a buff on allies.
+- [Proposal] Mechanics: formations in 3D space, songs that last several turns, follow-up attacks, and a **Cheer** gauge that fills as livestream viewers react to stylish play.
+
+### School 5: military school
+
+- **Image:** draws many students who want to contribute to the war effort beyond their work as magical girls. As well as fighting witches and such, they help with all sorts of military tasks, such as training, logistics and planning.
+- **`S5-LEAD`, protagonist 5:** level-headed, patriotic, a charismatic leader who runs her team like a well-oiled machine.
+- **Four more members** (`S5-B` to `S5-E`). Undecided.
+- **Gameplay:** especially good access to soldier allies. All routes have events that add soldiers, but this one gets more of them and can upgrade them. Abilities manipulate the battlefield, terrain and positioning so that soldiers, who the player cannot directly control, are useful.
+- **Example from the brief:** "deals damage, also any soldier able to attack the target will make it priority target during their next turns".
+- [Proposal] Mechanics: build or destroy cover and platforms, lift soldiers to rooftops, pull enemies down to where soldiers can reach them, and call in barrages.
+
+### School 6: unusual sci-fi school
+
+- **Purpose:** gives the sci-fi parts of the setting a home.
+- **`S6-LEAD`, protagonist 6:** undecided. See Q2.
+- **Four more members** (`S6-B` to `S6-E`). Undecided.
+- **Gameplay:** resource management and combos. This is the route for players who like coming up with complex plans on the fly and executing them deftly, in the way combo-loving "Jimmy" card game players do.
+- [Proposal] Mechanics: a shared **Charge** resource that abilities create, convert and spend; cooldown resets; abilities that change after being used; gates that redirect attacks through space; and payoffs for long chains in one turn.
+
+## 9. Lone operatives, soldiers and civilians
+
+**Lone operatives** are magical girls who belong to no school but sometimes appear to help. They can drop from the in-run gacha. [Proposal] They suit archetypes that fit no school, such as a shrine maiden, a wandering swordswoman, a mysterious masked rival, or a former villain.
+
+**Soldiers** are NPC allies. The player cannot control them directly. They join through events on every route and act on their own turns. [Proposal] Types are rifle squad, shield squad, anti-air team, medic and engineer. Their behaviour must be simple and predictable, and the game shows what each intends to do. Orders such as priority target are given through magical girl abilities. Unlike magical girls, soldiers can die, and the story treats that seriously.
+
+**Civilians** are NPCs in need of protection. They appear in rescue battles and events.
+
+## 10. Enemies
+
+Enemies must be a stark contrast to the magical girls.
+
+### Demons
+
+The terrifying spawn of hell. [Proposal] Designs avoid cute or cool: wrong anatomy, too many joints, silence at the wrong moments. Demons use altitude and space in unnatural ways, such as occupying many cells or moving through walls.
+
+### Witches
+
+- Human women, ranging from around age 30 to 80 and above. **Older witches are generally more powerful.**
+- All have unpleasant appearances. Some are superficially normal-looking or attractive, but their pose, facial expression, voice and so on make it clear that they have horrible personalities.
+- [Proposal] Witches are the main bosses. Each has a magical speciality, a grudge or vice, and a battlefield she has corrupted to suit her.
+
+### Ghouls
+
+- A wide range of humanoid body types and any gender.
+- All appear misshapen, with soulless, detached, apathetic expressions.
+- [Proposal] They are the common enemies: mostly grounded, many in number, and unsettling because they do not react to pain or to each other.
+
+### Nemeses
+
+A protagonist's personal nemesis can show up in her runs. [Proposal] Each protagonist has one, usually a witch, whose story develops in the manga and who grows stronger across encounters.
+
+## 11. Gacha
+
+There are two separate gachas, with separate tickets.
+
+### In-run gacha
+
+- Uses tickets gathered in that run, for that run only.
+- Most drops are 1★ to 3★ items, resources and so on for the run.
+- A small proportion are 4★ or 5★ magical girls, who are **recruited for that run** at once.
+- It can drop magical girls from the same school, from other schools, and lone operatives.
+- The chosen protagonist changes the odds, for example by making her schoolmates more likely.
+
+### Out-of-run gacha
+
+- Uses tickets earned by finishing runs, win or lose.
+- Gives **new abilities for existing magical girls**, to change their loadouts on future runs.
+- At higher rarities, gives 4★ and 5★ magical girls, who unlock **constellations** for future runs, in the usual style of gacha duplicates.
+- [Proposal] The first copy of a unit not yet owned unlocks her as a possible starting unit. Later copies unlock constellations. See Q12.
+
+### Rates and rules [Proposal]
+
+| Result | In-run | Out-of-run |
+| --- | --- | --- |
+| 5★ magical girl | 1.5% | 1% |
+| 4★ magical girl | 8.5% | 6% |
+| 3★ | 20% | 23% |
+| 2★ | 30% | 30% |
+| 1★ | 40% | 40% |
+
+- A typical run gives about 40 pulls, so about 4 recruits on top of the 3 starting girls and any from events.
+- In-run: a 4★ or better is guaranteed within 12 pulls. Out-of-run: a 4★ or better within 10, and a 5★ within 70.
+- Pulling the same unit again in a run gives her a constellation for that run only.
+- Rates and guarantees are always visible in the game.
+- Balance target: in simulated runs, about 1 in 20 should produce a near-perfect synergistic team.
+- Pull animations follow anime gacha custom: build-up, colour hints of rarity, a transformation cut-in and a voice line for 5★. They can always be skipped.
+
+## 12. Progression between runs
+
+- After every run, won or lost, the player gains resources for improving unlocked magical girls. These improvements apply in every run.
+- **Improvements can be turned down or off temporarily** when the player wants a vanilla run. [Proposal] This is a slider from 0 to 100% plus separate switches for stats, abilities and constellations.
+- Runs can unlock new protagonists, potential characters, drops and areas.
+- [Proposal] Protagonists 4, 5 and 6 are unlocked by goals that introduce them, such as meeting that school's team in a run and then winning a run. No unlock depends on luck alone.
+
+## 13. Memory modes
+
+### Saving a unit
+
+- Only after **winning** a run, the player can save one magical girl from it to the **memory**.
+- She is saved with her specific stats, abilities, equipment and so on from that run.
+- [Proposal] A saved unit is a complete snapshot, so later changes to upgrades do not alter it. Saves carry a version number so that balance updates can be handled deliberately.
+
+### Playing with saved units
+
+- **Memory arena:** single battles at full team strength.
+- **Memory runs:** higher-difficulty roguelike runs.
+- **Purpose:** over many runs, the player builds a stock of better and better builds for their "perfect teams". Memory mode lets them play rare, super-optimised combos easily, without dozens of compromise runs between each god-tier run.
+- [Proposal] The rule against two forms of the same character in one team applies here too.
+
+## 14. Story and manga
+
+- The main stories are told as **manga**, with chapters unlocked as rewards for runs.
+- Each school has core storylines and side stories.
+- Dialogue scenes during runs are filler episodes and typically change nothing permanent.
+- The story assumes that runs are routine missions to find and defeat an important monster (see section 3).
+- [Proposal] Pages read right to left. The reader has page and panel-by-panel views, the latter for phones. Sound effects stay in Japanese lettering, with small translations.
+- [Proposal] Chapters unlock through that protagonist's runs, with progress even after a loss, so that no player is stuck.
+- [Proposal] Dialogue scenes use the visual novel style: standing portraits with expressions, a text box, a backlog, auto and skip.
+
+## 15. Presentation and technology
+
+### Visual direction
+
+- Anime style throughout. Magical girls are colourful, elegant and expressive. Enemies use a separate visual language: muted colour, distorted shapes, unpleasant detail.
+- How characters are shown in battle is undecided. See Q1.
+- [Proposal] The interface borrows from polished Japanese gacha games: bright, layered, animated, readable at phone size.
+
+### Audio
+
+- Japanese voice lines only.
+- [Proposal] The music is anime-styled: an opening theme, a different battle theme for each school, insert songs for school 4, and uneasy, sparse sound for witches and demons.
+
+### Technology
+
+- Godot, targeting **Windows, Linux and Android**. Every feature must work on all three.
+- [Proposal] Godot **4.8** (the stable line as of December 2026). All contributors use the same version.
+- [Proposal] Statically typed **GDScript**. Godot's own documentation still calls C# export to Android [experimental](https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_android.html).
+- [Proposal] The Mobile renderer on all platforms, so the game looks the same everywhere. Fall back to Compatibility if phone testing requires it.
+- [Proposal] Targets: 60 fps on desktop and at least 30 fps on a mid-range Android phone, landscape orientation.
+
+### Architecture rules [Proposal]
+
+- **Battle rules are separate from their display.** The battle simulation is plain code with no scene nodes. It takes commands and gives out events, which the display animates. This makes it testable without graphics.
+- **Content is data.** Characters, units, abilities, enemies, items, events, gacha tables and maps are resource files with stable string IDs. New content should rarely need new code.
+- **Runs are repeatable.** All randomness goes through seeded generators, with separate streams for map, battles, gacha and events.
+- **Saves have version numbers** and migrate forward. They are written safely, so a crash cannot destroy progress.
+- **All player-facing text** goes through translation keys.
+- **Every third-party asset** has its source and licence recorded.
+
+## 16. Open questions
+
+Ordered by how much work depends on them. Use the working assumption until the user answers.
+
+| ID | Question | Working assumption |
+| --- | --- | --- |
+| Q1 | How do characters look in battle: chibi 3D models, full-proportion cel-shaded 3D models, or 2D sprites in a 3D world? Asked 2026-12-26. | Chibi 3D models in battle, 2D anime art elsewhere |
+| Q2 | Who is the lead of school 6? Asked 2026-12-26. | An eccentric genius inventor who treats battles as experiments |
+| Q3 | Which three protagonists are available at first? | Protagonists 1, 2 and 3 |
+| Q4 | Do units act one by one on a speed timeline, or does each side move its whole team at once? | Speed timeline |
+| Q5 | Is on-screen text English in fan-subtitle style? Is a Japanese text option wanted too? | English with honorifics, built so Japanese text can be added |
+| Q6 | What are the names of the country, schools and characters? | Use IDs until names are approved |
+| Q7 | Where does magic come from, what do witches want, and how are witches, demons and ghouls related? | Leave unexplained in any writing |
+| Q8 | Is the game free of real-money purchases and fully offline? | Yes to both |
+| Q9 | Does the run end if the protagonist is defeated? | No |
+| Q10 | Should there be elements, and which? | The six in section 6 |
+| Q11 | Can another form of a defeated character join later in the same battle? | No, only from the next battle |
+| Q12 | How are new magical girls unlocked as possible starting units, and can the in-run gacha drop girls not yet unlocked? | First out-of-run copy unlocks her. The in-run gacha can drop units not yet unlocked |
+| Q13 | Where will final art, music and Japanese voices come from (made by people, bought, or AI-generated)? | Placeholders only |
+| Q14 | How large should the cast be at release? | 5 per school plus 6 lone operatives, 36 characters, about 50 units |
+| Q15 | What are the personalities of the 15 undecided team members in schools 1, 4, 5 and 6? | None. Agents propose, the user approves |
+
+## 17. Glossary
+
+| Term | Meaning |
+| --- | --- |
+| Run | One playthrough of the roguelike mode, a single mission in the story |
+| Character, form, unit | See section 7 |
+| Roster | Everyone recruited in the current run |
+| Team | The magical girls deployed in a battle |
+| Retired | Defeated and unavailable for the rest of the run unless revived |
+| Constellation | A permanent bonus for a unit, unlocked by duplicate copies |
+| Memory | The collection of units saved from won runs |
+| Lone operative | A magical girl who belongs to no school |
+| EX technique | A unit's ultimate ability [Proposal] |
+| Nemesis | A protagonist's personal enemy |
+| Vanilla run | A run with permanent improvements turned down or off |
