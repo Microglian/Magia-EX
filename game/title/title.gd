@@ -2,7 +2,7 @@ extends Control
 ## The first screen. For the prototype, it also chooses the battle.
 
 const BATTLE: String = "res://game/battle/battle_scene.tscn"
-const MAP_ORDER: PackedStringArray = ["rooftops", "tower_street", "open_sky"]
+const MAP_ORDER: PackedStringArray = ["riverside", "rooftops", "tower_street"]
 
 @onready var _version: Label = %Version
 @onready var _maps: HBoxContainer = %Maps

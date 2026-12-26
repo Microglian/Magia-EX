@@ -53,7 +53,9 @@ func _effect(kind: Kind, changes: Dictionary = {}) -> EffectData:
 func _duel(ability: AbilityData, enemy_cell: Vector3i, enemy: Dictionary = {}) -> void:
 	battle = _battle()
 	battle.add_unit(
-		_data("t_girl", {"speed": 200, "ability_ids": PackedStringArray([ability.id])}),
+		_data("t_girl", {
+			"speed": 200, "mana_regen": 0, "ability_ids": PackedStringArray([ability.id]),
+		}),
 		Battle.PLAYER, NEAR, true
 	)
 	battle.add_unit(_data("t_enemy", enemy), Battle.ENEMY, enemy_cell, false)
@@ -459,3 +461,186 @@ func test_soldier_attacks_the_marked_target_when_able() -> void:
 		var plan: Array[Dictionary] = BattleAi.plan(battle)
 		var expected := Vector3i(6, 0, 4) if reachable else Vector3i(0, 0, 3)
 		assert_eq(plan[0]["target"], expected)
+
+
+# --- Flight -----------------------------------------------------------------
+
+
+func _wait_until(id: int) -> void:
+	for i: int in 50:
+		if battle.active_id == id:
+			return
+		battle.execute({"type": "wait"})
+
+
+func test_walking_is_free_and_flying_costs_mana() -> void:
+	_duel(_ability("t_hit", [_effect(Kind.DAMAGE)]), Vector3i(8, 0, 8))
+	var girl: BattleUnit = battle.units[0]
+	battle.execute({"type": "move", "to": NEAR + Vector3i(2, 0, 0)})
+	assert_eq(girl.mana, 60)
+	assert_false(girl.aloft)
+	battle.undo_move()
+	girl = battle.units[0]
+	var events: Array[Dictionary] = battle.execute({"type": "move", "to": NEAR + Vector3i(0, 3, 0)})
+	assert_eq(events[0]["type"], "took_off")
+	assert_eq(girl.mana, 60 - 25, "taking off")
+	assert_true(girl.aloft)
+	battle.execute({"type": "wait"})
+	assert_eq(girl.mana, 60 - 25 - 10, "4, and 2 for each of 3 levels")
+
+
+func test_hovering_costs_more_higher_up() -> void:
+	assert_gt(Battle.hover_cost(5), Battle.hover_cost(1))
+	assert_lt(Battle.hover_cost(5), Battle.TAKE_OFF_COST, "small next to taking off")
+
+
+func test_landing_means_paying_to_take_off_again() -> void:
+	_duel(_ability("t_hit", [_effect(Kind.DAMAGE)]), Vector3i(8, 0, 8))
+	var girl: BattleUnit = battle.units[0]
+	battle.execute({"type": "move", "to": NEAR + Vector3i(0, 1, 0)})
+	battle.execute({"type": "wait"})
+	_wait_until(0)
+	girl.mana = 40
+	battle.execute({"type": "move", "to": NEAR + Vector3i(0, 2, 0)})
+	assert_eq(girl.mana, 40, "still in the air, so there is no second take-off")
+	battle.execute({"type": "wait"})
+	_wait_until(0)
+	battle.execute({"type": "move", "to": NEAR})
+	assert_false(girl.aloft)
+	var before: int = girl.mana
+	battle.execute({"type": "wait"})
+	assert_eq(girl.mana, before, "nothing to pay on the ground")
+	_wait_until(0)
+	girl.mana = 60
+	battle.execute({"type": "move", "to": NEAR + Vector3i(0, 1, 0)})
+	assert_eq(girl.mana, 35)
+
+
+func test_flying_over_a_wall_costs_only_the_take_off() -> void:
+	_duel(_ability("t_hit", [_effect(Kind.DAMAGE)]), Vector3i(8, 0, 8))
+	for y: int in 2:
+		for z: int in 9:
+			battle.grid.set_cell(Vector3i(5, y, z), BattleGrid.Cell.SOLID)
+	var girl: BattleUnit = battle.units[0]
+	girl.mana = 24
+	assert_false(battle.move_map(girl).can_stop(Vector3i(5, 2, 4)), "too little mana to fly")
+	girl.mana = 25
+	battle.execute({"type": "move", "to": Vector3i(5, 2, 4)})
+	assert_eq(battle.last_error, "")
+	assert_false(girl.aloft, "standing on the wall")
+	battle.execute({"type": "wait"})
+	assert_eq(girl.mana, 0)
+
+
+func test_water_is_crossed_by_flying_or_over_a_bridge() -> void:
+	_duel(_ability("t_hit", [_effect(Kind.DAMAGE)]), Vector3i(8, 0, 8))
+	for x: int in [5, 6]:
+		for z: int in 9:
+			battle.grid.set_cell(Vector3i(x, 0, z), BattleGrid.Cell.WATER)
+	var girl: BattleUnit = battle.units[0]
+	var across := Vector3i(7, 0, 4)
+	assert_true(battle.move_map(girl).needs_flight(across))
+	assert_eq(battle.flight_cost(girl, across), 25)
+	for x: int in [5, 6]:
+		battle.grid.set_cell(Vector3i(x, 0, 4), BattleGrid.Cell.PLATFORM)
+	assert_true(battle.move_map(girl).can_stop(across))
+	assert_false(battle.move_map(girl).needs_flight(across))
+
+
+func test_out_of_mana_she_glides_down_unhurt() -> void:
+	_duel(_ability("t_costly", [_effect(Kind.SHIELD)], {
+		"aim": AbilityData.Aim.SELF, "affects": AbilityData.Affects.ALLIES, "mana_cost": 30,
+	}), Vector3i(8, 0, 8))
+	battle.execute({"type": "move", "to": NEAR + Vector3i(0, 3, 0)})
+	var events: Array[Dictionary] = _use(Content.ability("t_costly"), NEAR)
+	var girl: BattleUnit = battle.units[0]
+	assert_eq(_of_type(events, "glided_down").size(), 1)
+	assert_eq(girl.cell, NEAR)
+	assert_eq(girl.hp, 100)
+	assert_false(girl.aloft)
+
+
+func test_a_flying_unit_catches_herself_if_she_has_mana() -> void:
+	var push: AbilityData = _ability("t_push", [_effect(Kind.MOVE, {"distance": 2})])
+	for mana: int in [30, 10]:
+		battle = _battle()
+		for y: int in 4:
+			battle.grid.set_cell(Vector3i(4, y, 4), BattleGrid.Cell.SOLID)
+			battle.grid.set_cell(Vector3i(5, y, 4), BattleGrid.Cell.SOLID)
+		battle.add_unit(
+			_data("t_girl", {"speed": 200, "ability_ids": PackedStringArray(["t_push"])}),
+			Battle.PLAYER, Vector3i(4, 4, 4), true
+		)
+		battle.add_unit(_data("t_enemy"), Battle.ENEMY, Vector3i(5, 4, 4), false)
+		battle.begin()
+		var enemy: BattleUnit = battle.units[1]
+		enemy.mana = mana
+		_use(push, enemy.cell)
+		if mana >= Battle.TAKE_OFF_COST:
+			assert_eq(enemy.cell, Vector3i(7, 4, 4))
+			assert_eq(enemy.mana, 5)
+			assert_eq(enemy.hp, 100)
+		else:
+			assert_eq(enemy.cell, Vector3i(7, 0, 4))
+			assert_eq(enemy.hp, 100 - 24)
+
+
+func test_slamming_a_flying_unit_down_ends_its_flight() -> void:
+	var slam: AbilityData = _ability("t_slam", [
+		_effect(Kind.MOVE, {"push": EffectData.Push.DOWN, "distance": 3}),
+	], {"attack_range": 3})
+	_duel(slam, NEAR + Vector3i(1, 2, 0))
+	assert_true(battle.units[1].aloft)
+	_use(slam, NEAR + Vector3i(1, 2, 0))
+	assert_eq(battle.units[1].cell, NEAR + Vector3i(1, 0, 0))
+	assert_false(battle.units[1].aloft)
+
+
+func test_water_washes_units_ashore() -> void:
+	var push: AbilityData = _ability("t_push", [_effect(Kind.MOVE, {"distance": 1})])
+	_duel(push, NEAR + Vector3i(1, 0, 0), {"movement": MoveMap.Mode.GROUND})
+	battle.grid.set_cell(NEAR + Vector3i(2, 0, 0), BattleGrid.Cell.WATER)
+	_use(push, NEAR + Vector3i(1, 0, 0))
+	var enemy: BattleUnit = battle.units[1]
+	assert_eq(enemy.hp, 100 - 32)
+	assert_true(battle.grid.body_has_footing(enemy.cell, Vector3i.ONE))
+
+
+# --- Large enemies ----------------------------------------------------------
+
+
+func test_weak_spot_needs_the_right_altitude() -> void:
+	var hit: AbilityData = _ability("t_hit", [_effect(Kind.DAMAGE)], {"attack_range": 5})
+	var giant: Dictionary = {
+		"body": Vector3i(1, 4, 1), "weak_spot": [Vector3i(0, 3, 0)] as Array[Vector3i], "max_hp": 900,
+	}
+	var at := NEAR + Vector3i(2, 0, 0)
+	var head := at + Vector3i(0, 3, 0)
+	_duel(hit, at, giant)
+	assert_eq(battle.aim_cell(hit, NEAR, battle.units[1]), at, "cannot be aimed at from below")
+	assert_eq(_of_type(_use(hit, head), "damaged")[0]["amount"], 20)
+	_duel(hit, at, giant)
+	battle.execute({"type": "move", "to": NEAR + Vector3i(0, 3, 0)})
+	assert_eq(battle.aim_cell(hit, battle.units[0].cell, battle.units[1]), head)
+	assert_eq(_of_type(_use(hit, head), "damaged")[0]["amount"], 40)
+
+
+func test_wound_up_attack_strikes_the_marked_cells_next_turn() -> void:
+	var blast: AbilityData = _ability("t_blast", [_effect(Kind.DAMAGE)], {
+		"aim": AbilityData.Aim.SELF, "shape": GridShapes.Shape.PLANE, "reach": 2, "winds_up": true,
+	})
+	for dodges: bool in [true, false]:
+		_duel(blast, NEAR + Vector3i(1, 0, 0), {"speed": 190})
+		var events: Array[Dictionary] = _use(blast, NEAR)
+		assert_eq(_of_type(events, "winding_up").size(), 1)
+		assert_eq(battle.units[1].hp, 100)
+		battle.execute({"type": "wait"})
+		assert_eq(battle.active_id, 1)
+		if dodges:
+			battle.execute({"type": "move", "to": NEAR + Vector3i(1, 1, 0)})
+		battle = Battle.from_dict(str_to_var(var_to_str(battle.to_dict())))
+		battle.execute({"type": "wait"})
+		assert_eq(battle.active_id, 0)
+		assert_eq(battle.units[1].hp, 100 if dodges else 80)
+		assert_true(battle.can_act, "striking does not use up the turn")
+		assert_true(battle.units[0].charging.is_empty())

@@ -1,6 +1,9 @@
 class_name MoveMap
 extends RefCounted
 ## Every cell a unit can reach, with costs and shortest paths.
+##
+## A unit that can fly has a walking map with a flying map added to it. Cells that it
+## can reach on foot stay walks.
 
 enum Mode {
 	## Moves freely in all six directions.
@@ -22,6 +25,9 @@ var _body: Vector3i
 var _friends: Dictionary[int, bool]
 var _costs: PackedInt32Array
 var _parents: PackedInt32Array
+var _flight: MoveMap = null
+## Cells that are reached by flying.
+var _flown: Dictionary[Vector3i, bool] = {}
 
 
 ## `friends` holds the IDs of units that can be passed through, but not stopped on.
@@ -49,17 +55,36 @@ static func build(
 	return map
 
 
+## Adds the cells of a flying map that `is_allowed` accepts and that cannot be walked to.
+func add_flight(flight: MoveMap, is_allowed: Callable) -> void:
+	_flight = flight
+	for cell: Vector3i in flight.cells:
+		if not can_stop(cell) and is_allowed.call(cell):
+			_flown[cell] = true
+			cells.append(cell)
+
+
+func needs_flight(cell: Vector3i) -> bool:
+	return _flown.has(cell)
+
+
 func can_stop(cell: Vector3i) -> bool:
+	if _flown.has(cell):
+		return true
 	return cost(cell) != UNREACHED and _grid.fits(_id, cell, _body)
 
 
 ## Movement spent to get to the cell, or UNREACHED.
 func cost(cell: Vector3i) -> int:
+	if _flown.has(cell):
+		return _flight.cost(cell)
 	return _costs[_grid.index(cell)] if _grid.contains(cell) else UNREACHED
 
 
 ## The cells passed through, from the start to `cell`, including both.
 func path_to(cell: Vector3i) -> Array[Vector3i]:
+	if _flown.has(cell):
+		return _flight.path_to(cell)
 	var path: Array[Vector3i] = []
 	if cost(cell) == UNREACHED:
 		return path

@@ -50,49 +50,61 @@ durability = 40
 
 [sub_resource type="Resource" id="Resource_mpql8"]
 script = ExtResource("1_5n48k")
-kind = 2
-from = Vector3i(4, 1, 2)
-to = Vector3i(5, 1, 2)
-durability = 30
+from = Vector3i(4, 0, 3)
+to = Vector3i(4, 0, 3)
+durability = 40
 
 [sub_resource type="Resource" id="Resource_7timu"]
 script = ExtResource("1_5n48k")
-kind = 2
-from = Vector3i(5, 2, 9)
-to = Vector3i(6, 2, 9)
-durability = 30
+from = Vector3i(6, 0, 9)
+to = Vector3i(6, 0, 9)
+durability = 40
 
 [sub_resource type="Resource" id="Resource_46mgw"]
-script = ExtResource("2_wkm84")
-unit_id = "ghoul_crawler"
-cell = Vector3i(5, 0, 3)
+script = ExtResource("1_5n48k")
+kind = 2
+from = Vector3i(4, 3, 1)
+to = Vector3i(5, 3, 1)
+durability = 30
 
 [sub_resource type="Resource" id="Resource_art3s"]
-script = ExtResource("2_wkm84")
-unit_id = "ghoul_crawler"
-cell = Vector3i(2, 2, 1)
+script = ExtResource("1_5n48k")
+kind = 2
+from = Vector3i(5, 2, 10)
+to = Vector3i(6, 2, 10)
+durability = 30
 
 [sub_resource type="Resource" id="Resource_285hd"]
 script = ExtResource("2_wkm84")
 unit_id = "ghoul_crawler"
-cell = Vector3i(4, 0, 6)
+cell = Vector3i(5, 0, 3)
 
 [sub_resource type="Resource" id="Resource_h8b3a"]
+script = ExtResource("2_wkm84")
+unit_id = "ghoul_crawler"
+cell = Vector3i(2, 2, 1)
+
+[sub_resource type="Resource" id="Resource_inna8"]
+script = ExtResource("2_wkm84")
+unit_id = "ghoul_crawler"
+cell = Vector3i(4, 0, 6)
+
+[sub_resource type="Resource" id="Resource_ritro"]
 script = ExtResource("2_wkm84")
 unit_id = "ghoul_spitter"
 cell = Vector3i(8, 4, 3)
 
-[sub_resource type="Resource" id="Resource_inna8"]
+[sub_resource type="Resource" id="Resource_4mqba"]
 script = ExtResource("2_wkm84")
 unit_id = "ghoul_spitter"
 cell = Vector3i(10, 4, 2)
 
-[sub_resource type="Resource" id="Resource_ritro"]
+[sub_resource type="Resource" id="Resource_p234v"]
 script = ExtResource("2_wkm84")
 unit_id = "demon_stalker"
-cell = Vector3i(6, 6, 2)
+cell = Vector3i(6, 4, 2)
 
-[sub_resource type="Resource" id="Resource_4mqba"]
+[sub_resource type="Resource" id="Resource_aesfw"]
 script = ExtResource("3_wlawx")
 
 [resource]
@@ -101,7 +113,7 @@ id = "rooftops"
 name_key = "MAP_ROOFTOPS"
 size = Vector3i(12, 8, 12)
 theme = "rooftops"
-blocks = Array[ExtResource("1_5n48k")]([SubResource("Resource_j88bt"), SubResource("Resource_kheqw"), SubResource("Resource_vqvbq"), SubResource("Resource_hhckj"), SubResource("Resource_oi5gu"), SubResource("Resource_gl2s4"), SubResource("Resource_bd2ww"), SubResource("Resource_ga175"), SubResource("Resource_mpql8"), SubResource("Resource_7timu")])
-player_cells = Array[Vector3i]([Vector3i(2, 3, 10), Vector3i(4, 3, 9), Vector3i(8, 2, 10), Vector3i(3, 4, 11), Vector3i(9, 3, 11)])
-enemies = Array[ExtResource("2_wkm84")]([SubResource("Resource_46mgw"), SubResource("Resource_art3s"), SubResource("Resource_285hd"), SubResource("Resource_h8b3a"), SubResource("Resource_inna8"), SubResource("Resource_ritro")])
-objective = SubResource("Resource_4mqba")
+blocks = Array[ExtResource("1_5n48k")]([SubResource("Resource_j88bt"), SubResource("Resource_kheqw"), SubResource("Resource_vqvbq"), SubResource("Resource_hhckj"), SubResource("Resource_oi5gu"), SubResource("Resource_gl2s4"), SubResource("Resource_bd2ww"), SubResource("Resource_ga175"), SubResource("Resource_mpql8"), SubResource("Resource_7timu"), SubResource("Resource_46mgw"), SubResource("Resource_art3s")])
+player_cells = Array[Vector3i]([Vector3i(2, 3, 10), Vector3i(4, 3, 9), Vector3i(8, 2, 10), Vector3i(3, 3, 11), Vector3i(9, 2, 11)])
+enemies = Array[ExtResource("2_wkm84")]([SubResource("Resource_285hd"), SubResource("Resource_h8b3a"), SubResource("Resource_inna8"), SubResource("Resource_ritro"), SubResource("Resource_4mqba"), SubResource("Resource_p234v")])
+objective = SubResource("Resource_aesfw")

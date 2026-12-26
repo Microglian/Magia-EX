@@ -14,6 +14,8 @@ var views: Dictionary[int, UnitView] = {}
 var terrain: TerrainView
 var camera: CameraRig
 var area: CellOverlay
+## Cells that a winding-up attack will strike.
+var warning: CellOverlay
 var words: Control
 
 
@@ -46,6 +48,19 @@ func sync() -> void:
 		view.set_pose("")
 		view.update_ground(battle.grid)
 	terrain.refresh(battle.grid)
+	var cells: Array[Vector3i] = []
+	for unit: BattleUnit in battle.units:
+		if not unit.charging.is_empty():
+			cells.append_array(unit.charging["cells"] as Array)
+	_show_warning(cells)
+
+
+func _show_warning(cells: Array) -> void:
+	var marks: Dictionary[Vector3i, Array] = {}
+	for cell: Vector3i in cells:
+		if not battle.grid.is_solid(cell):
+			marks[cell] = [BattleColors.WARNING, CellOverlay.Pattern.CROSS]
+	warning.show_marks(marks)
 
 
 func _wait(seconds: float) -> void:
@@ -73,7 +88,18 @@ func _play_one(event: Dictionary) -> void:
 			await _travel(view, event["path"], FLY_SPEED * 2.0)
 		"fell":
 			await _travel(view, event["path"], FLY_SPEED * 2.2)
+		"glided_down":
+			_float_text(view, tr("UI_GLIDE"), BattleColors.MANA, 20)
+			await _travel(view, event["path"], FLY_SPEED)
+		"winding_up":
+			view.facing = event["facing"]
+			view.flash(Color(2.2, 1.1, 1.1), 0.8)
+			var charged_id: String = event["ability"]
+			banner_requested.emit(tr(Content.ability(charged_id).name_key))
+			_show_warning(event["cells"] as Array)
+			await _wait(0.9)
 		"ability_used":
+			warning.clear()
 			await _show_ability(view, event)
 		"ability_finished":
 			view.set_pose("")
@@ -186,6 +212,8 @@ func _show_damage(view: UnitView, event: Dictionary) -> void:
 	var shown: String = "%d" % event["amount"]
 	if event.get("cover", false):
 		shown += " " + tr("UI_COVER")
+	if event.get("weak_spot", false):
+		shown += " " + tr("UI_WEAK_SPOT")
 	if event.get("dive", false):
 		shown += " " + tr("UI_DIVE")
 	if event["cause"] in ["impact", "fall"]:

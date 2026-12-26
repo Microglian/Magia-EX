@@ -3,6 +3,7 @@ extends Node3D
 ## Builds the look of the battlefield from the grid.
 
 const SHADER: Shader = preload("res://game/battle/terrain.gdshader")
+const WATER_SHADER: Shader = preload("res://game/battle/water.gdshader")
 
 ## Colours for each map theme.
 const THEMES: Dictionary[String, Dictionary] = {
@@ -27,6 +28,7 @@ var _grid: BattleGrid
 var _look: Dictionary
 var _solid := MeshInstance3D.new()
 var _platforms := MeshInstance3D.new()
+var _water := MeshInstance3D.new()
 var _hazards := CellOverlay.new()
 var _solid_material := ShaderMaterial.new()
 var _platform_material := StandardMaterial3D.new()
@@ -47,6 +49,11 @@ func build(grid: BattleGrid, theme: String) -> void:
 	_platforms.material_override = _platform_material
 	add_child(_solid)
 	add_child(_platforms)
+	var water_material := ShaderMaterial.new()
+	water_material.shader = WATER_SHADER
+	_water.material_override = water_material
+	_water.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	add_child(_water)
 	add_child(_hazards)
 	_add_light_and_sky()
 	if grid.has_floor:
@@ -62,6 +69,8 @@ func refresh(grid: BattleGrid) -> void:
 	solid.begin(Mesh.PRIMITIVE_TRIANGLES)
 	var platforms := SurfaceTool.new()
 	platforms.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var water := SurfaceTool.new()
+	water.begin(Mesh.PRIMITIVE_TRIANGLES)
 	var hazards: Dictionary[Vector3i, Array] = {}
 	for i: int in grid.kinds.size():
 		var cell: Vector3i = grid.cell_at(i)
@@ -79,10 +88,13 @@ func refresh(grid: BattleGrid) -> void:
 						platforms, Vector3(cell) + Vector3(0.03, -0.06, 0.03),
 						Vector3(0.94, 0.08, 0.94), direction, Color.WHITE
 					)
+			BattleGrid.Cell.WATER:
+				_add_side(water, Vector3(cell), Vector3(1.0, 0.02, 1.0), Vector3i.UP, Color.WHITE)
 			BattleGrid.Cell.HAZARD:
 				hazards[cell] = [Color("ff4a2a"), CellOverlay.Pattern.CROSS]
 	_solid.mesh = solid.commit()
 	_platforms.mesh = platforms.commit()
+	_water.mesh = water.commit()
 	_hazards.show_marks(hazards)
 
 

@@ -8,7 +8,7 @@ UNIT_DEMON_COLOSSUS,Hell Colossus
 UNIT_SOLDIER_RIFLE,Rifle Soldier
 MAP_ROOFTOPS,Rooftops at Night
 MAP_TOWER_STREET,The Tower Street
-MAP_OPEN_SKY,Floating Ruins
+MAP_RIVERSIDE,The Riverbank
 STATUS_ATTACK_UP,Power Up
 STATUS_DEFENCE_UP,Guard Up
 STATUS_SPEED_UP,Haste
@@ -70,7 +70,7 @@ ABILITY_NAGOMI_OKAERINASAI,Okaerinasai
 ABILITY_NAGOMI_EX,Haru Arashi: Hana no Utage
 TITLE_CHOOSE,Choose a battle
 TITLE_CONTROLS,"Drag to look around. Pinch or use the wheel to zoom. Tap a cell to choose it, and tap it again to confirm.
-Keyboard: arrows, R and F for altitude, Q and E to turn the view, Tab for abilities, Enter to confirm."
+Keyboard: arrows, R and F to fly up and down, Q and E to turn the view, Tab for abilities, Enter to confirm."
 UI_ROUND,Round {round}
 UI_NOW,Now
 UI_HP,HP
@@ -79,6 +79,10 @@ UI_EX,EX
 UI_FREE,No cost
 UI_WAIT,Ready in {turns}
 UI_MOVE,Move
+UI_FLY,"Fly
+Mana {cost}"
+UI_GLIDE,Out of mana
+UI_WEAK_SPOT,Weak spot!
 UI_UNDO,Undo
 UI_END_TURN,"End
 turn"
@@ -108,9 +112,17 @@ TIP_LEAVE,Leave the battle
 OBJECTIVE_DEFEAT_ALL,Defeat all enemies
 OBJECTIVE_DEFEAT_TARGET,Defeat the Hell Colossus
 OBJECTIVE_SURVIVE,Survive {rounds} rounds
-HINT_MOVE,"Choose where to fly, then an altitude. Enemies can attack the striped cells."
+HINT_WALK,"Choose where to walk. Press Fly to cross obstacles or gain altitude. Enemies can attack the striped cells."
+HINT_WALK_ONLY,Choose where to walk. She has too little mana to fly. Enemies can attack the striped cells.
+HINT_FLY,"Choose where to fly, then an altitude. Staying in the air costs mana every turn."
+HINT_TAKE_OFF,Taking off costs {cost} mana.
+HINT_HOVER,Ending her turn at altitude {altitude} costs {cost} mana.
+HINT_LAND,She lands there.
+HINT_GLIDE,"With too little mana left, she will glide down when her turn ends."
 HINT_MOVED,She has moved. Choose an ability or end the turn.
-HINT_MOVE_CONFIRM,"Change the altitude, or confirm. Coming down 2 or more before attacking adds 30% damage."
+HINT_MOVE_CONFIRM,Tap the cell again or confirm.
+HINT_DIVE,Coming down 2 or more in flight adds 30% damage this turn.
+HINT_WARNING,"An attack is coming to the cells with red crosses. Leave them, on foot or by flying."
 HINT_DANGER,Enemies can attack her there.
 HINT_NO_TARGET,No target in range.
 HINT_PICK_TARGET,Choose a marked target.
@@ -120,8 +132,11 @@ INFO_STATS,"{element}  HP {hp}/{max}
 Attack {attack}  Magic {magic}
 Defence {defence}  Resistance {resistance}
 Speed {speed}  Move {move}"
-INFO_FLYING,Flies
+INFO_FLYING,In the air
+INFO_CAN_FLY,"On the ground, can fly"
 INFO_GROUNDED,Walks on surfaces
+INFO_WEAK_SPOT,"Weak spot: the top. Attack it from the same altitude or above."
+INFO_WINDING_UP,"Next turn: {ability} strikes the marked cells"
 INFO_INTENT,Next action: {ability}
 INFO_INTENT_TARGET,"Next action: {ability}, aimed at {target}"
 INFO_INTENT_MOVE,Next action: moves closer
@@ -214,6 +229,7 @@ DETAIL_COVER,always in cover
 DETAIL_FOLLOW_UP,struck for {power}% Attack when an ally hits it
 DETAIL_DAMAGE,loses {power}% HP each turn
 NOTE_QUICK,She can still act afterwards.
+NOTE_WINDS_UP,Strikes the marked cells when the next turn starts.
 NOTE_ONCE,Once per battle.
 NOTE_COOLDOWN,Waits {turns} turns after use.
 NOTE_NO_SIGHT,Ignores walls.

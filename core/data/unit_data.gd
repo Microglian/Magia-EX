@@ -13,9 +13,12 @@ enum Family { MAGICAL_GIRL, SOLDIER, GHOUL, DEMON, WITCH }
 @export var form_id: String = "form_1"
 @export var rarity: int = 4
 @export var element: Element = Element.NONE
+## FLY means that the unit can fly by spending mana. It walks otherwise.
 @export var movement: MoveMap.Mode = MoveMap.Mode.FLY
 ## Cells filled: width, height, depth.
 @export var body: Vector3i = Vector3i.ONE
+## Cells of the body, counted from its lowest corner, where attacks hurt far more.
+@export var weak_spot: Array[Vector3i] = []
 
 @export var max_hp: int = 100
 @export var attack: int = 20
