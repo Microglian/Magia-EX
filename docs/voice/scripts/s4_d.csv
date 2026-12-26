@@ -12,7 +12,7 @@ s4_d_form_1_skill_1_01,腹に響かしたる！ 一打、入魂！,腹＝はら�
 s4_d_form_1_skill_2_01,走んなや、よう聴いて合わせや！ ビート刻み！,走んな＝はしんな、聴いて＝きいて、合わせ＝あわせ、刻み＝きざみ,"Don't rush, listen well and keep together! Bīto Kizami!","Musician's instructions. ""Running"" means rushing the beat."
 s4_d_form_1_skill_3_01,ボケたら最後、逃さへんで。……なんでやねん！,最後＝さいご、逃さへん＝のがさへん,Act the fool and I won't let you get away with it. ...Nande ya nen!,"Perfect comic pause, then the slap."
 s4_d_form_1_ex_ready_01,あかん、手ぇ止まらん！ 叩かして！,手ぇ＝てぇ、止まらん＝とまらん、叩かして＝たたかして,"Oh no, my hands won't stop! Let me play!",Itching to go.
-s4_d_form_1_ex_01,恥ずかしい歌や言われた。……上等や！ 胸張って、いっちゃんでかい音で鳴らしたる！,恥ずかしい＝はずかしい、歌＝うた、上等＝じょうとう、胸＝むね、張って＝はって、音＝おと,They said my songs were embarrassing. ...Good enough for me! I'll hold my head high and play them louder than anything!,An old wound turned into volume.
+s4_d_form_1_ex_01,甘い歌や言うて、笑いよったな。……上等や！ いっちゃん甘いやつを、いっちゃんでかい音で鳴らしたる！,甘い＝あまい、歌＝うた、笑い＝わらい、上等＝じょうとう、音＝おと、鳴らし＝ならし,So you laughed and called my song sweet. ...Good enough for me! I'll play you the sweetest one at the loudest volume there is!,Embarrassment turned into volume. Having a wonderful time.
 s4_d_form_1_ex_02,雷鳴ソロ！ 大、轟ぃーっ！,雷鳴＝らいめい、大＝おお、轟＝とどろき,Raimei Soro! Ō-todoroki!,Shouting her own name as a triumph.
 s4_d_form_1_kill_01,はい、おあとがよろしいようで。,,And there we have our ending.,The traditional closing words of a rakugo storyteller.
 s4_d_form_1_hit_01,いったいなぁ！,,"That hurts, you know!",Complaining to the enemy.
@@ -40,7 +40,7 @@ s4_d_civilian_home_autumn_01,たこ焼き器は、一家に一台あるやろ？
 s4_d_civilian_home_winter_01,指、かじかむわ……。あ、カイロ。おおきに。……こういうん、歌になるなぁ。……い、今のなし！,指＝ゆび、歌＝うた、今＝いま,"My fingers are numb... Ah, a hand warmer. Thanks. ...This sort of thing makes a good song. ...F-Forget I said that!",A songwriter caught thinking aloud.
 s4_d_civilian_home_touch_01,なんや、用か？ ツッコミ待ちか？,用＝よう、待ち＝まち,"What, do you need something? Or are you waiting for a tsukkomi?",Paper fan ready.
 s4_d_civilian_home_touch_02,頭なでんな！ 縮むやろ！,頭＝あたま、縮む＝ちぢむ,Don't pat my head! I'll shrink!,Deadly serious.
-s4_d_civilian_about_self_01,前のバンドな、うちの書いた歌で、解散してん。「恥ずかしい」言うて。……ツッコまれへんかったわ、あれは。,前＝まえ、書いた＝かいた、歌＝うた、解散＝かいさん、恥ずかしい＝はずかしい,"My last band, see, broke up over a song I wrote. They said it was ""embarrassing"". ...I couldn't come up with a tsukkomi for that one.",Light tone over something heavy.
+s4_d_civilian_about_self_01,前のバンド、メタルやってん。そこへ、うちが書いてったんが、あっまいラブソングや。……そら笑うわ。うちも笑たもん。,前＝まえ、書いて＝かいて、笑う＝わらう、笑た＝わろた,"My last band played metal, see. And what I wrote for them was a really sweet love song. ...'Course they laughed. I laughed, too.","Tells it as a funny story, because it is one. Then remembers that the songs are a secret."
 s4_d_civilian_about_lead_01,かなたがな、あの歌、泣きながら歌てん。音程ガタガタで。……うちの曲、あんなええ曲やったんか、思て。,歌＝うた、泣き＝なき、歌て＝うとて、音程＝おんてい、曲＝きょく、思て＝おもて,"Kanata sang that song while crying, see. All over the place with the pitch. ...I thought, was my song always that good?",She has nearly given away her secret and does not care.
 s4_d_civilian_about_b_01,ゆめか？ 性格悪い、口悪い、目つき悪い。……一緒におって、いっちゃん楽やわ。,性格＝せいかく、口＝くち、目つき＝めつき、悪い＝わるい、一緒＝いっしょ、楽＝らく,"Yume? Bad character, bad mouth, bad look in her eyes. ...There's nobody easier to be around.",Cackling.
 s4_d_civilian_about_c_01,あきらな、昨日、自動ドアに一礼しとった。開けてくれた思たんやて。……もう、うちが嫁にもらうしかないんちゃうか。,昨日＝きのう、自動＝じどう、一礼＝いちれい、開けて＝あけて、思た＝おもた、嫁＝よめ,"Yesterday, Akira bowed to an automatic door. She thought it had opened for her. ...Maybe I've got no choice but to marry her myself.",Exasperated joke. Realises what she said a second too late.

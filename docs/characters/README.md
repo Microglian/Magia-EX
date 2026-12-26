@@ -2,7 +2,7 @@
 
 One sheet per character, named by ID. The fields come from section 7 of the [concept document](../CONCEPT.md).
 
-**Status:** the user has approved schools 1, 2 and 3. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
+**Status:** the user has approved schools 1, 2 and 3, and Yume, Kotori and Hikaru of school 4. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
 
 ## School 3: Hiyorizaka High School
 
@@ -96,7 +96,7 @@ The classic sailor uniform: white top, navy sailor collar with white lines, red 
 
 ## School 4: Saion Academy of Arts [Proposal]
 
-**私立彩音芸術学園** (*Shiritsu Saion Geijutsu Gakuen*), "Saion" for short. The name joins "colour" and "sound". Everyone here is making something, loudly, at all hours: corridors are half painted, somebody is always rehearsing on the stairs, and the magical girl course sits between Theatre and Oil Painting. Other schools do not take its teams seriously. The people in the shelters do.
+**私立彩音芸術学園** (*Shiritsu Saion Geijutsu Gakuen*), "Saion" for short. The name joins "colour" and "sound". Everyone here is making something, loudly, at all hours: corridors are half painted, somebody is always rehearsing on the stairs, and the magical girl course sits between Theatre and Oil Painting. Other schools do not take its teams seriously. Their viewers do.
 
 | ID | Name | Year | Pronoun | Element | Role | Idol colour |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -110,11 +110,11 @@ The classic sailor uniform: white top, navy sailor collar with white lines, red 
 
 The name is from weather forecasts, where くもりのち晴れ means "cloudy, then sunny". The team takes the second half and promises that whatever comes, the sun is after it. *Hare* is also the old word for a festival day.
 
-- **Stream:** 「ハレノチ生中継」, broadcast live from every mission to phones, street screens and shelters.
-- **First song idea:** 「きみの街まで」 (*Kimi no Machi made*, "All the Way to Your Town"), a bright, fast song whose last chorus is written for people singing along in a shelter. Music is on hold, so this is only an idea.
+- **Stream:** 「ハレノチ生中継」, broadcast live from every mission to phones and street screens.
+- **First song idea:** 「きみの街まで」 (*Kimi no Machi made*, "All the Way to Your Town"), a bright, fast song whose last chorus is written for viewers to sing along with at home. Music is on hold, so this is only an idea.
 - **Greeting:** Kanata calls 「くもりのち？」 and everyone, viewers too, answers 「ハレ！」.
 
-**What holds them together.** Kanata believes that if people can see somebody fighting for them, smiling, they will hold on until morning. The other four each had a reason to give up on the stage. None of them has managed to say no to her.
+**What holds them together.** Kanata believes that if people can see somebody fighting for them, smiling, they will feel hopeful too. The other four each meant to refuse her. None of them has managed to say no, and all of them are having more fun than they admit.
 
 ### What they call each other
 

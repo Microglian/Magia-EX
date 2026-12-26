@@ -8,9 +8,9 @@
 
 - **First impression:** talking to a camera that is facing the other way. Glowing with enthusiasm, slightly wrong about most facts.
 - **Airhead, but how:** she mixes up proverbs, forgets whether the stream is running, and answers questions nobody asked. She never misses when someone in the comments sounds lonely.
-- **Surprising truth:** she cannot quite sing in tune. She practises more than anyone, and it stays a little off. Nobody who has heard it from inside a shelter would let her fix it.
-- **Why she does this:** when she was six she spent two nights in a dark shelter. On an old radio, a soldier who sang badly kept singing until morning. She never learned who it was. She wants to be that voice for somebody.
-- **Vulnerable moment:** a night when the viewer count reads zero, because the town's power is out. She keeps singing anyway, and her hands are shaking.
+- **Surprising truth:** she cannot quite sing in tune. She practises more than anyone, and it stays a little off. The viewers love it exactly as it is, and hold up signs when she hits a note.
+- **Why she does this:** she once forgot to switch off her camera and broadcast an entire battle by accident, including the part where she tripped. One comment said 「元気出た」 ("this cheered me up"). She decided on the spot that if one person felt better, everybody should watch, and had founded an idol unit by lunchtime. She has never seen a problem with this reasoning.
+- **Soft spot:** one night the viewer count reads 1, and she performs the full three-hour concert for that one person with all her heart. It was Hikaru, checking the connection. Hikaru cried from the first song to the last.
 - **Likes:** umbrellas she does not need, curry bread, reading every comment. **Dislikes:** silence, leaving anyone out, lemon peel.
 
 ## Relationships
@@ -44,4 +44,4 @@ Pronoun わたし. Bright and breathless: 〜だよっ！, 〜なの！, いっ�
 
 ## Appeal
 
-A radiant airhead who sings off key into the dark, because once somebody did it for her.
+A radiant airhead who is certain that sunshine can be broadcast, and keeps turning out to be right.

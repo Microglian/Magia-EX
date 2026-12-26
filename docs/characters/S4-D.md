@@ -1,4 +1,4 @@
-# S4-D: 轟ことり (Todoroki Kotori) [Proposal]
+# S4-D: 轟ことり (Todoroki Kotori)
 
 - **School and year:** Saion Academy of Arts, second year, 17
 - **Archetype:** the short-tempered Kansai girl, the team's drummer, composer and only source of *tsukkomi*
@@ -8,7 +8,7 @@
 
 - **First impression:** shouting. She is the smallest and the loudest, and somebody has just said something foolish.
 - **Surprising truth:** she writes all the team's songs, including the painfully sweet love songs, and signs them "Anonymous". When asked, she says some idiot left them in the postbox.
-- **Vulnerable moment:** her old band back home in the west broke up over one of her songs. They said it was embarrassing. When Kanata sang a line of it, off key, with tears running down her face, Kotori could not make a joke.
+- **Soft spot:** her old band back home in the west played heavy metal, and the first song she brought them was a love song so sweet that everyone, Kotori included, laughed until rehearsal was over. She put it in a drawer. When Kanata found it and sang it, off key and in happy tears, Kotori could not think of a single joke.
 - **Likes:** *okonomiyaki* with rice, a good comic pause, crowds that clap on the right beat. **Dislikes:** leaving a *boke* unanswered, heights (she keeps this quiet), the word "small".
 
 ## Relationships
@@ -39,10 +39,6 @@ Pronoun うち. Kansai dialect throughout: 〜や, 〜やん, 〜へん, 〜や�
 - **Role:** rhythm keeper and follow-up attacker, Thunder.
 - **Abilities:** 一打入魂 (*Ichida Nyūkon*), one heavy blow whose shock runs along the ground. ビート刻み (*Bīto Kizami*), a song lasting several turns that makes all allies act sooner. ツッコミ (*Tsukkomi*), for a while she automatically follows any ally's attack with one of her own.
 - **EX technique:** 雷鳴ソロ・大轟 (*Raimei Soro: Ōtodoroki*). A drum solo that strikes every enemy once for each action allies have taken since her last turn.
-
-## Second option for this place: the silent composer
-
-**The masked net composer.** A famous anonymous songwriter who has not spoken aloud in public for years. She talks through a tablet with a synthetic voice, and types very rude things very politely. Same role: rhythm and follow-up attacks.
 
 ## Appeal
 
