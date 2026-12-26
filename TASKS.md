@@ -62,26 +62,14 @@ Do not start mass content production (M5) before the user has approved M1 and M4
 
 ## M0 Foundation
 
-### SETUP-03: Export to Windows, Linux and Android
+### SETUP-03: Confirm the Android build on a real phone
 Depends on: none
 
-`export_presets.cfg` holds presets for all three platforms, and the README has the build steps. The Linux build has been started. The Windows build has been made but not started, because no Windows computer was available.
+`.github/workflows/builds.yml` builds all three platforms on every change to `main` and keeps them as downloads. It starts the Windows and Linux builds without graphics. It cannot start the Android build.
 
 - [ ] Choose the Android package name with the user, because it cannot change after release. `com.microglian.magiaex` is provisional
-- [ ] Decide the minimum Android version from Godot 4.8's requirements, and record it in Concept 15
-- [ ] Build for Android, with a debug key kept outside the repository
-- [ ] Start the Windows and Android builds on real devices, or ask the user to
-- **Done when:** all three builds are produced, and each has been started on a real device or emulator, or the README says which was not tested
-
-### SETUP-04: Run tests and builds on GitHub
-Depends on: SETUP-02, SETUP-03
-
-The user wants pull requests merged automatically once appropriate tests and checks pass.
-
-- [x] Run the tests on every pull request (`.github/workflows/tests.yml`)
-- [ ] Build all three platforms on the main branch and keep the builds as downloads
-- [ ] Cache Godot and its export templates
-- **Done when:** a pull request shows a test result, and the main branch gives three downloadable builds
+- [ ] Start the Windows build with graphics and the Android build on a real phone, or ask the user to, and record the results in the README
+- **Done when:** the package name is decided, and all three builds have been played on real devices
 
 ### SETUP-05: Finish the content data system
 Depends on: none

@@ -37,7 +37,9 @@ godot --headless --export-debug Android build/android/MagiaEX.apk
 
 Android also needs the Android SDK and a debug key, set up as in [Godot's guide](https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_android.html). Never put a signing key or its password in this repository.
 
-Tested so far: the Linux build starts. The Windows build is made without errors but has not been started. No Android build has been made yet.
+Every change to `main` also makes all three builds on GitHub. To download them, open the newest finished run on the [Builds page](https://github.com/Microglian/Magia-EX/actions/workflows/builds.yml) and look under **Artifacts**.
+
+Tested so far: the Linux build has been run with graphics. The Windows build starts without graphics but has not been seen on a real computer. The Android build is signed correctly but has not been started.
 
 ## Folders
 

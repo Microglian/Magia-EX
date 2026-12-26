@@ -1,0 +1,139 @@
+name: Builds
+
+# Makes a build for each platform. Download them from the finished run's page.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - .github/workflows/builds.yml
+      - export_presets.cfg
+      - project.godot
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: builds-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GODOT_VERSION: 4.8-stable
+  GODOT_SHA256: df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893
+  TEMPLATES_SHA512: 1a9f118018565249d83751c9278940b08c1c00bf5c02951a55741a122cefed497fe7178832ec3818b3887f7adab03b0e4f07b0526080325292d2a08679f7e307
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/cache@v6
+        id: godot
+        with:
+          path: |
+            ~/godot
+            ~/.local/share/godot/export_templates
+          key: godot-export-${{ env.GODOT_VERSION }}
+
+      - name: Download Godot and its export templates
+        if: steps.godot.outputs.cache-hit != 'true'
+        run: |
+          url="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}"
+          curl -sSfL --retry 3 -o godot.zip "${url}_linux.x86_64.zip"
+          curl -sSfL --retry 3 -o templates.zip "${url}_export_templates.tpz"
+          echo "$GODOT_SHA256  godot.zip" | sha256sum --check
+          echo "$TEMPLATES_SHA512  templates.zip" | sha512sum --check
+          unzip -q godot.zip -d ~/godot
+          folder=~/.local/share/godot/export_templates/${GODOT_VERSION/-/.}
+          mkdir -p "$folder"
+          unzip -q -j templates.zip templates/version.txt templates/android_debug.apk \
+            templates/linux_release.x86_64 templates/windows_release_x86_64.exe -d "$folder"
+          rm godot.zip templates.zip
+
+      # This key only marks test builds. Keeping it lets a new test build install
+      # over an old one. The key for the real release must never be stored here.
+      - uses: actions/cache@v6
+        id: key
+        with:
+          path: ~/debug.keystore
+          key: android-debug-key-1
+
+      - name: Make a debug key
+        if: steps.key.outputs.cache-hit != 'true'
+        run: >
+          keytool -genkeypair -keystore ~/debug.keystore -storepass android -keypass android
+          -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000
+          -dname "CN=Android Debug,O=Android,C=US"
+
+      - name: Export
+        run: |
+          export GODOT_ANDROID_KEYSTORE_DEBUG_PATH=~/debug.keystore
+          export GODOT_ANDROID_KEYSTORE_DEBUG_USER=androiddebugkey
+          export GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD=android
+          mkdir -p ~/.config/godot build/windows build/linux build/android
+          cat > ~/.config/godot/editor_settings-4.8.tres <<END
+          [gd_resource type="EditorSettings" format=3]
+
+          [resource]
+          export/android/android_sdk_path = "$ANDROID_HOME"
+          export/android/java_sdk_path = "$JAVA_HOME_17_X64"
+          END
+          godot=~/godot/Godot_v${GODOT_VERSION}_linux.x86_64
+          "$godot" --headless --import
+          (
+            "$godot" --headless --export-release Windows build/windows/MagiaEX.exe
+            "$godot" --headless --export-release Linux build/linux/MagiaEX.x86_64
+            "$godot" --headless --export-debug Android build/android/MagiaEX.apk
+          ) 2>&1 | tee export.log
+          ! grep -E "^(SCRIPT )?ERROR" export.log
+
+      - name: Linux build starts
+        run: |
+          cd "$RUNNER_TEMP"
+          timeout 60 "$GITHUB_WORKSPACE/build/linux/MagiaEX.x86_64" --headless --quit-after 60 2>&1 | tee start.log
+          ! grep -E "^(SCRIPT )?ERROR" start.log
+
+      - name: Android build is signed and complete
+        run: |
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$tools/apksigner" verify --verbose build/android/MagiaEX.apk
+          "$tools/aapt2" dump badging build/android/MagiaEX.apk | grep -E "^package|[sS]dkVersion|native-code"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: MagiaEX-windows
+          path: build/windows/
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: MagiaEX-linux
+          path: build/linux/
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: MagiaEX-android
+          path: build/android/
+          if-no-files-found: error
+
+  windows-start:
+    name: Windows build starts
+    needs: build
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: MagiaEX-windows
+
+      - name: Start the game without graphics
+        run: |
+          $game = Start-Process .\MagiaEX.exe -ArgumentList '--headless','--quit-after','60','--log-file','start.log' -PassThru
+          if (-not $game.WaitForExit(60000)) { $game.Kill(); throw 'The game did not close.' }
+          Get-Content start.log
+          if ($game.ExitCode -ne 0) { throw "The game ended with code $($game.ExitCode)." }
+          if (Select-String -Path start.log -Pattern '^(SCRIPT )?ERROR') { throw 'The game reported errors.' }
