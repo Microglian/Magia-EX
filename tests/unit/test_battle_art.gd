@@ -51,6 +51,12 @@ func test_pose_on_the_same_canvas_keeps_its_scale() -> void:
 	assert_almost_eq(_measure(other, Rect2i(0, 0, 90, 90)).x, 1.0, 0.001)
 
 
+func test_every_unit_has_an_icon() -> void:
+	CharacterArt.clear_cache()
+	for unit: UnitData in Content.units():
+		assert_gt(CharacterArt.icon(unit).get_width(), 0, unit.id)
+
+
 func test_empty_picture_does_not_crash() -> void:
 	assert_not_null(BattleArt.from_image(_picture(Vector2i(10, 10), Rect2i())))
 

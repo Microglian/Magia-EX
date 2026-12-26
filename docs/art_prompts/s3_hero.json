@@ -60,5 +60,11 @@
         "note": "Good on the first run. Same girl, costume and staff as the front. The sun ornament is hidden from this side."
       }
     ]
+  },
+  "form_1/icon": {
+    "chosen_run": null,
+    "sha256": "286310f6eb91a3a13fe1a7c5bcb89ec35e8d8bbe175134ab3c82e630941adf8e",
+    "runs": [],
+    "cut_from": "form_1/battle_front.png at 222,75, 330 pixels wide"
   }
 }

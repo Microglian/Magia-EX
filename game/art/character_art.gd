@@ -12,6 +12,7 @@ const ENEMIES: String = "res://assets/enemies/"
 const MAX_SIDE: int = 1024
 
 static var _cache: Dictionary[String, BattleArt] = {}
+static var _icons: Dictionary[String, Texture2D] = {}
 
 
 static func folder(unit: UnitData) -> String:
@@ -42,8 +43,27 @@ static func battle(unit: UnitData, is_back: bool, pose: String = "") -> BattleAr
 	return art
 
 
+## Her face, from icon.png, or cut from the battle picture if there is no icon.
+static func icon(unit: UnitData) -> Texture2D:
+	var file: String = folder(unit) + "icon.png"
+	if _icons.has(file):
+		return _icons[file]
+	var image: Image = load_image(file)
+	if image:
+		image.generate_mipmaps()
+		_icons[file] = ImageTexture.create_from_image(image)
+	else:
+		var art: BattleArt = battle(unit, false)
+		var atlas := AtlasTexture.new()
+		atlas.atlas = art.texture
+		atlas.region = art.face()
+		_icons[file] = atlas
+	return _icons[file]
+
+
 static func clear_cache() -> void:
 	_cache.clear()
+	_icons.clear()
 
 
 ## The picture's pixels, or null if there is no such file.

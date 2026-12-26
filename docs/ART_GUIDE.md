@@ -31,7 +31,7 @@ Character folders use the IDs from the concept document in lowercase, with `_` i
 
 **Enemies** use the same file names, but have no form folders: `assets/enemies/ghoul_crawler/battle_front.png`.
 
-Not every picture has to exist. A missing pose uses the normal front or back picture, a missing back uses the front, and a missing front shows a simple placeholder.
+Not every picture has to exist. A missing pose uses the normal front or back picture, a missing back uses the front, a missing icon is cut from the front, and a missing front shows a simple placeholder.
 
 ## Swapping a picture
 
@@ -87,7 +87,8 @@ The user has chosen [PixAI](https://pixai.art) to make the art. **Credits are li
 5. Write down what was good or wrong: `python3 tools/art/pixai.py note s3_hero form_1/battle_front --run 1 "..."`.
 6. For other pictures of the same girl, add a finished one as a reference, so that she looks the same: `--reference form_1/battle_front:1`. A reference cannot be combined with `--negative`.
 7. Put the best one in the game: `python3 tools/art/pixai.py choose s3_hero form_1/battle_front --run 1`. This removes the background. It refuses to replace a picture that the user swapped in.
-8. Commit the picture together with `docs/art_prompts/`.
+8. Cut her icon from the front picture, which costs no credits: `python3 tools/art/pixai.py icon s3_hero form_1 --box 222,75,330`. The numbers are the left edge, top edge and size of a square around her face.
+9. Open the project in Godot once, then commit the pictures and their `.import` files together with `docs/art_prompts/`.
 
 At 768 x 1280 with Tsubaki 3.5 in pro mode, a run costs 4,000 credits, or 4,900 with one reference picture. PixAI deletes pictures after a while, so download them right away. If a download fails, use `fetch`, which costs nothing. The PixAI key is never written in the repository or in a chat.
 

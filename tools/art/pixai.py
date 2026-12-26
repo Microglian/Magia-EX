@@ -8,6 +8,7 @@ on credits, which this script enforces.
   fetch    <character> <picture> --run N     Downloads a run again. Costs nothing.
   note     <character> <picture> --run N TEXT
   choose   <character> <picture> --run N     Puts a run in the game.
+  icon     <character> <form> --box X,Y,SIZE  Cuts icon.png from her front picture. Costs nothing.
   render   <character>                       Rewrites the readable prompt list.
 
 <character> is a folder in assets/characters, such as s3_hero. <picture> is a form and a
@@ -102,6 +103,8 @@ class Record:
         ]
         for picture, entry in self.pictures.items():
             lines += ["", f"## {picture}.png"]
+            if entry.get("cut_from"):
+                lines += ["", f"Cut from {entry['cut_from']}."]
             for run in entry["runs"]:
                 chosen = " (in the game)" if run["run"] == entry["chosen_run"] else ""
                 lines += [
@@ -233,13 +236,34 @@ def cut_out(path):
     return picture.crop((box[0] - margin, box[1] - margin, box[2] + margin, box[3] + margin))
 
 
+def safe_target(record, picture, force=False):
+    """Where a picture belongs in the game. Fails if the user has put their own there."""
+    record.runs(picture)
+    target = record.root / "assets" / "characters" / record.character / f"{picture}.png"
+    if target.exists() and not force:
+        if hashlib.sha256(target.read_bytes()).hexdigest() != record.pictures[picture]["sha256"]:
+            raise PixaiError(f"{target} was changed or added by hand, probably by the user. Ask before replacing it.")
+    return target
+
+
+def make_icon(record, form, box, force=False):
+    from PIL import Image
+    x, y, side = box
+    picture = f"{form}/icon"
+    target = safe_target(record, picture, force)
+    front = Image.open(target.with_name("battle_front.png"))
+    front.crop((x, y, x + side, y + side)).resize((256, 256), Image.LANCZOS).save(target)
+    entry = record.pictures[picture]
+    entry["sha256"] = hashlib.sha256(target.read_bytes()).hexdigest()
+    entry["cut_from"] = f"{form}/battle_front.png at {x},{y}, {side} pixels wide"
+    record.save()
+    return target
+
+
 def choose(record, picture, number, source, make=cut_out, force=False):
     record.run(picture, number)
     entry = record.pictures[picture]
-    target = record.root / "assets" / "characters" / record.character / f"{picture}.png"
-    if target.exists() and not force:
-        if hashlib.sha256(target.read_bytes()).hexdigest() != entry["sha256"]:
-            raise PixaiError(f"{target} was changed or added by hand, probably by the user. Ask before replacing it.")
+    target = safe_target(record, picture, force)
     needs_cutout = not picture.endswith(("/gacha", "/icon", "/cutin"))
     if needs_cutout:
         result = make(source)
@@ -256,11 +280,12 @@ def choose(record, picture, number, source, make=cut_out, force=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("command", choices=["generate", "fetch", "note", "choose", "render"])
+    parser.add_argument("command", choices=["generate", "fetch", "note", "choose", "icon", "render"])
     parser.add_argument("character")
     parser.add_argument("picture", nargs="?")
     parser.add_argument("text", nargs="?", default="")
     parser.add_argument("--run", type=int)
+    parser.add_argument("--box", help="left edge, top edge and size in pixels, such as 222,75,330")
     parser.add_argument("--prompt-file", type=pathlib.Path)
     parser.add_argument("--negative", default="")
     parser.add_argument("--model", choices=list(MODELS), default="Tsubaki 3.5")
@@ -279,6 +304,11 @@ def main():
             return
         if not options.picture:
             parser.error("name the picture, such as form_1/battle_front")
+        if options.command == "icon":
+            if not options.box:
+                parser.error("icon needs --box")
+            print(make_icon(record, options.picture, tuple(map(int, options.box.split(","))), options.force))
+            return
         folder = options.out / options.character / options.picture
         if options.command == "generate":
             if not options.prompt_file:

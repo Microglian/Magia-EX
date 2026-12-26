@@ -91,3 +91,7 @@ In the hand on the left side of the picture she holds the same long white and go
 
 Background: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.
 ```
+
+## form_1/icon.png
+
+Cut from form_1/battle_front.png at 222,75, 330 pixels wide.
