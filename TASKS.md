@@ -56,7 +56,7 @@ Why it matters and what a new agent needs to know.
 | **M5 Content** | All six schools, enemies, stories and memory modes |
 | **M6 Release** | Balanced, polished and packaged |
 
-Do not start mass content production (M5) before the user has approved M1 and M4. The writing and design tasks at the start of M5 can begin at any time. `CHAR-10` and `ENEMY-10` are needed for M2, so do those early.
+Do not start mass content production (M5) before the user has approved M1 and M4. The writing and design tasks at the start of M5 can begin at any time. `ENEMY-10` is needed for M2, so do it early.
 
 ---
 
@@ -337,14 +337,16 @@ See Concept 9. Soldiers cannot be controlled directly.
 - **Done when:** a test shows soldiers changing target after a priority ability, only when they are able to attack it
 
 ### CHAR-01: Create school 3's playable team
-Depends on: ABIL-01, CHAR-10
+Depends on: ABIL-01
 
 School 3 is the learning route: clear roles and good recovery. See Concept 8.
 
 - [ ] Create units for `S3-HERO`, `S3-LANCER`, `S3-BRAINS`, `S3-BRAWN` and `S3-HEART`
 - [ ] Include healing, shields, revival and the once-per-battle turn reversal
 - [ ] Give each an EX technique and at least 2 alternative abilities
-- [ ] Give at least two of them a second form
+- [ ] Give at least two of them a second form. The sheets in `docs/characters/` outline abilities, and second forms for the hero and lancer
+- [ ] Write voice lines for each second form, using the magical slots in `docs/voice/slots.csv`
+- [ ] If an ability's name or effect changes, change its voice line too, and tell the user if that line was already recorded
 - **Done when:** the validator passes, each ability is tested, and no two units play the same way
 
 ### ENEMY-01: Create the first area's enemies and witch boss
@@ -480,12 +482,17 @@ Depends on: ART-02, CHAR-01, ENEMY-01
 ### AUDIO-01: Build audio and set its direction
 Depends on: SETUP-07
 
-- [ ] Ask the user how music and Japanese voices will be produced (Q13)
-- [ ] Build music, effects, ambience and voice playback with separate volumes
-- [ ] Define the list of voice lines each unit needs, such as transformation, abilities, EX technique, injury, victory, home screen and gacha
-- [ ] Write voice scripts in Japanese with translations, and have the Japanese checked by a fluent speaker
-- [ ] Add a battle theme, a menu theme and basic effects
-- **Done when:** one character is fully voiced in Japanese or has placeholders in every slot, and the volumes work
+The user finds the voice acting, and agents write the lines. Music is on hold until the user asks for it, so do not make or search for any. `docs/voice/README.md` explains the scripts, line IDs and recordings.
+
+- [x] Define the list of voice lines each unit needs (`docs/voice/slots.csv`)
+- [ ] Have school 3's Japanese lines checked by a fluent speaker before recording. A voice actor's corrections count
+- [ ] Build effects, ambience and voice playback with separate volumes, and a music channel for later
+- [ ] Play `assets/voice/<character>/<line ID>.wav` when its situation happens, choosing among numbered versions, and stay silent if the file is missing
+- [ ] Make the most important line win when several happen at once, such as an ally losing her last form over an ordinary hit
+- [ ] Show the English meaning as a subtitle, using translation keys made from the script files
+- [ ] Choose compressed import settings for recordings, to keep the Android build small
+- [ ] Add basic sound effects
+- **Done when:** a recording placed in the folder plays in the right situation with its subtitle, a missing one causes no error, and the volumes work
 
 ### STORY-02: Build the manga reader
 Depends on: SETUP-07
@@ -519,20 +526,10 @@ Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
 
 ### Design and writing (can begin at any time)
 
-### CHAR-10: Write school 3's character sheets
-Depends on: none
-
-Use the sheet in Concept 7 and the school details in Concept 8. Follow this order for every school: propose, get the user's approval, then record it in `docs/characters/<ID>.md`.
-
-- [ ] Write sheets for the hero, lancer, brains, brawn and heart
-- [ ] Develop the lancer's trust in the hero, and her disagreements with the hero's way of doing things
-- [ ] Give the brawn tomboy and feminine sides, if she is written as a tomboy
-- [ ] Propose names for the school and characters
-- [ ] Outline forms and combat roles
-- **Done when:** the user has approved all five
-
 ### CHAR-11: Write school 1's character sheets
 Depends on: none
+
+School 3 is finished and shows the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
 
 - [ ] Write the student morals committee head and the student council president in full
 - [ ] Propose the three weirdos the president brought, at least 2 options for each
@@ -703,8 +700,10 @@ Split this into one task per school when it begins.
 ### AUDIO-02: Produce the remaining music and voices
 Depends on: AUDIO-01, QA-01
 
+- [ ] Ask the user whether music is still on hold
 - [ ] Create a battle theme for each school, boss themes, insert songs for school 4, and an opening theme
-- [ ] Produce Japanese voices for every unit and witch
+- [ ] Write voice scripts for every other unit, once her sheet is approved, and for every witch, with a separate set of slots for enemies. The user finds the voice acting
+- [ ] Add the user's recordings, and list what is missing
 - [ ] Have a fluent speaker check all the Japanese
 - **Done when:** no placeholder audio remains
 
