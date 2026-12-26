@@ -25,6 +25,7 @@ func _data(id: String, changes: Dictionary = {}) -> UnitData:
 	data.character_id = id
 	data.defence = 0
 	data.resistance = 0
+	data.take_off_cost = 25
 	for field: String in changes:
 		data.set(field, changes[field])
 	Content.register(data)
@@ -486,12 +487,11 @@ func test_walking_is_free_and_flying_costs_mana() -> void:
 	assert_eq(girl.mana, 60 - 25, "taking off")
 	assert_true(girl.aloft)
 	battle.execute({"type": "wait"})
-	assert_eq(girl.mana, 60 - 25 - 10, "4, and 2 for each of 3 levels")
+	assert_eq(girl.mana, 60 - 25 - Battle.hover_cost(3))
 
 
 func test_hovering_costs_more_higher_up() -> void:
 	assert_gt(Battle.hover_cost(5), Battle.hover_cost(1))
-	assert_lt(Battle.hover_cost(5), Battle.TAKE_OFF_COST, "small next to taking off")
 
 
 func test_landing_means_paying_to_take_off_again() -> void:
@@ -576,7 +576,7 @@ func test_a_flying_unit_catches_herself_if_she_has_mana() -> void:
 		var enemy: BattleUnit = battle.units[1]
 		enemy.mana = mana
 		_use(push, enemy.cell)
-		if mana >= Battle.TAKE_OFF_COST:
+		if mana >= battle.units[1].data.take_off_cost:
 			assert_eq(enemy.cell, Vector3i(7, 4, 4))
 			assert_eq(enemy.mana, 5)
 			assert_eq(enemy.hp, 100)

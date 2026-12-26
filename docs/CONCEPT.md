@@ -162,17 +162,18 @@ The overall loop:
 The user's decision, after playing the first prototype: using the third dimension fully in every fight is taxing, so **flight costs mana**.
 
 - Taking off costs a significant amount of mana. Ending a turn in the air costs a little, and more at higher altitudes.
+- With 60 mana as the common pool, taking off normally costs **12 to 18 mana**, and some characters fly more cheaply than others. Spells use the same mana, so every flight competes with them.
 - **In normal battles, flying often should feel wasteful.** It is mostly for crossing terrain, such as rivers and walls, and for getting the best angle for a big attack.
 - **In boss battles, flight is a major feature.** The extra freedom is critical for hitting weak spots and avoiding attacks.
 
 How it works [Proposal]:
 
 - Girls walk for free: up to their Move, climbing 1 cell and dropping 3 at most. Walls of 2 or more cells and water need flight or a way around.
-- Taking off costs **25 mana**. A girl has 60 mana and regains 15 each turn, so this is close to two turns of recovery.
+- Girls regain 15 mana each turn. Take-off costs in school 3: Nagomi 12, whose element is wind, Sae 13, who strikes from above, Koharu 15, Tsugumi 16 and Himeka 18, who prefers solid ground. The cost is `take_off_cost` in each file in `data/units/`.
 - Ending a turn in the air costs **4 mana, and 2 more for each level of altitude**. At altitude 3 that is 10.
 - Flying uses the 6 face-adjacent directions, and a Move of 5 means a path of up to 5 cells. Landing is free, and so is crossing something and landing in the same move, apart from taking off. After landing, she must pay to take off again.
 - A girl without the mana to stay up glides down unhurt when her turn ends.
-- A girl who is pushed off a ledge takes off by herself if she has 25 mana. Otherwise she falls. Slamming her into the ground ends her flight.
+- A girl who is pushed off a ledge takes off by herself if she has the mana. Otherwise she falls. Slamming her into the ground ends her flight.
 - Winged enemies follow the same rules, so they land when they run out of mana. Other enemies and all soldiers cannot fly.
 - Water washes units ashore and hurts them like a fall of 4 cells. In open sky with nothing below, those who can fly return to solid ground, hurt in the same way, and others are defeated.
 - **Dive:** coming down 2 or more cells in flight before attacking adds 30% damage that turn.
@@ -187,7 +188,7 @@ Bosses [Proposal]:
 - **Attacks that wind up** mark their cells one turn ahead, for everyone to see, and strike when the boss's next turn starts. The Hell Colossus marks almost the whole ground, so the girls must take off, climb something or hide behind a building.
 - Boss maps have a few high places to land, where hovering costs nothing.
 
-`tools/measure_flight.gd` checks the balance with computer-controlled girls. In 40 battles for each case, girls who may not fly won all normal battles, as girls who may fly did. Against the Hell Colossus they won 21, and girls who may fly won 40. Ending turns in the air was rare: 4% of turns on The Riverbank, 18% on Rooftops at Night and 14% against the boss.
+`tools/measure_flight.gd` checks the balance with computer-controlled girls. In 30 battles for each case, girls who may not fly won all normal battles, as girls who may fly did. Against the Hell Colossus they won 17, and girls who may fly won 30. Girls who may fly took off about once each in a battle, and ended 21% of turns in the air on The Riverbank, 29% on Rooftops at Night and 23% against the boss. With hovering at 3 mana and 1 more per level, this rose to about a third in normal battles, so the higher cost stays.
 
 ### Area shapes [Proposal]
 

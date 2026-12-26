@@ -133,7 +133,7 @@ Attack {attack}  Magic {magic}
 Defence {defence}  Resistance {resistance}
 Speed {speed}  Move {move}"
 INFO_FLYING,In the air
-INFO_CAN_FLY,"On the ground, can fly"
+INFO_CAN_FLY,"On the ground, takes off for {cost} mana"
 INFO_GROUNDED,Walks on surfaces
 INFO_WEAK_SPOT,"Weak spot: the top. Attack it from the same altitude or above."
 INFO_WINDING_UP,"Next turn: {ability} strikes the marked cells"

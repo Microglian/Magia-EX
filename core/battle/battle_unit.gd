@@ -17,7 +17,7 @@ var is_target: bool = false
 var cell: Vector3i
 ## A horizontal direction.
 var facing: Vector3i = Vector3i(0, 0, 1)
-## In the air by its own power, which costs mana. See Battle.TAKE_OFF_COST.
+## In the air by its own power, which costs mana. See UnitData.take_off_cost.
 var aloft: bool = false
 ## A unit that was knocked upwards and falls when its turn starts.
 var airborne: bool = false
@@ -124,6 +124,11 @@ func move() -> int:
 
 func can_fly() -> bool:
 	return data.movement == MoveMap.Mode.FLY
+
+
+## True if she is flying or has the mana to start.
+func can_be_aloft() -> bool:
+	return can_fly() and (aloft or mana >= data.take_off_cost)
 
 
 func cells() -> Array[Vector3i]:

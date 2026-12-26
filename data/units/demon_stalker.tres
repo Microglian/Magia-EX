@@ -19,3 +19,4 @@ move = 6
 ability_ids = PackedStringArray("demon_rake", "demon_screech")
 passive_ids = PackedStringArray()
 ai_id = "hunter"
+take_off_cost = 12

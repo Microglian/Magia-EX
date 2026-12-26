@@ -18,9 +18,6 @@ enum Result { ONGOING, WON, LOST }
 const PLAYER: int = 0
 const ENEMY: int = 1
 
-## Mana to leave the ground. Flying is for crossing obstacles, for the right angle on a
-## big attack, and for bosses.
-const TAKE_OFF_COST: int = 25
 ## Mana to end a turn in the air, and more for each level of altitude.
 const HOVER_COST: int = 4
 const HOVER_COST_PER_ALTITUDE: int = 2
@@ -213,7 +210,7 @@ func side_units(side: int) -> Array[BattleUnit]:
 
 ## Mana to be in this cell when her turn ends, if she gets there by flying.
 func flight_cost(unit: BattleUnit, to: Vector3i) -> int:
-	var cost: int = 0 if unit.aloft else TAKE_OFF_COST
+	var cost: int = 0 if unit.aloft else unit.data.take_off_cost
 	if not grid.body_has_footing(to, unit.data.body):
 		cost += hover_cost(to.y)
 	return cost
@@ -234,7 +231,7 @@ func move_map(unit: BattleUnit, move: int = -1, ignore_mana: bool = false) -> Mo
 		grid, unit.id, unit.cell, unit.data.body, MoveMap.Mode.GROUND,
 		0 if unit.aloft else distance, friends
 	)
-	if unit.can_fly() and (unit.aloft or ignore_mana or unit.mana >= TAKE_OFF_COST):
+	if unit.can_be_aloft() or (unit.can_fly() and ignore_mana):
 		var flight: MoveMap = MoveMap.build(
 			grid, unit.id, unit.cell, unit.data.body, MoveMap.Mode.FLY, distance, friends
 		)
@@ -250,7 +247,7 @@ func threatens(unit: BattleUnit) -> Callable:
 	if not unit.data.ability_ids.is_empty():
 		var basic: AbilityData = Content.ability(unit.data.ability_ids[0])
 		attack_range = basic.reach if basic.aim == AbilityData.Aim.DIRECTION else basic.attack_range
-	if unit.can_fly() and (unit.aloft or unit.mana >= TAKE_OFF_COST):
+	if unit.can_be_aloft():
 		var total: int = unit.move() + attack_range
 		return func(cell: Vector3i) -> bool: return unit.distance_to_cell(cell) <= total
 	# Walkers cannot simply go up, so look at where they can really stand.
@@ -300,7 +297,7 @@ func can_target(unit: BattleUnit, ability: AbilityData, target: Vector3i) -> boo
 			var is_warp: bool = ability.effects.any(func(effect: EffectData) -> bool:
 				return effect.kind == EffectData.Kind.MOVE and effect.push == EffectData.Push.CASTER_TO_CELL)
 			if is_warp and not unit.aloft and not grid.body_has_footing(target, unit.data.body):
-				if unit.mana < ability.mana_cost + TAKE_OFF_COST:
+				if unit.mana < ability.mana_cost + unit.data.take_off_cost:
 					return false
 	return unit.distance_to_cell(target) <= ability.attack_range and (
 		not ability.needs_sight or can_unit_see(unit, target)
@@ -524,9 +521,9 @@ func _go(unit: BattleUnit, to: Vector3i, flies: bool) -> void:
 
 
 func _take_off(unit: BattleUnit) -> void:
-	unit.mana -= TAKE_OFF_COST
+	unit.mana -= unit.data.take_off_cost
 	unit.aloft = true
-	_emit("took_off", {"unit": unit.id, "mana": unit.mana, "cost": TAKE_OFF_COST})
+	_emit("took_off", {"unit": unit.id, "mana": unit.mana, "cost": unit.data.take_off_cost})
 
 
 func _use_ability(command: Dictionary, skip_wind_up: bool = false) -> String:
@@ -1090,7 +1087,7 @@ func _push(source: BattleUnit, target: BattleUnit, effect: EffectData) -> void:
 		path.append(target.cell)
 		left -= 1
 	if direction == Vector3i.UP:
-		var catches_herself: bool = target.can_fly() and (target.aloft or target.mana >= TAKE_OFF_COST)
+		var catches_herself: bool = target.can_be_aloft()
 		target.airborne = path.size() > 1 and not catches_herself or target.airborne
 	elif direction == Vector3i.DOWN and grid.body_has_footing(target.cell, target.data.body):
 		target.airborne = false
@@ -1183,7 +1180,7 @@ func _settle(unit: BattleUnit) -> void:
 		return
 	if grid.body_has_footing(unit.cell, unit.data.body):
 		unit.aloft = false
-	elif unit.can_fly() and not unit.aloft and unit.mana >= TAKE_OFF_COST:
+	elif not unit.aloft and unit.can_be_aloft():
 		_take_off(unit)
 	elif not unit.aloft:
 		_drop(unit)

@@ -15,6 +15,8 @@ enum Family { MAGICAL_GIRL, SOLDIER, GHOUL, DEMON, WITCH }
 @export var element: Element = Element.NONE
 ## FLY means that the unit can fly by spending mana. It walks otherwise.
 @export var movement: MoveMap.Mode = MoveMap.Mode.FLY
+## Mana to leave the ground. Usually 12 to 18, and lower for girls at home in the air.
+@export var take_off_cost: int = 15
 ## Cells filled: width, height, depth.
 @export var body: Vector3i = Vector3i.ONE
 ## Cells of the body, counted from its lowest corner, where attacks hurt far more.
