@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AiData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ai_data.gd" id="1_2umng"]
+
+[resource]
+script = ExtResource("1_2umng")
+id = "caster"
+disrupt = 1.4
+liked_distance = 4
+keep_distance = 1.0

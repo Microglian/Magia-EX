@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_v8avg"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_35ctd"]
+
+[sub_resource type="Resource" id="Resource_g7vbj"]
+script = ExtResource("1_v8avg")
+power = 50
+
+[sub_resource type="Resource" id="Resource_jibog"]
+script = ExtResource("1_v8avg")
+kind = 4
+push = 3
+distance = 3
+
+[resource]
+script = ExtResource("2_35ctd")
+id = "ghoul_drag"
+name_key = "ABILITY_GHOUL_DRAG"
+attack_range = 4
+cooldown = 2
+effects = Array[ExtResource("1_v8avg")]([SubResource("Resource_g7vbj"), SubResource("Resource_jibog")])

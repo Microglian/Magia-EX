@@ -1,0 +1,101 @@
+[gd_resource type="Resource" script_class="MapData" format=3]
+
+[ext_resource type="Script" path="res://core/data/map_block.gd" id="1_4xskf"]
+[ext_resource type="Script" path="res://core/data/map_unit.gd" id="2_vab7n"]
+[ext_resource type="Script" path="res://core/data/battle_objective.gd" id="3_ydxy6"]
+[ext_resource type="Script" path="res://core/data/map_data.gd" id="4_2lc7x"]
+
+[sub_resource type="Resource" id="Resource_6wxh4"]
+script = ExtResource("1_4xskf")
+from = Vector3i(4, 2, 4)
+to = Vector3i(8, 2, 8)
+durability = 80
+
+[sub_resource type="Resource" id="Resource_akjdj"]
+script = ExtResource("1_4xskf")
+from = Vector3i(6, 3, 6)
+to = Vector3i(6, 4, 6)
+durability = 60
+
+[sub_resource type="Resource" id="Resource_db5xl"]
+script = ExtResource("1_4xskf")
+from = Vector3i(0, 4, 0)
+to = Vector3i(3, 4, 3)
+durability = 80
+
+[sub_resource type="Resource" id="Resource_q7bxe"]
+script = ExtResource("1_4xskf")
+from = Vector3i(9, 1, 0)
+to = Vector3i(12, 1, 3)
+durability = 80
+
+[sub_resource type="Resource" id="Resource_c847l"]
+script = ExtResource("1_4xskf")
+kind = 2
+from = Vector3i(4, 3, 3)
+to = Vector3i(5, 3, 3)
+durability = 30
+
+[sub_resource type="Resource" id="Resource_byij8"]
+script = ExtResource("1_4xskf")
+from = Vector3i(1, 1, 9)
+to = Vector3i(3, 1, 11)
+durability = 80
+
+[sub_resource type="Resource" id="Resource_t2v5b"]
+script = ExtResource("1_4xskf")
+from = Vector3i(9, 5, 8)
+to = Vector3i(11, 5, 10)
+durability = 80
+
+[sub_resource type="Resource" id="Resource_3nn1n"]
+script = ExtResource("1_4xskf")
+kind = 2
+from = Vector3i(8, 2, 3)
+to = Vector3i(8, 2, 3)
+durability = 30
+
+[sub_resource type="Resource" id="Resource_7yqov"]
+script = ExtResource("2_vab7n")
+unit_id = "ghoul_crawler"
+cell = Vector3i(5, 3, 4)
+
+[sub_resource type="Resource" id="Resource_u32r7"]
+script = ExtResource("2_vab7n")
+unit_id = "ghoul_crawler"
+cell = Vector3i(8, 3, 5)
+
+[sub_resource type="Resource" id="Resource_gd0pg"]
+script = ExtResource("2_vab7n")
+unit_id = "ghoul_spitter"
+cell = Vector3i(2, 5, 2)
+
+[sub_resource type="Resource" id="Resource_ghf2a"]
+script = ExtResource("2_vab7n")
+unit_id = "ghoul_spitter"
+cell = Vector3i(10, 2, 2)
+
+[sub_resource type="Resource" id="Resource_befsk"]
+script = ExtResource("2_vab7n")
+unit_id = "demon_stalker"
+cell = Vector3i(5, 7, 1)
+
+[sub_resource type="Resource" id="Resource_d1y48"]
+script = ExtResource("2_vab7n")
+unit_id = "demon_stalker"
+cell = Vector3i(8, 5, 1)
+
+[sub_resource type="Resource" id="Resource_4mqba"]
+script = ExtResource("3_ydxy6")
+
+[resource]
+script = ExtResource("4_2lc7x")
+id = "open_sky"
+name_key = "MAP_OPEN_SKY"
+size = Vector3i(13, 9, 13)
+has_floor = false
+theme = "sky"
+blocks = Array[ExtResource("1_4xskf")]([SubResource("Resource_6wxh4"), SubResource("Resource_akjdj"), SubResource("Resource_db5xl"), SubResource("Resource_q7bxe"), SubResource("Resource_c847l"), SubResource("Resource_byij8"), SubResource("Resource_t2v5b"), SubResource("Resource_3nn1n")])
+player_cells = Array[Vector3i]([Vector3i(6, 3, 11), Vector3i(4, 3, 12), Vector3i(8, 3, 12), Vector3i(5, 2, 11), Vector3i(7, 2, 12)])
+enemies = Array[ExtResource("2_vab7n")]([SubResource("Resource_7yqov"), SubResource("Resource_u32r7"), SubResource("Resource_gd0pg"), SubResource("Resource_ghf2a"), SubResource("Resource_befsk"), SubResource("Resource_d1y48")])
+objective = SubResource("Resource_4mqba")

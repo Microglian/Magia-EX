@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AiData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ai_data.gd" id="1_kndli"]
+
+[resource]
+script = ExtResource("1_kndli")
+id = "protector"
+support = 1.4
+liked_distance = 2
+keep_distance = 1.0
+stay_together = 1.0

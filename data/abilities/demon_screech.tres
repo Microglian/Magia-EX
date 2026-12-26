@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_xs2ke"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_folsd"]
+
+[sub_resource type="Resource" id="Resource_pkvgc"]
+script = ExtResource("1_xs2ke")
+power = 50
+stat = 1
+
+[sub_resource type="Resource" id="Resource_bl2hi"]
+script = ExtResource("1_xs2ke")
+kind = 3
+status_id = "speed_down"
+turns = 2
+
+[resource]
+script = ExtResource("2_folsd")
+id = "demon_screech"
+name_key = "ABILITY_DEMON_SCREECH"
+aim = 0
+shape = 7
+reach = 2
+mana_cost = 25
+cooldown = 3
+is_spell = true
+effects = Array[ExtResource("1_xs2ke")]([SubResource("Resource_pkvgc"), SubResource("Resource_bl2hi")])

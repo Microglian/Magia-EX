@@ -1,0 +1,33 @@
+class_name UnitData
+extends Resource
+## The playable version of one magical girl form, or an enemy or soldier.
+
+enum Element { NONE, FLAME, WATER, WIND, THUNDER, LIGHT, DARK }
+enum Family { MAGICAL_GIRL, SOLDIER, GHOUL, DEMON, WITCH }
+
+@export var id: String
+@export var name_key: String
+@export var family: Family = Family.MAGICAL_GIRL
+## Units with the same character ID are forms of the same girl.
+@export var character_id: String
+@export var form_id: String = "form_1"
+@export var rarity: int = 4
+@export var element: Element = Element.NONE
+@export var movement: MoveMap.Mode = MoveMap.Mode.FLY
+## Cells filled: width, height, depth.
+@export var body: Vector3i = Vector3i.ONE
+
+@export var max_hp: int = 100
+@export var attack: int = 20
+@export var magic: int = 20
+@export var defence: int = 20
+@export var resistance: int = 20
+@export var speed: int = 100
+@export var move: int = 5
+@export var max_mana: int = 60
+@export var mana_regen: int = 15
+
+## In the order shown to the player. The first is the basic attack.
+@export var ability_ids: PackedStringArray = []
+@export var passive_ids: PackedStringArray = []
+@export var ai_id: String = "ranged"

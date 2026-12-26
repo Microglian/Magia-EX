@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_d6tyq"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_rj155"]
+
+[sub_resource type="Resource" id="Resource_337sc"]
+script = ExtResource("1_d6tyq")
+
+[resource]
+script = ExtResource("2_rj155")
+id = "ghoul_claw"
+name_key = "ABILITY_GHOUL_CLAW"
+effects = Array[ExtResource("1_d6tyq")]([SubResource("Resource_337sc")])

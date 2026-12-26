@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PassiveData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_35cdn"]
+[ext_resource type="Script" path="res://core/data/passive_data.gd" id="2_iwlkx"]
+
+[sub_resource type="Resource" id="Resource_dtsie"]
+script = ExtResource("1_35cdn")
+kind = 8
+to = 1
+power = 5
+
+[resource]
+script = ExtResource("2_iwlkx")
+id = "tsugumi_notes"
+name_key = "PASSIVE_TSUGUMI_NOTES"
+trigger = 2
+effects = Array[ExtResource("1_35cdn")]([SubResource("Resource_dtsie")])

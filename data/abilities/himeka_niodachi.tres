@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_xbn0v"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_d58ij"]
+
+[sub_resource type="Resource" id="Resource_sby7p"]
+script = ExtResource("1_xbn0v")
+kind = 2
+power = 130
+stat = 2
+
+[sub_resource type="Resource" id="Resource_bsa0w"]
+script = ExtResource("1_xbn0v")
+kind = 3
+status_id = "guardian"
+turns = 2
+
+[resource]
+script = ExtResource("2_d58ij")
+id = "himeka_niodachi"
+name_key = "ABILITY_HIMEKA_NIODACHI"
+aim = 0
+affects = 1
+mana_cost = 20
+cooldown = 3
+effects = Array[ExtResource("1_xbn0v")]([SubResource("Resource_sby7p"), SubResource("Resource_bsa0w")])

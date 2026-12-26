@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_o065w"]
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="2_74cnk"]
+
+[sub_resource type="Resource" id="Resource_a5384"]
+script = ExtResource("1_o065w")
+power = 70
+stat = 1
+
+[sub_resource type="Resource" id="Resource_1vovs"]
+script = ExtResource("1_o065w")
+kind = 5
+power = 35
+shift = 1
+
+[resource]
+script = ExtResource("2_74cnk")
+id = "tsugumi_suiro"
+name_key = "ABILITY_TSUGUMI_SUIRO"
+attack_range = 5
+mana_cost = 25
+cooldown = 1
+is_spell = true
+effects = Array[ExtResource("1_o065w")]([SubResource("Resource_a5384"), SubResource("Resource_1vovs")])

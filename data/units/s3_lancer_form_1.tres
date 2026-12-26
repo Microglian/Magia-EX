@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1_6w8km"]
+
+[resource]
+script = ExtResource("1_6w8km")
+id = "s3_lancer_form_1"
+name_key = "UNIT_S3_LANCER_FORM_1"
+character_id = "s3_lancer"
+rarity = 5
+element = 4
+max_hp = 115
+attack = 46
+magic = 24
+speed = 120
+move = 6
+ability_ids = PackedStringArray("sae_strike", "sae_shiden", "sae_raiho", "sae_ni_no_yaiba", "sae_ex")
+passive_ids = PackedStringArray("sae_beside")
+ai_id = "hunter"

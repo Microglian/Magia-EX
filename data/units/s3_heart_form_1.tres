@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1_mhc0y"]
+
+[resource]
+script = ExtResource("1_mhc0y")
+id = "s3_heart_form_1"
+name_key = "UNIT_S3_HEART_FORM_1"
+character_id = "s3_heart"
+element = 3
+max_hp = 120
+attack = 16
+magic = 38
+defence = 22
+resistance = 36
+speed = 108
+ability_ids = PackedStringArray("nagomi_breeze", "nagomi_teate", "nagomi_oikaze", "nagomi_okaerinasai", "nagomi_ex")
+passive_ids = PackedStringArray("nagomi_warmth")
+ai_id = "healer"

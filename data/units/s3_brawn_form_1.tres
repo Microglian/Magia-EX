@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1_rimln"]
+
+[resource]
+script = ExtResource("1_rimln")
+id = "s3_brawn_form_1"
+name_key = "UNIT_S3_BRAWN_FORM_1"
+character_id = "s3_brawn"
+element = 1
+max_hp = 200
+attack = 40
+magic = 14
+defence = 44
+resistance = 30
+speed = 92
+ability_ids = PackedStringArray("himeka_strike", "himeka_seiken", "himeka_niodachi", "himeka_hanabi", "himeka_ex")
+passive_ids = PackedStringArray("himeka_guts")
+ai_id = "swarm"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1_0e70s"]
+
+[resource]
+script = ExtResource("1_0e70s")
+id = "s3_brains_form_1"
+name_key = "UNIT_S3_BRAINS_FORM_1"
+character_id = "s3_brains"
+element = 2
+max_hp = 110
+attack = 16
+magic = 44
+defence = 18
+resistance = 34
+ability_ids = PackedStringArray("tsugumi_bolt", "tsugumi_mizukagami", "tsugumi_suiro", "tsugumi_kirigakure", "tsugumi_ex")
+passive_ids = PackedStringArray("tsugumi_notes")
+ai_id = "caster"

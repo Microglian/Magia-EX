@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PassiveData" format=3]
+
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="1_i3vdv"]
+[ext_resource type="Script" path="res://core/data/passive_data.gd" id="2_ygdld"]
+
+[sub_resource type="Resource" id="Resource_pbhdb"]
+script = ExtResource("1_i3vdv")
+kind = 2
+to = 1
+power = 25
+stat = 2
+
+[resource]
+script = ExtResource("2_ygdld")
+id = "himeka_guts"
+name_key = "PASSIVE_HIMEKA_GUTS"
+trigger = 3
+effects = Array[ExtResource("1_i3vdv")]([SubResource("Resource_pbhdb")])

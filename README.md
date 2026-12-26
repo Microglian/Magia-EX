@@ -22,7 +22,7 @@ From a terminal, `godot --path .` runs the game and `godot --path . --editor` op
 tools/run_tests.sh
 ```
 
-This runs all tests without graphics and fails if any test fails. If your Godot program has another name, put it in front: `GODOT=/path/to/godot tools/run_tests.sh`. To run one file, add `-gselect=<file name>`. On Windows, use Git Bash.
+This runs all tests without graphics and fails if any test fails. If your Godot program has another name, put it in front: `GODOT=/path/to/godot tools/run_tests.sh`. To run some of the files, add part of their name, such as `tools/run_tests.sh timeline`. On Windows, use Git Bash.
 
 ## Folders
 
