@@ -495,6 +495,7 @@ There are two separate gachas, with separate tickets.
 - [Proposal] The Mobile renderer on all platforms, so the game looks the same everywhere. Fall back to Compatibility if phone testing requires it.
 - [Proposal] Tests use GUT 9.7.1. It was chosen over gdUnit4 because it is smaller, runs from one command and needs no plugin at run time.
 - [Proposal] The font is M PLUS Rounded 1c, which covers English, kana and kanji.
+- [Proposal] Android 7.0 (API 24) or newer, 64-bit ARM phones only. This is the lowest version Godot 4.8's export allows by default.
 - [Proposal] Images are ordinary Git files, not Git LFS, so art can be replaced through the GitHub website. Layered art sources, 3D models, sound and video use Git LFS.
 - [Proposal] Targets: 60 fps on desktop and at least 30 fps on a mid-range Android phone, landscape orientation.
 
