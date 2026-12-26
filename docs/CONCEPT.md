@@ -275,7 +275,7 @@ Every character needs: ID, name in kanji and romaji, school, year, archetype, fi
 
 ### Naming
 
-School 3 and its five characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
+Schools 1 and 3 and their characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
 
 ## 8. Schools and protagonists
 
@@ -299,12 +299,13 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **`S1-PRESIDENT`:** the student council president, the curviest curveball of all. As the daughter of the school's largest donor, she is largely immune to criticism of her uncouth behaviour. She forced herself into protagonist 1's battle team.
 - **Three more weirdos** (`S1-C`, `S1-D`, `S1-E`), brought along by the president. Their personalities are undecided.
 - **Dynamic:** they make protagonist 1's missions tiresome, although she is too polite to complain.
-- [Proposal] The school is Hōmeikan Girls' Academy (鳳鳴館女学院). Full sheets are in [characters/](characters/README.md), each weirdo with a second option:
+- The school is Hōmeikan Girls' Academy (鳳鳴館女学院). Full sheets are in [characters/](characters/README.md). The user asked for Ran and Fumi to be reworked, and the new versions wait for approval:
   - Lead: Kokonoe Reika, whose politeness rises with her irritation. Light, declares plans and rewards following them.
-  - President: Zaizen Ran, a rich, lazy *gyaru* who is sharper than she looks. She chose Reika because Reika was the first person ever to scold her. Thunder, shares resources and reshuffles plans.
+  - President: Zaizen Ran, a human typhoon with endless energy who forces her way into people's lives and collects weird friends. She has a natural summer tan and a light *gyaru* look. [Proposal] She tried the look as a one-day joke to match the tan, was lectured by Reika at the gate, and kept it so that it happens every morning. Thunder, shares resources and reshuffles plans.
   - `S1-C`: Tanaka Hana, a *chūnibyō* "prophet" and scholarship genius from a tofu shop. Dark, delayed spells and traps.
   - `S1-D`: Tsukiyono Utata, always asleep, who searches her dreams for a future that ends well. Water, sees enemy intentions early.
-  - `S1-E`: Kazamatsuri Fumi, a *kōhai* reporter with a strict conscience. Wind, scout who finds weaknesses.
+  - `S1-E`: Kazamatsuri Fumi, a peculiar, obsessive reporter who must have the full story and is oblivious to danger while there is information to gather. Ran found her trying to convince a *yakuza* that she was invited to a meeting. Wind, scout who finds weaknesses.
+- **Two kinds of strictness:** Reika's is about following the rules and being presentable, so that everyone can live harmoniously. Fumi's is about the truth being complete, whatever rule or danger is in the way.
 - **Gameplay:** more strategic. The main cast has relatively weak powers but more access to information, and tools that help create and carry out synergistic plans.
 - [Proposal] Mechanics: reveal enemy intents further ahead, mark weaknesses, set up delayed or conditional spells, see upcoming nodes and gacha contents, and gain bonuses when a declared plan is carried out. The president's kit breaks plans in helpful ways.
 
@@ -516,7 +517,7 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | --- | --- | --- |
 | Q3 | Which three protagonists are available at first? | Protagonists 1, 2 and 3 |
 | Q5 | Is on-screen text English in fan-subtitle style? Is a Japanese text option wanted too? | English with honorifics, built so Japanese text can be added |
-| Q6 | What are the names of the country, the schools other than school 3, and their characters? | Use IDs until names are approved |
+| Q6 | What are the names of the country, the schools other than 1 and 3, and their characters? | Use IDs until names are approved |
 | Q7 | Where does magic come from, what do witches want, and how are witches, demons and ghouls related? | Leave unexplained in any writing |
 | Q8 | Is the game free of real-money purchases and fully offline? | Yes to both |
 | Q9 | Does the run end if the protagonist is defeated? | No |
@@ -525,7 +526,7 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | Q12 | How are new magical girls unlocked as possible starting units, and can the in-run gacha drop girls not yet unlocked? | First out-of-run copy unlocks her. The in-run gacha can drop units not yet unlocked |
 | Q13 | Which AI image generator makes the art? The user has decided that art is AI-generated, that agents write the voice lines and the user finds the voice acting, and that music waits until later | Google Nano Banana 3, once the user provides a key. Placeholders until then |
 | Q14 | How large should the cast be at release? | 5 per school plus 6 lone operatives, 36 characters, about 50 units |
-| Q15 | What are the personalities of the 15 undecided team members in schools 1, 4, 5 and 6? | School 1's three are proposed in [characters/](characters/README.md). None yet for the others. Agents propose, the user approves |
+| Q15 | What are the personalities of the 12 undecided team members in schools 4, 5 and 6? | None yet. Agents propose, the user approves |
 
 ## 17. Glossary
 

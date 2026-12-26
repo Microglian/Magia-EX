@@ -1,4 +1,4 @@
-# S1-LEAD: 九重礼佳 (Kokonoe Reika) [Proposal]
+# S1-LEAD: 九重礼佳 (Kokonoe Reika)
 
 - **School and year:** Hōmeikan Girls' Academy, second year, 17
 - **Archetype:** the proper young lady and head of the morals committee (*fūki iinchō*), who suffers beautifully
@@ -14,10 +14,10 @@
 
 ## Relationships
 
-- **Ran:** writes her a warning every day. Ran has framed the first one. Reika would never admit that missions have gone better since Ran arrived.
+- **Ran:** stops her at the school gate every morning and writes her a warning. Ran has framed the first one. Reika believes she is failing to correct her. She would never admit that she now arrives ten minutes early for it, or that missions have gone better since Ran forced her way in.
 - **Hana:** sits in front of her in class, and is the only person who hands her printed notes labelled in both her names.
 - **Utata:** has given up waking her, and carries a blanket instead.
-- **Fumi:** checks the school paper before printing. The corrections are longer than the paper.
+- **Fumi:** scolds her for climbed fences, crooked ties and risking her life. For Reika, some things are kinder left unsaid; for Fumi, half a truth is a lie. They argue about it often, and Reika has never found a false word in her paper.
 
 ## Speech
 

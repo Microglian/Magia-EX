@@ -1,4 +1,4 @@
-# S1-C: 田中花 (Tanaka Hana) [Proposal]
+# S1-C: 田中花 (Tanaka Hana)
 
 - **School and year:** Hōmeikan Girls' Academy, second year, 16
 - **Archetype:** the *chūnibyō* who really is a genius
@@ -15,9 +15,9 @@
 ## Relationships
 
 - **Reika:** translates her into ordinary language in reports. Hana secretly keeps those reports.
-- **Ran:** her "Queen of Storms", who called her Nox at once, and buys all her family's tofu.
+- **Ran:** her "Queen of Storms". She kicked open the door to the roof in the middle of Hana's private prophecy, shouted "Say that again!", and has called her Nox ever since. She also buys a great deal of tofu.
 - **Utata:** the only one allowed to call her Hana-chan, because arguing with her has no effect.
-- **Fumi:** writes the serial "The Prophecies of Nox" in the school paper. Hana supplies the drafts.
+- **Fumi:** prints Hana's serial "The Prophecies of Nox" in the school paper. She found out about the tofu shop in a day, told Hana first, and keeps it secret because Hana asked.
 
 ## Speech
 
@@ -40,10 +40,6 @@ Pronoun 我. Grand, archaic phrases: 〜なり, 〜であろう, ククク. When
 - **Role:** delayed spells and traps, Dark. Large damage for those who can wait.
 - **Abilities:** 黒羽の楔 (*Kokuu no Kusabi*), feathers that damage and mark. 刻限の預言 (*Kokugen no Yogen*), chooses cells that explode after a set time. 因果の罠 (*Inga no Wana*), a hidden trap set off by an enemy entering or passing through a cell.
 - **EX technique:** 終焉預言・黒翼葬送 (*Shūen Yogen: Kokuyoku Sōsō*). Heavy damage over a large area, greater for each prophecy already fulfilled.
-
-## Second option for this place: the prince
-
-**The stage prince.** Star of the drama club's male roles, with a tall, cool *ōji-sama* manner and a crowd of admirers. She treats every battle as a performance, waits for her cue even when it is dangerous, and is hopelessly clumsy offstage. Same role: delayed spells, called "scenes".
 
 ## Appeal
 

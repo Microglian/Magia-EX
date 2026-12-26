@@ -1,4 +1,4 @@
-# S1-D: 月夜野うたた (Tsukiyono Utata) [Proposal]
+# S1-D: 月夜野うたた (Tsukiyono Utata)
 
 - **School and year:** Hōmeikan Girls' Academy, third year, 18
 - **Archetype:** the sleepy, mysterious girl (*fushigi-chan*) who sees the future in her naps
@@ -15,9 +15,9 @@
 ## Relationships
 
 - **Reika:** loves her voice, and falls asleep to recitals of the rulebook. Reika takes this as an insult, and then brings a blanket.
-- **Ran:** never needs to explain anything to her.
+- **Ran:** found her asleep on the clock tower in a thunderstorm and carried her down. Utata had dreamed that somebody would. She sleeps best on the back of the noisiest person she knows.
 - **Hana:** calls her Hana-chan gently, and has seen a dream in which Hana is proud of that name.
-- **Fumi:** gives her tomorrow's headlines, in the wrong order.
+- **Fumi:** gives her tomorrow's headlines without the details, and quietly stays awake on nights when Fumi goes out alone.
 
 ## Speech
 
@@ -40,10 +40,6 @@ Refers to herself as うたた. Very slow, short, childlike sentences with trail
 - **Role:** sees intentions and controls enemies, Water.
 - **Abilities:** 夢見 (*Yumemi*), shows enemies' next two actions instead of one. まどろみの雫 (*Madoromi no Shizuku*), puts an enemy to sleep until it is hit. 正夢 (*Masayume*), if an enemy does what was foreseen, the next ally to attack it deals greater damage.
 - **EX technique:** 満月・夢渡り (*Mangetsu: Yumewatari*). Delays every enemy and shows all their coming actions for a while.
-
-## Second option for this place: the tea lady
-
-**The strange tea master.** An elegant, always smiling president of the tea ceremony club who brews teas nobody can identify, with effects nobody can predict. Extremely cultured, no sense of danger or taste. Same role: her steam shows the enemy's thoughts.
 
 ## Appeal
 

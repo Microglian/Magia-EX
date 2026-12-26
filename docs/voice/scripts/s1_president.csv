@@ -1,52 +1,52 @@
 id,japanese,reading,english,delivery
-s1_president_form_1_transform_01,はーい注目〜。鳴らせ雷、散らせ黄金！ 生徒会長、財前嵐。今日も元気に、校則違反っ！,雷＝かみなり、黄金＝こがね、財前嵐＝ざいぜんらん、違反＝いはん,"Okay, look this way! Let thunder roar, let gold scatter! Zaizen Ran, student council president. Cheerfully breaking the rules again today!","Lazy opening, then a showman's flourish."
-s1_president_form_1_transform_02,変身すんの、マジだるいんだけど〜。……はい、完了。,,"Transforming is seriously such a bother... There, done.",Yawning. Finishes in an instant.
-s1_president_form_1_battle_start_01,んじゃ、テキトーにいこっか〜。レイちゃん、顔こわいよ？,顔＝かお,"Right, let's take it easy. Rei-chan, your face is scary, you know?",Lounging.
-s1_president_form_1_battle_start_02,へぇ。……あいつ、ウチらのこと舐めてんね。じゃ、びっくりさせてやろっか。,舐めて＝なめて,Heh. ...That one's looking down on us. Then let's give it a surprise.,"Still smiling, but focused."
-s1_president_form_1_turn_start_01,え、もうウチの番？,,"Eh, my turn already?",Mouth full of noodles.
-s1_president_form_1_turn_start_02,んー、いいこと思いついちゃった。,,"Hmm, I just thought of something good.",Reika should be afraid.
-s1_president_form_1_move_01,よいしょっと〜。,,There we go~.,Strolling through the sky.
-s1_president_form_1_attack_01,ほいっ。,,Hoi.,Careless flick.
-s1_president_form_1_attack_02,そーれっ！,,Soore!,Big swing of the fan.
-s1_president_form_1_skill_1_01,どこ落ちるかは、お楽しみ〜。気まぐれ雷！,気まぐれ雷＝きまぐれいかずち,Where will it fall? You'll have to see! Kimagure Ikazuchi!,Playful.
-s1_president_form_1_skill_2_01,今日はウチのおごりだし！ 大盤振る舞い〜！,大盤振る舞い＝おおばんぶるまい,It's my treat today! Ōbanburumai!,Festival host.
-s1_president_form_1_skill_3_01,はい、予定変更〜！ ……だいじょぶ、このほうが勝てっから。,予定変更＝よていへんこう,"Okay, Yotei Henkō! ...It's fine, we'll win better this way.","Cheerful, then quietly certain."
-s1_president_form_1_ex_ready_01,お、たまってんじゃん。……派手にいっちゃう？,派手＝はで,"Oh, it's full. ...Shall we make it flashy?",Tempting.
-s1_president_form_1_ex_01,身分も校則も、今日は忘れな！ 全員まとめて、無礼講だぁ！,身分＝みぶん、無礼講＝ぶれいこう,"Forget rank and forget the rules today! Everyone together, it's a bureikō!",Opening a party.
-s1_president_form_1_ex_02,黄金、大嵐ーっ！,黄金＝こがね、大嵐＝おおあらし,Kogane Ōarashi!,"Loud, joyful, no restraint."
-s1_president_form_1_kill_01,はい、おつかれ〜。,,"Okay, good work~.",Waves it goodbye.
-s1_president_form_1_hit_01,いたっ。ちょ、ネイル！,,"Ow. Hey, my nails!",Annoyed.
-s1_president_form_1_hit_02,がっ……！ ……はは、今のは、効いたわ。,効いた＝きいた,"Gah! ...Haha, that one hurt.",The laugh is thin.
-s1_president_form_1_low_hp_01,やっば……。レイちゃんには、内緒ね？ ……怒られっから。,内緒＝ないしょ、怒られ＝おこられ,"Uh-oh... Keep it a secret from Rei-chan, okay? ...She'll be angry.","Light words, laboured breath."
-s1_president_form_1_healed_01,さんきゅ〜。あとでなんか、おごるわ。,,Thanks~. I'll treat you to something later.,Relaxed.
-s1_president_form_1_ally_down_01,はいはい、選手交代ね。あとはウチがやっとくから、寝てな。,選手交代＝せんしゅこうたい,"Okay, okay, player change. I'll handle the rest, so get some sleep.","Casual on purpose, to calm the others."
-s1_president_form_1_ally_last_form_01,……全員、聞け。あの子はもう変身できない。最優先で逃がす。ウチが前に出る。礼佳、指揮を頼む。,最優先＝さいゆうせん、礼佳＝れいか、指揮＝しき,"...Everyone, listen. She can't transform any more. Getting her out comes first. I'll go in front. Reika, take command.","No slang, no smile. The whole team goes silent."
-s1_president_form_1_defeated_01,あちゃ〜……。ごめ、ちょい、サボるわ……。,,"Aw... Sorry, I'm gonna... skip out for a bit...",Joking so nobody worries.
-s1_president_form_1_defeated_last_01,あれ……笑えない、な……。礼佳……みんなを、頼む……。,礼佳＝れいか、頼む＝たのむ,Huh... I can't laugh at this... Reika... take care of everyone...,Quiet. The mask is gone.
-s1_president_form_1_revived_01,たっだいま〜。ウチがいなくて、寂しかったっしょ？,寂しかった＝さびしかった,"I'm ba-ack. You missed me, right?",Grinning.
-s1_president_form_1_victory_01,勝ち〜！ 打ち上げいこ、打ち上げ！ カップ麺でいい？,打ち上げ＝うちあげ、麺＝めん,We win! Let's go celebrate! Is cup noodles okay?,Already walking away.
-s1_president_form_1_victory_02,ふぅ……。ほら、ウチの言ったとおりっしょ？ ……ま、三回くらい死ぬかと思ったけど。,,"Phew... See, just like I said, right? ...Well, I thought I'd die about three times.","Bravado, then honesty."
-s1_president_form_1_gacha_01,鳳鳴館の生徒会長、財前嵐〜。親の金の話したら、帰るから。よろ〜。,鳳鳴館＝ほうめいかん、財前嵐＝ざいぜんらん、金＝かね,"Zaizen Ran, student council president of Hōmeikan. If you bring up my parents' money, I'm going home. Nice to meet you~.","Lazy, with one hard edge."
-s1_president_form_1_constellation_01,お、なんか増えた。ラッキ〜。,,"Oh, something got added. Lucky~.",Pleased without effort.
-s1_president_form_1_upgrade_01,努力とかしてないんだけど、強くなっちゃった。……うそ。ちょっとだけした。,努力＝どりょく,"I didn't make any effort, but I got stronger. ...That's a lie. I did, a little.",The truth comes as a mumble.
-s1_president_civilian_home_first_01,お、新顔じゃん。ウチ、嵐。敬語とかいらないから。そこの麺、三分たったら教えて〜。,新顔＝しんがお、嵐＝らん、敬語＝けいご、麺＝めん,"Oh, a new face. I'm Ran. No need for polite speech. Tell me when those noodles have had three minutes~.",Instantly at home with anyone.
-s1_president_civilian_home_morning_01,おはよ〜……。え、もう昼？ じゃ、おはよ〜。,,"Morning... Eh, it's noon already? Well then, morning~.",Shameless.
-s1_president_civilian_home_day_01,会長の仕事？ レイちゃんがやってくれた。……さすがに、判子は押したよ？,判子＝はんこ、押した＝おした,"My work as president? Rei-chan did it. ...I did stamp my seal on it, at least.",Expects praise for this.
-s1_president_civilian_home_evening_01,帰んの？ ……もうちょい、いなよ。家、広いだけで、誰もいないし。,広い＝ひろい,"Going home? ...Stay a bit longer. My house is just big, there's nobody in it.",Said lightly. It is not light.
-s1_president_civilian_home_night_01,夜中のコンビニって、最強じゃね？ 行く？ 行くっしょ？,夜中＝よなか、最強＝さいきょう,"Isn't a convenience store at midnight the best? Coming? You're coming, right?",Conspiratorial.
-s1_president_civilian_home_spring_01,入学式の祝辞？ 「長い話は嫌われるよ、以上」で終わらせた。大ウケ〜。,祝辞＝しゅくじ、嫌われる＝きらわれる,"My speech at the entrance ceremony? I finished with ""People hate long speeches. That's all."" They loved it~.",Proud.
-s1_president_civilian_home_summer_01,島、貸し切ったから、合宿ね。……え、許可？ 出したよ。ウチが。,貸し切った＝かしきった、合宿＝がっしゅく、許可＝きょか,"I rented an island, so we're having a training camp. ...Eh, permission? It's been given. By me.",Perfectly logical.
-s1_president_civilian_home_autumn_01,文化祭さ、屋台百軒呼んじゃった。レイちゃん、まだ口開けて固まってる。,屋台＝やたい、百軒＝ひゃっけん、固まって＝かたまって,"For the festival, I invited a hundred food stalls. Rei-chan's still frozen with her mouth open.",Delighted.
-s1_president_civilian_home_winter_01,さむ〜。ほら、こっち入んなよ。毛布、でかいの買ったから。五人入れるやつ。,毛布＝もうふ,"So cold~. Come on, get in here. I bought a big blanket. It fits five.",She bought it for the whole team.
-s1_president_civilian_home_touch_01,なに〜？ かまってほしいの？,,What~? You want attention?,Teasing.
-s1_president_civilian_home_touch_02,髪さわるなら、編んでよ。レイちゃんは「規定外です」って言うからさ。,編んで＝あんで、規定外＝きていがい,"If you're going to touch my hair, braid it. Rei-chan just says ""That is outside regulations"".",Includes a poor imitation of Reika.
-s1_president_civilian_about_self_01,ウチの金、なくなったらさ、何人残ると思う？ ……なーんてね。冗談、冗談。,冗談＝じょうだん,"If my money disappeared, how many people do you think would stay? ...Just kidding. It's a joke, a joke.",A beat of real silence before the joke.
-s1_president_civilian_about_lead_01,レイちゃんの警告書、一枚目、額に入れてあんの。……ウチを叱ったの、あの子が初めてだったから。,警告書＝けいこくしょ、額＝がく、叱った＝しかった,"Rei-chan's first written warning, I keep it in a frame. ...She was the first person who ever scolded me.",Soft and unguarded.
-s1_president_civilian_about_c_01,ノクス？ あいつんちの豆腐、マジでうまいよ。毎朝、三十丁買ってる。……あ、これ、ノクスには内緒ね。,豆腐＝とうふ、三十丁＝さんじゅっちょう、内緒＝ないしょ,"Nox? Her family's tofu is seriously good. I buy thirty blocks every morning. ...Ah, keep that a secret from Nox.",Kindness she does not want noticed.
-s1_president_civilian_about_d_01,うーちゃんが「だいじょうぶ」って言ったら、だいじょうぶ。言わない日は……ウチ、本気出すから。,本気＝ほんき,"If U-chan says ""it's all right"", it's all right. On days she doesn't... I get serious.",Total trust.
-s1_president_civilian_about_e_01,ふみっちの新聞、金出してるけど、ウチの悪口書かせてる。ほめたら廃刊な、って。,悪口＝わるぐち、廃刊＝はいかん,"I pay for Fumicchi's newspaper, but I make her write bad things about me. I told her, praise me and it's shut down.",Laughing.
-s1_president_civilian_run_start_01,しゅっぱ〜つ！ 行き先？ 知らな〜い。レイちゃんが知ってる〜。,行き先＝いきさき,Off we go! Where to? No idea. Rei-chan knows~.,Marching the wrong way.
-s1_president_civilian_run_win_01,任務終わり〜！ レイちゃん、笑って笑って。はい、ピース！,,"Mission over! Rei-chan, smile, smile. Okay, peace!",Taking a group photo.
-s1_president_civilian_run_loss_01,……ま、負ける日もあるっしょ。ほら、顔上げな。今日は全部、ウチのせいでいいから。,,"...Well, there are days you lose. Come on, heads up. Today it can all be my fault.",A true president.
-s1_president_civilian_camp_01,カップ麺、五個あるよ〜。……なに、ちゃんと人数分、持ってきてるし。,人数分＝にんずうぶん,I've got five cup noodles~. ...What? Of course I brought enough for everyone.,Embarrassed at being caught caring.
-s1_president_civilian_memory_01,ウチのこと、残しとくの？ ふーん……。じゃ、金じゃ買えない席だ。大事にしてよ。,席＝せき,You're keeping me? Hmm... Then it's a seat money can't buy. Take good care of it.,"Truly happy, turned away to hide it."
+s1_president_form_1_transform_01,注目ーっ！ 轟け雷、舞い散れ黄金！ 鳳鳴館生徒会長、財前嵐！ 退屈してる子は、ウチについてきなさい！,轟け＝とどろけ、雷＝かみなり、舞い散れ＝まいちれ、黄金＝こがね、鳳鳴館＝ほうめいかん、財前嵐＝ざいぜんらん、退屈＝たいくつ,"Look over here! Roar, thunder! Scatter, gold! Zaizen Ran, student council president of Hōmeikan! If you're bored, follow me!",Bursting with energy. An order to the whole world.
+s1_president_form_1_transform_02,変身っ！ ほら、みんなも早く早く！,,"Transform! Come on, everyone, hurry, hurry!",Already flying off.
+s1_president_form_1_battle_start_01,さあ、始めるわよ！ レイちゃん、そんな顔しない！ 絶対おもしろくなるから！,顔＝かお、絶対＝ぜったい,"Right, we're starting! Rei-chan, don't make that face! It's definitely going to be interesting!",Eyes shining.
+s1_president_form_1_battle_start_02,出たわね、大物！ こういうのを待ってたのよ！ ……全員、ウチから離れないで。,大物＝おおもの、離れない＝はなれない,"There you are, the big one! This is what I've been waiting for! ...Everyone, don't leave my side.","Thrilled, then one low, serious line."
+s1_president_form_1_turn_start_01,ウチの番！ 待ちくたびれたわ！,番＝ばん,My turn! I got tired of waiting!,Springs forward.
+s1_president_form_1_turn_start_02,ひらめいたっ！,,I've got it!,Reika should be afraid.
+s1_president_form_1_move_01,ほら、こっちこっち！,,"Come on, this way, this way!",Pulling everyone along.
+s1_president_form_1_attack_01,えいやっ！,,Eiya!,Bold.
+s1_president_form_1_attack_02,もう一発っ！,一発＝いっぱつ,One more!,Big swing of the fan.
+s1_president_form_1_skill_1_01,どこに落ちるか、ウチも知らない！ 気まぐれ雷！,気まぐれ雷＝きまぐれいかずち,Even I don't know where it'll fall! Kimagure Ikazuchi!,Delighted by this.
+s1_president_form_1_skill_2_01,遠慮は禁止！ 全部持ってきなさい、大盤振る舞い！,遠慮＝えんりょ、禁止＝きんし、大盤振る舞い＝おおばんぶるまい,"Holding back is forbidden! Take it all, Ōbanburumai!",Generosity as a command.
+s1_president_form_1_skill_3_01,予定変更！ そことそこ、交代！ 理由はあとで！,予定変更＝よていへんこう、交代＝こうたい、理由＝りゆう,"Yotei Henkō! You and you, switch places! I'll explain later!","Fast, pointing. She is certain."
+s1_president_form_1_ex_ready_01,きたきた、きたわよ！ ねえ、もう撃っていい？ 撃つわね！,撃つ＝うつ,"Here it comes, here it comes! Hey, can I fire it now? I'm firing it!",Does not wait for the answer.
+s1_president_form_1_ex_01,つまんない世界なんか、ひっくり返してやる！ 全員まとめて、無礼講よ！,無礼講＝ぶれいこう,"I'll turn this boring world upside down! Everyone together, it's a bureikō!","Huge, joyful, climbing."
+s1_president_form_1_ex_02,黄金、大嵐ーっ！,黄金＝こがね、大嵐＝おおあらし,Kogane Ōarashi!,At the top of her lungs.
+s1_president_form_1_kill_01,はい、次！ 次はどれ！？,,"Okay, next! Which one's next?!",Already looking elsewhere.
+s1_president_form_1_hit_01,いったぁ！ やったわね！？,,Oww! So that's how it is?!,Outraged and entertained.
+s1_president_form_1_hit_02,うああっ！ ……っ、まだまだ！ 今の、もう一回やってみなさいよ！,,Uaah! ...I'm not done! Just try that again!,Pain turned straight into challenge.
+s1_president_form_1_low_hp_01,はぁ、はぁ……レイちゃんには、言わないで。……命令よ、これは。,命令＝めいれい,"Haa, haa... Don't tell Rei-chan. ...That's an order.",The energy is an effort now.
+s1_president_form_1_healed_01,ふっかーつ！ ありがと、あとで倍にして返すわ！,倍＝ばい,"Ba-ack in action! Thanks, I'll pay you back double!",Instantly at full power.
+s1_president_form_1_ally_down_01,よくやったわ、見てたわよ！ 休んでなさい、起きたら祝勝会だからね！,祝勝会＝しゅくしょうかい,"You did great, I was watching! Get some rest. When you wake up, there'll be a victory party!","Loud on purpose, so nobody is afraid."
+s1_president_form_1_ally_last_form_01,……全員、聞いて。あの子はもう変身できない。何より先に、ここから逃がす。ウチが前に出る。礼佳、指揮をお願い。,礼佳＝れいか、指揮＝しき,"...Everyone, listen. She can't transform any more. Before anything else, we get her out of here. I'll go in front. Reika, please take command.","Low and still. The storm stops. She even says ""please""."
+s1_president_form_1_defeated_01,うそ、ここで退場……？ いちばん、いいとこ、なのに……。,退場＝たいじょう,"No way, I have to leave now? Just when it was... getting good...",Truly disappointed.
+s1_president_form_1_defeated_last_01,やだ……まだ、足りない……。もっと、みんなと……いっしょに、いたいの……。,足りない＝たりない,No... it's not enough yet... I want to be... with everyone... for longer...,The first wish she has ever said out loud.
+s1_president_form_1_revived_01,ウチ抜きで盛り上がってたんじゃないでしょうね！？ さあ、続きよ！,抜き＝ぬき、盛り上がって＝もりあがって、続き＝つづき,"You weren't having fun without me, were you?! Now, let's carry on!",Bursts back in.
+s1_president_form_1_victory_01,大勝利ーっ！ 祝勝会やるわよ、今から！ 場所？ レイちゃんの部屋！,大勝利＝だいしょうり、祝勝会＝しゅくしょうかい,"A great victory! We're having a victory party, right now! Where? Rei-chan's room!",Decided on the spot. Reika has not been told.
+s1_president_form_1_victory_02,ほらね、ウチの言ったとおり！ ……足？ 震えてないわよ。これは、武者震い。,震えて＝ふるえて、武者震い＝むしゃぶるい,"See, just as I said! ...My legs? They're not trembling. This is excitement for battle.",Bluffing grandly.
+s1_president_form_1_gacha_01,鳳鳴館女学院生徒会長、財前嵐！ あなた、おもしろそうね。はい、今日からウチの仲間！ 決定！,鳳鳴館＝ほうめいかん、財前嵐＝ざいぜんらん、仲間＝なかま、決定＝けってい,"Zaizen Ran, student council president of Hōmeikan Girls' Academy! You look interesting. Okay, from today you're one of us! Decided!",Seizes your wrist. No refusal is possible.
+s1_president_form_1_constellation_01,なにこれ、光った！ もう一回！ もう一回やって！,光った＝ひかった,"What's this, it lit up! Again! Do it again!",Like a child at fireworks.
+s1_president_form_1_upgrade_01,力があり余ってるわ！ 誰か、勝負しない！？,余って＝あまって、勝負＝しょうぶ,I've got energy to spare! Won't somebody take me on?!,Bouncing on her heels.
+s1_president_civilian_home_first_01,見ない顔ね！ 名前は？ 特技は？ 変わった体験は？ ……まあいいわ、合格！,特技＝とくぎ、合格＝ごうかく,"I don't know your face! Name? Special skill? Strange experiences? ...Oh well, you pass!",Answers are not required.
+s1_president_civilian_home_morning_01,おはよう！ 今日はソックスの丈を変えてみたの。レイちゃん、何秒で気づくかしら！,丈＝たけ、何秒＝なんびょう,Good morning! Today I changed the length of my socks. I wonder how many seconds it'll take Rei-chan to notice!,"On her way to the gate, thrilled."
+s1_president_civilian_home_day_01,お昼は屋上で流しそうめんよ！ 竹はもう切ってきた！,屋上＝おくじょう、竹＝たけ,Lunch is flowing sōmen on the roof! I've already cut the bamboo!,Holding the saw.
+s1_president_civilian_home_evening_01,もう下校時刻？ 一日って短すぎない？ ……明日も来るわよね？ 来なさいよ？,下校時刻＝げこうじこく、短すぎ＝みじかすぎ,"Time to go home already? Aren't days too short? ...You're coming tomorrow, right? You'd better come.",The order hides a worry.
+s1_president_civilian_home_night_01,起きてる！？ 今から裏山に、光る何かを見に行くわよ！ 寝る？ 夜はまだ半分もあるのよ！？,裏山＝うらやま、光る＝ひかる,Are you awake?! We're going to the hill behind the school to see the glowing something! Sleep? There's still half the night left!,Outside your window.
+s1_president_civilian_home_spring_01,新入生が三百人よ、三百人！ 一人くらい、タヌキが化けててもおかしくないわ！,三百人＝さんびゃくにん、一人＝ひとり、化けて＝ばけて,"Three hundred new students, three hundred! It wouldn't be strange if one of them were a tanuki in disguise!",Binoculars ready.
+s1_president_civilian_home_summer_01,夏はこうでなくちゃ！ カッパを探してたら、また焼けちゃった！,探して＝さがして、焼け＝やけ,This is what summer should be! I got tanned again while I was looking for a kappa!,Proud of her tan. No kappa was found.
+s1_president_civilian_home_autumn_01,文化祭は屋台百軒、花火三千発、あと気球！ ……許可？ 今からレイちゃんと戦ってくる！,屋台＝やたい、百軒＝ひゃっけん、三千発＝さんぜんぱつ、気球＝ききゅう、許可＝きょか,"For the festival: a hundred stalls, three thousand fireworks, and a hot-air balloon! ...Permission? I'm off to fight Rei-chan for it!",Looks forward to the fight most of all.
+s1_president_civilian_home_winter_01,雪よ、雪！ 全員、校庭に集合！ 最後まで立ってた子が、明日の会長ね！,校庭＝こうてい、集合＝しゅうごう,"It's snow, snow! Everyone, gather in the schoolyard! The last one standing is tomorrow's president!",Holding a snowball behind her back.
+s1_president_civilian_home_touch_01,なに！？ おもしろいこと、あった！？,,What?! Did something interesting happen?!,"Spins round, face very close."
+s1_president_civilian_home_touch_02,この髪？ お日さまのせいよ。……半分は、レイちゃんのせいだけどね！,半分＝はんぶん,"My hair? It's the sun's doing. ...Half of it's Rei-chan's doing, though!",Laughing. She will not explain.
+s1_president_civilian_about_self_01,ウチが「一緒に来て」って頼んだら、みんな断れないの。パパのお金のせいで。……だから、頼まない。命令するの。,一緒＝いっしょ、頼んだら＝たのんだら、断れない＝ことわれない、命令＝めいれい,"If I asked people to come with me, nobody could refuse. Because of Papa's money. ...So I don't ask. I order them.",Suddenly quiet and level. The heart of her character.
+s1_president_civilian_about_lead_01,この格好ね、一日だけの冗談だったのよ。そしたら校門で四十分も叱られて……ふふっ、やめられるわけないじゃん！,格好＝かっこう、冗談＝じょうだん、叱られて＝しかられて,"This look, you know, it was a joke for just one day. Then I got scolded at the gate for forty minutes... Fufu, how could I possibly stop?!",Her happiest memory. Softens in the middle.
+s1_president_civilian_about_c_01,屋上の扉を蹴破ったらね、「我が名はノクス」って！ その場で捕まえたわ。あんな逸材、逃がすもんですか！,扉＝とびら、蹴破ったら＝けやぶったら、逸材＝いつざい,"I kicked open the door to the roof, and there she was: ""My name is Nox""! I caught her on the spot. As if I'd let a talent like that get away!",A collector describing a rare find.
+s1_president_civilian_about_d_01,雷雨の時計塔で寝てる子がいたら、拾うでしょ、普通！ うーちゃん、起きて第一声が「やっぱりきたぁ」よ？ 最高じゃん！,雷雨＝らいう、時計塔＝とけいとう、拾う＝ひろう、第一声＝だいいっせい、最高＝さいこう,"If you find a girl sleeping on a clock tower in a thunderstorm, you pick her up, obviously! And the first thing U-chan said when she woke was ""I knew you'd come~""! Isn't she the best?!",Good imitation of Utata.
+s1_president_civilian_about_e_01,ふみっちはね、ヤクザの事務所の前で「会合に呼ばれてるっす」って粘ってたの！ 襟つかんで逃げたわ。……あの子、逃げながらまだ質問してたのよ？,事務所＝じむしょ、会合＝かいごう、粘って＝ねばって、襟＝えり,"Fumicchi was outside a yakuza office, insisting ""I've been invited to the meeting""! I grabbed her by the collar and ran. ...And she was still asking questions while we ran!","Laughing, with real admiration."
+s1_president_civilian_run_start_01,出発！ 目的地まで競走よ！ よーい、どん！,競走＝きょうそう,"We're off! It's a race to the destination! Ready, set, go!",Starts before the last word.
+s1_president_civilian_run_win_01,勝ったわ！ ねえ、次は？ 次はいつ！？ 明日！？,次＝つぎ、明日＝あした,"We won! Hey, when's the next one? When?! Tomorrow?!",Not tired in the least.
+s1_president_civilian_run_loss_01,……ウチのせいよ。だから、誰も下を向かないこと。次は、もっとすごい作戦でいくわよ！,,"...It's my fault. So nobody is to hang their head. Next time, we'll have an even more amazing plan!","Takes the weight, then lights the fire again."
+s1_president_civilian_camp_01,怪談と、恋の話と、枕投げ、どれがいい？ よし、全部！,怪談＝かいだん、恋＝こい、枕投げ＝まくらなげ,"Ghost stories, love stories or a pillow fight, which would you like? Right, all of them!",School trip night.
+s1_president_civilian_memory_01,ねえ、これからも……一緒にいて、くれる？ ……なーんてね！ 返事は聞かない！ 決定！,返事＝へんじ、決定＝けってい,"Hey, from now on too... will you stay with me? ...Just kidding! I won't hear your answer! Decided!","She has asked, for once. Panics, and turns it into an order."
