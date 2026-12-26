@@ -1,4 +1,4 @@
-# S4-C: 御影あきら (Mikage Akira) [Proposal]
+# S4-C: 御影あきら (Mikage Akira)
 
 - **School and year:** Saion Academy of Arts, third year, 18
 - **Archetype:** the *ōji-sama* of the dance course, who is hopeless at everything else (*zannen na ōji*)
