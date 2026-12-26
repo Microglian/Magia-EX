@@ -30,7 +30,7 @@ func _init() -> void:
 
 func start(map_size: Vector3i, at: Vector3) -> void:
 	bounds = AABB(Vector3.ZERO, Vector3(map_size))
-	distance = clampf(maxf(map_size.x, map_size.z) * 1.95, NEAREST, FARTHEST)
+	distance = clampf(maxf(map_size.x, map_size.z) * 1.6, NEAREST, FARTHEST)
 	_distance = distance
 	focus = at
 	position = at
@@ -51,6 +51,13 @@ func zoom(factor: float) -> void:
 
 func look(at: Vector3) -> void:
 	focus = at.clamp(bounds.position, bounds.end)
+
+
+## Looks at a unit, but leans towards the middle of the battlefield, where most of
+## the others are.
+func look_at_unit(at: Vector3) -> void:
+	var middle: Vector3 = bounds.get_center()
+	look(at.lerp(Vector3(middle.x, at.y, middle.z), 0.35))
 
 
 ## Slides the view along the ground by a movement in pixels.
@@ -92,3 +99,5 @@ func _update_view(weight: float) -> void:
 	var direction := Vector3(0.0, sin(_pitch), cos(_pitch)).rotated(Vector3.UP, _yaw)
 	camera.position = direction * _distance
 	camera.basis = Basis.looking_at(-direction)
+	# Keeps the subject above the buttons at the bottom of the screen.
+	camera.v_offset = -_distance * 0.045

@@ -33,12 +33,23 @@ func show_marks(marks: Dictionary[Vector3i, Array]) -> void:
 		var color: Color = marks[cell][0]
 		var pattern: Pattern = marks[cell][1]
 		multimesh.set_instance_color(i, color)
-		multimesh.set_instance_custom_data(i, Color(pattern, 0.0, 0.0))
+		var shared: int = _shared_sides(cell, marks) if _is_cube else 0
+		multimesh.set_instance_custom_data(i, Color(pattern, shared, 1.0 if _is_cube else 0.0))
 		i += 1
 
 
 func clear() -> void:
 	multimesh.instance_count = 0
+
+
+## One bit for each side that touches another marked cell. Those sides are not
+## drawn, so that a large area stays see-through.
+static func _shared_sides(cell: Vector3i, marks: Dictionary[Vector3i, Array]) -> int:
+	var shared: int = 0
+	for side: int in BattleGrid.DIRECTIONS.size():
+		if marks.has(cell + BattleGrid.DIRECTIONS[side]):
+			shared |= 1 << side
+	return shared
 
 
 static func _tile() -> Mesh:
@@ -51,13 +62,15 @@ static func _tile() -> Mesh:
 static func _cube() -> Mesh:
 	var tool := SurfaceTool.new()
 	tool.begin(Mesh.PRIMITIVE_TRIANGLES)
-	for direction: Vector3i in BattleGrid.DIRECTIONS:
-		var out: Vector3 = Vector3(direction) * 0.46
-		var side: Vector3 = Vector3(direction.y, direction.z, direction.x) * 0.46
-		var up: Vector3 = out.cross(side).normalized() * 0.46
+	for index: int in BattleGrid.DIRECTIONS.size():
+		var direction: Vector3i = BattleGrid.DIRECTIONS[index]
+		var out: Vector3 = Vector3(direction) * 0.49
+		var side: Vector3 = Vector3(direction.y, direction.z, direction.x) * 0.49
+		var up: Vector3 = out.cross(side).normalized() * 0.49
 		var corners: Array[Vector3] = [out - side - up, out + side - up, out + side + up, out - side + up]
 		var uvs: Array[Vector2] = [Vector2(0, 0), Vector2(1, 0), Vector2(1, 1), Vector2(0, 1)]
 		for i: int in [0, 1, 2, 0, 2, 3]:
 			tool.set_uv(uvs[i])
+			tool.set_uv2(Vector2(index, 0.0))
 			tool.add_vertex(corners[i])
 	return tool.commit()

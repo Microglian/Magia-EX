@@ -64,6 +64,15 @@ static func plan(
 	return commands
 
 
+## What a unit would do if its turn came now.
+static func intent(battle: Battle, id: int) -> Array[Dictionary]:
+	var trial: Battle = battle.copy()
+	trial.active_id = id
+	trial.can_move = true
+	trial.can_act = true
+	return plan(trial)
+
+
 ## Plays the active unit's whole turn and returns the events.
 static func take_turn(
 	battle: Battle, noise: RandomNumberGenerator = null, fixed_altitude: bool = false

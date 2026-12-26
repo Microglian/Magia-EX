@@ -15,6 +15,11 @@ const GIRLS: Dictionary[String, Array] = {
 const DEFAULT_GIRL: Array = ["#b9a3e6", "#ffffff", "#8a6fd0", 140]
 
 
+## The unit's own colour, for effects such as the EX technique band.
+static func accent(unit: UnitData) -> Color:
+	return Color(GIRLS.get(unit.character_id, DEFAULT_GIRL)[2] as String)
+
+
 static func draw(unit: UnitData, is_back: bool) -> Image:
 	var body: String
 	match unit.id:

@@ -17,6 +17,7 @@ anchor_bottom = 1.0
 color = Color(0.07, 0.06, 0.14, 1)
 
 [node name="Center" type="CenterContainer" parent="."]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -37,4 +38,22 @@ horizontal_alignment = 1
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+
+[node name="Choose" type="Label" parent="Center/Box"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "TITLE_CHOOSE"
+horizontal_alignment = 1
+
+[node name="Maps" type="HBoxContainer" parent="Center/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Controls" type="Label" parent="Center/Box"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "TITLE_CONTROLS"
 horizontal_alignment = 1

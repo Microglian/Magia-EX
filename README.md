@@ -24,6 +24,21 @@ tools/run_tests.sh
 
 This runs all tests without graphics and fails if any test fails. If your Godot program has another name, put it in front: `GODOT=/path/to/godot tools/run_tests.sh`. To run some of the files, add part of their name, such as `tools/run_tests.sh timeline`. On Windows, use Git Bash.
 
+## Make builds
+
+In the editor, get the export templates once with **Editor > Manage Export Templates**. Then use **Project > Export**, or a terminal:
+
+```
+mkdir -p build/windows build/linux build/android
+godot --headless --export-release Windows build/windows/MagiaEX.exe
+godot --headless --export-release Linux build/linux/MagiaEX.x86_64
+godot --headless --export-debug Android build/android/MagiaEX.apk
+```
+
+Android also needs the Android SDK and a debug key, set up as in [Godot's guide](https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_android.html). Never put a signing key or its password in this repository.
+
+Tested so far: the Linux build starts. The Windows build is made without errors but has not been started. No Android build has been made yet.
+
 ## Folders
 
 | Folder | Contents |

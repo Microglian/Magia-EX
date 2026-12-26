@@ -8,6 +8,8 @@ var pixel_size: float
 ## Moves the picture so that the feet are at the sprite's origin.
 var offset: Vector2
 var is_placeholder: bool = false
+## The part of the picture that is not empty.
+var visible_part: Rect2i
 
 
 ## Measures the visible part of `image`. With `base`, a pose drawn on the same canvas
@@ -18,6 +20,7 @@ static func from_image(image: Image, base: BattleArt = null) -> BattleArt:
 	var visible: Rect2i = image.get_used_rect()
 	if visible.size == Vector2i.ZERO:
 		visible = Rect2i(Vector2i.ZERO, canvas)
+	art.visible_part = visible
 	if base and Vector2i(base.texture.get_size()) == canvas:
 		art.pixel_size = base.pixel_size
 		art.offset = base.offset
@@ -30,3 +33,10 @@ static func from_image(image: Image, base: BattleArt = null) -> BattleArt:
 	image.generate_mipmaps()
 	art.texture = ImageTexture.create_from_image(image)
 	return art
+
+
+## Roughly where the face is, for small round pictures.
+func face() -> Rect2:
+	var part := Rect2(visible_part)
+	var side: float = minf(part.size.x, part.size.y * 0.45)
+	return Rect2(part.position + Vector2((part.size.x - side) / 2.0, part.size.y * 0.02), Vector2(side, side))

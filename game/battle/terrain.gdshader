@@ -6,8 +6,9 @@ uniform vec3 top_color : source_color = vec3(0.45, 0.45, 0.6);
 uniform vec3 line_color : source_color = vec3(0.75, 0.8, 1.0);
 uniform vec3 window_color : source_color = vec3(1.0, 0.8, 0.45);
 uniform float windows : hint_range(0.0, 1.0) = 1.0;
-// Terrain between the camera and this point is cut away.
+// Terrain between the camera and these points is cut away.
 uniform vec3 focus_point = vec3(0.0, -1000.0, 0.0);
+uniform vec3 second_point = vec3(0.0, -1000.0, 0.0);
 
 varying vec3 world_position;
 varying vec3 world_normal;
@@ -21,18 +22,24 @@ float hash(vec3 p) {
 	return fract(sin(dot(p, vec3(12.9898, 78.233, 37.719))) * 43758.5453);
 }
 
-void fragment() {
-	vec3 to_focus = focus_point - CAMERA_POSITION_WORLD;
+// Fully open near the line of view, and a fine pattern of holes around that.
+bool is_cut(vec3 here, vec3 to_focus, vec2 pixel) {
 	float reach = length(to_focus);
 	vec3 ray = to_focus / reach;
-	vec3 here = world_position - CAMERA_POSITION_WORLD;
 	float along = dot(here, ray);
 	float aside = length(here - ray * along);
-	if (along < reach - 0.75 && aside < 1.15) {
-		vec2 pixel = floor(FRAGCOORD.xy / 2.0);
-		if (mod(pixel.x + pixel.y, 2.0) < 0.5 || aside < 0.7 || mod(pixel.x, 2.0) < 0.5) {
-			discard;
-		}
+	if (along > reach - 0.75 || aside > 1.15) {
+		return false;
+	}
+	return aside < 0.7 || mod(pixel.x + pixel.y, 2.0) < 0.5 || mod(pixel.x, 2.0) < 0.5;
+}
+
+void fragment() {
+	vec3 here = world_position - CAMERA_POSITION_WORLD;
+	vec2 pixel = floor(FRAGCOORD.xy / 2.0);
+	if (is_cut(here, focus_point - CAMERA_POSITION_WORLD, pixel)
+			|| is_cut(here, second_point - CAMERA_POSITION_WORLD, pixel)) {
+		discard;
 	}
 	vec3 inside = world_position - world_normal * 0.01;
 	float broken = COLOR.a;

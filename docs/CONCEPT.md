@@ -168,6 +168,13 @@ The overall loop:
   - High cells are out of reach of grounded enemies but exposed to flying ones and anti-air attacks.
   - Knocking a target down into a surface deals collision damage. Knocking it up exposes it.
 - Line of sight and cover are worked out in full 3D, so attacks from above or below can get around cover.
+- **Dive:** a flying unit that comes down 2 or more cells with its move before attacking deals 30% more damage that turn. It rewards starting high and committing to an attack.
+- Cover lowers damage by 30%. It counts when something solid stands beside the target on the attacker's side.
+- Grounded units climb 1 cell and drop 3 at most when walking.
+- A unit pushed into terrain or another unit takes damage for the distance it had left, and a unit hit this way is hurt too. Falling costs 8% of maximum HP for each cell after the first.
+- A grounded unit launched into the air **stays there until its own turn**, then falls. Teammates can use that time to attack it.
+- Units that fill several cells cannot be pushed, and an area attack hits them once.
+- The computer-only tests show that altitude decides little outside open maps so far. BATTLE-04 in the task list continues this.
 
 ### Area shapes [Proposal]
 
@@ -212,7 +219,7 @@ Damage shown before confirming is exact. Attacks do not randomly miss, except wh
 
 ### Elements [Proposal]
 
-Use few enough elements that a new player remembers them. A starting set is Flame, Water, Wind, Thunder, Light and Dark. Light and Dark are strong against each other, and the rest form a cycle: Water beats Flame, Flame beats Wind, Wind beats Thunder, Thunder beats Water. See Q10.
+Use few enough elements that a new player remembers them. A starting set is Flame, Water, Wind, Thunder, Light and Dark. Light and Dark are strong against each other, and the rest form a cycle: Water beats Flame, Flame beats Wind, Wind beats Thunder, Thunder beats Water. A strong element deals 125% damage and a weak one 80%. See Q10.
 
 ### Deployment and defeat
 
@@ -235,6 +242,14 @@ This is the largest usability risk, especially on phones. The first prototype mu
 - Movement selected in two steps: choose a column, then an altitude.
 - A confirm step for touch input, and touch targets large enough for a finger.
 - Previews of path, line of sight, area, damage and enemy threat range.
+
+What the prototype settled on:
+
+- The camera has three tilts: 22°, 34° (the starting one) and 48°. The middle one shows both the cells and the sprites well. The low one hides more cells, and the high one makes sprites look flatter.
+- The ground, walls and units in the way of the chosen unit or target become see-through dots in a circle around it.
+- Tapping a cell chooses it and tapping it again confirms. The altitude slider, or R and F, moves the choice up and down.
+- Girls have a blue circle and enemies a red triangle, so that sides never depend on colour alone.
+- Looking at an enemy shows what it intends to do next.
 
 ## 7. Characters, forms and units
 
@@ -479,6 +494,7 @@ There are two separate gachas, with separate tickets.
 - [Proposal] Statically typed **GDScript**. Godot's own documentation still calls C# export to Android [experimental](https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_android.html).
 - [Proposal] The Mobile renderer on all platforms, so the game looks the same everywhere. Fall back to Compatibility if phone testing requires it.
 - [Proposal] Tests use GUT 9.7.1. It was chosen over gdUnit4 because it is smaller, runs from one command and needs no plugin at run time.
+- [Proposal] The font is M PLUS Rounded 1c, which covers English, kana and kanji.
 - [Proposal] Images are ordinary Git files, not Git LFS, so art can be replaced through the GitHub website. Layered art sources, 3D models, sound and video use Git LFS.
 - [Proposal] Targets: 60 fps on desktop and at least 30 fps on a mid-range Android phone, landscape orientation.
 

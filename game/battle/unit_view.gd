@@ -111,7 +111,7 @@ func update_view(camera: CameraRig, delta: float) -> void:
 	var is_flying: bool = data.movement == MoveMap.Mode.FLY
 	_sprite.position.y = (sin(_time * 2.2) * 0.5 + 0.6) * HOVER if is_flying else 0.0
 	var shown: Color = _tint
-	shown.a = (0.55 if is_ghost else 1.0) * (1.0 - fade * 0.65)
+	shown.a = (0.8 if is_ghost else 1.0) * (1.0 - fade * 0.65)
 	_sprite.modulate = shown
 	var gap: float = position.y - _ground
 	_shadow.visible = _ground >= 0.0 and not is_ghost

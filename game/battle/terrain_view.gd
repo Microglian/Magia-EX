@@ -7,9 +7,9 @@ const SHADER: Shader = preload("res://game/battle/terrain.gdshader")
 ## Colours for each map theme.
 const THEMES: Dictionary[String, Dictionary] = {
 	"rooftops": {
-		"wall": Color("3a3b66"), "top": Color("5b5f96"), "line": Color("a9b8ff"),
-		"windows": 1.0, "sky_top": Color("0d0b26"), "sky_low": Color("5b3a78"),
-		"sun": Color("aab4ff"), "sun_energy": 0.9, "ambient": Color("7a7fc4"),
+		"wall": Color("4a4a68"), "top": Color("77789a"), "line": Color("c4ccf2"),
+		"windows": 1.0, "sky_top": Color("0d0b26"), "sky_low": Color("6b4a8c"),
+		"sun": Color("aab4ff"), "sun_energy": 0.9, "ambient": Color("9a98c0"),
 	},
 	"street": {
 		"wall": Color("7a5a5e"), "top": Color("a98579"), "line": Color("ffe2bd"),
@@ -39,10 +39,10 @@ func build(grid: BattleGrid, theme: String) -> void:
 	_solid_material.set_shader_parameter("top_color", _look["top"])
 	_solid_material.set_shader_parameter("line_color", _look["line"])
 	_solid_material.set_shader_parameter("windows", _look["windows"])
-	_platform_material.albedo_color = Color("6fe3ff", 0.75)
+	_platform_material.albedo_color = Color("4fb8e0", 0.6)
 	_platform_material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	_platform_material.emission_enabled = true
-	_platform_material.emission = Color("2f9fd0")
+	_platform_material.emission = Color("1b5f8a")
 	_solid.material_override = _solid_material
 	_platforms.material_override = _platform_material
 	add_child(_solid)
@@ -86,9 +86,10 @@ func refresh(grid: BattleGrid) -> void:
 	_hazards.show_marks(hazards)
 
 
-## Cuts away terrain that hides this point from the camera.
-func reveal(point: Vector3) -> void:
+## Cuts away terrain that hides either point from the camera.
+func reveal(point: Vector3, second: Vector3) -> void:
 	_solid_material.set_shader_parameter("focus_point", point)
+	_solid_material.set_shader_parameter("second_point", second)
 
 
 static func _add_side(
@@ -124,7 +125,7 @@ func _add_light_and_sky() -> void:
 	sky_material.sky_top_color = _look["sky_top"]
 	sky_material.sky_horizon_color = _look["sky_low"]
 	sky_material.ground_horizon_color = _look["sky_low"]
-	sky_material.ground_bottom_color = _look["sky_top"]
+	sky_material.ground_bottom_color = Color(_look["sky_low"]).lerp(_look["sky_top"], 0.6)
 	sky_material.sun_angle_max = 0.0
 	var sky := Sky.new()
 	sky.sky_material = sky_material
