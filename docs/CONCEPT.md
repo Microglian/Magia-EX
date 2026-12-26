@@ -314,7 +314,10 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 ### School 6: unusual sci-fi school
 
 - **Purpose:** gives the sci-fi parts of the setting a home.
-- **`S6-LEAD`, protagonist 6:** undecided. See Q2.
+- **`S6-LEAD`, protagonist 6:** an artificial girl learning emotions. She is a deadpan android who calculates perfect sequences and slowly discovers friendship.
+  - [Proposal] Her comedy comes from taking words literally, reporting her own feelings as malfunctions, and solving everyday school problems with excessive precision. Her vulnerable moments come when a feeling will not fit her calculations.
+  - [Proposal] Her civilian form is her ordinary school self in uniform, with small signs of being artificial. Losing all her forms puts her in the same genuine danger as any other girl.
+  - [Proposal] On this route, long combos are her calculations made visible. As her story develops, her best results come from teammates she could not predict.
 - **Four more members** (`S6-B` to `S6-E`). Undecided.
 - **Gameplay:** resource management and combos. This is the route for players who like coming up with complex plans on the fly and executing them deftly, in the way combo-loving "Jimmy" card game players do.
 - [Proposal] Mechanics: a shared **Charge** resource that abilities create, convert and spend; cooldown resets; abilities that change after being used; gates that redirect attacks through space; and payoffs for long chains in one turn.
@@ -459,7 +462,6 @@ Ordered by how much work depends on them. Use the working assumption until the u
 
 | ID | Question | Working assumption |
 | --- | --- | --- |
-| Q2 | Who is the lead of school 6? Asked 2026-12-26. | An eccentric genius inventor who treats battles as experiments |
 | Q3 | Which three protagonists are available at first? | Protagonists 1, 2 and 3 |
 | Q4 | Do units act one by one on a speed timeline, or does each side move its whole team at once? | Speed timeline |
 | Q5 | Is on-screen text English in fan-subtitle style? Is a Japanese text option wanted too? | English with honorifics, built so Japanese text can be added |

@@ -568,9 +568,10 @@ Depends on: none
 - **Done when:** the user has approved all five
 
 ### CHAR-15: Write school 6's character sheets
-Depends on: none (Q2 must be answered)
+Depends on: none
 
-- [ ] Write the protagonist according to the user's answer to Q2
+- [ ] Write the protagonist: a deadpan android who calculates perfect sequences and slowly discovers friendship
+- [ ] Propose who made her and why, and how an artificial girl can use magic, in line with STORY-10
 - [ ] Propose the four other members, at least 2 options for each, using sci-fi anime tropes
 - [ ] Explain what makes this school unusual and how it connects to the wider world
 - [ ] Propose forms and combat roles based on resources and combos
