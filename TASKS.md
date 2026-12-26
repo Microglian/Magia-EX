@@ -49,7 +49,7 @@ Why it matters and what a new agent needs to know.
 | Milestone | Result |
 | --- | --- |
 | **M0 Foundation** | A project that builds on all three platforms |
-| **M1 Battle prototype** | One battle on a 3D grid that is fun and readable on a phone, using placeholder shapes |
+| **M1 Battle prototype** | One battle on a 3D grid that is fun and readable on a phone, using placeholder art |
 | **M2 Playable run** | A full run with school 3, the in-run gacha and suspend |
 | **M3 Roguelite loop** | Out-of-run gacha, upgrades and memory saving |
 | **M4 Vertical slice** | School 3 and one witch with near-final art, sound and manga, to set the quality level |
@@ -138,7 +138,7 @@ Depends on: SETUP-01
 
 ## M1 Battle prototype
 
-Use simple shapes as placeholders. The purpose is to prove that a 3D grid battle is fun and easy to read before making art.
+Use simple flat sprites as placeholders for characters and plain blocks for terrain. The purpose is to prove that a 3D grid battle is fun and easy to read before making art.
 
 ### GRID-01: Build the 3D grid model
 Depends on: SETUP-02
@@ -218,7 +218,10 @@ Depends on: GRID-02, SETUP-07
 
 This is the largest usability risk. See "Showing 3D space clearly" in Concept 6.
 
-- [ ] Create a camera that rotates, tilts, zooms and focuses, with mouse, keyboard, touch and gamepad
+- [ ] Create a camera that turns in 90° steps, tilts within limits, zooms and focuses, with mouse, keyboard, touch and gamepad
+- [ ] Show units as 2D sprites that face the camera, choosing the front or back drawing, and mirroring, from the unit's facing and the camera angle (Concept 15)
+- [ ] Sort and light sprites correctly against 3D terrain, transparent effects and each other
+- [ ] Keep sprites readable when units are stacked at different altitudes in the same column
 - [ ] Add the altitude slider that highlights one layer and fades the others
 - [ ] Give each flying unit a drop line, a ground shadow and an altitude number
 - [ ] Fade walls that hide the selected unit
@@ -241,7 +244,8 @@ Depends on: AI-01, UI-02
 
 - [ ] Build 3 maps: rooftops, a street with a tall tower, and an open sky with floating platforms
 - [ ] Create 5 placeholder magical girls with different roles, and 4 enemies
-- [ ] Animate flying, attacks and hits with placeholder shapes
+- [ ] Animate flying, attacks and hits with placeholder sprites, drawn from the front and back
+- [ ] Compare a few camera tilt limits and record the best in Concept 6
 - [ ] Check that altitude matters: in simulated battles, teams that ignore it should win clearly less often
 - [ ] Give the user a build, with a short list of what to try and what is still a placeholder
 - [ ] Record the user's feedback in the concept document and as new tasks
@@ -441,11 +445,11 @@ Agree with the user how these differ from main runs. Open points are how many sa
 The purpose is to set the quality level for all later content.
 
 ### ART-01: Create the style guide
-Depends on: none (Q1 and Q13 must be answered to finish)
+Depends on: none (Q13 must be answered to finish)
 
 - [ ] Ask the user how final art will be produced (Q13)
 - [ ] Define line, colour, proportions and shading for magical girls, and the contrasting style for enemies
-- [ ] Define the look of battles once Q1 is answered
+- [ ] Define the look of battles: 2D anime sprites in a 3D world (Concept 15), and how terrain is shaded so that sprites and 3D scenery belong together
 - [ ] Define the look of the interface, logo, manga and dialogue portraits
 - [ ] Include the rules in Concept 2: no nudity, and nothing sexual
 - [ ] Write it in `docs/STYLE_GUIDE.md` with sample images
@@ -454,7 +458,9 @@ Depends on: none (Q1 and Q13 must be answered to finish)
 ### ART-02: Build the character production pipeline
 Depends on: ART-01, SETUP-05
 
-- [ ] Build the battle character base suited to the answer to Q1, so that forms share a skeleton and animations where possible
+- [ ] Make one test sprite with moving layered parts and one drawn frame by frame, compare their look and cost, and have the user choose
+- [ ] Set sprite size, pixel density, pivot point, file format and memory budget for Android
+- [ ] Build a reusable sprite scene with front and back views and mirroring, sharing animations between units where possible
 - [ ] Define the animations: idle hover, fly, attack, cast, hit, defeat, victory, EX technique
 - [ ] Define the 2D art each unit needs: portrait, expressions, gacha art, icon, cut-in
 - [ ] Add a scene for checking one character's complete set

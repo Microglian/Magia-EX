@@ -213,7 +213,7 @@ Defeat all, defeat the target, survive for a number of turns, protect civilians,
 
 This is the largest usability risk, especially on phones. The first prototype must prove these:
 
-- A camera that rotates, tilts and zooms by mouse, keyboard, gamepad or touch.
+- A camera that rotates, tilts and zooms by mouse, keyboard, gamepad or touch. Because characters are 2D sprites, it turns in 90° steps with a smooth movement between them, and its tilt is limited so that sprites never look flat from directly above or below.
 - An altitude slider that highlights one layer and fades the others.
 - A drop line and ground shadow below each flying unit, with an altitude number.
 - Movement selected in two steps: choose a column, then an altitude.
@@ -424,7 +424,11 @@ There are two separate gachas, with separate tickets.
 ### Visual direction
 
 - Anime style throughout. Magical girls are colourful, elegant and expressive. Enemies use a separate visual language: muted colour, distorted shapes, unpleasant detail.
-- How characters are shown in battle is undecided. See Q1.
+- **In battle, characters are 2D anime sprites in a 3D world.** The grid, terrain and effects are 3D. Portraits, gacha art and manga are 2D anime art too, so a girl looks like herself everywhere.
+- [Proposal] Sprites always face the camera and stay upright. Each unit is drawn from two angles, front three-quarter and back three-quarter, and mirrored to give four facings. Designs with an asymmetrical feature, such as a side ponytail, may be mirrored too, as is usual in sprite games.
+- [Proposal] Sprites are layered 2D art animated by moving the parts, with extra drawn frames for key poses. This costs less than drawing every frame. The prototype decides whether it looks good enough.
+- [Proposal] Sprites keep normal anime proportions, with the head slightly enlarged so faces read on a phone.
+- [Proposal] Enemies use sprites as well. Huge bosses may be built from several sprites so that they fill many cells convincingly.
 - [Proposal] The interface borrows from polished Japanese gacha games: bright, layered, animated, readable at phone size.
 
 ### Audio
@@ -455,7 +459,6 @@ Ordered by how much work depends on them. Use the working assumption until the u
 
 | ID | Question | Working assumption |
 | --- | --- | --- |
-| Q1 | How do characters look in battle: chibi 3D models, full-proportion cel-shaded 3D models, or 2D sprites in a 3D world? Asked 2026-12-26. | Chibi 3D models in battle, 2D anime art elsewhere |
 | Q2 | Who is the lead of school 6? Asked 2026-12-26. | An eccentric genius inventor who treats battles as experiments |
 | Q3 | Which three protagonists are available at first? | Protagonists 1, 2 and 3 |
 | Q4 | Do units act one by one on a speed timeline, or does each side move its whole team at once? | Speed timeline |
