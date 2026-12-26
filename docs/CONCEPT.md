@@ -244,7 +244,7 @@ Every character needs: ID, name in kanji and romaji, school, year, archetype, fi
 
 ### Naming
 
-No names have been approved yet for the characters, schools or country. Names for school 3 are proposed in [characters/README.md](characters/README.md). Documents use IDs such as `S1-LEAD` until the user approves names. Do not treat any invented name as canon before then. See Q6.
+School 3 and its five characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
 
 ## 8. Schools and protagonists
 
@@ -289,13 +289,13 @@ Every school is a magical girl training school. Each has its own uniform, its ow
   - **`S3-HERO`, protagonist 3:** the hero.
   - **`S3-LANCER`:** trusts the hero but challenges her way of doing things.
   - **`S3-BRAINS`**, **`S3-BRAWN`** and **`S3-HEART`**.
-- [Proposal] The school is Hiyorizaka High School (日和坂高校). Full sheets are in [characters/](characters/README.md):
+- The school is Hiyorizaka High School (日和坂高校). Full sheets are in [characters/](characters/README.md):
   - Hero: Asumi Koharu, who cannot walk past someone in trouble. Light, all-rounder.
   - Lancer: Naruse Sae, cool and blunt, who objects to every plan of Koharu's and always prepares a second one. Thunder, single-target attacker.
   - Brains: Minase Tsugumi, a shy monster researcher who talks at double speed about her subject. Water, weakens and delays enemies.
   - Brawn: Kumagai Himeka, a tall tomboy who loves frills and wants to be called cute. Flame, protector.
   - Heart: Yuzuhara Nagomi, a gentle *onee-san* who hides her own injuries. Wind, healer.
-- [Proposal] On the hero and lancer's first mission, the hero went back for a trapped child against orders. The lancer covered her and lost her only form for three months. Their trust and their arguments both come from that day.
+- On the hero and lancer's first mission, the hero went back for a trapped child against orders. The lancer covered her and lost her only form for three months. Their trust and their arguments both come from that day.
 - **Gameplay:** more straightforward and easier to grasp than the other routes, with good tools for recovering from mistakes.
 - **Early game:** the easy route for learning.
 - **Later:** once those options open up and the player has a good few runs behind them, this route has the greatest access to characters from other schools. Its unique function is combining the most unusual teams.
@@ -475,7 +475,7 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | Q3 | Which three protagonists are available at first? | Protagonists 1, 2 and 3 |
 | Q4 | Do units act one by one on a speed timeline, or does each side move its whole team at once? | Speed timeline |
 | Q5 | Is on-screen text English in fan-subtitle style? Is a Japanese text option wanted too? | English with honorifics, built so Japanese text can be added |
-| Q6 | What are the names of the country, schools and characters? | Use IDs until names are approved |
+| Q6 | What are the names of the country, the schools other than school 3, and their characters? | Use IDs until names are approved |
 | Q7 | Where does magic come from, what do witches want, and how are witches, demons and ghouls related? | Leave unexplained in any writing |
 | Q8 | Is the game free of real-money purchases and fully offline? | Yes to both |
 | Q9 | Does the run end if the protagonist is defeated? | No |

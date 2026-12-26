@@ -1,0 +1,21 @@
+name: Voice scripts
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check voice scripts
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check lines, IDs and readings, and build the workbook
+        run: |
+          pip install openpyxl
+          python3 tools/voice/voice_scripts.py --xlsx "$RUNNER_TEMP/voice_scripts.xlsx"

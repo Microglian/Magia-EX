@@ -1,4 +1,4 @@
-# S3-BRAWN: 熊谷ひめか (Kumagai Himeka) [Proposal]
+# S3-BRAWN: 熊谷ひめか (Kumagai Himeka)
 
 - **School and year:** Hiyorizaka High School, second year, 17
 - **Archetype:** the big-hearted tomboy who would love to be called cute

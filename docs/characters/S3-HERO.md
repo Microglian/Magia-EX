@@ -1,4 +1,4 @@
-# S3-HERO: 明日見こはる (Asumi Koharu) [Proposal]
+# S3-HERO: 明日見こはる (Asumi Koharu)
 
 - **School and year:** Hiyorizaka High School, second year, 16
 - **Archetype:** the straightforward hero who cannot walk past someone in trouble

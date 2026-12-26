@@ -1,4 +1,4 @@
-# S3-HEART: 柚原なごみ (Yuzuhara Nagomi) [Proposal]
+# S3-HEART: 柚原なごみ (Yuzuhara Nagomi)
 
 - **School and year:** Hiyorizaka High School, third year, 18
 - **Archetype:** the gentle *onee-san* who feeds everyone, and whose smile is terrifying when she is angry

@@ -1,4 +1,4 @@
-# S3-LANCER: 鳴瀬冴 (Naruse Sae) [Proposal]
+# S3-LANCER: 鳴瀬冴 (Naruse Sae)
 
 - **School and year:** Hiyorizaka High School, second year, 17
 - **Archetype:** the cool, sharp-tongued partner who argues with the hero and always stands beside her

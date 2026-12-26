@@ -56,7 +56,7 @@ Why it matters and what a new agent needs to know.
 | **M5 Content** | All six schools, enemies, stories and memory modes |
 | **M6 Release** | Balanced, polished and packaged |
 
-Do not start mass content production (M5) before the user has approved M1 and M4. The writing and design tasks at the start of M5 can begin at any time. `CHAR-10` and `ENEMY-10` are needed for M2, so do those early.
+Do not start mass content production (M5) before the user has approved M1 and M4. The writing and design tasks at the start of M5 can begin at any time. `ENEMY-10` is needed for M2, so do it early.
 
 ---
 
@@ -337,7 +337,7 @@ See Concept 9. Soldiers cannot be controlled directly.
 - **Done when:** a test shows soldiers changing target after a priority ability, only when they are able to attack it
 
 ### CHAR-01: Create school 3's playable team
-Depends on: ABIL-01, CHAR-10
+Depends on: ABIL-01
 
 School 3 is the learning route: clear roles and good recovery. See Concept 8.
 
@@ -491,7 +491,6 @@ The user finds the voice acting, and agents write the lines. Music is on hold un
 - [ ] Make the most important line win when several happen at once, such as an ally losing her last form over an ordinary hit
 - [ ] Show the English meaning as a subtitle, using translation keys made from the script files
 - [ ] Choose compressed import settings for recordings, to keep the Android build small
-- [ ] Run `tools/voice/voice_scripts.py` with the automated tests
 - [ ] Add basic sound effects
 - **Done when:** a recording placed in the folder plays in the right situation with its subtitle, a missing one causes no error, and the volumes work
 
@@ -527,19 +526,10 @@ Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
 
 ### Design and writing (can begin at any time)
 
-### CHAR-10: Write school 3's character sheets
-Depends on: none
-
-Use the sheet in Concept 7 and the school details in Concept 8. Follow this order for every school: propose, get the user's approval, then record it in `docs/characters/<ID>.md`. Write the voice script (`docs/voice/README.md`) along with the sheets, because it shows the personality best.
-
-The five sheets are written and marked [Proposal]. Only the user's approval is missing.
-
-- [ ] Get the user's decision on the five characters, their names and the school's name, and make the changes they ask for
-- [ ] After approval, remove the [Proposal] marks in `docs/characters/` and Concept 8, and record the names in Concept 7 and Q6
-- **Done when:** the user has approved all five
-
 ### CHAR-11: Write school 1's character sheets
 Depends on: none
+
+School 3 is finished and shows the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
 
 - [ ] Write the student morals committee head and the student council president in full
 - [ ] Propose the three weirdos the president brought, at least 2 options for each

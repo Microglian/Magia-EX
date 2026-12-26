@@ -1,4 +1,4 @@
-# S3-BRAINS: 水無瀬つぐみ (Minase Tsugumi) [Proposal]
+# S3-BRAINS: 水無瀬つぐみ (Minase Tsugumi)
 
 - **School and year:** Hiyorizaka High School, first year, 16
 - **Archetype:** the shy monster researcher who becomes unstoppable on her favourite subject, a *hayakuchi* otaku and *bokukko*
