@@ -1,4 +1,4 @@
-# S1-PRESIDENT: 財前嵐 (Zaizen Ran) [Proposal]
+# S1-PRESIDENT: 財前嵐 (Zaizen Ran)
 
 - **School and year:** Hōmeikan Girls' Academy, third year, 18
 - **Archetype:** the human typhoon of a student council president, who drags people into her life by the wrist and collects interesting friends

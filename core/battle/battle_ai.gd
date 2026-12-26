@@ -11,6 +11,10 @@ const PUSH_VALUE: float = 3.0
 const SHIFT_VALUE: float = 40.0
 const FOCUS_VALUE: float = 500.0
 const MANA_VALUE: float = 0.12
+## Cost of each point of mana spent on flying.
+const FLIGHT_VALUE: float = 0.5
+## An attack that everyone sees coming is worth less.
+const WIND_UP_VALUE: float = 0.6
 const EX_VALUE: float = 10.0
 ## Cost of standing where a foe can attack, for each point of its better attacking stat.
 const DANGER_VALUE: float = 0.25
@@ -22,20 +26,23 @@ const LONG_MOVE: int = 60
 class Option:
 	extends RefCounted
 	var stand: Vector3i
+	## Whether the unit gets there by flying, and the mana that this takes.
+	var flies: bool = false
+	var flight_mana: int = 0
 	var command: Dictionary = {}
 	var score: float = 0.0
 
 
 ## The commands for the active unit's turn. `noise` adds variety to simulations.
-## `fixed_altitude` keeps the unit on its layer, to measure how much altitude matters.
+## `on_foot` stops the unit from flying, to measure how much flight matters.
 static func plan(
-	battle: Battle, noise: RandomNumberGenerator = null, fixed_altitude: bool = false
+	battle: Battle, noise: RandomNumberGenerator = null, on_foot: bool = false
 ) -> Array[Dictionary]:
 	var unit: BattleUnit = battle.active_unit()
 	var profile: AiData = Content.ai(unit.data.ai_id)
 	var foes: Array[BattleUnit] = battle.side_units(1 - unit.side)
 	var friends: Array[BattleUnit] = battle.side_units(unit.side)
-	var places: Array[Option] = _places(battle, unit, profile, foes, friends, noise, fixed_altitude)
+	var places: Array[Option] = _places(battle, unit, profile, foes, friends, noise, on_foot)
 	var best: Option = places[0]
 	var found_action: bool = false
 	if battle.can_act:
@@ -44,8 +51,12 @@ static func plan(
 			if battle.ability_problem(unit, ability) != "":
 				continue
 			for option: Option in _options(battle, unit, ability, places, foes, friends):
-				var events: Array[Dictionary] = battle.forecast(option.stand, option.command)
+				var events: Array[Dictionary] = battle.forecast(
+					option.stand, option.command, option.flies, true
+				)
 				var gain: float = _value(battle, unit, profile, events)
+				if ability.winds_up:
+					gain *= WIND_UP_VALUE
 				gain -= ability.mana_cost * MANA_VALUE + (EX_VALUE if ability.is_ex else 0.0)
 				option.score += gain
 				if gain > 0.0 and (option.score > best.score or not found_action):
@@ -75,11 +86,11 @@ static func intent(battle: Battle, id: int) -> Array[Dictionary]:
 
 ## Plays the active unit's whole turn and returns the events.
 static func take_turn(
-	battle: Battle, noise: RandomNumberGenerator = null, fixed_altitude: bool = false
+	battle: Battle, noise: RandomNumberGenerator = null, on_foot: bool = false
 ) -> Array[Dictionary]:
 	var id: int = battle.active_id
 	var events: Array[Dictionary] = []
-	for command: Dictionary in plan(battle, noise, fixed_altitude):
+	for command: Dictionary in plan(battle, noise, on_foot):
 		events.append_array(battle.execute(command))
 		if _turn_is_over(battle, id, events):
 			return events
@@ -98,23 +109,35 @@ static func _turn_is_over(battle: Battle, id: int, events: Array[Dictionary]) ->
 ## Everywhere the unit can stand, best first.
 static func _places(
 	battle: Battle, unit: BattleUnit, profile: AiData, foes: Array[BattleUnit],
-	friends: Array[BattleUnit], noise: RandomNumberGenerator, fixed_altitude: bool
+	friends: Array[BattleUnit], noise: RandomNumberGenerator, on_foot: bool
 ) -> Array[Option]:
 	var cells: Array[Vector3i] = [unit.cell]
+	var map: MoveMap = null
 	if battle.can_move:
-		cells = battle.move_map(unit).cells
+		map = battle.move_map(unit)
+		cells = map.cells
 	var threats: Array[Callable] = []
 	var dangers: PackedFloat32Array = []
 	if profile.caution > 0.0:
 		for foe: BattleUnit in foes:
 			threats.append(battle.threatens(foe))
 			dangers.append(maxi(foe.attack(), foe.magic()) * DANGER_VALUE * profile.caution)
+	var marked: Dictionary[Vector3i, float] = _marked_cells(foes, profile)
 	var places: Array[Option] = []
 	for cell: Vector3i in cells:
-		if fixed_altitude and cell.y != unit.cell.y:
+		var flies: bool = map != null and map.needs_flight(cell)
+		if on_foot and flies and not unit.aloft:
 			continue
 		var option := Option.new()
 		option.stand = cell
+		option.flies = flies
+		if flies or unit.aloft:
+			option.flight_mana = battle.flight_cost(unit, cell)
+			if option.flight_mana > unit.mana:
+				# She stays where she is, and will glide down.
+				option.flight_mana = 0
+			option.score -= option.flight_mana * FLIGHT_VALUE
+		option.score -= marked.get(cell, 0.0)
 		var nearest: int = 1000
 		for foe: BattleUnit in foes:
 			nearest = mini(nearest, foe.distance_to_cell(cell))
@@ -137,6 +160,21 @@ static func _places(
 	return places
 
 
+## Cells that an opponent has marked for its next turn, with the harm to expect there.
+static func _marked_cells(foes: Array[BattleUnit], profile: AiData) -> Dictionary[Vector3i, float]:
+	var marked: Dictionary[Vector3i, float] = {}
+	for foe: BattleUnit in foes:
+		if foe.charging.is_empty():
+			continue
+		var harm: float = 0.0
+		for effect: EffectData in Content.ability(foe.charging["ability"] as String).effects:
+			if effect.kind == EffectData.Kind.DAMAGE:
+				harm += maxi(foe.attack(), foe.magic()) * effect.power / 100.0 * profile.caution
+		for cell: Vector3i in foe.charging["cells"]:
+			marked[cell] = marked.get(cell, 0.0) + harm
+	return marked
+
+
 ## For each target, the best place from which the ability reaches it.
 static func _options(
 	battle: Battle, unit: BattleUnit, ability: AbilityData, places: Array[Option],
@@ -144,16 +182,21 @@ static func _options(
 ) -> Array[Option]:
 	var options: Array[Option] = []
 	var targets: Array[BattleUnit] = foes if ability.is_hostile() else friends
+	places = places.filter(func(place: Option) -> bool:
+		return place.flight_mana + ability.mana_cost <= unit.mana)
+	if places.is_empty():
+		return options
 	if ability.aim == AbilityData.Aim.DIRECTION:
 		for direction: Vector3i in BattleGrid.DIRECTIONS:
 			var offsets: Dictionary[Vector3i, bool] = {}
 			for offset: Vector3i in GridShapes.offsets(ability.shape, direction, ability.reach):
 				offsets[offset] = true
 			for target: BattleUnit in targets:
-				var place: Option = _first_place(battle, places, func(cell: Vector3i) -> bool:
-					return _touches(battle, cell, offsets, target))
-				if place:
-					options.append(_option(place, ability, place.stand + direction, direction))
+				for part: Array[Vector3i] in _parts(target):
+					var place: Option = _first_place(places, func(cell: Vector3i) -> bool:
+						return _touches(battle, cell, offsets, part))
+					if place:
+						options.append(_option(place, ability, place.stand + direction, direction))
 		return options
 	if ability.aim == AbilityData.Aim.SELF:
 		if ability.shape == GridShapes.Shape.SINGLE:
@@ -162,26 +205,50 @@ static func _options(
 		for offset: Vector3i in GridShapes.offsets(ability.shape, Vector3i.UP, ability.reach):
 			around[offset] = true
 		for target: BattleUnit in targets:
-			var place: Option = _first_place(battle, places, func(cell: Vector3i) -> bool:
-				return _touches(battle, cell, around, target))
-			if place:
-				options.append(_option(place, ability, place.stand, Vector3i.UP))
+			for part: Array[Vector3i] in _parts(target):
+				var place: Option = _first_place(places, func(cell: Vector3i) -> bool:
+					return _touches(battle, cell, around, part))
+				if place:
+					options.append(_option(place, ability, place.stand, Vector3i.UP))
 		return options
 	for target: BattleUnit in targets:
 		if target == unit:
 			options.append(_option(places[0], ability, places[0].stand, Vector3i.UP))
 			continue
-		var place: Option = _first_place(battle, places, func(cell: Vector3i) -> bool:
+		var place: Option = _first_place(places, func(cell: Vector3i) -> bool:
 			return _can_reach(battle, unit, ability, cell, target))
 		if place:
-			var target_cell: Vector3i = place.stand.clamp(
-				target.cell, target.cell + target.data.body - Vector3i.ONE
-			)
-			options.append(_option(place, ability, target_cell, Vector3i.UP))
+			options.append(_option(
+				place, ability, battle.aim_cell(ability, place.stand, target), Vector3i.UP
+			))
+		if target.data.weak_spot.is_empty() or not ability.is_hostile():
+			continue
+		var better: Option = _first_place(places, func(cell: Vector3i) -> bool:
+			var aim: Vector3i = battle.aim_cell(ability, cell, target)
+			return (
+				aim - target.cell in target.data.weak_spot and cell.y >= aim.y
+				and GridShapes.distance_between(cell, aim) <= ability.attack_range
+				and (not ability.needs_sight or GridSight.can_see(battle.grid, cell, aim))
+			))
+		if better and better != place:
+			options.append(_option(
+				better, ability, battle.aim_cell(ability, better.stand, target), Vector3i.UP
+			))
 	return options
 
 
-static func _first_place(battle: Battle, places: Array[Option], works: Callable) -> Option:
+## The whole body, and separately its weak spot if it has one.
+static func _parts(target: BattleUnit) -> Array[Array]:
+	var parts: Array[Array] = [target.cells()]
+	if not target.data.weak_spot.is_empty():
+		var weak: Array[Vector3i] = []
+		for part: Vector3i in target.data.weak_spot:
+			weak.append(target.cell + part)
+		parts.append(weak)
+	return parts
+
+
+static func _first_place(places: Array[Option], works: Callable) -> Option:
 	for place: Option in places:
 		if works.call(place.stand):
 			return place
@@ -193,6 +260,8 @@ static func _option(
 ) -> Option:
 	var option := Option.new()
 	option.stand = place.stand
+	option.flies = place.flies
+	option.flight_mana = place.flight_mana
 	option.score = place.score
 	option.command = {
 		"type": "ability", "id": ability.id, "target": target, "direction": direction,
@@ -201,9 +270,9 @@ static func _option(
 
 
 static func _touches(
-	battle: Battle, from: Vector3i, offsets: Dictionary[Vector3i, bool], target: BattleUnit
+	battle: Battle, from: Vector3i, offsets: Dictionary[Vector3i, bool], part: Array[Vector3i]
 ) -> bool:
-	for cell: Vector3i in target.cells():
+	for cell: Vector3i in part:
 		if offsets.has(cell - from) and GridSight.can_see(battle.grid, from, cell):
 			return true
 	return false
@@ -295,7 +364,7 @@ static func _approach(
 	var allowed: Dictionary[Vector3i, bool] = {}
 	for place: Option in places:
 		allowed[place.stand] = true
-	var map: MoveMap = battle.move_map(unit, LONG_MOVE)
+	var map: MoveMap = battle.move_map(unit, LONG_MOVE, true)
 	var goal: Vector3i = unit.cell
 	var goal_distance: int = 1000
 	# Cells come nearest first, so the first one at each distance is the easiest to reach.

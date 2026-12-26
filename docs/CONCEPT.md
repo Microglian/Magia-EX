@@ -41,7 +41,7 @@ The player plays many **runs** of a procedurally generated roguelike. Each run c
 
 **Pillars.** Use these to settle small design choices.
 
-1. **It feels like flying.** Battles should feel like magical girls flying around fighting monsters. X, Y and Z all matter in every battle.
+1. **It feels like flying.** Battles should feel like magical girls flying around fighting monsters. Flight is a powerful choice that costs mana: a help in normal battles, and essential against bosses.
 2. **Every run is a fresh gacha account.** The player works with a different, limited set of characters each time, instead of always using the same ones. A perfectly synergistic team is possible in a run but quite rare.
 3. **Characters come first.** There is a large cast of unique and interesting magical girls, each with proper appeal to hardcore anime fans.
 4. **Bright girls, dark world.** Light-hearted school life stands in stark contrast to terrifying enemies.
@@ -59,6 +59,7 @@ Think around the level of *A Certain Scientific Railgun*. There is plenty of roo
 
 ### Rules for all writing
 
+- The user is not particularly interested in traumatised characters. Do not give characters traumatic pasts as motivation or as a hidden side. Build depth from comedy, obsessions, contradictions, small embarrassments and affection for each other. Danger and dark moments belong to the present story.
 - Use Japanese anime tropes freely. Popular niche tropes have their place too.
 - Nothing may feel localised to western sensibilities or understandings. Do not use English expressions, jokes, memes or references.
 - Any voice lines are in Japanese.
@@ -157,24 +158,38 @@ The overall loop:
 - [Proposal] Sizes range from about 8 × 5 × 8 cells for small fights to 18 × 12 × 18 for bosses. The middle number is height.
 - [Proposal] Code uses Godot's axes, so **Y is up**, and cells are `Vector3i`. In player-facing text, say "altitude" instead of naming an axis.
 
-### Flight and height [Proposal]
+### Flight and height
 
-- Magical girls fly. They can stop in any open cell, including mid-air, and do not fall.
-- Movement uses the 6 face-adjacent directions. A move range of 5 means a path of up to 5 cells. Diagonals come from taking several steps.
-- Most ghouls and all soldiers are **grounded**. They stand on surfaces, climb a limited height, and fall if their footing is destroyed.
-- Enemies come in grounded, flying and huge (multi-cell) kinds, so altitude changes who can reach whom.
-- Altitude is not simply "higher is better". Each layer has reasons to be there:
-  - Low cells offer cover from buildings and let girls protect soldiers and civilians.
-  - High cells are out of reach of grounded enemies but exposed to flying ones and anti-air attacks.
-  - Knocking a target down into a surface deals collision damage. Knocking it up exposes it.
-- Line of sight and cover are worked out in full 3D, so attacks from above or below can get around cover.
-- **Dive:** a flying unit that comes down 2 or more cells with its move before attacking deals 30% more damage that turn. It rewards starting high and committing to an attack.
-- Cover lowers damage by 30%. It counts when something solid stands beside the target on the attacker's side.
-- Grounded units climb 1 cell and drop 3 at most when walking.
+The user's decision, after playing the first prototype: using the third dimension fully in every fight is taxing, so **flight costs mana**.
+
+- Taking off costs a significant amount of mana. Ending a turn in the air costs a little, and more at higher altitudes.
+- With 60 mana as the common pool, taking off normally costs **12 to 18 mana**, and some characters fly more cheaply than others. Spells use the same mana, so every flight competes with them.
+- **In normal battles, flying often should feel wasteful.** It is mostly for crossing terrain, such as rivers and walls, and for getting the best angle for a big attack.
+- **In boss battles, flight is a major feature.** The extra freedom is critical for hitting weak spots and avoiding attacks.
+
+How it works [Proposal]:
+
+- Girls walk for free: up to their Move, climbing 1 cell and dropping 3 at most. Walls of 2 or more cells and water need flight or a way around.
+- Girls regain 15 mana each turn. Take-off costs in school 3: Nagomi 12, whose element is wind, Sae 13, who strikes from above, Koharu 15, Tsugumi 16 and Himeka 18, who prefers solid ground. The cost is `take_off_cost` in each file in `data/units/`.
+- Ending a turn in the air costs **4 mana, and 2 more for each level of altitude**. At altitude 3 that is 10.
+- Flying uses the 6 face-adjacent directions, and a Move of 5 means a path of up to 5 cells. Landing is free, and so is crossing something and landing in the same move, apart from taking off. After landing, she must pay to take off again.
+- A girl without the mana to stay up glides down unhurt when her turn ends.
+- A girl who is pushed off a ledge takes off by herself if she has the mana. Otherwise she falls. Slamming her into the ground ends her flight.
+- Winged enemies follow the same rules, so they land when they run out of mana. Other enemies and all soldiers cannot fly.
+- Water washes units ashore and hurts them like a fall of 4 cells. In open sky with nothing below, those who can fly return to solid ground, hurt in the same way, and others are defeated.
+- **Dive:** coming down 2 or more cells in flight before attacking adds 30% damage that turn.
+- Cover lowers damage by 30%. It counts when something solid stands beside the target on the attacker's side. Line of sight and cover are worked out in full 3D.
 - A unit pushed into terrain or another unit takes damage for the distance it had left, and a unit hit this way is hurt too. Falling costs 8% of maximum HP for each cell after the first.
-- A grounded unit launched into the air **stays there until its own turn**, then falls. Teammates can use that time to attack it.
+- A unit launched into the air that cannot fly **stays there until its own turn**, then falls. Teammates can use that time to attack it.
 - Units that fill several cells cannot be pushed, and an area attack hits them once.
-- The computer-only tests show that altitude decides little outside open maps so far. BATTLE-04 in the task list continues this.
+
+Bosses [Proposal]:
+
+- **Weak spots** are high on the body and take double damage, while the rest is heavily armoured. An attack on one cell reaches a weak spot only from the same altitude or above. An area attack reaches it by covering it.
+- **Attacks that wind up** mark their cells one turn ahead, for everyone to see, and strike when the boss's next turn starts. The Hell Colossus marks almost the whole ground, so the girls must take off, climb something or hide behind a building.
+- Boss maps have a few high places to land, where hovering costs nothing.
+
+`tools/measure_flight.gd` checks the balance with computer-controlled girls. In 30 battles for each case, girls who may not fly won all normal battles, as girls who may fly did. Against the Hell Colossus they won 17, and girls who may fly won 30. Girls who may fly took off about once each in a battle, and ended 21% of turns in the air on The Riverbank, 29% on Rooftops at Night and 23% against the boss. With hovering at 3 mana and 1 more per level, this rose to about a third in normal battles, so the higher cost stays.
 
 ### Area shapes [Proposal]
 
@@ -211,8 +226,8 @@ What a unit does with her turn [Proposal]:
 | Attack / Magic | Strength of physical and magical abilities |
 | Defence / Resistance | Reduces physical and magical damage |
 | Speed | How often she acts (see Turns) |
-| Move | Cells she can fly in a turn |
-| Mana | Spent on abilities, partly regained each turn |
+| Move | Cells she can walk or fly in a turn |
+| Mana | Spent on abilities and flight, partly regained each turn |
 | EX gauge | Fills through fighting, spent on her **EX technique**, a flashy ultimate with a cut-in |
 
 Damage shown before confirming is exact. Attacks do not randomly miss, except where randomness is a character's identity, as at school 2.
@@ -239,7 +254,7 @@ This is the largest usability risk, especially on phones. The first prototype mu
 - A camera that rotates, tilts and zooms by mouse, keyboard, gamepad or touch. Because characters are 2D sprites, it turns in 90° steps with a smooth movement between them, and its tilt is limited so that sprites never look flat from directly above or below.
 - An altitude slider that highlights one layer and fades the others.
 - A drop line and ground shadow below each flying unit, with an altitude number.
-- Movement selected in two steps: choose a column, then an altitude.
+- Walking takes one step: every place she can walk to is shown at once. Flying starts with its own button, then takes two steps: choose a column, then an altitude. The mana cost is shown before confirming.
 - A confirm step for touch input, and touch targets large enough for a finger.
 - Previews of path, line of sight, area, damage and enemy threat range.
 
@@ -247,7 +262,7 @@ What the prototype settled on:
 
 - The camera has three tilts: 22°, 34° (the starting one) and 48°. The middle one shows both the cells and the sprites well. The low one hides more cells, and the high one makes sprites look flatter.
 - The ground, walls and units in the way of the chosen unit or target become see-through dots in a circle around it.
-- Tapping a cell chooses it and tapping it again confirms. The altitude slider, or R and F, moves the choice up and down.
+- Tapping a cell chooses it and tapping it again confirms. The Fly button, or R and F, starts choosing an altitude. Tapping a place that can only be reached by flying chooses it and shows the cost.
 - Girls have a blue circle and enemies a red triangle, so that sides never depend on colour alone.
 - Looking at an enemy shows what it intends to do next.
 
@@ -275,7 +290,7 @@ Every character needs: ID, name in kanji and romaji, school, year, archetype, fi
 
 ### Naming
 
-Schools 1 and 3 and their characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
+Schools 1, 2 and 3 and their characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
 
 ## 8. Schools and protagonists
 
@@ -299,9 +314,9 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **`S1-PRESIDENT`:** the student council president, the curviest curveball of all. As the daughter of the school's largest donor, she is largely immune to criticism of her uncouth behaviour. She forced herself into protagonist 1's battle team.
 - **Three more weirdos** (`S1-C`, `S1-D`, `S1-E`), brought along by the president. Their personalities are undecided.
 - **Dynamic:** they make protagonist 1's missions tiresome, although she is too polite to complain.
-- The school is Hōmeikan Girls' Academy (鳳鳴館女学院). Full sheets are in [characters/](characters/README.md). The user asked for Ran and Fumi to be reworked, and the new versions wait for approval:
+- The school is Hōmeikan Girls' Academy (鳳鳴館女学院). Full sheets are in [characters/](characters/README.md):
   - Lead: Kokonoe Reika, whose politeness rises with her irritation. Light, declares plans and rewards following them.
-  - President: Zaizen Ran, a human typhoon with endless energy who forces her way into people's lives and collects weird friends. She has a natural summer tan and a light *gyaru* look. [Proposal] She tried the look as a one-day joke to match the tan, was lectured by Reika at the gate, and kept it so that it happens every morning. Thunder, shares resources and reshuffles plans.
+  - President: Zaizen Ran, a human typhoon with endless energy who forces her way into people's lives and collects weird friends. She has a natural summer tan and a light *gyaru* look. She tried the look as a one-day joke to match the tan, was lectured by Reika at the gate, and kept it so that it happens every morning. Thunder, shares resources and reshuffles plans.
   - `S1-C`: Tanaka Hana, a *chūnibyō* "prophet" and scholarship genius from a tofu shop. Dark, delayed spells and traps.
   - `S1-D`: Tsukiyono Utata, always asleep, who searches her dreams for a future that ends well. Water, sees enemy intentions early.
   - `S1-E`: Kazamatsuri Fumi, a peculiar, obsessive reporter who must have the full story and is oblivious to danger while there is information to gather. Ran found her trying to convince a *yakuza* that she was invited to a meeting. Wind, scout who finds weaknesses.
@@ -318,6 +333,12 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **`S2-AIRHEAD`:** an extremely stereotypical, hyper-feminine airhead.
 - **`S2-BOOKWORM`:** a gloomy bookworm who always seems on the verge of going a bit yandere.
 - **Dynamic:** protagonist 2 has an ambiguous yuri-bait relationship with each of the four.
+- The school is Koigaura High School (恋ヶ浦高校), a seaside school where anime clichés really happen far too often to be chance. The students call it お約束 (*oyakusoku*). Full sheets are in [characters/](characters/README.md):
+  - Lead: Momose Mahiru, who says devastating things sincerely and collapses when anyone means it back. Wind, cancels spells in her open arms, but allies' healing and strengthening magic works only half as well on her.
+  - Tsundere: Hiyama Karin, the childhood friend next door, honest with everybody except Mahiru. Flame, explosive with misfires.
+  - Kuudere: Hayase Mio, swimming ace whose face never moves but whose sports watch beeps. Water, very fast, then must rest.
+  - Airhead: Watanuki Kurumi, impossibly lucky, and always smiling because her tears bring bad luck. Light, random effects shown in advance.
+  - Bookworm: Yoimachi Shiori, whose frightening habits nearly all have harmless explanations. Dark, curses that grow with jealousy.
 - **Gameplay:** the school produces quite strong magical girls, but the unusual narrative powers around it make them all strange people. Powers tend to be more unpredictable, with larger effects and greater weaknesses.
 - [Proposal] Mechanics: abilities with several possible results, all shown in advance; strong effects with a drawback; jealousy effects based on who is next to the protagonist; and a nullify that cancels the next eligible spell in an area, including allied ones.
 
@@ -343,7 +364,14 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 
 - **Uniform note:** similar in style to *YuruYuri*. The final design must be original.
 - **`S4-LEAD`, protagonist 4:** a kind, enthusiastic, airheaded girl who has assembled a magical girl idol team, because she believes livestreaming their battles will inspire hope in civilians.
-- **Four more idols** (`S4-B` to `S4-E`). Undecided.
+- **Four more idols** (`S4-B` to `S4-E`).
+- [Proposal] The school is Saion Academy of Arts (彩音芸術学園), and the idol unit is **ハレノチ** (*Harenochi*), from the forecast phrase "cloudy, then sunny". Full sheets are in [characters/](characters/README.md):
+  - [Proposal] Lead: Harumi Kanata, who sings slightly off key, and started streaming because a battle she broadcast by accident cheered somebody up. Light, builds stages and gives allies extra actions.
+  - `S4-B`: Aizawa Yume, a retired child star, sugar on camera, dry but kind and good company off it. Dark, switches between support and attack.
+  - [Proposal] `S4-C`: Mikage Akira, a dazzling prince who is hopeless at daily life, became a prince by walking into the wrong audition, and never gets lost in the sky. Wind, carries allies into position.
+  - `S4-D`: Todoroki Kotori, a tiny Kansai drummer who does all the *tsukkomi* and secretly writes the love songs. Thunder, rhythm and follow-up attacks.
+  - `S4-E`: Oshiage Hikaru, an idol otaku who worships her own teammates and cannot believe she is popular. Flame, makes one ally shine.
+- [Proposal] Kanata's floating stages let allies stay in the air without spending mana, and Akira can take off for free.
 - **Gameplay:** leans towards teamwork effects. Even damage-oriented characters might occasionally cast a buff on allies.
 - [Proposal] Mechanics: formations in 3D space, songs that last several turns, follow-up attacks, and a **Cheer** gauge that fills as livestream viewers react to stylish play.
 
@@ -518,7 +546,7 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | --- | --- | --- |
 | Q3 | Which three protagonists are available at first? | Protagonists 1, 2 and 3 |
 | Q5 | Is on-screen text English in fan-subtitle style? Is a Japanese text option wanted too? | English with honorifics, built so Japanese text can be added |
-| Q6 | What are the names of the country, the schools other than 1 and 3, and their characters? | Use IDs until names are approved |
+| Q6 | What are the names of the country, schools 4 to 6, and their characters? | Use IDs until names are approved |
 | Q7 | Where does magic come from, what do witches want, and how are witches, demons and ghouls related? | Leave unexplained in any writing |
 | Q8 | Is the game free of real-money purchases and fully offline? | Yes to both |
 | Q9 | Does the run end if the protagonist is defeated? | No |

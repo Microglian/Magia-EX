@@ -17,8 +17,13 @@ var is_target: bool = false
 var cell: Vector3i
 ## A horizontal direction.
 var facing: Vector3i = Vector3i(0, 0, 1)
-## A grounded unit that was knocked upwards and falls when its turn starts.
+## In the air by its own power, which costs mana. See UnitData.take_off_cost.
+var aloft: bool = false
+## A unit that was knocked upwards and falls when its turn starts.
 var airborne: bool = false
+## An ability that will strike when this unit's next turn starts: "ability", "target",
+## "direction" and "cells". Empty if there is none. Replaced, never changed.
+var charging: Dictionary = {}
 ## Cells she has come down by flying this turn. See Battle.is_diving().
 var descended: int = 0
 var defeated: bool = false
@@ -74,6 +79,8 @@ func copy() -> BattleUnit:
 	result.is_target = is_target
 	result.cell = cell
 	result.facing = facing
+	result.aloft = aloft
+	result.charging = charging
 	result.airborne = airborne
 	result.descended = descended
 	result.defeated = defeated
@@ -115,8 +122,13 @@ func move() -> int:
 	return _with_statuses("move", data.move)
 
 
-func is_flying() -> bool:
+func can_fly() -> bool:
 	return data.movement == MoveMap.Mode.FLY
+
+
+## True if she is flying or has the mana to start.
+func can_be_aloft() -> bool:
+	return can_fly() and (aloft or mana >= data.take_off_cost)
 
 
 func cells() -> Array[Vector3i]:
@@ -169,6 +181,7 @@ func to_dict() -> Dictionary:
 		"id": id, "unit": data.id, "side": side, "slot": slot, "controlled": controlled,
 		"is_target": is_target, "cell": cell, "facing": facing, "airborne": airborne, "descended": descended,
 		"defeated": defeated, "defeat_order": defeat_order, "hp": hp, "shield": shield, "mana": mana, "ex": ex,
+		"aloft": aloft, "charging": charging.duplicate(true),
 		"cooldowns": cooldowns.duplicate(), "statuses": saved_statuses,
 	}
 
@@ -180,6 +193,7 @@ static func from_dict(source: Dictionary) -> BattleUnit:
 	for field: String in [
 		"id", "side", "slot", "controlled", "is_target", "cell", "facing",
 		"airborne", "descended", "defeated", "defeat_order", "hp", "shield", "mana", "ex",
+		"aloft", "charging",
 	]:
 		result.set(field, source[field])
 	result.cooldowns.assign(source["cooldowns"])

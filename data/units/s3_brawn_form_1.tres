@@ -17,3 +17,4 @@ speed = 92
 ability_ids = PackedStringArray("himeka_strike", "himeka_seiken", "himeka_niodachi", "himeka_hanabi", "himeka_ex")
 passive_ids = PackedStringArray("himeka_guts")
 ai_id = "swarm"
+take_off_cost = 18

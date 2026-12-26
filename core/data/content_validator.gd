@@ -37,6 +37,9 @@ static func unit_problems(unit: UnitData) -> PackedStringArray:
 			found.append("%s: passive \"%s\" does not exist" % [label, id])
 	if not Content.has_ai(unit.ai_id):
 		found.append("%s: AI \"%s\" does not exist" % [label, unit.ai_id])
+	for part: Vector3i in unit.weak_spot:
+		if part.clamp(Vector3i.ZERO, unit.body - Vector3i.ONE) != part:
+			found.append("%s: the weak spot %s is outside its body" % [label, part])
 	if unit.max_hp <= 0 or unit.speed <= 0:
 		found.append("%s: HP and speed must be above 0" % label)
 	return found
@@ -67,6 +70,8 @@ static func map_problems(map: MapData) -> PackedStringArray:
 		if not bounds.encloses(AABB(Vector3(block.from), Vector3(block.to - block.from + Vector3i.ONE))):
 			found.append("%s: the block at %s is outside the map" % [label, block.from])
 			return found
+		if block.kind == BattleGrid.Cell.WATER and block.to.y > 0:
+			found.append("%s: the water at %s is not at the bottom" % [label, block.from])
 	for placed: MapUnit in map.enemies:
 		if not Content.has_unit(placed.unit_id):
 			found.append("%s: unit \"%s\" does not exist" % [label, placed.unit_id])
@@ -82,6 +87,8 @@ static func map_problems(map: MapData) -> PackedStringArray:
 		if not grid.fits(i, map.player_cells[i], Vector3i.ONE):
 			found.append("%s: starting place %s is not free" % [label, map.player_cells[i]])
 			continue
+		if not grid.has_footing(map.player_cells[i]):
+			found.append("%s: starting place %s has nothing to stand on" % [label, map.player_cells[i]])
 		grid.place_unit(i, map.player_cells[i], Vector3i.ONE)
 	for i: int in map.enemies.size():
 		var placed: MapUnit = map.enemies[i]
@@ -89,7 +96,7 @@ static func map_problems(map: MapData) -> PackedStringArray:
 		if not grid.fits(100 + i, placed.cell, data.body):
 			found.append("%s: %s at %s does not fit" % [label, placed.unit_id, placed.cell])
 			continue
-		if data.movement == MoveMap.Mode.GROUND and not grid.body_has_footing(placed.cell, data.body):
+		if not grid.body_has_footing(placed.cell, data.body):
 			found.append("%s: %s at %s has nothing to stand on" % [label, placed.unit_id, placed.cell])
 		grid.place_unit(100 + i, placed.cell, data.body)
 	return found

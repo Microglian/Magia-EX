@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s4_b_form_1_transform_01,みんなの夢に、ゆめゆめ参上〜♡ 愛沢ゆめだよっ♡ ……はい、ここまで。さっさと片づけるわよ。,夢＝ゆめ、参上＝さんじょう、愛沢＝あいざわ、片づける＝かたづける,"Yume-yume, here in everybody's dreams~♡ I'm Aizawa Yume♡ ...Okay, that's enough. Let's clear this up quickly.","Stage voice, then the real one, without a breath between."
+s4_b_form_1_transform_02,へんしんっ♡ ……三秒。悪くないわね。,三秒＝さんびょう、悪く＝わるく,Transform♡ ...Three seconds. Not bad.,Checks her own time.
+s4_b_form_1_battle_start_01,ゆめのこと、ちゃんと見ててね♡ ……かなた、立ち位置、半歩右。,立ち位置＝たちいち、半歩＝はんぽ、右＝みぎ,"Watch Yume properly, okay♡ ...Kanata, your position, half a step to the right.",The second half under her breath.
+s4_b_form_1_battle_start_02,うわ、ギャラに合わないやつ。……いいわ。客が見てる。最高の仕事、してあげる。,合わない＝あわない、客＝きゃく、最高＝さいこう、仕事＝しごと,"Ugh, this isn't worth my fee. ...Fine. The audience is watching. I'll give them my best work.",Real voice. A professional's courage.
+s4_b_form_1_turn_start_01,ゆめの出番だよっ♡,出番＝でばん,It's Yume's cue♡,Sparkling.
+s4_b_form_1_turn_start_02,はぁ……はいはい、私ね。,私＝わたし,"Haa... Yes, yes, me.",Real voice.
+s4_b_form_1_move_01,カメラさん、ついてきてっ♡,,"Camera, follow me♡",Playful.
+s4_b_form_1_attack_01,えいっ♡,,Ei♡,Cute.
+s4_b_form_1_attack_02,邪魔。,邪魔＝じゃま,You're in the way.,Ice cold.
+s4_b_form_1_skill_1_01,みんなのハートに、ゆめゆめビーム♡,,"To everybody's hearts, Yumeyume Bīmu♡","Peak idol, with a hand sign."
+s4_b_form_1_skill_2_01,――はい、カット。ここからは、私の時間。裏の顔。,裏＝うら、顔＝かお,"...Okay, cut. From here on, it's my time. Ura no Kao.","The switch itself. The voice falls an octave on ""cut""."
+s4_b_form_1_skill_3_01,よそ見しちゃ、やだよ？ ファンサービス♡,よそ見＝よそみ,"Don't you look at anyone else, okay? Fan Sābisu♡","Sweet for the enemy, a trap underneath."
+s4_b_form_1_ex_ready_01,照明、音響、よし。……主役、よし。,照明＝しょうめい、音響＝おんきょう、主役＝しゅやく,"Lights and sound, check. ...Leading lady, check.","Quiet, focused, backstage."
+s4_b_form_1_ex_01,四歳から、いろんな役をやったけど……今の役が、いちばん楽しいわ。,四歳＝よんさい、役＝やく、今＝いま、楽しい＝たのしい,I've played all sorts of roles since I was four... but the one I have now is the most fun.,"Real voice, slowly filling with light."
+s4_b_form_1_ex_02,夢幻！ 独占、センターっ！,夢幻＝むげん、独占＝どくせん,Mugen! Dokusen Sentā!,Both voices become one.
+s4_b_form_1_kill_01,はい、お疲れさまでした♡,お疲れ＝おつかれ,"Okay, thank you for your hard work♡",Smiling dismissal.
+s4_b_form_1_hit_01,きゃんっ♡ ……ちっ。,,Kyan♡ ...Tch.,"Reflexively cute, then a click of the tongue."
+s4_b_form_1_hit_02,ぐっ……！ 顔は、やめなさいよ、顔は……！,顔＝かお,"Guh! Not the face, not the face!","Real pain, professional priorities."
+s4_b_form_1_low_hp_01,笑顔……崩すな……。まだ、みんなが、見てる……。,笑顔＝えがお、崩す＝くずす、見てる＝みてる,Don't let... the smile slip... Everyone's... still watching...,"Professional pride, for the fans' sake."
+s4_b_form_1_healed_01,ありがと〜♡ ……ほんとに、助かった。,助かった＝たすかった,"Thank you~♡ ...Really, that helped.","Stage thanks, then the true one."
+s4_b_form_1_ally_down_01,いい芝居だったわ。袖で休んでなさい。あとは、私が持たせるから。,芝居＝しばい、袖＝そで、持たせる＝もたせる,That was a good performance. Rest in the wings. I'll hold the stage from here.,Highest praise from an old hand.
+s4_b_form_1_ally_last_form_01,台本にない……こんなの、台本にないでしょ！ 逃げて！ お願い、逃げてよ！ いやぁっ！,台本＝だいほん、逃げて＝にげて,"This isn't in the script... This isn't in the script! Run! Please, run! No!",The third voice. No technique at all. A child.
+s4_b_form_1_defeated_01,……はい、ここで、暗転……。,暗転＝あんてん,"...Okay, now... fade to black...","Dry, exhausted."
+s4_b_form_1_defeated_last_01,やだ……まだ、アンコール、残ってる……。あの子たちと……もっと、歌いたい……。,残ってる＝のこってる、子＝こ、歌いたい＝うたいたい,No... there's still the encore... I want to... sing more... with those girls...,"The third voice. She says what she wants, plainly."
+s4_b_form_1_revived_01,ゆめ、復活っ♡ ……誰よ、今、花束用意してたの。,復活＝ふっかつ、花束＝はなたば、用意＝ようい,"Yume's back♡ ...All right, who had a farewell bouquet ready just now?","Sweet, then suspicious."
+s4_b_form_1_victory_01,みんなの応援のおかげだよっ♡ ……はい、全員、水飲んで。のど飴もあるわよ。……よくやったわ。,応援＝おうえん、全員＝ぜんいん、水＝みず、飲んで＝のんで、飴＝あめ,"It's all thanks to your support♡ ...Okay, everyone, drink some water. I've got throat sweets, too. ...Well done.",From star to caretaker in two seconds. The last words are quick and true.
+s4_b_form_1_victory_02,台本と、ぜんっぜん違うじゃない。……ふふっ。なんでこんなに、楽しいのよ、もう。,台本＝だいほん、違う＝ちがう、楽しい＝たのしい,"That was nothing at all like the script. ...Fufu. Why is this so much fun, honestly.","Real voice, laughing in spite of herself."
+s4_b_form_1_gacha_01,彩音芸術学園二年、愛沢ゆめだよっ♡ ゆめを引いてくれて、ありがとっ♡ ……で、契約書は？,彩音＝さいおん、愛沢＝あいざわ、引いて＝ひいて、契約書＝けいやくしょ,"I'm Aizawa Yume, second year at Saion Academy of Arts♡ Thank you for drawing Yume♡ ...So, where's the contract?","Perfect sweetness, then business."
+s4_b_form_1_constellation_01,ゆめ、もっとキラキラしちゃうかも♡,,Yume might sparkle even more now♡,"Stage voice, sincere pleasure under it."
+s4_b_form_1_upgrade_01,当然よ。レッスン、一日も休んでないもの。……あ、今のオフレコね♡,当然＝とうぜん、一日＝いちにち,"Naturally. I haven't skipped a single day of lessons. ...Ah, that was off the record♡",Pride slips out in the real voice.
+s4_b_civilian_home_first_01,はじめましてっ、ゆめだよっ♡ ……なに、カメラないの？ なら、楽にするわ。あんたも座って。お茶、淹れるから。,楽＝らく、座って＝すわって、茶＝ちゃ、淹れる＝いれる,"Nice to meet you, I'm Yume♡ ...What, there's no camera? Then I'll make myself comfortable. You sit down, too. I'll make tea.","Drops the act within a second. It is a sign of trust, and a welcome."
+s4_b_civilian_home_morning_01,おはよ♡ ……の声出すのに、二時間前から起きてるの。野菜ジュース飲む？,声＝こえ、二時間前＝にじかんまえ、野菜＝やさい,"Morning♡ ...To make that voice, I've been up for two hours. Want some vegetable juice?","Demonstrates, then explains."
+s4_b_civilian_home_day_01,サイン？ いいよっ♡ お名前は？ ……ひかる。あんた、三十枚持ってるでしょ。……はい、三十一枚目。,名前＝なまえ、三十枚＝さんじゅうまい、持ってる＝もってる、三十一枚目＝さんじゅういちまいめ,"An autograph? Sure♡ What's your name? ...Hikaru. You've already got thirty. ...Here, number thirty-one.",She had the pen ready. Fond.
+s4_b_civilian_home_evening_01,稽古のあとの、誰もいない劇場、好きなの。……突っ立ってないで。隣、空いてるわよ。,稽古＝けいこ、誰も＝だれも、劇場＝げきじょう、好き＝すき、突っ立って＝つったって、隣＝となり、空いてる＝あいてる,"I like the theatre after rehearsal, when nobody's here. ...Don't just stand there. The seat next to me is free.",Quiet and comfortable. An invitation.
+s4_b_civilian_home_night_01,「夜更かしは、お肌の敵だぞっ♡」……って、昼に言った私が、これよ。笑っていいわ。……ホットミルク、飲む？,夜更かし＝よふかし、肌＝はだ、敵＝てき、昼＝ひる、私＝わたし、笑って＝わらって、飲む＝のむ,"""Staying up late is bad for your skin♡"" ...said I, at noon, and look at me now. You may laugh. ...Want some hot milk?","Makes fun of herself, then looks after you."
+s4_b_civilian_home_spring_01,新入生にサイン頼まれて、三十人分、書いたわ。……全員の名前？ 覚えたわよ。当たり前でしょ。,新入生＝しんにゅうせい、頼まれて＝たのまれて、三十人分＝さんじゅうにんぶん、書いた＝かいた、全員＝ぜんいん、名前＝なまえ、覚えた＝おぼえた、当たり前＝あたりまえ,"Some new students asked for autographs, so I signed for all thirty. ...Their names? I learned them all. Naturally.",Offhand. She is rather pleased.
+s4_b_civilian_home_summer_01,日焼け止め、二時間おき。水分、三十分おき。かなたは、放っておくと焦げる。,日焼け止め＝ひやけどめ、水分＝すいぶん、放って＝ほうって、焦げる＝こげる,"Sunscreen, every two hours. Water, every thirty minutes. Left alone, Kanata burns.",Reads it like a rota. She is caring for everyone.
+s4_b_civilian_home_autumn_01,学園祭の主演、断ったわ。……五人で出るほうが、おもしろそうだったから。なによ。,学園祭＝がくえんさい、主演＝しゅえん、断った＝ことわった、五人＝ごにん,I turned down the lead role in the school festival play. ...Performing as the five of us seemed more interesting. What?,Defensive at the end.
+s4_b_civilian_home_winter_01,ホワイトクリスマスだねっ♡ ……寒い。帰る。……ケーキ？ ……何号？,寒い＝さむい、帰る＝かえる、何号＝なんごう,It's a white Christmas♡ ...I'm cold. I'm going home. ...Cake? ...What size?,Three changes of mood in one line.
+s4_b_civilian_home_touch_01,も〜、急に呼んだら、びっくりしちゃうぞっ♡ ……次からは、事務所を通して。,急に＝きゅうに、呼んだ＝よんだ、次＝つぎ、事務所＝じむしょ、通して＝とおして,"Honestly, if you call me out of nowhere, I'll be startled♡ ...Next time, go through my agency.","Sugar, then a cold business tone. She has no agency now."
+s4_b_civilian_home_touch_02,髪は三十分かけてセットしてるの。……一回だけよ。,髪＝かみ、三十分＝さんじゅっぷん、一回＝いっかい,"It takes me thirty minutes to do my hair. ...Just once, then.","Real voice, looking away."
+s4_b_civilian_about_self_01,裏表があるって、よく言われるわ。……違うわよ、どっちも表。あっちは晴れ着で、こっちは部屋着。……くつろいでるだけ。,裏表＝うらおもて、違う＝ちがう、表＝おもて、晴れ着＝はれぎ、部屋着＝へやぎ,"People often say I'm two-faced. ...That's wrong, both are my face. That one's my best dress, and this one's what I wear at home. ...I'm just relaxing.",Easy and amused. The heart of her character.
+s4_b_civilian_about_lead_01,かなたの歌？ 音程は迷子ね。……でも、毎回、最後まで聴いちゃうの。元女優が言うんだから、本物よ、あれは。,歌＝うた、音程＝おんてい、迷子＝まいご、毎回＝まいかい、最後＝さいご、聴い＝きい、元女優＝もとじょゆう、本物＝ほんもの,"Kanata's singing? The pitch gets lost. ...But I end up listening to the end, every time. Take it from a former actress, she's the real thing.","Dry, then openly fond."
+s4_b_civilian_about_c_01,あきらさん、すぐ迷子になるから、上着に鈴をつけたの。……猫じゃないわよ。……まあ、ちょっと、似てるけど。,迷子＝まいご、上着＝うわぎ、鈴＝すず、猫＝ねこ、似てる＝にてる,"Akira-san gets lost so easily that I put a bell on her coat. ...She isn't a cat. ...Well, she's a little like one.","Deadpan, trying not to laugh."
+s4_b_civilian_about_d_01,ことりと言い合いしない日は、調子が出ないの。……あの曲、誰が書いてるか？ さあね。本人が言うまで、待つわ。,言い合い＝いいあい、調子＝ちょうし、曲＝きょく、書いてる＝かいてる、本人＝ほんにん、待つ＝まつ,"On a day without bickering with Kotori, I'm not at my best. ...Who writes those songs? Who knows. I'll wait until she says it herself.",A small smile. She has known for ages.
+s4_b_civilian_about_e_01,あの子、私が子役の頃からのファンなのよ。隠してるつもりみたいだけど。……お便り、全部、取ってあるの。,子役＝こやく、頃＝ころ、隠してる＝かくしてる、便り＝たより、全部＝ぜんぶ,She's been a fan since my child actress days. She thinks she's hiding it. ...I've kept every one of her letters.,The softest her real voice ever gets.
+s4_b_civilian_run_start_01,みんなの笑顔を守りに、しゅっぱーつ♡ ……よし、全員いるわね。……あきらさん以外。鈴の音、どっち？,笑顔＝えがお、守り＝まもり、全員＝ぜんいん、以外＝いがい、鈴＝すず、音＝おと,"Off we go to protect everyone's smiles♡ ...Good, everyone's here. ...Except Akira-san. Which way's the bell?","Broadcast, then a calm, practised search."
+s4_b_civilian_run_win_01,大成功〜♡ ……ちょっと、かなた、抱きつかないで。……五秒だけよ。,大成功＝だいせいこう、抱きつかない＝だきつかない、五秒＝ごびょう,"A great success~♡ ...Hey, Kanata, don't hug me. ...Five seconds only.","Loses, contentedly."
+s4_b_civilian_run_loss_01,うまくいかなかった舞台のあとは、温かいもの食べて、また明日、集まるの。……ほら、行くわよ。今日は、おごるから。,舞台＝ぶたい、温かい＝あたたかい、食べて＝たべて、明日＝あした、集まる＝あつまる,"After a show that didn't go well, you eat something warm, and meet again tomorrow. ...Come on, let's go. It's my treat today.","Warm, matter of fact. She is already holding the door."
+s4_b_civilian_camp_01,虫よけ、火の始末、明日の段取り。……あ、マシュマロ、焼けてるわよ。はい。熱いから、ふーってしなさい。,虫よけ＝むしよけ、火＝ひ、始末＝しまつ、明日＝あした、段取り＝だんどり、焼けてる＝やけてる、熱い＝あつい,"Insect repellent, putting out the fire, plans for tomorrow. ...Ah, your marshmallow's done. Here. It's hot, so blow on it.",A list that turns into looking after you.
+s4_b_civilian_memory_01,ゆめのこと、忘れないでねっ♡ ……今のは、ファン用。……忘れないでよ。これは、私から。,忘れないで＝わすれないで、用＝よう,"Don't forget Yume, okay♡ ...That was the one for fans. ...Don't forget me. This one's from me.",The same request twice. The second barely gets out.

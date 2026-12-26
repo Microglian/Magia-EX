@@ -30,7 +30,8 @@ func _init() -> void:
 
 func start(map_size: Vector3i, at: Vector3) -> void:
 	bounds = AABB(Vector3.ZERO, Vector3(map_size))
-	distance = clampf(maxf(map_size.x, map_size.z) * 1.6, NEAREST, FARTHEST)
+	var widest: float = maxf(maxf(map_size.x, map_size.z), map_size.y * 1.4)
+	distance = clampf(widest * 1.6, NEAREST, FARTHEST)
 	_distance = distance
 	focus = at
 	position = at

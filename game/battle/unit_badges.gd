@@ -76,6 +76,7 @@ func _draw_badge(view: UnitView, bar: Rect2) -> void:
 	if view.unit_id == selected_id or view.unit_id in target_ids:
 		var is_target: bool = view.unit_id in target_ids
 		_draw_corners(area.grow(5.0), BattleColors.TARGET if is_target else color)
+	_draw_weak_spot(view, alpha)
 	draw_rect(bar.grow(2.0), Color(0.08, 0.05, 0.16, 0.85 * alpha))
 	var ratio: float = float(view.hp) / view.data.max_hp
 	draw_rect(Rect2(bar.position, Vector2(bar.size.x * ratio, bar.size.y)), Color(color, alpha))
@@ -107,6 +108,23 @@ func _draw_badge(view: UnitView, bar: Rect2) -> void:
 		var tint: Color = BattleColors.HEAL if status.data.helpful else BattleColors.DANGER
 		_text(Vector2(x, bar.position.y - 6.0), mark + initial, 12, Color(tint, alpha))
 		x += 27.0
+
+
+## A ring around the weak spot, if the unit has one.
+func _draw_weak_spot(view: UnitView, alpha: float) -> void:
+	if view.data.weak_spot.is_empty():
+		return
+	var middle := Vector3.ZERO
+	for part: Vector3i in view.data.weak_spot:
+		middle += Vector3(part) + Vector3.ONE * 0.5
+	middle = middle / view.data.weak_spot.size() - Vector3(view.data.body.x, 0.0, view.data.body.z) / 2.0
+	var at: Vector2 = camera.unproject_position(view.position + middle)
+	var edge: Vector2 = camera.unproject_position(view.position + middle + Vector3.UP * 0.45)
+	var radius: float = at.distance_to(edge) + sin(Time.get_ticks_msec() / 220.0) * 1.5
+	draw_arc(at, radius, 0.0, TAU, 28, Color(0.1, 0.05, 0.2, 0.8 * alpha), 7.0, true)
+	draw_arc(at, radius, 0.0, TAU, 28, Color(BattleColors.TARGET, alpha), 3.0, true)
+	for direction: Vector2 in [Vector2.UP, Vector2.DOWN, Vector2.LEFT, Vector2.RIGHT]:
+		draw_line(at + direction * radius * 0.7, at + direction * radius * 1.35, Color(BattleColors.TARGET, alpha), 3.0)
 
 
 func _draw_forecast(view: UnitView, bar: Rect2, change: int) -> void:

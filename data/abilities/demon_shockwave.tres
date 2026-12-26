@@ -5,7 +5,7 @@
 
 [sub_resource type="Resource" id="Resource_bl87s"]
 script = ExtResource("1_u5gbm")
-power = 110
+power = 400
 
 [resource]
 script = ExtResource("2_trb08")
@@ -13,6 +13,7 @@ id = "demon_shockwave"
 name_key = "ABILITY_DEMON_SHOCKWAVE"
 aim = 0
 shape = 4
-reach = 4
-cooldown = 2
+reach = 9
+cooldown = 1
+winds_up = true
 effects = Array[ExtResource("1_u5gbm")]([SubResource("Resource_bl87s")])

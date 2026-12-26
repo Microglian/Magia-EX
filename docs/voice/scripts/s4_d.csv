@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s4_d_form_1_transform_01,どんどこ鳴らすでぇ！ 彩音の轟ことり、耳の穴かっぽじって、よう聴きや！,鳴らす＝ならす、彩音＝さいおん、轟＝とどろき、穴＝あな、聴き＝きき,I'm gonna make some noise! Todoroki Kotori of Saion. Clean out your ears and listen well!,"Fast, rhythmic Kansai swagger."
+s4_d_form_1_transform_02,変身や！ ……誰がちっこいまんまや！,変身＝へんしん、誰＝だれ,Transform! ...Who says I'm still tiny?!,Nobody said it.
+s4_d_form_1_battle_start_01,ワン、ツー、スリー……って、かなた、そっちカメラちゃう！,,"One, two, three... Hey, Kanata, that's not the camera!",Count-in interrupted by duty.
+s4_d_form_1_battle_start_02,でっか！ なんやあれ、反則やろ！ ……しゃあない。うちらのほうが、音はでかいわ！,反則＝はんそく、音＝おと,"It's huge! What is that, that's cheating! ...Can't be helped. Our sound's bigger, anyway!","Shock, then fighting spirit."
+s4_d_form_1_turn_start_01,うちの番や！,番＝ばん,It's my turn!,On the beat.
+s4_d_form_1_turn_start_02,よっしゃ、いてこましたる！,,"Right, I'll flatten 'em!",Cracking her knuckles.
+s4_d_form_1_move_01,高い高い高い！ 下見せんといて！,高い＝たかい、下＝した、見せん＝みせん,"High, high, high! Don't make me look down!",She is afraid of heights and will deny it.
+s4_d_form_1_attack_01,どりゃ！,,Dorya!,Short.
+s4_d_form_1_attack_02,もう一丁！,一丁＝いっちょう,One more for you!,Lively.
+s4_d_form_1_skill_1_01,腹に響かしたる！ 一打、入魂！,腹＝はら、響かし＝ひびかし、一打＝いちだ、入魂＝にゅうこん,I'll make you feel it in your belly! Ichida Nyūkon!,One huge stroke on the last word.
+s4_d_form_1_skill_2_01,走んなや、よう聴いて合わせや！ ビート刻み！,走んな＝はしんな、聴いて＝きいて、合わせ＝あわせ、刻み＝きざみ,"Don't rush, listen well and keep together! Bīto Kizami!","Musician's instructions. ""Running"" means rushing the beat."
+s4_d_form_1_skill_3_01,ボケたら最後、逃さへんで。……なんでやねん！,最後＝さいご、逃さへん＝のがさへん,Act the fool and I won't let you get away with it. ...Nande ya nen!,"Perfect comic pause, then the slap."
+s4_d_form_1_ex_ready_01,あかん、手ぇ止まらん！ 叩かして！,手ぇ＝てぇ、止まらん＝とまらん、叩かして＝たたかして,"Oh no, my hands won't stop! Let me play!",Itching to go.
+s4_d_form_1_ex_01,甘い歌や言うて、笑いよったな。……上等や！ いっちゃん甘いやつを、いっちゃんでかい音で鳴らしたる！,甘い＝あまい、歌＝うた、笑い＝わらい、上等＝じょうとう、音＝おと、鳴らし＝ならし,So you laughed and called my song sweet. ...Good enough for me! I'll play you the sweetest one at the loudest volume there is!,Embarrassment turned into volume. Having a wonderful time.
+s4_d_form_1_ex_02,雷鳴ソロ！ 大、轟ぃーっ！,雷鳴＝らいめい、大＝おお、轟＝とどろき,Raimei Soro! Ō-todoroki!,Shouting her own name as a triumph.
+s4_d_form_1_kill_01,はい、おあとがよろしいようで。,,And there we have our ending.,The traditional closing words of a rakugo storyteller.
+s4_d_form_1_hit_01,いったいなぁ！,,"That hurts, you know!",Complaining to the enemy.
+s4_d_form_1_hit_02,がはっ……！ い、今のは、ツッコミにしては、強すぎやろ……！,今＝いま、強すぎ＝つよすぎ,"Gah! Th-That was... far too hard, for a tsukkomi!","Can't leave it unanswered, even in pain."
+s4_d_form_1_low_hp_01,まだや……。ドラムが止まったら、みんな、止まってまうやろ……。,止まったら＝とまったら,"Not yet... If the drums stop, everybody stops...",Teeth clenched. Keeping time with her breathing.
+s4_d_form_1_healed_01,おおきに！ 今度、お好み焼き焼いたるわ！,今度＝こんど、お好み焼き＝おこのみやき、焼いたる＝やいたる,Thank you! I'll cook you okonomiyaki next time!,Quick and warm.
+s4_d_form_1_ally_down_01,ようやった！ あとは任しとき。寝とけ、寝とけ！,任しとき＝まかしとき、寝とけ＝ねとけ,"You did great! Leave the rest to me. Sleep, sleep!",Rough and tender.
+s4_d_form_1_ally_last_form_01,……笑えへん。それは、笑えへんって！ 誰でもええ、あの子連れて逃げて！ 早よ！！,笑えへん＝わらえへん、連れて＝つれて、逃げて＝にげて、早よ＝はよ,"...That's not funny. That's just not funny! Anyone, take her and run! Quickly!!",The comedian has no comeback. Terrible silence before the first word.
+s4_d_form_1_defeated_01,あかん……オチ、まだ、つけてへんのに……。,,Oh no... I haven't even... got to the punchline yet...,Weakly annoyed.
+s4_d_form_1_defeated_last_01,あの曲な……ほんまは、うちが……書いてん……。最後まで、歌て……ほしかった……。,曲＝きょく、書いて＝かいて、最後＝さいご、歌て＝うとて,That song... It was really me... who wrote it... I wanted you all... to sing it to the end...,A confession at the worst time. No jokes left.
+s4_d_form_1_revived_01,誰が死んだんや！ 勝手に黙祷すな！,死んだ＝しんだ、勝手＝かって、黙祷＝もくとう,Who's dead?! Don't go holding a moment of silence for me!,Sits up furious.
+s4_d_form_1_victory_01,よっしゃあ！ 打ち上げはお好み焼きや！ ご飯もつけるで！,打ち上げ＝うちあげ、お好み焼き＝おこのみやき、ご飯＝ごはん,Yes! We're celebrating with okonomiyaki! And there'll be rice with it!,Rice is not up for debate.
+s4_d_form_1_victory_02,はぁ、はぁ……グダグダやんけ！ ……まあ、客は、笑てたから、ええか。,客＝きゃく、笑てた＝わろてた,"Haa, haa... That was a complete shambles! ...Well, the crowd was smiling, so it's fine.","Flat on her back, grinning."
+s4_d_form_1_gacha_01,彩音芸術学園二年、轟ことりや。ドラムとツッコミ担当。……今、「小鳥の轟音」て思たやろ？ 顔に出とるで！,彩音＝さいおん、轟＝とどろき、担当＝たんとう、轟音＝ごうおん、思た＝おもた、顔＝かお,"Todoroki Kotori, second year at Saion Academy of Arts. In charge of drums and tsukkomi. ...You just thought ""the roar of a little bird"", didn't you? It's written on your face!",Gets the joke in first.
+s4_d_form_1_constellation_01,お、ええ音鳴ったやん。もっぺん鳴らして！,音＝おと、鳴った＝なった,"Oh, that made a nice sound. Do it again!",Musician's ear.
+s4_d_form_1_upgrade_01,力ついてきたわ！ ……身長は？ 身長はどないなっとんねん！,力＝ちから、身長＝しんちょう,I've got stronger! ...What about my height? What's going on with my height?!,"Joy, a pause, outrage."
+s4_d_civilian_home_first_01,よろしゅう、ことりや。ツッコミは任しとき。……ボケも兼任？ いやや、過労死するわ！,任しとき＝まかしとき、兼任＝けんにん、過労死＝かろうし,"Nice to meet you, I'm Kotori. Leave the tsukkomi to me. ...Do the boke as well? No way, I'd drop dead from overwork!",She already has four boke to deal with.
+s4_d_civilian_home_morning_01,おはようさん。かなた起こすんに、銅鑼使てもうたわ。……まだ寝とる。,起こす＝おこす、銅鑼＝どら、使て＝つこて、寝とる＝ねとる,Morning. I ended up using a gong to wake Kanata. ...She's still asleep.,Already worn out.
+s4_d_civilian_home_day_01,お好み焼きにご飯は、常識や！ ……なんで誰もうなずかへんの！？,常識＝じょうしき、誰＝だれ,Rice with okonomiyaki is common sense! ...Why is nobody nodding?!,A lone western warrior in the east.
+s4_d_civilian_home_evening_01,新曲？ あ、ああ、また郵便受けに入っとったんや。だ、誰が書いたんやろなぁ〜！？,新曲＝しんきょく、郵便受け＝ゆうびんうけ、誰＝だれ、書いた＝かいた,"A new song? A-Ah, it was in the letterbox again. I-I wonder who wrote it?!",The worst acting at an academy of arts.
+s4_d_civilian_home_night_01,なあ、まだ起きとる？ ……いや、別に。静かすぎると、落ち着かへんねん。,起きとる＝おきとる、別に＝べつに、静か＝しずか、落ち着かへん＝おちつかへん,"Hey, are you still up? ...No, nothing. I just can't settle when it's too quiet.",Soft. Homesick.
+s4_d_civilian_home_spring_01,花見や！ 場所取り、うちが朝四時から……って、かなた、なんで隣町に敷いとんねん！,花見＝はなみ、場所取り＝ばしょとり、四時＝よじ、隣町＝となりまち、敷いとん＝しいとん,"Hanami time! I've been saving our place since four in the morning... Hey, Kanata, why did you lay the sheet in the next town?!","Pride, then despair."
+s4_d_civilian_home_summer_01,野外ライブで、いっちゃん怖いもん、知っとるか？ 蚊や。ドラマーは、両手塞がっとんねん。,野外＝やがい、怖い＝こわい、知っとる＝しっとる、蚊＝か、両手＝りょうて、塞がっとん＝ふさがっとん,Do you know the scariest thing at an outdoor concert? Mosquitoes. A drummer's got both hands full.,A ghost story voice.
+s4_d_civilian_home_autumn_01,たこ焼き器は、一家に一台あるやろ？ ……ない？ 引っ越し祝いに、送ったるわ。,焼き器＝やきき、一家＝いっか、一台＝いちだい、引っ越し＝ひっこし、祝い＝いわい、送ったる＝おくったる,"Every home has a takoyaki maker, right? ...You don't? I'll send you one as a housewarming present.",Truly concerned for you.
+s4_d_civilian_home_winter_01,指、かじかむわ……。あ、カイロ。おおきに。……こういうん、歌になるなぁ。……い、今のなし！,指＝ゆび、歌＝うた、今＝いま,"My fingers are numb... Ah, a hand warmer. Thanks. ...This sort of thing makes a good song. ...F-Forget I said that!",A songwriter caught thinking aloud.
+s4_d_civilian_home_touch_01,なんや、用か？ ツッコミ待ちか？,用＝よう、待ち＝まち,"What, do you need something? Or are you waiting for a tsukkomi?",Paper fan ready.
+s4_d_civilian_home_touch_02,頭なでんな！ 縮むやろ！,頭＝あたま、縮む＝ちぢむ,Don't pat my head! I'll shrink!,Deadly serious.
+s4_d_civilian_about_self_01,前のバンド、メタルやってん。そこへ、うちが書いてったんが、あっまいラブソングや。……そら笑うわ。うちも笑たもん。,前＝まえ、書いて＝かいて、笑う＝わらう、笑た＝わろた,"My last band played metal, see. And what I wrote for them was a really sweet love song. ...'Course they laughed. I laughed, too.","Tells it as a funny story, because it is one. Then remembers that the songs are a secret."
+s4_d_civilian_about_lead_01,かなたがな、あの歌、泣きながら歌てん。音程ガタガタで。……うちの曲、あんなええ曲やったんか、思て。,歌＝うた、泣き＝なき、歌て＝うとて、音程＝おんてい、曲＝きょく、思て＝おもて,"Kanata sang that song while crying, see. All over the place with the pitch. ...I thought, was my song always that good?",She has nearly given away her secret and does not care.
+s4_d_civilian_about_b_01,ゆめか？ 性格悪い、口悪い、目つき悪い。……一緒におって、いっちゃん楽やわ。,性格＝せいかく、口＝くち、目つき＝めつき、悪い＝わるい、一緒＝いっしょ、楽＝らく,"Yume? Bad character, bad mouth, bad look in her eyes. ...There's nobody easier to be around.",Cackling.
+s4_d_civilian_about_c_01,あきらな、昨日、自動ドアに一礼しとった。開けてくれた思たんやて。……もう、うちが嫁にもらうしかないんちゃうか。,昨日＝きのう、自動＝じどう、一礼＝いちれい、開けて＝あけて、思た＝おもた、嫁＝よめ,"Yesterday, Akira bowed to an automatic door. She thought it had opened for her. ...Maybe I've got no choice but to marry her myself.",Exasperated joke. Realises what she said a second too late.
+s4_d_civilian_about_e_01,ひかるはな、うちがハリセンでしばくと、「ご褒美でござる」言うねん。……どないせえっちゅうねん。,褒美＝ほうび,"When I smack Hikaru with my paper fan, she says ""It is an honour"". ...What am I supposed to do with that?",A tsukkomi defeated.
+s4_d_civilian_run_start_01,点呼するでー。かなた！ ……返事が二回ある。誰や、今の！,点呼＝てんこ、返事＝へんじ、二回＝にかい、誰＝だれ,Roll call! Kanata! ...I heard two answers. Who was that?!,Alarm bells already.
+s4_d_civilian_run_win_01,ええライブやった！ ……泣いてへん。汗や。目から汗や。,泣いて＝ないて、汗＝あせ、目＝め,That was a good show! ...I'm not crying. It's sweat. Sweat from my eyes.,An old joke that fools nobody.
+s4_d_civilian_run_loss_01,スベった日はな、反省して、飯食うて、寝る。……ほんで、明日、もっとおもろいことしたったらええねん。,反省＝はんせい、飯＝めし、食うて＝くうて、寝る＝ねる、明日＝あした,"On days your act falls flat, you think it over, eat, and sleep. ...Then tomorrow, you do something even funnier.","A comedian's wisdom, kindly given."
+s4_d_civilian_camp_01,よっしゃ、鉄板持ってきたで！ ……重かったわ！ 誰か止めてや！,鉄板＝てっぱん、持って＝もって、重かった＝おもかった、止めて＝とめて,"Right, I've brought the hotplate! ...It was heavy! Somebody should've stopped me!",Tsukkomi at herself.
+s4_d_civilian_memory_01,うちを残すん？ ……趣味ええやん。……あかん、照れるわ。なんか、ボケて。,残す＝のこす、趣味＝しゅみ、照れる＝てれる,"You're keeping me? ...You've got good taste. ...Oh no, I'm embarrassed. Quick, say something silly.",Hiding a huge smile.

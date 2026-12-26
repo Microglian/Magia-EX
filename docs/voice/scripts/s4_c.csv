@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s4_c_form_1_transform_01,今宵、空は僕たちの舞台だ。彩音の御影あきら。――さあ、お手をどうぞ、子猫ちゃん。,今宵＝こよい、僕＝ぼく、舞台＝ぶたい、彩音＝さいおん、御影＝みかげ、子猫＝こねこ,"Tonight, the sky is our stage. Mikage Akira of Saion. ...Now, give me your hand, koneko-chan.",Velvet and roses.
+s4_c_form_1_transform_02,変身。……ふふ、見とれてしまったかい？,見とれて＝みとれて,"Transform. ...Fufu, have I taken your breath away?",Completely sincere.
+s4_c_form_1_battle_start_01,怖がらなくていい。君たちの前には、僕がいるよ。……敵は、どっちかな？,怖がら＝こわがら、君＝きみ、僕＝ぼく、敵＝てき,"There's no need to be afraid. I'm standing before you. ...Which way is the enemy, I wonder?","Noble, facing backwards."
+s4_c_form_1_battle_start_02,美しくないね、君は。……下がっておいで、みんな。ここからは、少し激しい曲になる。,美しく＝うつくしく、君＝きみ、激しい＝はげしい、曲＝きょく,"You are not beautiful. ...Step back, everyone. The music will be a little fierce from here.",The gentleness cools.
+s4_c_form_1_turn_start_01,僕のソロだね。,僕＝ぼく,My solo.,A small bow.
+s4_c_form_1_turn_start_02,一曲、いかがかな？,一曲＝いっきょく,May I have this dance?,To the enemy.
+s4_c_form_1_move_01,風よ、道をあけておくれ。,風＝かぜ、道＝みち,"Wind, clear a path for me.",Light and glad. She is flying.
+s4_c_form_1_attack_01,はっ。,,Ha.,Graceful breath.
+s4_c_form_1_attack_02,ターンだ！,,Turn!,Crisp.
+s4_c_form_1_skill_1_01,ともに回ろう。円舞！,回ろう＝まわろう、円舞＝えんぶ,Let us turn together. Enbu!,Drawing a partner in.
+s4_c_form_1_skill_2_01,君のいちばん輝く場所まで、送らせてほしい。エスコート。,輝く＝かがやく、場所＝ばしょ、送らせて＝おくらせて,Allow me to take you to the place where you shine brightest. Esukōto.,Tender. She means every word.
+s4_c_form_1_skill_3_01,見ていて。……跳ぶよ。跳躍！,跳ぶ＝とぶ、跳躍＝ちょうやく,Watch me. ...I'm going to leap. Chōyaku!,The first half is plain and quiet. The joy is private.
+s4_c_form_1_ex_ready_01,聞こえるかい？ 幕の上がる音だ。,聞こえる＝きこえる、幕＝まく、音＝おと,Can you hear it? The sound of the curtain rising.,Hushed.
+s4_c_form_1_ex_01,空には、階段も、曲がり角もない。……ここだけは、僕が、決して迷わない舞台だ！,空＝そら、階段＝かいだん、曲がり角＝まがりかど、僕＝ぼく、決して＝けっして、迷わない＝まよわない、舞台＝ぶたい,"In the sky there are no stairs, and no corners. ...This is the one stage where I never lose my way!","Glorious, and completely literal."
+s4_c_form_1_ex_02,天空、円舞曲！,天空＝てんくう、円舞曲＝えんぶきょく,Tenkū Enbukyoku!,"Full, ringing, exultant."
+s4_c_form_1_kill_01,おやすみ。良い夢を。,良い＝よい、夢＝ゆめ,Good night. Sweet dreams.,Courteous to the end.
+s4_c_form_1_hit_01,おっと。,,Oh my.,Unruffled.
+s4_c_form_1_hit_02,ぐっ……！ ……ふふ、情熱的だね……。,情熱的＝じょうねつてき,"Guh! ...Fufu, how passionate...",Hides the pain in gallantry.
+s4_c_form_1_low_hp_01,膝が、笑っている……。僕も、笑っていなくてはね……。,膝＝ひざ、笑って＝わらって,"My knees are laughing... Then I must be smiling, too...",Wordplay on the Japanese phrase for shaking knees. Thin voice.
+s4_c_form_1_healed_01,君の優しさは、どんな薔薇よりも芳しいよ。,優しさ＝やさしさ、薔薇＝ばら、芳しい＝かぐわしい,Your kindness is more fragrant than any rose.,Kisses her hand. Someone screams in the distance.
+s4_c_form_1_ally_down_01,見事な舞だった。……眠っておいで。続きは、僕が踊ろう。,見事＝みごと、舞＝まい、続き＝つづき、踊ろう＝おどろう,That was a splendid dance. ...Sleep now. I shall dance the rest.,Lays a jacket over her.
+s4_c_form_1_ally_last_form_01,つかまって！ 早く、僕に！ 絶対に離さない。……お願いだ、私の手を、離さないで！,早く＝はやく、僕＝ぼく、絶対＝ぜったい、離さない＝はなさない、願い＝ねがい、私＝わたし、手＝て,"Hold on to me, quickly! I will never let you go. ...Please, don't let go of my hand!","The prince falls away. She says ""watashi"" without noticing."
+s4_c_form_1_defeated_01,ふふ……幕間、かな……。拍手は、あとで、いいよ……。,幕間＝まくあい、拍手＝はくしゅ,"Fufu... An interval, perhaps... The applause... can wait...",Elegant collapse.
+s4_c_form_1_defeated_last_01,おや……帰り道が、わからないな……。みんな、どこだい……？ 声が……聞こえない……。,帰り道＝かえりみち、声＝こえ、聞こえない＝きこえない,"Oh... I can't find the way home... Everyone, where are you...? I can't... hear your voices...","Her usual joke, with nobody there to answer it."
+s4_c_form_1_revived_01,待たせたね。カーテンコールには、早すぎるだろう？,待たせた＝またせた、早すぎる＝はやすぎる,"I kept you waiting. It's too early for a curtain call, isn't it?",Rises in one smooth movement.
+s4_c_form_1_victory_01,美しい勝利だ。君たちに捧げるよ。……さて、帰り道は……こっち、かな？,美しい＝うつくしい、勝利＝しょうり、捧げる＝ささげる、帰り道＝かえりみち,"A beautiful victory. I dedicate it to you. ...Now, the way home is... this way, perhaps?",It is not that way.
+s4_c_form_1_victory_02,少々、足がもつれたね。……なに、転んだのではないよ。大地に、口づけを。,少々＝しょうしょう、足＝あし、転んだ＝ころんだ、大地＝だいち、口づけ＝くちづけ,"My feet were a little entangled. ...No, no, I did not fall. I was giving the earth a kiss.",Face down. Same velvet voice.
+s4_c_form_1_gacha_01,彩音芸術学園三年、御影あきらだ。君に会うために、ずいぶん遠回りをしたよ。……文字どおりにね。,彩音＝さいおん、御影＝みかげ、会う＝あう、遠回り＝とおまわり、文字＝もじ,"I am Mikage Akira, third year at Saion Academy of Arts. I took a very long way round to meet you. ...Quite literally.",A romantic line that is also a fact.
+s4_c_form_1_constellation_01,また一つ、星が僕に恋をしたようだ。,一つ＝ひとつ、星＝ほし、恋＝こい,It seems yet another star has fallen in love with me.,Not vain. Simply informed.
+s4_c_form_1_upgrade_01,体が軽い。……ありがとう。もっと、高く跳べそうだ。,体＝からだ、軽い＝かるい、高く＝たかく、跳べ＝とべ,My body feels light. ...Thank you. I think I can leap higher.,The thanks is entirely real.
+s4_c_civilian_home_first_01,はじめまして、子猫ちゃん。ところで、ここは職員室かな？ ……プールの底？ なるほど、どうりで青いはずだ。,子猫＝こねこ、職員室＝しょくいんしつ、底＝そこ、青い＝あおい,"A pleasure to meet you, koneko-chan. By the way, is this the staff room? ...The bottom of the swimming pool? I see, no wonder it's so blue.","A lost traveller in an empty pool, perfectly at ease."
+s4_c_civilian_home_morning_01,おはよう。朝日が、君に嫉妬しているよ。……おや、シャツが裏返しだ。僕のね。,朝日＝あさひ、嫉妬＝しっと、裏返し＝うらがえし、僕＝ぼく,"Good morning. The morning sun is jealous of you. ...Oh, a shirt is inside out. Mine.",Discovers it with interest.
+s4_c_civilian_home_day_01,紅茶を淹れようとしたんだ。……うん、火事は、もう消えたよ。,紅茶＝こうちゃ、淹れよう＝いれよう、火事＝かじ、消えた＝きえた,"I tried to make some tea. ...Yes, the fire's out now.",Serene.
+s4_c_civilian_home_evening_01,夕暮れのレッスン室で、姫のお辞儀をね……見ていたのかい？ え、か、かわいい？ ……いや、その、ぼ、僕は……。,夕暮れ＝ゆうぐれ、室＝しつ、姫＝ひめ、辞儀＝じぎ、見て＝みて、僕＝ぼく,"At dusk in the dance studio, a princess's curtsy, I was... Were you watching? Eh, c-cute? ...No, well, I, I...",The velvet collapses completely. The only word she can't handle.
+s4_c_civilian_home_night_01,眠れないのかい？ では、君だけの子守唄を……。すぅ……。,眠れない＝ねむれない、君＝きみ、子守唄＝こもりうた,"Can't you sleep? Then, a lullaby for you alone... suu...",Falls asleep first.
+s4_c_civilian_home_spring_01,薔薇が咲いたよ。……どこから出したか？ それは、僕も知らないんだ。,薔薇＝ばら、咲いた＝さいた、出した＝だした、僕＝ぼく,The roses have bloomed. ...Where did I take it from? I don't know that myself.,A real mystery to her.
+s4_c_civilian_home_summer_01,夏祭りで、はぐれてしまってね。三つ先の町の盆踊りで、優勝したよ。,夏祭り＝なつまつり、三つ＝みっつ、先＝さき、町＝まち、盆踊り＝ぼんおどり、優勝＝ゆうしょう,I got separated from the others at the summer festival. I won the Bon dance contest three towns away.,Holding a large bag of rice as the prize.
+s4_c_civilian_home_autumn_01,舞台の姫役に選ばれたんだ。……意外かい？ 僕はドレスも、とても好きなんだよ。,舞台＝ぶたい、姫役＝ひめやく、選ばれた＝えらばれた、意外＝いがい、僕＝ぼく,I've been chosen to play the princess. ...Are you surprised? I'm very fond of dresses as well.,"Pure, happy pride."
+s4_c_civilian_home_winter_01,寒いね。僕のコートにお入り。……おや、もう三人入っていたか。,寒い＝さむい、僕＝ぼく、三人＝さんにん,"It's cold. Come inside my coat. ...Oh, there were three people in here already.",Pleasantly surprised.
+s4_c_civilian_home_touch_01,おや、ダンスのお誘いかな？,誘い＝さそい,"Oh, an invitation to dance?",Offers a hand at once.
+s4_c_civilian_home_touch_02,髪に何か？ ……ああ、小枝だね。今朝の近道の。,髪＝かみ、何か＝なにか、小枝＝こえだ、今朝＝けさ、近道＝ちかみち,"Something in my hair? ...Ah, a twig. From this morning's short cut.",It was not a short cut.
+s4_c_civilian_about_self_01,本当は、村娘の役を受けに行ったんだ。道に迷って、着いたのが王子の審査会場でね。……村娘も、いつか、やってみたいな。,本当＝ほんとう、村娘＝むらむすめ、役＝やく、受け＝うけ、道＝みち、迷って＝まよって、着いた＝ついた、王子＝おうじ、審査＝しんさ、会場＝かいじょう,"In truth, I went to audition for the village girl. I lost my way, and arrived at the auditions for the prince. ...I would like to try the village girl, too, one day.",A cheerful confession. The last wish is shy.
+s4_c_civilian_about_lead_01,かなたくんがね、「地面がないみたいに踊るね」と言ってくれたんだ。嬉しくて、額に入れて飾ったよ。……逆さまらしいけれど。,地面＝じめん、踊る＝おどる、嬉しくて＝うれしくて、額＝がく、飾った＝かざった、逆さま＝さかさま,"Kanata-kun told me, ""You dance as if there's no ground."" I was so happy that I framed the words and hung them up. ...Upside down, I'm told.","Glowing, then mildly puzzled."
+s4_c_civilian_about_b_01,最近、僕が歩くと、鈴の音がするんだ。ゆめくんに話したら、「妖精よ」と。……ふふ、素敵だろう？,最近＝さいきん、僕＝ぼく、歩く＝あるく、鈴＝すず、音＝おと、話したら＝はなしたら、妖精＝ようせい、素敵＝すてき,"Lately, I hear a bell whenever I walk. When I told Yume-kun, she said, ""It's a fairy."" ...Fufu, isn't that lovely?",Enchanted. The bell is sewn to her coat.
+s4_c_civilian_about_d_01,ことりくんは、毎朝、僕の靴ひもを結んでくれるんだ。怒鳴りながらね。まるで、小鳥のさえずりだ。,毎朝＝まいあさ、僕＝ぼく、靴＝くつ、結んで＝むすんで、怒鳴り＝どなり、小鳥＝ことり,Kotori-kun ties my shoelaces every morning. While shouting. It is just like the song of a little bird.,Delighted by it.
+s4_c_civilian_about_e_01,ひかるくんは、手の甲に口づけると倒れてしまう。体が弱いのだろうか。心配だ。,手の甲＝てのこう、口づける＝くちづける、倒れて＝たおれて、体＝からだ、弱い＝よわい、心配＝しんぱい,"When I kiss the back of Hikaru-kun's hand, she collapses. Is her health poor? I'm worried.",Sincere medical concern.
+s4_c_civilian_run_start_01,では、参ろうか。先頭は任せて。……なぜ全員、僕の袖をつかむんだい？,参ろう＝まいろう、先頭＝せんとう、任せて＝まかせて、全員＝ぜんいん、僕＝ぼく、袖＝そで,"Well then, shall we go? Leave the front to me. ...Why is everyone holding on to my sleeve?",Honestly puzzled.
+s4_c_civilian_run_win_01,幕だ。……みんな、手をつないで。お辞儀は、五人そろってするものだよ。,幕＝まく、手＝て、お辞儀＝おじぎ、五人＝ごにん,"The curtain falls. ...Everyone, join hands. A bow is something the five of us do together.",Happy and calm.
+s4_c_civilian_run_loss_01,踊り手が、最初に習うこと。……それは、立ち上がり方だよ。美しくね。さあ、手を。,踊り手＝おどりて、最初＝さいしょ、習う＝ならう、立ち上がり方＝たちあがりかた、美しく＝うつくしく、手＝て,"The first thing a dancer learns. ...It's how to stand up. Beautifully. Come, take my hand.","Gentle and sure. She falls over daily, so she would know."
+s4_c_civilian_camp_01,缶詰を開けよう。……ことりくん、「開ける」とは、こう……違う？,缶詰＝かんづめ、開け＝あけ、違う＝ちがう,"I shall open the tins. ...Kotori-kun, by ""open"", you mean like this... No?",A loud crunch.
+s4_c_civilian_memory_01,僕の踊りを、残してくれるのかい。……ありがとう。もう一度だけ、いや、何度でも、踊るよ。,僕＝ぼく、踊り＝おどり、残して＝のこして、一度＝いちど、何度＝なんど,"You will keep my dance? ...Thank you. I shall dance just once more. No, as many times as you like.",Real tears in the velvet.

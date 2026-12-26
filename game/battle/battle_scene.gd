@@ -6,7 +6,7 @@ extends Node3D
 enum Mode {
 	## Animations or the computer's turn.
 	BUSY,
-	## Choosing where to fly: first a column, then an altitude.
+	## Choosing where to go: a place to walk to, or a column and then an altitude to fly to.
 	MOVE,
 	## Aiming the chosen ability.
 	AIM,
@@ -28,7 +28,7 @@ var battle: Battle
 var mode: Mode = Mode.BUSY
 ## The highlighted altitude.
 var layer: int = 0
-## Where she would fly to, or the cell that is aimed at.
+## Where she would go, or the cell that is aimed at.
 var picked: Vector3i = NOWHERE
 var ability: AbilityData
 ## For lines, beams and cones, and for shapes that can be turned.
@@ -44,9 +44,12 @@ var _tiles := CellOverlay.new()
 var _path := CellOverlay.new(false, 1)
 var _area := CellOverlay.new(true, 2)
 var _column := CellOverlay.new(false, 1)
+var _warning := CellOverlay.new(false, 1)
 var _layer_frame := MeshInstance3D.new()
 var _ghost: UnitView
 var _reach: MoveMap
+## The player pressed Fly while the girl is still on the ground.
+var _wants_to_fly: bool = false
 var _danger: Dictionary[Vector3i, bool] = {}
 var _speed: int = 1
 var _press_at: Vector2
@@ -64,7 +67,7 @@ func _ready() -> void:
 	battle = Battle.create(map, team)
 	add_child(_terrain)
 	_terrain.build(battle.grid, map.theme)
-	for overlay: Node3D in [_tiles, _path, _column, _area, _layer_frame]:
+	for overlay: Node3D in [_tiles, _path, _column, _warning, _area, _layer_frame]:
 		add_child(overlay)
 	add_child(camera)
 	camera.start(map.size, Vector3(map.size) * Vector3(0.5, 0.35, 0.5))
@@ -81,6 +84,7 @@ func _ready() -> void:
 	player.terrain = _terrain
 	player.camera = camera
 	player.area = _area
+	player.warning = _warning
 	player.words = words
 	add_child(player)
 	badges.battle = battle
@@ -98,6 +102,9 @@ func _ready() -> void:
 
 func _connect_hud() -> void:
 	hud.move_pressed.connect(_enter_move)
+	hud.fly_pressed.connect(func() -> void:
+		_wants_to_fly = true
+		change_altitude(1))
 	hud.ability_pressed.connect(choose_ability)
 	hud.confirm_pressed.connect(confirm)
 	hud.cancel_pressed.connect(cancel)
@@ -173,6 +180,8 @@ func confirm() -> void:
 
 func cancel() -> void:
 	if mode == Mode.MOVE:
+		if picked == NOWHERE:
+			_wants_to_fly = false
 		picked = NOWHERE
 		layer = battle.active_unit().cell.y
 		_refresh()
@@ -196,6 +205,7 @@ func _enter_move() -> void:
 	ability = null
 	picked = NOWHERE
 	direction = Vector3i.ZERO
+	_wants_to_fly = false
 	var unit: BattleUnit = battle.active_unit()
 	layer = unit.cell.y
 	_reach = battle.move_map(unit) if battle.can_move else null
@@ -273,9 +283,10 @@ func pick_unit(id: int) -> void:
 						_refresh()
 					return
 			AbilityData.Aim.CELL:
-				if battle.can_target(battle.active_unit(), ability, unit.cell):
-					layer = unit.cell.y
-					pick_cell(unit.cell)
+				var part: Vector3i = _target_cell(unit)
+				if part != NOWHERE:
+					layer = part.y
+					pick_cell(part)
 					return
 			AbilityData.Aim.DIRECTION:
 				if id != battle.active_id:
@@ -291,6 +302,10 @@ func change_altitude(steps: int) -> void:
 func set_altitude(altitude: int) -> void:
 	if mode not in [Mode.MOVE, Mode.AIM]:
 		return
+	if mode == Mode.MOVE:
+		if not _can_fly_now():
+			return
+		_wants_to_fly = true
 	var wanted: int = clampi(altitude, 0, battle.grid.size.y - 1)
 	if picked != NOWHERE and mode == Mode.MOVE:
 		# Stay in the chosen column, and skip altitudes that cannot be reached.
@@ -371,9 +386,12 @@ func _valid_targets() -> Array[BattleUnit]:
 			battle.can_target(unit, ability, _target_cell(other))))
 
 
-## The part of a unit to aim at: the nearest one that can be targeted.
+## The part of a unit to aim at: its weak spot, or the nearest cell that can be targeted.
 func _target_cell(other: BattleUnit) -> Vector3i:
 	var unit: BattleUnit = battle.active_unit()
+	var preferred: Vector3i = battle.aim_cell(ability, unit.cell, other)
+	if battle.can_target(unit, ability, preferred):
+		return preferred
 	var best: Vector3i = NOWHERE
 	for cell: Vector3i in other.cells():
 		if battle.can_target(unit, ability, cell):
@@ -382,13 +400,36 @@ func _target_cell(other: BattleUnit) -> Vector3i:
 	return best
 
 
-func _nearest_in_column(cell: Vector3i) -> Vector3i:
-	var best: Vector3i = NOWHERE
+func _can_fly_now() -> bool:
+	var unit: BattleUnit = battle.active_unit()
+	return _reach != null and unit.can_be_aloft()
+
+
+## True while the choice on the screen is about flying and not walking.
+func _is_flying_shown() -> bool:
 	if _reach == null:
-		return best
+		return false
+	return battle.active_unit().aloft or _wants_to_fly or (picked != NOWHERE and _reach.needs_flight(picked))
+
+
+## Someone who walks prefers a place she can walk to, and then one to land on.
+func _nearest_in_column(cell: Vector3i) -> Vector3i:
+	if _reach == null:
+		return NOWHERE
+	if not battle.active_unit().aloft and not _wants_to_fly:
+		var on_foot: Vector3i = _nearest_where(cell, func(option: Vector3i) -> bool:
+			return not _reach.needs_flight(option))
+		if on_foot != NOWHERE:
+			return on_foot
+		return _nearest_where(cell, battle.grid.has_footing)
+	return _nearest_where(cell, func(_option: Vector3i) -> bool: return true)
+
+
+func _nearest_where(cell: Vector3i, is_wanted: Callable) -> Vector3i:
+	var best: Vector3i = NOWHERE
 	for y: int in battle.grid.size.y:
 		var option := Vector3i(cell.x, y, cell.z)
-		if option != battle.active_unit().cell and _reach.can_stop(option):
+		if option != battle.active_unit().cell and _reach.can_stop(option) and is_wanted.call(option):
 			if best == NOWHERE or absi(y - cell.y) < absi(best.y - cell.y):
 				best = option
 	return best
@@ -433,6 +474,10 @@ func _find_danger() -> void:
 	for cell: Vector3i in battle.move_map(battle.active_unit()).cells:
 		if threats.any(func(threat: Callable) -> bool: return threat.call(cell)):
 			_danger[cell] = true
+	for enemy: BattleUnit in battle.side_units(1 - battle.active_unit().side):
+		if not enemy.charging.is_empty():
+			for cell: Vector3i in enemy.charging["cells"]:
+				_danger[cell] = true
 
 
 func _unit_details(unit: BattleUnit) -> String:
@@ -443,7 +488,10 @@ func _unit_details(unit: BattleUnit) -> String:
 		"move": unit.move(), "attack": unit.attack(), "magic": unit.magic(),
 		"defence": unit.defence(), "resistance": unit.resistance(),
 	}))
-	lines.append(tr("INFO_FLYING" if unit.is_flying() else "INFO_GROUNDED"))
+	var footing: String = "INFO_CAN_FLY" if unit.can_fly() else "INFO_GROUNDED"
+	lines.append(tr("INFO_FLYING" if unit.aloft else footing).format({"cost": unit.data.take_off_cost}))
+	if not unit.data.weak_spot.is_empty():
+		lines.append(tr("INFO_WEAK_SPOT"))
 	for status: BattleUnit.Status in unit.statuses:
 		lines.append("%s (%d): %s" % [
 			tr(status.data.name_key), status.turns, AbilityText.status_details(status.data),
@@ -454,6 +502,10 @@ func _unit_details(unit: BattleUnit) -> String:
 
 
 func _intent(unit: BattleUnit) -> String:
+	if not unit.charging.is_empty():
+		return tr("INFO_WINDING_UP").format({
+			"ability": tr(Content.ability(unit.charging["ability"] as String).name_key),
+		})
 	for command: Dictionary in BattleAi.intent(battle, unit.id):
 		if command["type"] == "ability":
 			var used: AbilityData = Content.ability(command["id"] as String)
@@ -490,7 +542,12 @@ func _refresh() -> void:
 	badges.selected_id = unit.id
 	hud.show_unit(battle, unit, ability.id if ability else "")
 	hud.show_altitude(layer, battle.grid.size.y)
-	_draw_layer_frame()
+	var is_cell_aimed: bool = mode == Mode.AIM and ability.aim == AbilityData.Aim.CELL
+	var is_flying: bool = mode == Mode.MOVE and _is_flying_shown()
+	hud.show_flight(is_flying or is_cell_aimed, _can_fly_now(), mode == Mode.MOVE and _reach != null,
+		unit.data.take_off_cost)
+	if is_flying or is_cell_aimed:
+		_draw_layer_frame()
 	if mode == Mode.MOVE:
 		_show_move(unit)
 	else:
@@ -499,25 +556,34 @@ func _refresh() -> void:
 
 func _show_move(unit: BattleUnit) -> void:
 	hud.show_directions(false)
-	hud.show_confirm(picked != NOWHERE, picked != NOWHERE)
+	hud.show_confirm(picked != NOWHERE, picked != NOWHERE or _wants_to_fly)
 	if _reach == null:
-		hud.show_hint(tr("HINT_MOVED"))
+		hud.show_hint(tr("HINT_MOVED") + _hover_hint(unit, unit.mana))
 		return
+	# Walking shows every place at once. Flying shows one altitude at a time.
+	var is_flying: bool = _is_flying_shown()
 	var marks: Dictionary[Vector3i, Array] = {}
 	for cell: Vector3i in _reach.cells:
-		if cell.y == layer:
+		if cell.y == layer if is_flying else not _reach.needs_flight(cell):
 			marks[cell] = _move_mark(cell)
 	_tiles.show_marks(marks)
 	for view: UnitView in player.views.values():
 		var bottom: int = roundi(view.position.y)
 		var is_here: bool = layer >= bottom and layer < bottom + view.data.body.y
-		view.fade = 0.0 if is_here or view.unit_id == unit.id else 0.6
+		view.fade = 0.0 if not is_flying or is_here or view.unit_id == unit.id else 0.6
 	if picked == NOWHERE:
-		hud.show_hint(tr("HINT_MOVE"))
+		if battle.units.any(func(other: BattleUnit) -> bool: return not other.charging.is_empty()):
+			hud.show_hint(tr("HINT_WARNING"))
+		elif is_flying:
+			hud.show_hint(tr("HINT_FLY"))
+		else:
+			hud.show_hint(tr("HINT_WALK" if _can_fly_now() else "HINT_WALK_ONLY"))
 		return
-	hud.show_hint(tr("HINT_MOVE_CONFIRM") + ("\n" + tr("HINT_DANGER") if _danger.has(picked) else ""))
+	hud.show_hint(_move_hint(unit))
+	if _reach.needs_flight(picked):
+		hud.show_mana_cost(unit, battle.flight_cost(unit, picked))
 	var column: Dictionary[Vector3i, Array] = {}
-	for y: int in battle.grid.size.y:
+	for y: int in battle.grid.size.y if is_flying else 0:
 		var cell := Vector3i(picked.x, y, picked.z)
 		if y != layer and _reach.can_stop(cell):
 			column[cell] = _move_mark(cell)
@@ -534,9 +600,43 @@ func _show_move(unit: BattleUnit) -> void:
 	_ghost.update_ground(battle.grid)
 
 
+## What going to the chosen cell costs and means.
+func _move_hint(unit: BattleUnit) -> String:
+	var lines: PackedStringArray = []
+	if _reach.needs_flight(picked):
+		var costs: PackedStringArray = []
+		if not unit.aloft:
+			costs.append(tr("HINT_TAKE_OFF").format({"cost": unit.data.take_off_cost}))
+		if battle.grid.has_footing(picked):
+			costs.append(tr("HINT_LAND"))
+		else:
+			costs.append(tr("HINT_HOVER").format({
+				"altitude": picked.y, "cost": Battle.hover_cost(picked.y),
+			}))
+		lines.append(" ".join(costs))
+		if unit.descended + unit.cell.y - picked.y >= Battle.DIVE_CELLS:
+			lines.append(tr("HINT_DIVE"))
+	if _danger.has(picked):
+		lines.append(tr("HINT_DANGER"))
+	lines.append(tr("HINT_MOVE_CONFIRM"))
+	return "\n".join(lines)
+
+
+## What ending the turn in the air will cost, if she has this much mana left.
+func _hover_hint(unit: BattleUnit, mana: int) -> String:
+	if not unit.aloft:
+		return ""
+	var cost: int = Battle.hover_cost(unit.cell.y)
+	if mana < cost:
+		return "\n" + tr("HINT_GLIDE")
+	return "\n" + tr("HINT_HOVER").format({"altitude": unit.cell.y, "cost": cost})
+
+
 func _move_mark(cell: Vector3i) -> Array:
 	if _danger.has(cell):
 		return [BattleColors.DANGER, CellOverlay.Pattern.STRIPES]
+	if _reach.needs_flight(cell):
+		return [BattleColors.FLIGHT, CellOverlay.Pattern.PLAIN]
 	return [BattleColors.MOVE, CellOverlay.Pattern.PLAIN]
 
 
@@ -545,6 +645,9 @@ func _show_aim(unit: BattleUnit) -> void:
 	hud.show_directions(is_direction, _to_pad(direction) if direction != Vector3i.ZERO else Vector2i.ZERO)
 	hud.show_confirm(_is_aimed(), true, GridShapes.can_turn(ability.shape))
 	var hint: String = AbilityText.describe(ability)
+	if unit.aloft and unit.mana - ability.mana_cost < Battle.hover_cost(unit.cell.y):
+		hint += "\n" + tr("HINT_GLIDE")
+	hud.show_mana_cost(unit, ability.mana_cost)
 	match ability.aim:
 		AbilityData.Aim.UNIT:
 			var targets: Array[BattleUnit] = _valid_targets()
@@ -720,6 +823,11 @@ func tap(at: Vector2) -> void:
 	var cell: Vector3i = cell_under(at)
 	var wants_cell: bool = mode == Mode.MOVE and _reach != null and _reach.can_stop(cell)
 	wants_cell = wants_cell and cell != battle.active_unit().cell
+	if mode == Mode.AIM and ability.aim == AbilityData.Aim.CELL and id != -1:
+		# A press on the highlighted altitude of a large enemy means that part of it.
+		wants_cell = cell in battle.units[id].cells() and battle.can_target(
+			battle.active_unit(), ability, cell
+		)
 	if id != -1 and not wants_cell:
 		pick_unit(id)
 	elif cell != NOWHERE:
@@ -739,16 +847,26 @@ func unit_under(at: Vector2) -> int:
 	return best
 
 
-## The cell of the highlighted altitude at this point on the screen.
+## The cell at this point on the screen. While flying or aiming, it is one of the
+## highlighted altitude. While walking, it is the highest place there to stand.
 func cell_under(at: Vector2) -> Vector3i:
-	var plane := Plane(Vector3.UP, layer + 0.04)
+	if mode == Mode.MOVE and _reach != null and not _is_flying_shown():
+		for y: int in range(battle.grid.size.y - 1, -1, -1):
+			var place: Vector3i = _cell_at_altitude(at, y)
+			if place != NOWHERE and _reach.can_stop(place) and battle.grid.has_footing(place):
+				return place
+	return _cell_at_altitude(at, layer)
+
+
+func _cell_at_altitude(at: Vector2, altitude: int) -> Vector3i:
+	var plane := Plane(Vector3.UP, altitude + 0.04)
 	var hit: Variant = plane.intersects_ray(
 		camera.camera.project_ray_origin(at), camera.camera.project_ray_normal(at)
 	)
 	if hit == null:
 		return NOWHERE
 	var point: Vector3 = hit
-	var cell := Vector3i(floori(point.x), layer, floori(point.z))
+	var cell := Vector3i(floori(point.x), altitude, floori(point.z))
 	return cell if battle.grid.contains(cell) else NOWHERE
 
 

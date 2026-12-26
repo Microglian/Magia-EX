@@ -16,3 +16,4 @@ resistance = 34
 ability_ids = PackedStringArray("tsugumi_bolt", "tsugumi_mizukagami", "tsugumi_suiro", "tsugumi_kirigakure", "tsugumi_ex")
 passive_ids = PackedStringArray("tsugumi_notes")
 ai_id = "caster"
+take_off_cost = 16

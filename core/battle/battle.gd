@@ -18,6 +18,10 @@ enum Result { ONGOING, WON, LOST }
 const PLAYER: int = 0
 const ENEMY: int = 1
 
+## Mana to end a turn in the air, and more for each level of altitude.
+const HOVER_COST: int = 4
+const HOVER_COST_PER_ALTITUDE: int = 2
+
 const EX_FOR_ACTING: int = 15
 const EX_FOR_BEING_HIT: int = 10
 const EX_FOR_DEFEATING: int = 15
@@ -25,6 +29,7 @@ const EX_FOR_DEFEATING: int = 15
 const STRONG_PERCENT: int = 125
 const WEAK_PERCENT: int = 80
 const COVER_PERCENT: int = 70
+const WEAK_SPOT_PERCENT: int = 200
 ## A flying unit that comes down at least this far before attacking hits harder.
 const DIVE_CELLS: int = 2
 const DIVE_PERCENT: int = 130
@@ -34,6 +39,9 @@ const IMPACT_PERCENT: int = 35
 ## Percent of maximum HP lost for each cell fallen after the first.
 const FALL_PERCENT: int = 8
 const HAZARD_PERCENT: int = 12
+## A unit that lands in water, or a flying one that drops out of the sky, gets back to
+## solid ground but is hurt as if it had fallen this far.
+const SWEPT_AWAY_CELLS: int = 4
 ## A cooldown longer than any battle.
 const NEVER_AGAIN: int = 1000000
 
@@ -114,6 +122,7 @@ func add_unit(data: UnitData, side: int, cell: Vector3i, controlled: bool) -> Ba
 	unit.facing = Vector3i(0, 0, -1) if side == PLAYER else Vector3i(0, 0, 1)
 	units.append(unit)
 	grid.place_unit(unit.id, cell, data.body)
+	unit.aloft = unit.can_fly() and not grid.body_has_footing(cell, data.body)
 	timeline.add(unit.id, unit.speed(), side * 100 + unit.slot)
 	return unit
 
@@ -199,14 +208,36 @@ func side_units(side: int) -> Array[BattleUnit]:
 	)
 
 
-func move_map(unit: BattleUnit, move: int = -1) -> MoveMap:
+## Mana to be in this cell when her turn ends, if she gets there by flying.
+func flight_cost(unit: BattleUnit, to: Vector3i) -> int:
+	var cost: int = 0 if unit.aloft else unit.data.take_off_cost
+	if not grid.body_has_footing(to, unit.data.body):
+		cost += hover_cost(to.y)
+	return cost
+
+
+static func hover_cost(altitude: int) -> int:
+	return HOVER_COST + HOVER_COST_PER_ALTITUDE * altitude
+
+
+## Where the unit can go. `ignore_mana` is for planning a long way ahead.
+func move_map(unit: BattleUnit, move: int = -1, ignore_mana: bool = false) -> MoveMap:
 	var friends: Dictionary[int, bool] = {}
 	for friend: BattleUnit in side_units(unit.side):
 		friends[friend.id] = true
-	return MoveMap.build(
-		grid, unit.id, unit.cell, unit.data.body, unit.data.movement,
-		unit.move() if move < 0 else move, friends
+	var distance: int = unit.move() if move < 0 else move
+	# Someone in the air can only fly, so her walking map holds just her own cell.
+	var map: MoveMap = MoveMap.build(
+		grid, unit.id, unit.cell, unit.data.body, MoveMap.Mode.GROUND,
+		0 if unit.aloft else distance, friends
 	)
+	if unit.can_be_aloft() or (unit.can_fly() and ignore_mana):
+		var flight: MoveMap = MoveMap.build(
+			grid, unit.id, unit.cell, unit.data.body, MoveMap.Mode.FLY, distance, friends
+		)
+		map.add_flight(flight, func(cell: Vector3i) -> bool:
+			return ignore_mana or flight_cost(unit, cell) <= unit.mana)
+	return map
 
 
 ## True where the unit could hit somebody with her basic attack next turn. Walls are
@@ -216,7 +247,7 @@ func threatens(unit: BattleUnit) -> Callable:
 	if not unit.data.ability_ids.is_empty():
 		var basic: AbilityData = Content.ability(unit.data.ability_ids[0])
 		attack_range = basic.reach if basic.aim == AbilityData.Aim.DIRECTION else basic.attack_range
-	if unit.is_flying():
+	if unit.can_be_aloft():
 		var total: int = unit.move() + attack_range
 		return func(cell: Vector3i) -> bool: return unit.distance_to_cell(cell) <= total
 	# Walkers cannot simply go up, so look at where they can really stand.
@@ -263,6 +294,11 @@ func can_target(unit: BattleUnit, ability: AbilityData, target: Vector3i) -> boo
 				)
 			) and unit_at(target) != null:
 				return false
+			var is_warp: bool = ability.effects.any(func(effect: EffectData) -> bool:
+				return effect.kind == EffectData.Kind.MOVE and effect.push == EffectData.Push.CASTER_TO_CELL)
+			if is_warp and not unit.aloft and not grid.body_has_footing(target, unit.data.body):
+				if unit.mana < ability.mana_cost + unit.data.take_off_cost:
+					return false
 	return unit.distance_to_cell(target) <= ability.attack_range and (
 		not ability.needs_sight or can_unit_see(unit, target)
 	)
@@ -312,21 +348,51 @@ func affected_units(
 	return found
 
 
-## What would happen if the active unit stood on `stand` and used an ability now.
-## Uses the real rules on a copy, so it always matches the real result.
-func forecast(stand: Vector3i, command: Dictionary) -> Array[Dictionary]:
+## The cell to aim at when attacking `target` from `from`: its weak spot if that can be
+## hit from there, or else its nearest cell.
+func aim_cell(ability: AbilityData, from: Vector3i, target: BattleUnit) -> Vector3i:
+	var best: Vector3i = from.clamp(target.cell, target.cell + target.data.body - Vector3i.ONE)
+	var best_distance: int = ability.attack_range + 1
+	for part: Vector3i in target.data.weak_spot:
+		var cell: Vector3i = target.cell + part
+		var distance: int = GridShapes.distance_between(from, cell)
+		if distance < best_distance and from.y >= cell.y and (
+			not ability.needs_sight or GridSight.can_see(grid, from, cell)
+		):
+			best = cell
+			best_distance = distance
+	return best
+
+
+## An attack on one cell reaches a weak spot only from the same altitude or above. An
+## area reaches it by covering it.
+static func hits_weak_spot(
+	source: BattleUnit, ability: AbilityData, target: BattleUnit, cells: Array[Vector3i]
+) -> bool:
+	for part: Vector3i in target.data.weak_spot:
+		var cell: Vector3i = target.cell + part
+		if cell in cells and (ability.shape != GridShapes.Shape.SINGLE or source.cell.y >= cell.y):
+			return true
+	return false
+
+
+## What would happen if the active unit went to `stand` and used an ability now.
+## Uses the real rules on a copy, so it always matches the real result. `skip_wind_up`
+## shows what an ability that winds up would do if everyone stayed where they are.
+func forecast(
+	stand: Vector3i, command: Dictionary, flies: bool = false, skip_wind_up: bool = false
+) -> Array[Dictionary]:
 	var trial: Battle = copy()
-	var unit: BattleUnit = trial.active_unit()
-	unit.descended += maxi(0, unit.cell.y - stand.y)
-	trial._place(unit, stand)
+	trial._go(trial.active_unit(), stand, flies)
 	trial._events = []
-	trial.last_error = trial._use_ability(command)
+	trial.last_error = trial._use_ability(command, skip_wind_up)
 	return trial._events
 
 
 ## Damage before shields, for one damage effect.
 func damage_for(
-	source: BattleUnit, target: BattleUnit, effect: EffectData, is_spell: bool
+	source: BattleUnit, target: BattleUnit, effect: EffectData, is_spell: bool,
+	is_weak_spot: bool = false
 ) -> int:
 	var guard: int = target.resistance() if is_spell else target.defence()
 	var height: int = maxi(0, source.cell.y - target.cell.y)
@@ -341,11 +407,13 @@ func damage_for(
 		amount *= COVER_PERCENT / 100.0
 	if is_diving(source):
 		amount *= DIVE_PERCENT / 100.0
+	if is_weak_spot:
+		amount *= WEAK_SPOT_PERCENT / 100.0
 	return maxi(1, roundi(amount))
 
 
 static func is_diving(unit: BattleUnit) -> bool:
-	return unit.is_flying() and unit.descended >= DIVE_CELLS
+	return unit.descended >= DIVE_CELLS
 
 
 ## Large units are too big to hide.
@@ -433,8 +501,7 @@ func _move(command: Dictionary) -> String:
 		return "ERROR_CANNOT_REACH"
 	_before_move = copy() if can_act else null
 	var path: Array[Vector3i] = map.path_to(to)
-	unit.descended += maxi(0, unit.cell.y - to.y)
-	_place(unit, to)
+	_go(unit, to, map.needs_flight(to))
 	_face(unit, path[-2], to)
 	can_move = false
 	_emit("moved", {"unit": unit.id, "path": path, "facing": unit.facing})
@@ -442,7 +509,24 @@ func _move(command: Dictionary) -> String:
 	return ""
 
 
-func _use_ability(command: Dictionary) -> String:
+## Goes to a cell on foot or by flying. She lands when there is something to stand on.
+func _go(unit: BattleUnit, to: Vector3i, flies: bool) -> void:
+	if flies:
+		if not unit.aloft:
+			_take_off(unit)
+		unit.descended += maxi(0, unit.cell.y - to.y)
+	_place(unit, to)
+	if grid.body_has_footing(to, unit.data.body):
+		unit.aloft = false
+
+
+func _take_off(unit: BattleUnit) -> void:
+	unit.mana -= unit.data.take_off_cost
+	unit.aloft = true
+	_emit("took_off", {"unit": unit.id, "mana": unit.mana, "cost": unit.data.take_off_cost})
+
+
+func _use_ability(command: Dictionary, skip_wind_up: bool = false) -> String:
 	if not can_act:
 		return "ERROR_ALREADY_ACTED"
 	var unit: BattleUnit = active_unit()
@@ -474,6 +558,21 @@ func _use_ability(command: Dictionary) -> String:
 		_face(unit, unit.cell, unit.cell + direction)
 	elif ability.aim != AbilityData.Aim.SELF:
 		_face(unit, unit.cell, target)
+	if ability.winds_up and not skip_wind_up:
+		unit.charging = {
+			"ability": ability.id, "target": target, "direction": direction, "cells": cells,
+		}
+		_emit("winding_up", {
+			"unit": unit.id, "ability": ability.id, "cells": cells, "facing": unit.facing,
+		})
+		return ""
+	_carry_out(unit, ability, target, cells)
+	return ""
+
+
+func _carry_out(
+	unit: BattleUnit, ability: AbilityData, target: Vector3i, cells: Array[Vector3i]
+) -> void:
 	_emit("ability_used", {
 		"unit": unit.id, "ability": ability.id, "target": target, "cells": cells,
 		"facing": unit.facing, "mana": unit.mana, "ex": unit.ex,
@@ -482,11 +581,10 @@ func _use_ability(command: Dictionary) -> String:
 	if ability.is_spell:
 		targets = _without_nullified(unit, targets)
 	for effect: EffectData in ability.effects:
-		_apply_effect(unit, targets, cells, effect, ability.is_spell, target)
+		_apply_effect(unit, targets, cells, effect, ability.is_spell, target, ability)
 	_emit("ability_finished", {"unit": unit.id})
 	if ability.is_spell:
 		_trigger(PassiveData.Trigger.SPELL_CAST, unit)
-	return ""
 
 
 func _start_next_turn() -> void:
@@ -540,6 +638,22 @@ func _begin_unit_turn(unit: BattleUnit) -> void:
 			unit.cooldowns.erase(ability_id)
 	unit.mana = mini(unit.data.max_mana, unit.mana + unit.data.mana_regen)
 	_trigger(PassiveData.Trigger.TURN_STARTED, unit)
+	if not unit.charging.is_empty():
+		_strike_after_wind_up(unit)
+
+
+## Strikes the cells that were marked, wherever everyone is now. A unit that loses its
+## turn loses the attack as well.
+func _strike_after_wind_up(unit: BattleUnit) -> void:
+	var charged: Dictionary = unit.charging
+	unit.charging = {}
+	if unit.loses_turn():
+		return
+	var ability_id: String = charged["ability"]
+	var target: Vector3i = charged["target"]
+	var cells: Array[Vector3i] = []
+	cells.assign(charged["cells"] as Array)
+	_carry_out(unit, Content.ability(ability_id), target, cells)
 
 
 func _end_turn() -> void:
@@ -550,6 +664,8 @@ func _end_turn() -> void:
 
 func _finish_unit_turn(unit: BattleUnit) -> void:
 	_before_move = null
+	if unit.aloft and not unit.defeated:
+		_pay_to_hover(unit)
 	for cell: Vector3i in unit.cells():
 		if grid.kind(cell) == BattleGrid.Cell.HAZARD:
 			@warning_ignore("integer_division")
@@ -566,6 +682,25 @@ func _finish_unit_turn(unit: BattleUnit) -> void:
 	_emit("turn_ended", {"unit": unit.id})
 	timeline.finish_turn()
 	active_id = -1
+
+
+func _pay_to_hover(unit: BattleUnit) -> void:
+	var cost: int = hover_cost(unit.cell.y)
+	if unit.mana >= cost:
+		unit.mana -= cost
+		_emit("hovered", {"unit": unit.id, "mana": unit.mana, "cost": cost})
+		return
+	# Out of mana, she glides down unhurt.
+	var from: Vector3i = unit.cell
+	var to: Vector3i = grid.landing_cell(unit.id, from, unit.data.body)
+	if to.y < 0 or not grid.body_has_footing(to, unit.data.body):
+		to = _nearest_standing_cell(unit)
+	if to == from:
+		return
+	unit.mana = 0
+	unit.aloft = false
+	_place(unit, to)
+	_emit("glided_down", {"unit": unit.id, "path": [from, to], "mana": 0})
 
 
 func _check_result() -> void:
@@ -598,7 +733,8 @@ func _check_result() -> void:
 
 func _apply_effect(
 	source: BattleUnit, targets: Array[BattleUnit], cells: Array[Vector3i],
-	effect: EffectData, is_spell: bool, aimed_at: Vector3i = Vector3i.ZERO
+	effect: EffectData, is_spell: bool, aimed_at: Vector3i = Vector3i.ZERO,
+	ability: AbilityData = null
 ) -> void:
 	match effect.kind:
 		EffectData.Kind.TERRAIN:
@@ -630,9 +766,10 @@ func _apply_effect(
 			continue
 		match effect.kind:
 			EffectData.Kind.DAMAGE:
-				_hurt(source, target, damage_for(source, target, effect, is_spell), {
+				var is_weak_spot: bool = ability != null and hits_weak_spot(source, ability, target, cells)
+				_hurt(source, target, damage_for(source, target, effect, is_spell, is_weak_spot), {
 					"cause": "ability", "cover": in_cover(source, target),
-					"dive": is_diving(source),
+					"dive": is_diving(source), "weak_spot": is_weak_spot,
 				})
 			EffectData.Kind.HEAL:
 				_heal(target, roundi(_stat(source, effect.stat) * effect.power / 100.0))
@@ -672,7 +809,7 @@ func _condition_holds(source: BattleUnit, target: BattleUnit, effect: EffectData
 		EffectData.When.TARGET_HAS_STATUS:
 			return target.find_status(effect.when_status) != null
 		EffectData.When.TARGET_IS_GROUNDED:
-			return not target.is_flying()
+			return not target.aloft
 	return true
 
 
@@ -756,6 +893,8 @@ func _defeat(unit: BattleUnit, fell: bool = false) -> void:
 	unit.hp = 0
 	unit.shield = 0
 	unit.statuses.clear()
+	unit.aloft = false
+	unit.charging = {}
 	grid.remove_unit(unit.id, unit.cell, unit.data.body)
 	timeline.remove(unit.id)
 	_emit("defeated", {"unit": unit.id, "fell": fell})
@@ -776,6 +915,7 @@ func _revive(source: BattleUnit, cell: Vector3i, hp_percent: int) -> void:
 	fallen.cell = cell
 	@warning_ignore("integer_division")
 	_bring_back(fallen, maxi(1, fallen.data.max_hp * hp_percent / 100))
+	_settle(fallen)
 
 
 func _bring_back(unit: BattleUnit, hp: int) -> void:
@@ -814,6 +954,8 @@ func _rewind(source: BattleUnit) -> void:
 		_emit("rewound", {
 			"unit": unit.id, "cell": unit.cell, "hp": unit.hp, "shield": unit.shield,
 		})
+		unit.aloft = earlier.aloft
+		_settle(unit)
 
 
 func _nearest_free_cell(unit: BattleUnit, around: Vector3i) -> Vector3i:
@@ -871,8 +1013,7 @@ func _summon(source: BattleUnit, cells: Array[Vector3i], unit_id: String) -> voi
 		if grid.fits(BattleGrid.NO_UNIT, cell, data.body):
 			var unit: BattleUnit = add_unit(data, source.side, cell, false)
 			_emit("summoned", {"unit": unit.id, "cell": cell})
-			if not unit.is_flying():
-				_drop(unit)
+			_settle(unit)
 
 
 func _trigger(
@@ -946,7 +1087,8 @@ func _push(source: BattleUnit, target: BattleUnit, effect: EffectData) -> void:
 		path.append(target.cell)
 		left -= 1
 	if direction == Vector3i.UP:
-		target.airborne = path.size() > 1 and not target.is_flying() or target.airborne
+		var catches_herself: bool = target.can_be_aloft()
+		target.airborne = path.size() > 1 and not catches_herself or target.airborne
 	elif direction == Vector3i.DOWN and grid.body_has_footing(target.cell, target.data.body):
 		target.airborne = false
 	if path.size() > 1:
@@ -999,13 +1141,21 @@ func _impact(source: BattleUnit, target: BattleUnit, obstacle: Vector3i, left: i
 func _leap(source: BattleUnit, target: BattleUnit) -> void:
 	var best: Vector3i = source.cell
 	var best_distance: int = source.distance_to(target)
+	var best_is_firm: bool = false
 	for cell: Vector3i in target.cells():
 		for direction: Vector3i in BattleGrid.DIRECTIONS:
 			var beside: Vector3i = cell + direction
 			var apart: int = GridShapes.distance_between(source.cell, beside)
-			if apart < best_distance and grid.fits(source.id, beside, source.data.body):
+			if apart >= source.distance_to(target) or not grid.fits(source.id, beside, source.data.body):
+				continue
+			# Someone on the ground prefers to land where she can stand.
+			var is_firm: bool = not source.aloft and grid.body_has_footing(beside, source.data.body)
+			if best == source.cell or (is_firm and not best_is_firm) or (
+				is_firm == best_is_firm and apart < best_distance
+			):
 				best = beside
 				best_distance = apart
+				best_is_firm = is_firm
 	if best == source.cell:
 		return
 	var path: Array[Vector3i] = [source.cell, best]
@@ -1023,9 +1173,16 @@ func _warp(source: BattleUnit, to: Vector3i) -> void:
 	_settle(source)
 
 
-## Drops a grounded unit that has nothing under it.
+## Call after a unit or the terrain was moved by something else than its own movement.
+## A unit with nothing under it drops, unless it can fly and has the mana to take off.
 func _settle(unit: BattleUnit) -> void:
-	if not unit.defeated and not unit.is_flying() and not unit.airborne:
+	if unit.defeated or unit.airborne:
+		return
+	if grid.body_has_footing(unit.cell, unit.data.body):
+		unit.aloft = false
+	elif not unit.aloft and unit.can_be_aloft():
+		_take_off(unit)
+	elif not unit.aloft:
 		_drop(unit)
 
 
@@ -1040,16 +1197,43 @@ func _drop(unit: BattleUnit) -> void:
 	if to == from:
 		return
 	if to.y < 0:
-		_emit("fell", {"unit": unit.id, "path": [from, to]})
-		_defeat(unit, true)
+		# Water washes everyone ashore. Only those who can fly get back from the open sky.
+		var ashore: Vector3i = from
+		if grid.has_floor or unit.can_fly():
+			ashore = _nearest_standing_cell(unit)
+		if ashore == from:
+			_emit("fell", {"unit": unit.id, "path": [from, to]})
+			_defeat(unit, true)
+			return
+		_place(unit, ashore)
+		_emit("fell", {"unit": unit.id, "path": [from, Vector3i(from.x, 0, from.z), ashore]})
+		_hurt_by_fall(unit, SWEPT_AWAY_CELLS)
 		return
 	_place(unit, to)
 	_emit("fell", {"unit": unit.id, "path": [from, to]})
 	var height: int = from.y - to.y
 	if height > 1:
-		@warning_ignore("integer_division")
-		var amount: int = unit.data.max_hp * FALL_PERCENT * (height - 1) / 100
-		_hurt(null, unit, maxi(1, amount), {"cause": "fall"})
+		_hurt_by_fall(unit, height - 1)
+
+
+func _hurt_by_fall(unit: BattleUnit, cells: int) -> void:
+	@warning_ignore("integer_division")
+	var amount: int = unit.data.max_hp * FALL_PERCENT * cells / 100
+	_hurt(null, unit, maxi(1, amount), {"cause": "fall"})
+
+
+## The nearest free place to stand, or the unit's own cell if there is none.
+func _nearest_standing_cell(unit: BattleUnit) -> Vector3i:
+	var best: Vector3i = unit.cell
+	var best_distance: int = 1000
+	for i: int in grid.kinds.size():
+		var cell: Vector3i = grid.cell_at(i)
+		var distance: int = GridShapes.distance_between(cell, unit.cell)
+		if distance < best_distance and distance > 0:
+			if grid.fits(unit.id, cell, unit.data.body) and grid.body_has_footing(cell, unit.data.body):
+				best = cell
+				best_distance = distance
+	return best
 
 
 func _change_terrain(cells: Array[Vector3i], effect: EffectData) -> void:
@@ -1058,7 +1242,7 @@ func _change_terrain(cells: Array[Vector3i], effect: EffectData) -> void:
 			EffectData.Terrain.DAMAGE:
 				_damage_terrain(cell, effect.power)
 			EffectData.Terrain.MAKE_PLATFORM:
-				if grid.kind(cell) == BattleGrid.Cell.OPEN:
+				if grid.kind(cell) in [BattleGrid.Cell.OPEN, BattleGrid.Cell.WATER]:
 					_set_terrain(cell, BattleGrid.Cell.PLATFORM, effect.power)
 			EffectData.Terrain.MAKE_WALL:
 				if grid.kind(cell) == BattleGrid.Cell.OPEN and unit_at(cell) == null:

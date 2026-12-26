@@ -109,23 +109,14 @@ Use simple flat sprites as placeholders for characters and plain blocks for terr
 ### BATTLE-03: Get the user's opinion of the prototype battle
 Depends on: none
 
-The prototype is playable from the title screen: 3 maps, the five girls of school 3, 4 enemies, and placeholder drawings. The numbers, basic attack names and passives were made up for the prototype.
+The prototype is playable from the title screen: 2 normal battles and a boss battle, the five girls of school 3, 4 enemies, and placeholder drawings. The numbers, basic attack names and passives were made up for the prototype.
 
-- [ ] Give the user builds, with a short list of what to try and what is still a placeholder
-- [ ] Ask in particular: is the 3D space readable, does flying feel useful, should EX techniques be usable outside the girl's own turn, and are battles the right length
+The user played the first version and likes how the 3D grid works, but found that using it fully in every fight would be taxing. Flight now costs mana, as described in Concept 6, "Flight and height".
+
+- [ ] Get the user's opinion of flight that costs mana. Is flying in a normal battle an occasional choice, and is it critical against the Hell Colossus?
+- [ ] Ask whether EX techniques should be usable outside the girl's own turn, and whether battles are the right length. Computer-only battles last about 5 rounds normally and 12 against the boss
 - [ ] Record the user's feedback in the concept document and as new tasks
 - **Done when:** the user has played it and approved the direction of the battle system
-
-### BATTLE-04: Make altitude matter more
-Depends on: none
-
-Flying up and down should be a real decision. It isn't yet. In computer-only matches between two copies of school 3's team, one free to change altitude and one kept at its starting altitude, the free team won 28 to 11 on `open_sky`, but only 21 to 19 on `rooftops` and 20 to 20 on `tower_street`. Against the normal enemies, teams that ignored altitude did about as well as teams that used it. The dive bonus (Concept 6) was added for this and was not enough on its own.
-
-- [ ] Write a repeatable measurement in `tools/`, with both teams taking each side equally often
-- [ ] Find out whether the rules or `BattleAi` are at fault: the computer may simply not use altitude well
-- [ ] Try changes one at a time, such as enemy attacks that sweep one altitude, stronger cover, or objectives at different heights
-- [ ] Offer the user the best options before making a large change to the rules
-- **Done when:** the free team wins at least 60% of 100 or more decided matches on every map, and the concept document has the new rules
 
 ### AI-03: Improve computer-controlled turns
 Depends on: none
@@ -174,7 +165,7 @@ Depends on: RUN-01
 ### RUN-03: Generate battle maps and encounters
 Depends on: RUN-02, GRID-01
 
-- [ ] Build maps from hand-made pieces, with size, theme and height varied
+- [ ] Build maps from hand-made pieces, with size, theme and height varied. Everything in a normal battle can be reached on foot, while rivers and walls give flight a reason. Check each kind of map with `tools/measure_flight.gd`
 - [ ] Check that spawn points and objectives can be reached by the units that need them
 - [ ] Choose enemy groups by area, difficulty and theme
 - [ ] Add the remaining objectives in Concept 6, including protecting civilians
@@ -248,14 +239,14 @@ School 3 is the learning route: clear roles and good recovery. See Concept 8.
 Depends on: AI-01, ENEMY-10
 
 - [ ] Create 6 ghouls, 3 demons and 2 elite enemies, with some grounded, flying and huge
-- [ ] Create one complete witch boss with several phases, who uses the 3D space
+- [ ] Create one complete witch boss with several phases, who makes flight critical: weak spots that are out of reach from the ground, and attacks that wind up and are avoided by changing altitude. See "Flight and height" in Concept 6. The Hell Colossus (`data/units/demon_colossus.tres`) is a working example
 - [ ] Create simplified bosses for the ends of areas 1 and 2
 - **Done when:** each enemy calls for a different response, and the witch can be beaten by a range of teams in simulation
 
 ### UI-03: Create the tutorial
 Depends on: CHAR-01, RUN-04
 
-- [ ] Teach moving in 3D, altitude, cover, abilities, the timeline and EX techniques in short playable steps
+- [ ] Teach walking, when flight is worth its mana, altitude, cover, abilities, the timeline and EX techniques in short playable steps
 - [ ] Present it as `S3-HERO`'s training, in character
 - [ ] Introduce gacha, events and equipment when they first appear in a run
 - [ ] Allow skipping and replaying
@@ -423,34 +414,15 @@ Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
 
 ### Design and writing (can begin at any time)
 
-### CHAR-11: Write school 1's character sheets
-Depends on: none
-
-School 3 is finished and shows the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
-
-The user approved `S1-LEAD`, `S1-C` and `S1-D`, and asked for changes to `S1-PRESIDENT` and `S1-E`. The new versions and their voice lines are written and marked [Proposal].
-
-- [ ] Get the user's approval of the reworked president and `S1-E`
-- [ ] After approval, remove the last [Proposal] marks for school 1 in `docs/characters/` and Concept 8
-- **Done when:** the user has approved all five
-
-### CHAR-12: Write school 2's character sheets
-Depends on: none
-
-- [ ] Write the pink-haired protagonist, the twintailed tsundere, the athletic kuudere, the hyper-feminine airhead and the gloomy bookworm
-- [ ] Lean fully into the stereotypes, with one surprising truth for each girl
-- [ ] Describe each ambiguous relationship with the protagonist, within the romance rules in Concept 2
-- [ ] Design the spell nullification power, and strong effects with drawbacks
-- [ ] Propose names, forms and combat roles
-- **Done when:** the user has approved all five
-
 ### CHAR-13: Write school 4's character sheets
 Depends on: none
 
-- [ ] Write the kind, enthusiastic, airheaded idol leader
-- [ ] Propose the four other idols, at least 2 options for each, based on idol unit tropes
-- [ ] Propose the unit's name, image colours and first song idea
-- [ ] Propose forms and combat roles in which even attackers help the team
+Schools 1, 2 and 3 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
+
+The five sheets and scripts are written. The user likes Yume, Kotori and Hikaru, and asked for Kanata and Akira without traumatic pasts and for Yume's off-screen side to stay likeable. Those changes are made. The new Kanata and Akira, the school's name and the unit's name still need the user's approval.
+
+- [ ] Get the user's decision on the new Kanata and Akira, the school's name and the unit's name, and make the changes they ask for
+- [ ] After approval, remove the [Proposal] marks in `docs/characters/`, and update Concept 7 and 8, Q6 and Q15
 - **Done when:** the user has approved all five
 
 ### CHAR-14: Write school 5's character sheets
@@ -504,7 +476,7 @@ Depends on: none (Q7 must be answered to finish)
 ### Production (after QA-01)
 
 ### CHAR-20: Produce school 1
-Depends on: QA-01, CHAR-11
+Depends on: QA-01
 
 Split this into one task per character when it begins. The same applies to CHAR-21 to CHAR-25.
 
@@ -516,7 +488,7 @@ Split this into one task per character when it begins. The same applies to CHAR-
 - **Done when:** the route can be won, and simulations show that it rewards planning over raw power
 
 ### CHAR-21: Produce school 2
-Depends on: QA-01, CHAR-12
+Depends on: QA-01
 
 - [ ] Build abilities with several visible outcomes, strong drawbacks, jealousy effects and spell nullification
 - [ ] Create all units with abilities, constellations, art, voice slots and tests
