@@ -7,3 +7,4 @@
 5. The game is made in Godot and must work on Windows, Linux and Android.
 6. The audience is hardcore subbed-anime fans. Use Japanese anime tropes. Nothing may feel localised to western sensibilities: no English expressions, jokes, memes or references. Voice lines are in Japanese.
 7. The cast are school students. Romance and fanservice stay comedic and non-sexual, in text and in art.
+8. Run `tools/run_tests.sh` before finishing any change to code or data. Rules in `core/` never use scene nodes. Declare every type in GDScript.
