@@ -423,25 +423,15 @@ Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
 
 ### Design and writing (can begin at any time)
 
-### CHAR-11: Write school 1's character sheets
-Depends on: none
-
-School 3 is finished and shows the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
-
-The user approved `S1-LEAD`, `S1-C` and `S1-D`, and asked for changes to `S1-PRESIDENT` and `S1-E`. The new versions and their voice lines are written and marked [Proposal].
-
-- [ ] Get the user's approval of the reworked president and `S1-E`
-- [ ] After approval, remove the last [Proposal] marks for school 1 in `docs/characters/` and Concept 8
-- **Done when:** the user has approved all five
-
 ### CHAR-12: Write school 2's character sheets
 Depends on: none
 
-- [ ] Write the pink-haired protagonist, the twintailed tsundere, the athletic kuudere, the hyper-feminine airhead and the gloomy bookworm
-- [ ] Lean fully into the stereotypes, with one surprising truth for each girl
-- [ ] Describe each ambiguous relationship with the protagonist, within the romance rules in Concept 2
-- [ ] Design the spell nullification power, and strong effects with drawbacks
-- [ ] Propose names, forms and combat roles
+Schools 3 and 1 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
+
+The five sheets and scripts are written and marked [Proposal]. Only the user's approval is missing.
+
+- [ ] Get the user's decision on the five characters, their names and the school's name, and make the changes they ask for
+- [ ] After approval, remove the [Proposal] marks in `docs/characters/` and Concept 8, and update Concept 7 and Q6
 - **Done when:** the user has approved all five
 
 ### CHAR-13: Write school 4's character sheets
@@ -504,7 +494,7 @@ Depends on: none (Q7 must be answered to finish)
 ### Production (after QA-01)
 
 ### CHAR-20: Produce school 1
-Depends on: QA-01, CHAR-11
+Depends on: QA-01
 
 Split this into one task per character when it begins. The same applies to CHAR-21 to CHAR-25.
 

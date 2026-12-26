@@ -299,9 +299,9 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **`S1-PRESIDENT`:** the student council president, the curviest curveball of all. As the daughter of the school's largest donor, she is largely immune to criticism of her uncouth behaviour. She forced herself into protagonist 1's battle team.
 - **Three more weirdos** (`S1-C`, `S1-D`, `S1-E`), brought along by the president. Their personalities are undecided.
 - **Dynamic:** they make protagonist 1's missions tiresome, although she is too polite to complain.
-- The school is Hōmeikan Girls' Academy (鳳鳴館女学院). Full sheets are in [characters/](characters/README.md). The user asked for Ran and Fumi to be reworked, and the new versions wait for approval:
+- The school is Hōmeikan Girls' Academy (鳳鳴館女学院). Full sheets are in [characters/](characters/README.md):
   - Lead: Kokonoe Reika, whose politeness rises with her irritation. Light, declares plans and rewards following them.
-  - President: Zaizen Ran, a human typhoon with endless energy who forces her way into people's lives and collects weird friends. She has a natural summer tan and a light *gyaru* look. [Proposal] She tried the look as a one-day joke to match the tan, was lectured by Reika at the gate, and kept it so that it happens every morning. Thunder, shares resources and reshuffles plans.
+  - President: Zaizen Ran, a human typhoon with endless energy who forces her way into people's lives and collects weird friends. She has a natural summer tan and a light *gyaru* look. She tried the look as a one-day joke to match the tan, was lectured by Reika at the gate, and kept it so that it happens every morning. Thunder, shares resources and reshuffles plans.
   - `S1-C`: Tanaka Hana, a *chūnibyō* "prophet" and scholarship genius from a tofu shop. Dark, delayed spells and traps.
   - `S1-D`: Tsukiyono Utata, always asleep, who searches her dreams for a future that ends well. Water, sees enemy intentions early.
   - `S1-E`: Kazamatsuri Fumi, a peculiar, obsessive reporter who must have the full story and is oblivious to danger while there is information to gather. Ran found her trying to convince a *yakuza* that she was invited to a meeting. Wind, scout who finds weaknesses.
@@ -318,6 +318,12 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **`S2-AIRHEAD`:** an extremely stereotypical, hyper-feminine airhead.
 - **`S2-BOOKWORM`:** a gloomy bookworm who always seems on the verge of going a bit yandere.
 - **Dynamic:** protagonist 2 has an ambiguous yuri-bait relationship with each of the four.
+- [Proposal] The school is Koigaura High School (恋ヶ浦高校), a seaside school where anime clichés really happen far too often to be chance. The students call it お約束 (*oyakusoku*). Full sheets are in [characters/](characters/README.md):
+  - Lead: Momose Mahiru, who says devastating things sincerely and collapses when anyone means it back. Wind, cancels spells in her open arms, but allies' healing and strengthening magic works only half as well on her.
+  - Tsundere: Hiyama Karin, the childhood friend next door, honest with everybody except Mahiru. Flame, explosive with misfires.
+  - Kuudere: Hayase Mio, swimming ace whose face never moves but whose sports watch beeps. Water, very fast, then must rest.
+  - Airhead: Watanuki Kurumi, impossibly lucky, and always smiling because her tears bring bad luck. Light, random effects shown in advance.
+  - Bookworm: Yoimachi Shiori, whose frightening habits nearly all have harmless explanations. Dark, curses that grow with jealousy.
 - **Gameplay:** the school produces quite strong magical girls, but the unusual narrative powers around it make them all strange people. Powers tend to be more unpredictable, with larger effects and greater weaknesses.
 - [Proposal] Mechanics: abilities with several possible results, all shown in advance; strong effects with a drawback; jealousy effects based on who is next to the protagonist; and a nullify that cancels the next eligible spell in an area, including allied ones.
 
