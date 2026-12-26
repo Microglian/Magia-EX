@@ -87,7 +87,7 @@ func _check_picture(path: String) -> Vector2i:
 	if is_battle or is_portrait:
 		if image.detect_alpha() == Image.ALPHA_NONE:
 			errors.append("%s: the background is not transparent" % path)
-		elif not image.get_used_rect().has_area():
+		elif not BattleArt.visible_rect(image).has_area():
 			errors.append("%s: the picture is empty" % path)
 	if maxi(size.x, size.y) > MAX_SIDE:
 		warnings.append("%s: %d x %d is too large for some phones. Keep each side to %d or less" % [path, size.x, size.y, MAX_SIDE])

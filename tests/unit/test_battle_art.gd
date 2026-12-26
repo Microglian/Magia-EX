@@ -30,6 +30,17 @@ func test_size_and_margins_do_not_matter() -> void:
 		assert_almost_eq(middle + art.offset.x, 0.0, 0.001, "centred")
 
 
+func test_almost_invisible_specks_do_not_matter() -> void:
+	var figure := Rect2i(120, 60, 80, 160)
+	var picture: Image = _picture(Vector2i(300, 300), figure)
+	for corner: Vector2i in [Vector2i.ZERO, Vector2i(299, 299), Vector2i(0, 299)]:
+		picture.set_pixelv(corner, Color(1.0, 1.0, 1.0, 5.0 / 255.0))
+	var art: BattleArt = BattleArt.from_image(picture)
+	assert_eq(art.visible_part, figure)
+	assert_almost_eq(_measure(art, figure).x, 1.0, 0.001)
+	assert_almost_eq(_measure(art, figure).y, 0.0, 0.001)
+
+
 func test_pose_on_the_same_canvas_keeps_its_scale() -> void:
 	var base: BattleArt = BattleArt.from_image(_picture(Vector2i(200, 300), Rect2i(50, 50, 100, 200)))
 	var crouch := Rect2i(50, 150, 100, 100)

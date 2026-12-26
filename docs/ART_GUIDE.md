@@ -54,7 +54,7 @@ A copy of the game that was already exported keeps its old pictures until it is 
 
 - **PNG with a transparent background.** Renaming a JPG or WebP file to `.png` does not work. Export it as PNG from your image program.
 - **Facing left in battle.** Draw both battle views with her facing the left side of the picture. The game mirrors them when she faces right.
-- **Whole body, feet lowest.** The game measures the visible part of the picture, makes it the right height, and stands its lowest point on the ground. Empty space around her does not matter, but a long ribbon hanging below her feet makes her float.
+- **Whole body, feet lowest.** The game measures the visible part of the picture, makes it the right height, and stands its lowest point on the ground. Empty space around her does not matter, and neither do nearly invisible specks left by a background remover, but a long ribbon hanging below her feet makes her float.
 - **Any size.** About 1024 x 1536 is a good size for battle pictures. Below 512 pixels tall looks blurry, and above 4096 on either side is too large for some phones.
 - **Same canvas for poses.** Give extra battle poses the same canvas size and the same drawing scale as the normal picture, so that she stays the same size when she attacks.
 - **No text, border or shadow.** The game draws those.
