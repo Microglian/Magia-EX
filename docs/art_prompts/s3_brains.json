@@ -1,0 +1,54 @@
+{
+  "form_1/battle_front": {
+    "chosen_run": 1,
+    "sha256": "915c0829265b14f5ecfaf001ee6e4c657b952be7b5eeb62ec16469d8c32024f5",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "2879081267828682",
+        "prompt": "Full-body character art of one high-school-age magical girl for a Japanese anime game, crisp clean anime cel shading, bright clear colours, clean dark outlines.\n\nView: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side. Slightly enlarged head, slim everyday anime proportions.\n\nShe is small and slight with slightly rounded shoulders, shy but quietly curious, feet close together.\nFace: large teal eyes behind thin round silver glasses, one lens glowing softly aqua, a small thoughtful half-smile, fair skin. Her fringe almost covers her eyes.\nHair: fluffy translucent aqua-blue hair floating gently as if underwater, gathered in a low messy side bun held by a silver quill pen.\nOutfit: an elegant, elaborate magical girl costume. Modest layered white and aqua dress with a wide sailor-like cape collar, a teal ribbon at the chest, puffed sleeves with long cuffs, a knee-length skirt whose layered hem looks like white sea foam, silver trim, opaque white tights, short aqua boots.\nWeapon: she holds up one hand on the left side of the picture, and a large open old book with silver corners floats just above it. Exactly five small clear water spheres float close around her body.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, explicit, revealing clothes, cleavage, extra limbs, extra fingers, multiple people, cropped, text, watermark, background scenery",
+        "references": [],
+        "task_id": "2093711331350007907",
+        "media_id": "803411859854343711",
+        "credits": 4000,
+        "note": "Best. Matches her sheet: glowing glasses, quill, foam hem, floating book and water spheres."
+      }
+    ]
+  },
+  "form_1/battle_back": {
+    "chosen_run": 1,
+    "sha256": "6fc3c861537440ee0bb637d23643adbbff807ce7cb6689f4dabdebd6e3af83eb",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "6143556481852076",
+        "prompt": "Draw the same girl from the reference picture, in exactly the same art style, costume, colours and proportions, now seen from behind.\n\nView: three-quarter back view. Her back is toward the viewer and she faces away toward the left side of the picture. Only a little of her left cheek is visible, not her eyes. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side.\n\nFrom behind we see: fluffy aqua-blue hair in a low messy side bun held by a silver quill pen, the wide white sailor-like cape collar with teal and silver edges covering her shoulders, white puffed sleeves with long teal cuffs, the modest teal knee-length skirt with a hem like white sea foam, white tights, short teal boots.\n\nOn the left side of the picture the same large open old book with silver corners floats above her raised hand. Five small clear water spheres float close around her.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "",
+        "references": [
+          "form_1/battle_front:1"
+        ],
+        "task_id": "2093711691398018989",
+        "media_id": "803412294909450474",
+        "credits": 4900,
+        "note": "Good on the first run. Same girl and costume as the front."
+      }
+    ]
+  },
+  "form_1/icon": {
+    "chosen_run": null,
+    "sha256": "df9ed4d31ad7b00c63bcaf0863b1dba39c7c25b437adb3ef361287d707d9d397",
+    "runs": [],
+    "cut_from": "form_1/battle_front.png at 190,5, 270 pixels wide"
+  }
+}

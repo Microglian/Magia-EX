@@ -1,0 +1,70 @@
+{
+  "form_1/battle_front": {
+    "chosen_run": 2,
+    "sha256": "b4b8b3b887be441feec53821eb0b2b6c2055397604251433cbedc604e9f325e1",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "6329372139196775",
+        "prompt": "Full-body character art of one high-school-age magical girl for a Japanese anime game, crisp clean anime cel shading, bright clear colours, clean dark outlines.\n\nView: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side. Slightly enlarged head, slim everyday anime proportions.\n\nShe is tall, sporty and strong, with broad shoulders and athletic arms, standing firmly with her feet slightly apart, proud and protective.\nFace: bright red-brown eyes, big confident grin with one small pointed tooth, healthy light tan.\nHair: short wild flame-red hair with glowing orange tips, a small braid at the side of her face tied with a tiny white lace bow, a small gold tiara on her head.\nOutfit: an elegant, elaborate and very girlish magical girl costume. Crimson and white modest dress with an armoured crimson and gold bodice closed up to the neck, puffed shoulders, a wide knee-length crimson skirt full of white frills and petticoats, delicate white lace along every edge of the armour, black leggings down to the ankles, heavy red and gold boots.\nWeapon: oversized red and gold armoured gauntlets on both hands, each with a white ribbon bow at the wrist. She raises one gauntlet in front of her chest as a fist and keeps the other low at her side.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, explicit, revealing clothes, cleavage, extra limbs, extra fingers, multiple people, cropped, text, watermark, background scenery",
+        "references": [],
+        "task_id": "2093711331021136111",
+        "media_id": "803411832226462919",
+        "credits": 4000,
+        "note": "Wrong: she looks like a boy, and the armour hides the girlish side of the design. The skin is too dark. Good: gauntlets, tiara, lace."
+      },
+      {
+        "run": 2,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "209716556863770",
+        "prompt": "Full-body character art of one high-school-age magical girl for a Japanese anime game, crisp clean anime cel shading, bright clear colours, clean dark outlines.\n\nView: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side. Slightly enlarged head, slim everyday anime proportions.\n\nShe is a tall, sporty tomboy girl with a clearly girlish face and a feminine figure: slim waist, strong but graceful arms and legs. She stands firmly with her feet slightly apart, cheerful and protective.\nFace: soft round girlish face, large sparkling red-brown eyes with long eyelashes, light blush, a bright open smile with one small cute pointed tooth, light peach skin with a slight healthy tan.\nHair: fluffy flame-red bob down to her chin, wild and flicking outward, with glowing orange tips. A small braid at the side of her face tied with a white lace bow, and a small gold princess tiara on her head.\nOutfit: an elegant, elaborate, princess-like magical girl costume. A modest crimson and white dress with a light crimson and gold breastplate over a white high-collared blouse, big white puffed sleeves with lace, a large red ribbon at the chest, a very wide knee-length crimson skirt in several layers with lots of white frills and petticoats, white lace along the edges of the armour, black leggings down to the ankles, red and gold boots with ribbons.\nWeapon: oversized red and gold armoured gauntlets on both hands, each with a white ribbon bow at the wrist. She raises one gauntlet in front of her chest as a fist and keeps the other low at her side.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, explicit, revealing clothes, cleavage, extra limbs, extra fingers, multiple people, cropped, text, watermark, background scenery, boy, man, masculine face",
+        "references": [],
+        "task_id": "2093711691314497996",
+        "media_id": "803412188176995206",
+        "credits": 4000,
+        "note": "Best. A girlish tomboy with a strong pose, frills, lace, tiara and big gauntlets."
+      }
+    ]
+  },
+  "form_1/battle_back": {
+    "chosen_run": 1,
+    "sha256": "34777d16a8a79611de4f2655e153445ec2c7bda64b2f5141bd40de361319187e",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "7904492468819306",
+        "prompt": "Draw the same girl from the reference picture, in exactly the same art style, costume, colours and proportions, now seen from behind.\n\nView: three-quarter back view. Her back is toward the viewer and she faces away toward the left side of the picture. Only a little of her left cheek is visible, not her eyes. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side.\n\nFrom behind we see: a fluffy chin-length flame-red bob flicking outward with glowing orange tips, a white lace bow at the side and the back of a small gold tiara, a white blouse with big puffed sleeves and lace, the back of a crimson and gold bodice, a large red ribbon bow at the back of her waist, crimson and gold armour plates at the hips edged with white lace, a very wide layered knee-length crimson skirt with lots of white frills, black leggings, red and gold boots with ribbons.\n\nShe wears the same oversized red and gold armoured gauntlets on both hands, each with a white ribbon bow at the wrist. She raises the one on the left side of the picture as a fist and keeps the other low at her side.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "",
+        "references": [
+          "form_1/battle_front:2"
+        ],
+        "task_id": "2093711895314410508",
+        "media_id": "803412462571633607",
+        "credits": 4900,
+        "note": "Good on the first run. Same girl and costume as the front."
+      }
+    ]
+  },
+  "form_1/icon": {
+    "chosen_run": null,
+    "sha256": "b29a03795560418cd6d1574335e999de4e2459df4ef2dffd58decf336ecf83a8",
+    "runs": [],
+    "cut_from": "form_1/battle_front.png at 160,2, 270 pixels wide"
+  }
+}

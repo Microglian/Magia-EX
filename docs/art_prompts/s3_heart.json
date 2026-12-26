@@ -1,0 +1,54 @@
+{
+  "form_1/battle_front": {
+    "chosen_run": 1,
+    "sha256": "d0e21d6cf81c316ca858b383bd201a4e0cca104966213a4441e2cdc6ff5c619c",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "8041129158074866",
+        "prompt": "Full-body character art of one high-school-age magical girl for a Japanese anime game, crisp clean anime cel shading, bright clear colours, clean dark outlines.\n\nView: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side. Slightly enlarged head, slim everyday anime proportions.\n\nShe has a relaxed, gentle, caring posture, feet together.\nFace: soft drooping green eyes half closed in a kind smile, fair skin.\nHair: long wavy pale honey-blonde hair turning fresh green at the ends, loosely tied in one braid over her shoulder with a green ribbon, with small green leaves and white yuzu blossoms woven in.\nOutfit: an elegant, elaborate magical girl costume. A modest long flowing white and soft young-leaf green dress with a high collar and wide sleeves, layered like petals and reaching her ankles, thin gold trim, a light green shawl that floats on the wind behind her shoulders, white sandals with green ribbon ties.\nWeapon: in the hand on the left side of the picture she holds an open green Japanese paper parasol with white yuzu blossoms painted on it, resting upright so that it is just behind and above her head. Her other hand is held open and gentle at her chest.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, explicit, revealing clothes, cleavage, extra limbs, extra fingers, multiple people, cropped, text, watermark, background scenery",
+        "references": [],
+        "task_id": "2093711331773632630",
+        "media_id": "803411825691737196",
+        "credits": 4000,
+        "note": "Best. Matches her sheet: yuzu blossoms, petal dress, shawl and parasol. Only a little green in her hair."
+      }
+    ]
+  },
+  "form_1/battle_back": {
+    "chosen_run": 1,
+    "sha256": "eff4aa029320d01f7f0f006ba9ad7d67971bd3e5525ff664377a098c31375d99",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "2750850575564930",
+        "prompt": "Draw the same girl from the reference picture, in exactly the same art style, costume, colours and proportions, now seen from behind.\n\nView: three-quarter back view. Her back is toward the viewer and she faces away toward the left side of the picture. Only a little of her left cheek is visible, not her eyes. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side.\n\nFrom behind we see: long wavy pale honey-blonde hair turning green at the ends in a loose braid, with small green leaves and white yuzu blossoms, the light green shawl floating on the wind behind her shoulders, wide sleeves, the long flowing white and soft green dress layered like petals down to her ankles with thin gold trim, white sandals with green ribbon ties.\n\nIn the hand on the left side of the picture she holds the same open green paper parasol with white yuzu blossoms. It is tilted to the left, away from the viewer, so that her head and hair are not covered by it.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "",
+        "references": [
+          "form_1/battle_front:1"
+        ],
+        "task_id": "2093711691600323925",
+        "media_id": "803412231344772549",
+        "credits": 4900,
+        "note": "Good on the first run. Same girl and costume as the front."
+      }
+    ]
+  },
+  "form_1/icon": {
+    "chosen_run": null,
+    "sha256": "a1cb7c59532b6231c0191da00c1022f29ed5cba6d24fc2615b289ef55cfa6a7b",
+    "runs": [],
+    "cut_from": "form_1/battle_front.png at 145,135, 245 pixels wide"
+  }
+}

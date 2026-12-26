@@ -360,7 +360,7 @@ Depends on: ART-01, SETUP-05
 Depends on: ART-02, CHAR-01, ENEMY-01
 
 - [ ] Design the uniform: white button-up shirt, pleated skirt, beige sleeveless sweater
-- [ ] Create civilian and magical girl art for the 5 characters
+- [ ] Create the rest of the 5 characters' art with PixAI (`docs/ART_GUIDE.md`): civilian portraits, magical girl portraits with expressions, and attack and hit poses. Each girl's `form_1` front, back and icon are done
 - [ ] Create one transformation scene and the EX technique cut-ins
 - [ ] Create art for the first area's enemies and witch
 - [ ] Create one finished battlefield theme

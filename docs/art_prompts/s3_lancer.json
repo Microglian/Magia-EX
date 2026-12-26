@@ -1,0 +1,54 @@
+{
+  "form_1/battle_front": {
+    "chosen_run": 1,
+    "sha256": "9ba1f107bf2651bbb48b122cc85ec552dbdfc34db38ed3ab769110d4ff5acb32",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "7888976954803940",
+        "prompt": "Full-body character art of one high-school-age magical girl for a Japanese anime game, crisp clean anime cel shading, bright clear colours, clean dark outlines.\n\nView: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side. Slightly enlarged head, slim everyday anime proportions.\n\nShe is tall and slender with very straight, disciplined posture, feet together, calm and alert.\nFace: narrow sharp violet eyes, a small mole under her left eye, cool serious expression, fair skin.\nHair: waist-length straight black hair in a high ponytail tied with a violet cord, blunt straight fringe. The tips of the ponytail turn glowing violet.\nOutfit: an elegant, elaborate magical girl costume inspired by a hakama. White and deep violet, modest: a crossed kimono-style collar closed up to the neck, detached wide white sleeves with violet edges, a small polished silver breastplate, a high-waisted deep violet pleated skirt down to the knee with silver trim, opaque black tights, violet boots with silver heels. Two long thin violet cords trail behind her from her waist, bending like lightning.\nWeapon: in the hand on the left side of the picture she holds a Japanese naginata perfectly vertical beside her, slightly taller than she is, its foot level with her boots, with a dark lacquered shaft and a curved glowing violet blade with a few small sparks. Her other hand rests at her side.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, explicit, revealing clothes, cleavage, extra limbs, extra fingers, multiple people, cropped, text, watermark, background scenery",
+        "references": [],
+        "task_id": "2093711331154427850",
+        "media_id": "803411982017639493",
+        "credits": 4000,
+        "note": "Best. Matches her sheet: glowing ponytail tips, hakama-style dress, breastplate, naginata, lightning cords."
+      }
+    ]
+  },
+  "form_1/battle_back": {
+    "chosen_run": 1,
+    "sha256": "4a8bff691a43ba2a0aac99e51c05ca6c3ae07270b8f8c9e69262ef9e82bbfc86",
+    "runs": [
+      {
+        "run": 1,
+        "date": "2026-12-26",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "3635798211906866",
+        "prompt": "Draw the same girl from the reference picture, in exactly the same art style, costume, colours and proportions, now seen from behind.\n\nView: three-quarter back view. Her back is toward the viewer and she faces away toward the left side of the picture. Only a little of her left cheek is visible, not her eyes. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side.\n\nFrom behind we see: her high ponytail of straight black hair with glowing violet tips tied with a violet cord, hanging down her back to her waist, the white and violet kimono-style top with a closed back, detached wide white sleeves with violet edges, the high-waisted deep violet pleated skirt down to the knee with silver trim, a flat violet bow at the back of her waist from which two long thin violet cords trail and bend like lightning, black tights, violet boots with silver heels.\n\nIn the hand on the left side of the picture she holds the same naginata perfectly vertical, its foot level with her boots, with the glowing violet blade at the top.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "",
+        "references": [
+          "form_1/battle_front:1"
+        ],
+        "task_id": "2093711690982782872",
+        "media_id": "803412222837800948",
+        "credits": 4900,
+        "note": "Good, except for a second blade at the foot of the naginata. It was painted out by hand, so a new run of this prompt can show it again."
+      }
+    ]
+  },
+  "form_1/icon": {
+    "chosen_run": null,
+    "sha256": "8fab9e013aabc0fe8a088c18009c20e4c2b75927708d2da62b07a2ded7d6f2b5",
+    "runs": [],
+    "cut_from": "form_1/battle_front.png at 116,40, 240 pixels wide"
+  }
+}
