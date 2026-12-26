@@ -98,7 +98,7 @@ Bold clean outlines and simple clear shapes that read well at a small size. Back
 - **Reference pictures:** form_1/battle_front:2
 - **Credits:** 4900
 - **Date:** 2026-12-26
-- **Result:** Best with a bigger head. About four heads tall, large eyes, and the same fine lines, hair and shading as run 2.
+- **Result:** Bigger head, with the same fine lines and shading as run 2. Not used: the user prefers the normal proportions of run 2.
 
 Prompt:
 

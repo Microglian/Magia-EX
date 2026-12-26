@@ -4,6 +4,9 @@ extends Node3D
 ## The node's origin is the middle of the underside of the unit's body.
 
 const HOVER: float = 0.05
+## Pictures of units one cell tall are drawn larger than their cell, so that they are
+## easy to see. Giants already fill theirs.
+const SMALL_UNIT_SCALE: float = 1.55
 
 var unit_id: int
 var data: UnitData
@@ -16,6 +19,8 @@ var is_gone: bool = false
 ## Above 0 while another layer is highlighted.
 var fade: float = 0.0
 var is_ghost: bool = false
+## From 0, the full picture, to 1, a pin with her face. UnitBadges draws the pin.
+var pin: float = 0.0
 
 var _sprite := Sprite3D.new()
 var _line := MeshInstance3D.new()
@@ -65,7 +70,15 @@ func center() -> Vector3:
 
 
 func head() -> Vector3:
-	return position + Vector3(0.0, data.body.y * 0.98, 0.0)
+	return position + Vector3(0.0, picture_height(), 0.0)
+
+
+func picture_height() -> float:
+	return data.body.y * 0.97 if data.body.y > 1 else SMALL_UNIT_SCALE
+
+
+func tint() -> Color:
+	return _tint
 
 
 func set_pose(pose: String) -> void:
@@ -105,11 +118,14 @@ func update_view(camera: CameraRig, delta: float) -> void:
 	_sprite.offset = art.offset * Vector2(-1.0 if _sprite.flip_h else 1.0, 1.0)
 	_sprite.rotation.y = camera.yaw()
 	# Seen from above, upright things look shorter. Narrowing the sprite by the same
-	# amount keeps her proportions, and keeps her inside her own cell.
-	var height: float = data.body.y * 0.97
+	# amount keeps her proportions.
+	var height: float = picture_height()
 	_sprite.scale = Vector3(height * cos(camera.pitch()), height, 1.0)
 	var shown: Color = _tint
 	shown.a = (0.8 if is_ghost else 1.0) * (1.0 - fade * 0.65)
+	pin = move_toward(pin, 1.0 if camera.shows_pins() else 0.0, delta * 6.0)
+	shown.a *= 1.0 - pin
+	_sprite.visible = pin < 1.0
 	_sprite.modulate = shown
 	var gap: float = position.y - _ground
 	_sprite.position.y = (sin(_time * 2.2) * 0.5 + 0.6) * HOVER if gap > 0.1 else 0.0

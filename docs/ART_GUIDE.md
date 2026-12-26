@@ -26,7 +26,7 @@ Character folders use the IDs from the concept document in lowercase, with `_` i
 | `portrait.png` | Standing picture for conversations and menus | Needed |
 | `portrait_smile.png` and so on | The same with another expression | Needed |
 | `gacha.png` | Large illustration for the gacha | Optional |
-| `icon.png` | Small square face picture | Optional |
+| `icon.png` | Square face picture for the turn order and the map pins. Keep the face in the middle, because pins cut off the corners | Optional |
 | `cutin.png` | Wide picture for her EX technique | Optional |
 
 **Enemies** use the same file names, but have no form folders: `assets/enemies/ghoul_crawler/battle_front.png`.
@@ -77,7 +77,7 @@ The user has chosen [PixAI](https://pixai.art) to make the art. **Credits are li
 
 1. Read the character's sheet in `docs/characters/` and use only approved designs.
 2. Install the tools once: `pip install pillow "rembg[cpu]"`.
-3. Write the prompt in a text file. Ask for a plain, flat background and the whole body, with modest clothes.
+3. Write the prompt in a text file. Start from run 2 of `form_1/battle_front` in `docs/art_prompts/s3_hero.md`, whose style and proportions the user chose for everyone. Ask for a plain, flat background and the whole body, with modest clothes.
 4. Make one picture and look at it before making another:
 
    ```

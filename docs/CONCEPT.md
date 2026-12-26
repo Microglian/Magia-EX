@@ -265,6 +265,8 @@ What the prototype settled on:
 - Tapping a cell chooses it and tapping it again confirms. The Fly button, or R and F, starts choosing an altitude. Tapping a place that can only be reached by flying chooses it and shows the cost.
 - Girls have a blue circle and enemies a red triangle, so that sides never depend on colour alone.
 - Looking at an enemy shows what it intends to do next.
+- **When the camera is zoomed out, each unit's full picture is replaced by her face in a teardrop frame, like a pin on a digital map.** The user asked for this. [Proposal] The point touches her cell, a ring shows HP, and crowded pins lean apart. Statuses and weak spots show only when zoomed in.
+- **Characters must be large enough to see well.** [Proposal] Units one cell tall are drawn 1.55 cells tall, and a battle starts zoomed in. Giants fill their own cells.
 
 ## 7. Characters, forms and units
 
@@ -509,7 +511,7 @@ There are two separate gachas, with separate tickets.
 - **In battle, characters are 2D anime sprites in a 3D world.** The grid, terrain and effects are 3D. Portraits, gacha art and manga are 2D anime art too, so a girl looks like herself everywhere.
 - [Proposal] Sprites always face the camera and stay upright. Each unit is drawn from two angles, front three-quarter and back three-quarter, and mirrored to give four facings. Designs with an asymmetrical feature, such as a side ponytail, may be mirrored too, as is usual in sprite games.
 - [Proposal] Sprites are layered 2D art animated by moving the parts, with extra drawn frames for key poses. This costs less than drawing every frame. The prototype decides whether it looks good enough.
-- [Proposal] Sprites keep normal anime proportions, with the head slightly enlarged so faces read on a phone.
+- **Battle pictures use normal anime proportions**, not enlarged heads. The user chose this look, and Koharu's pictures (`assets/characters/s3_hero/form_1/`) are the model for line, shading and proportions.
 - **Art is AI-generated with PixAI, within the user's credit limits.** One picture per run, at most 10 runs for any one picture, and every prompt recorded in `docs/art_prompts/`. [ART_GUIDE.md](ART_GUIDE.md) has the steps.
 - **The user can swap any character picture for their own.** Each picture is a PNG with a fixed name in `assets/characters/<character>/<form>/`. A replacement works without code changes, even at a different size. [ART_GUIDE.md](ART_GUIDE.md) has the names and steps. Code must never depend on a picture's pixel size.
 - [Proposal] Enemies use sprites as well. Huge bosses may be built from several sprites so that they fill many cells convincingly.
