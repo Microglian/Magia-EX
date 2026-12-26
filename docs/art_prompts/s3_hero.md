@@ -126,7 +126,7 @@ Background: completely plain flat light grey, no floor, no shadow, no scenery, n
 - **Reference pictures:** form_1/battle_front:2
 - **Credits:** 4900
 - **Date:** 2026-12-26
-- **Result:** Good on the first run. Same girl, costume and staff as the front. The sun ornament is hidden from this side.
+- **Result:** Good on the first run. Same girl, costume and staff as the front. The sun ornament is hidden from this side. Her cheek was restored by hand after the background was removed.
 
 Prompt:
 
