@@ -74,7 +74,9 @@ Depends on: SETUP-01
 ### SETUP-04: Run tests and builds on GitHub
 Depends on: SETUP-02, SETUP-03
 
-- [ ] Run the tests on every pull request
+The user wants pull requests merged automatically once appropriate tests and checks pass.
+
+- [x] Run the tests on every pull request (`.github/workflows/tests.yml`)
 - [ ] Build all three platforms on the main branch and keep the builds as downloads
 - [ ] Cache Godot and its export templates
 - **Done when:** a pull request shows a test result, and the main branch gives three downloadable builds
