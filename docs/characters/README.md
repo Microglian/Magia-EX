@@ -2,7 +2,7 @@
 
 One sheet per character, named by ID. The fields come from section 7 of the [concept document](../CONCEPT.md).
 
-**Status:** the user has approved schools 3 and 1. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
+**Status:** the user has approved schools 1, 2 and 3. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
 
 ## School 3: Hiyorizaka High School
 
@@ -64,7 +64,7 @@ White long-sleeved button-up shirt, beige sleeveless knitted sweater, navy pleat
 
 Tailored navy blazer with gold buttons and a phoenix crest, white shirt, burgundy tie, grey checked pleated skirt to the knee, black knee socks and polished black shoes. Only Reika wears it exactly as the rules say.
 
-## School 2: Koigaura High School [Proposal]
+## School 2: Koigaura High School
 
 **県立恋ヶ浦高等学校** (*Kenritsu Koigaura Kōtō Gakkō*), "Koigaura" for short. The name means "bay of love". It is an ordinary prefectural school in a seaside town, except that anime clichés really happen there, far too often to be chance. Girls with toast in their mouths collide at every corner. The gym store room locks itself. It rains only when two people share one umbrella. The students call this お約束 (*oyakusoku*, "the usual promise"), and researchers have given up on it. The same strange power makes Koigaura's magical girls strong and hard to predict.
 
@@ -93,3 +93,39 @@ Tailored navy blazer with gold buttons and a phoenix crest, white shirt, burgund
 ### School uniform
 
 The classic sailor uniform: white top, navy sailor collar with white lines, red scarf, navy pleated skirt to just above the knee.
+
+## School 4: Saion Academy of Arts [Proposal]
+
+**私立彩音芸術学園** (*Shiritsu Saion Geijutsu Gakuen*), "Saion" for short. The name joins "colour" and "sound". Everyone here is making something, loudly, at all hours: corridors are half painted, somebody is always rehearsing on the stairs, and the magical girl course sits between Theatre and Oil Painting. Other schools do not take its teams seriously. The people in the shelters do.
+
+| ID | Name | Year | Pronoun | Element | Role | Idol colour |
+| --- | --- | --- | --- | --- | --- | --- |
+| [S4-LEAD](S4-LEAD.md) | 晴海かなた, Harumi Kanata | 2 | わたし | Light | Builds stages and gives allies extra actions | Sunshine yellow |
+| [S4-B](S4-B.md) | 愛沢ゆめ, Aizawa Yume | 2 | ゆめ / 私 | Dark | Switches between support and attack | Lilac |
+| [S4-C](S4-C.md) | 御影あきら, Mikage Akira | 3 | 僕 (*boku*) | Wind | Carries allies into position | Sapphire blue |
+| [S4-D](S4-D.md) | 轟ことり, Todoroki Kotori | 2 | うち | Thunder | Rhythm and follow-up attacks | Red |
+| [S4-E](S4-E.md) | 押上ひかる, Oshiage Hikaru | 1 | 拙者 (*sessha*) | Flame | Makes one ally shine | Penlight green |
+
+### The unit: ハレノチ (*Harenochi*)
+
+The name is from weather forecasts, where くもりのち晴れ means "cloudy, then sunny". The team takes the second half and promises that whatever comes, the sun is after it. *Hare* is also the old word for a festival day.
+
+- **Stream:** 「ハレノチ生中継」, broadcast live from every mission to phones, street screens and shelters.
+- **First song idea:** 「きみの街まで」 (*Kimi no Machi made*, "All the Way to Your Town"), a bright, fast song whose last chorus is written for people singing along in a shelter. Music is on hold, so this is only an idea.
+- **Greeting:** Kanata calls 「くもりのち？」 and everyone, viewers too, answers 「ハレ！」.
+
+**What holds them together.** Kanata believes that if people can see somebody fighting for them, smiling, they will hold on until morning. The other four each had a reason to give up on the stage. None of them has managed to say no to her.
+
+### What they call each other
+
+| | Kanata | Yume | Akira | Kotori | Hikaru |
+| --- | --- | --- | --- | --- | --- |
+| **Kanata** | | ゆめちゃん | あきら先輩 | ことちゃん | ひかるちゃん |
+| **Yume** (stage / real) | かなたちゃん / かなた | | あきらさま / あきらさん | ことりちゃん / ことり | ひかるちゃん / ひかる |
+| **Akira** | かなたくん | ゆめくん | | ことりくん | ひかるくん |
+| **Kotori** | かなた | ゆめ | あきら | | ひかる |
+| **Hikaru** | かなた様 | ゆめ様 | あきら様 | ことり様 | |
+
+### School uniform
+
+A long-sleeved, pleated cream dress to the knee, worn under a short-sleeved sailor-style over-dress in dusty teal with a square collar, two rows of small buttons and a paint-splash school badge. A narrow ribbon at the collar is in each student's own colour. It must look original, not like any existing series.

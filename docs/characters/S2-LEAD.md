@@ -1,4 +1,4 @@
-# S2-LEAD: 桃瀬まひる (Momose Mahiru) [Proposal]
+# S2-LEAD: 桃瀬まひる (Momose Mahiru)
 
 - **School and year:** Koigaura High School, second year, 17
 - **Archetype:** the lazy harem protagonist, a pink-haired charmer with a mysterious power that cancels magic

@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s4_b_form_1_transform_01,みんなの夢に、ゆめゆめ参上〜♡ 愛沢ゆめだよっ♡ ……はい、ここまで。さっさと片づけるわよ。,夢＝ゆめ、参上＝さんじょう、愛沢＝あいざわ、片づける＝かたづける,"Yume-yume, here in everybody's dreams~♡ I'm Aizawa Yume♡ ...Okay, that's enough. Let's clear this up quickly.","Stage voice, then the real one, without a breath between."
+s4_b_form_1_transform_02,へんしんっ♡ ……三秒。悪くないわね。,三秒＝さんびょう、悪く＝わるく,Transform♡ ...Three seconds. Not bad.,Checks her own time.
+s4_b_form_1_battle_start_01,ゆめのこと、ちゃんと見ててね♡ ……かなた、立ち位置、半歩右。,立ち位置＝たちいち、半歩＝はんぽ、右＝みぎ,"Watch Yume properly, okay♡ ...Kanata, your position, half a step to the right.",The second half under her breath.
+s4_b_form_1_battle_start_02,うわ、ギャラに合わないやつ。……いいわ。客が見てる。最高の仕事、してあげる。,合わない＝あわない、客＝きゃく、最高＝さいこう、仕事＝しごと,"Ugh, this isn't worth my fee. ...Fine. The audience is watching. I'll give them my best work.",Real voice. A professional's courage.
+s4_b_form_1_turn_start_01,ゆめの出番だよっ♡,出番＝でばん,It's Yume's cue♡,Sparkling.
+s4_b_form_1_turn_start_02,はぁ……はいはい、私ね。,私＝わたし,"Haa... Yes, yes, me.",Real voice.
+s4_b_form_1_move_01,カメラさん、ついてきてっ♡,,"Camera, follow me♡",Playful.
+s4_b_form_1_attack_01,えいっ♡,,Ei♡,Cute.
+s4_b_form_1_attack_02,邪魔。,邪魔＝じゃま,You're in the way.,Ice cold.
+s4_b_form_1_skill_1_01,みんなのハートに、ゆめゆめビーム♡,,"To everybody's hearts, Yumeyume Bīmu♡","Peak idol, with a hand sign."
+s4_b_form_1_skill_2_01,――はい、カット。ここからは、私の時間。裏の顔。,裏＝うら、顔＝かお,"...Okay, cut. From here on, it's my time. Ura no Kao.","The switch itself. The voice falls an octave on ""cut""."
+s4_b_form_1_skill_3_01,よそ見しちゃ、やだよ？ ファンサービス♡,よそ見＝よそみ,"Don't you look at anyone else, okay? Fan Sābisu♡","Sweet for the enemy, a trap underneath."
+s4_b_form_1_ex_ready_01,照明、音響、よし。……主役、よし。,照明＝しょうめい、音響＝おんきょう、主役＝しゅやく,"Lights and sound, check. ...Leading lady, check.","Quiet, focused, backstage."
+s4_b_form_1_ex_01,泣くのも、笑うのも、四歳からずっと仕事だった。……でも、今日のは、本物よ。,泣く＝なく、笑う＝わらう、四歳＝よんさい、仕事＝しごと、本物＝ほんもの,Crying and smiling have been my job since I was four. ...But today's are real.,"Real voice, slowly filling with light."
+s4_b_form_1_ex_02,夢幻！ 独占、センターっ！,夢幻＝むげん、独占＝どくせん,Mugen! Dokusen Sentā!,Both voices become one.
+s4_b_form_1_kill_01,はい、お疲れさまでした♡,お疲れ＝おつかれ,"Okay, thank you for your hard work♡",Smiling dismissal.
+s4_b_form_1_hit_01,きゃんっ♡ ……ちっ。,,Kyan♡ ...Tch.,"Reflexively cute, then a click of the tongue."
+s4_b_form_1_hit_02,ぐっ……！ 顔は、やめなさいよ、顔は……！,顔＝かお,"Guh! Not the face, not the face!","Real pain, professional priorities."
+s4_b_form_1_low_hp_01,笑顔……崩すな……。まだ、カメラ、回ってる……。,笑顔＝えがお、崩す＝くずす、回ってる＝まわってる,Don't let... the smile slip... The camera's... still running...,"An order to herself, learned at four."
+s4_b_form_1_healed_01,ありがと〜♡ ……ほんとに、助かった。,助かった＝たすかった,"Thank you~♡ ...Really, that helped.","Stage thanks, then the true one."
+s4_b_form_1_ally_down_01,いい芝居だったわ。袖で休んでなさい。あとは、私が持たせるから。,芝居＝しばい、袖＝そで、持たせる＝もたせる,That was a good performance. Rest in the wings. I'll hold the stage from here.,Highest praise from an old hand.
+s4_b_form_1_ally_last_form_01,台本にない……こんなの、台本にないでしょ！ 逃げて！ お願い、逃げてよ！ いやぁっ！,台本＝だいほん、逃げて＝にげて,"This isn't in the script... This isn't in the script! Run! Please, run! No!",The third voice. No technique at all. A child.
+s4_b_form_1_defeated_01,……はい、ここで、暗転……。,暗転＝あんてん,"...Okay, now... fade to black...","Dry, exhausted."
+s4_b_form_1_defeated_last_01,涙……どうやって、出すんだっけ……。あれ……出てる……。止まらない……。,涙＝なみだ、止まらない＝とまらない,"How do you... make tears come, again... Huh... they're coming... They won't stop...","Wonder first, then fear."
+s4_b_form_1_revived_01,ゆめ、復活っ♡ ……誰よ、今、花束用意してたの。,復活＝ふっかつ、花束＝はなたば、用意＝ようい,"Yume's back♡ ...All right, who had a farewell bouquet ready just now?","Sweet, then suspicious."
+s4_b_form_1_victory_01,みんなの応援のおかげだよっ♡ ……はい止めて。水。あと反省会。,応援＝おうえん、止めて＝とめて、水＝みず、反省会＝はんせいかい,"It's all thanks to your support♡ ...Okay, cut. Water. Then we review our mistakes.",Two seconds from star to stage manager.
+s4_b_form_1_victory_02,段取りは最悪、構成はめちゃくちゃ。……なのに、なんで、いい絵になってんのよ。,段取り＝だんどり、最悪＝さいあく、構成＝こうせい、絵＝え,The preparation was dreadful and the structure was a mess. ...So why does it look so good?,Annoyed. Moved.
+s4_b_form_1_gacha_01,彩音芸術学園二年、愛沢ゆめだよっ♡ ゆめを引いてくれて、ありがとっ♡ ……で、契約書は？,彩音＝さいおん、愛沢＝あいざわ、引いて＝ひいて、契約書＝けいやくしょ,"I'm Aizawa Yume, second year at Saion Academy of Arts♡ Thank you for drawing Yume♡ ...So, where's the contract?","Perfect sweetness, then business."
+s4_b_form_1_constellation_01,ゆめ、もっとキラキラしちゃうかも♡,,Yume might sparkle even more now♡,"Stage voice, sincere pleasure under it."
+s4_b_form_1_upgrade_01,当然よ。レッスン、一日も休んでないもの。……あ、今のオフレコね♡,当然＝とうぜん、一日＝いちにち,"Naturally. I haven't skipped a single day of lessons. ...Ah, that was off the record♡",Pride slips out in the real voice.
+s4_b_civilian_home_first_01,はじめましてっ、ゆめだよっ♡ ……なに、カメラないの？ なら普通に話すわ。座れば？,普通＝ふつう、座れば＝すわれば,"Nice to meet you, I'm Yume♡ ...What, there's no camera? Then I'll talk normally. Have a seat.",Drops the act within a second. It is a sort of trust.
+s4_b_civilian_home_morning_01,おはよ♡ ……の声出すのに、二時間前から起きてるの。野菜ジュース飲む？,声＝こえ、二時間前＝にじかんまえ、野菜＝やさい,"Morning♡ ...To make that voice, I've been up for two hours. Want some vegetable juice?","Demonstrates, then explains."
+s4_b_civilian_home_day_01,サイン？ いいよっ♡ お名前は？ ……ひかる、並ぶな。あんた、三十枚持ってるでしょ。,名前＝なまえ、並ぶ＝ならぶ、三十枚＝さんじゅうまい,"An autograph? Sure♡ What's your name? ...Hikaru, don't queue up. You've already got thirty.",Mid-line switch.
+s4_b_civilian_home_evening_01,劇場が空っぽになった時間が、いちばん好き。……あんたも、静かにできるなら、いていいわよ。,劇場＝げきじょう、空っぽ＝からっぽ、時間＝じかん、静か＝しずか,"I like the hour when the theatre's empty best of all. ...You can stay as well, if you can keep quiet.",Real voice at peace.
+s4_b_civilian_home_night_01,「夜更かしは、お肌の敵だぞっ♡」……はぁ。私は、寝る前に台本三冊。先に寝なさい。,夜更かし＝よふかし、肌＝はだ、敵＝てき、台本＝だいほん、三冊＝さんさつ,"""Staying up late is bad for your skin♡"" ...Haa. As for me, three scripts before bed. You go to sleep first.",Quotes herself with contempt.
+s4_b_civilian_home_spring_01,新入生に「子役の人ですよね」って言われたの。……笑顔で握手したわ。プロだから。,新入生＝しんにゅうせい、子役＝こやく、笑顔＝えがお、握手＝あくしゅ,"A new student said to me, ""You're that child actress, aren't you?"" ...I smiled and shook hands. I'm a professional.",Flat. It stung.
+s4_b_civilian_home_summer_01,日焼け止め、二時間おき。水分、三十分おき。かなたは、放っておくと焦げる。,日焼け止め＝ひやけどめ、水分＝すいぶん、放って＝ほうって、焦げる＝こげる,"Sunscreen, every two hours. Water, every thirty minutes. Left alone, Kanata burns.",Reads it like a rota. She is caring for everyone.
+s4_b_civilian_home_autumn_01,学園祭の主演、断ったわ。……五人で出るほうが、おもしろそうだったから。なによ。,学園祭＝がくえんさい、主演＝しゅえん、断った＝ことわった、五人＝ごにん,I turned down the lead role in the school festival play. ...Performing as the five of us seemed more interesting. What?,Defensive at the end.
+s4_b_civilian_home_winter_01,ホワイトクリスマスだねっ♡ ……寒い。帰る。……ケーキ？ ……何号？,寒い＝さむい、帰る＝かえる、何号＝なんごう,It's a white Christmas♡ ...I'm cold. I'm going home. ...Cake? ...What size?,Three changes of mood in one line.
+s4_b_civilian_home_touch_01,も〜、急に呼んだら、びっくりしちゃうぞっ♡ ……次からは、事務所を通して。,急に＝きゅうに、呼んだ＝よんだ、次＝つぎ、事務所＝じむしょ、通して＝とおして,"Honestly, if you call me out of nowhere, I'll be startled♡ ...Next time, go through my agency.","Sugar, then a cold business tone. She has no agency now."
+s4_b_civilian_home_touch_02,髪は三十分かけてセットしてるの。……一回だけよ。,髪＝かみ、三十分＝さんじゅっぷん、一回＝いっかい,"It takes me thirty minutes to do my hair. ...Just once, then.","Real voice, looking away."
+s4_b_civilian_about_self_01,私ね、「泣いて」って言われたら、三秒で泣けるの。……「どうしたい？」って聞かれると、今でも、何も出てこない。,三秒＝さんびょう、泣ける＝なける、今＝いま、何も＝なにも,"If someone tells me ""Cry"", I can cry in three seconds. ...If someone asks ""What do you want to do?"", even now, nothing comes.",Matter of fact. That is what hurts.
+s4_b_civilian_about_lead_01,かなたの歌？ ひどいわよ。音程も、息継ぎも。……なのに、私が泣いたの、演技じゃなかったのよね。,音程＝おんてい、息継ぎ＝いきつぎ、演技＝えんぎ,"Kanata's singing? It's awful. The pitch, the breathing. ...And yet, when I cried, it wasn't acting.","Dry, then defenceless."
+s4_b_civilian_about_c_01,あきらさんは、楽。……お互い、「大丈夫？」って聞かないから。たまに、ボタンは直すけど。,楽＝らく、お互い＝おたがい、大丈夫＝だいじょうぶ、直す＝なおす,"Akira-san's easy to be with. ...Neither of us asks the other ""Are you all right?"" I do fix her buttons at times, though.",Restful.
+s4_b_civilian_about_d_01,ことり？ うるさい、短気、声でかい。……でも、あの曲書いてるの、誰か知ってるから。黙っててあげてるの。,短気＝たんき、声＝こえ、曲＝きょく、黙って＝だまって,"Kotori? Noisy, short-tempered, loud voice. ...But I know who writes those songs. I'm keeping quiet for her sake.",Fond insult.
+s4_b_civilian_about_e_01,あの子、私が子役の頃からのファンなのよ。隠してるつもりみたいだけど。……お便り、全部、取ってあるの。,子役＝こやく、頃＝ころ、隠してる＝かくしてる、便り＝たより、全部＝ぜんぶ,She's been a fan since my child actress days. She thinks she's hiding it. ...I've kept every one of her letters.,The softest her real voice ever gets.
+s4_b_civilian_run_start_01,みんなの笑顔を守りに、しゅっぱーつ♡ ……集合五分前。遅い。,笑顔＝えがお、集合＝しゅうごう、五分前＝ごふんまえ、遅い＝おそい,Off we go to protect everyone's smiles♡ ...It's five minutes before meeting time. You're late.,"Broadcast, then discipline."
+s4_b_civilian_run_win_01,大成功〜♡ ……ちょっと、かなた、抱きつかないで。……五秒だけよ。,大成功＝だいせいこう、抱きつかない＝だきつかない、五秒＝ごびょう,"A great success~♡ ...Hey, Kanata, don't hug me. ...Five seconds only.","Loses, contentedly."
+s4_b_civilian_run_loss_01,失敗した舞台のあとはね、幕の裏で泣いて、次の日、同じ時間に入るの。……それだけよ。,失敗＝しっぱい、舞台＝ぶたい、幕＝まく、裏＝うら、次＝つぎ,"After a failed performance, you cry behind the curtain, and the next day you come in at the same time. ...That's all there is to it.","Hard-won advice, kindly meant."
+s4_b_civilian_camp_01,虫よけ、火の始末、明日の段取り。……何？ 焼きマシュマロは、まあ、もらうわ。,虫よけ＝むしよけ、始末＝しまつ、明日＝あした、段取り＝だんどり,"Insect repellent, putting out the fire, plans for tomorrow. ...What? Well, I'll have a toasted marshmallow.",Stern until the marshmallow.
+s4_b_civilian_memory_01,ゆめのこと、忘れないでねっ♡ ……今のは、ファン用。……忘れないでよ。これは、私から。,忘れないで＝わすれないで、用＝よう,"Don't forget Yume, okay♡ ...That was the one for fans. ...Don't forget me. This one's from me.",The same request twice. The second barely gets out.
