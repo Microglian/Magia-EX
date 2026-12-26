@@ -67,9 +67,8 @@ Depends on: none
 
 `.github/workflows/builds.yml` builds all three platforms on every change to `main` and keeps them as downloads. It starts the Windows and Linux builds without graphics. It cannot start the Android build.
 
-- [ ] Choose the Android package name with the user, because it cannot change after release. `com.microglian.magiaex` is provisional
 - [ ] Start the Windows build with graphics and the Android build on a real phone, or ask the user to, and record the results in the README
-- **Done when:** the package name is decided, and all three builds have been played on real devices
+- **Done when:** all three builds have been played on real devices
 
 ### SETUP-05: Finish the content data system
 Depends on: none
@@ -638,6 +637,7 @@ Depends on: ENEMY-20, CHAR-26
 Depends on: QA-02, QA-03, QA-04, STORY-20, AUDIO-02
 
 - [ ] Ask the user where the game will be sold or shared, its price, and the licence of the repository
+- [ ] Ask the user for the final Android package name, before the first public release, because it cannot change afterwards. Test builds use the provisional `com.microglian.magiaex`, set as `package/unique_name` in `export_presets.cfg`. Changing it means that testers must reinstall the game
 - [ ] Check that every asset is recorded in `docs/ASSET_LICENCES.md` and may be used
 - [ ] Prepare the icon, screenshots, trailer, store text, age ratings and credits
 - [ ] Prepare signed builds, with keys kept out of the repository
