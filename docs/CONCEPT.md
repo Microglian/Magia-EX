@@ -454,6 +454,7 @@ There are two separate gachas, with separate tickets.
 - [Proposal] Sprites always face the camera and stay upright. Each unit is drawn from two angles, front three-quarter and back three-quarter, and mirrored to give four facings. Designs with an asymmetrical feature, such as a side ponytail, may be mirrored too, as is usual in sprite games.
 - [Proposal] Sprites are layered 2D art animated by moving the parts, with extra drawn frames for key poses. This costs less than drawing every frame. The prototype decides whether it looks good enough.
 - [Proposal] Sprites keep normal anime proportions, with the head slightly enlarged so faces read on a phone.
+- **Art is AI-generated, and the user can swap any character picture for their own.** Each picture is a PNG with a fixed name in `assets/characters/<character>/<form>/`. A replacement works without code changes, even at a different size. [ART_GUIDE.md](ART_GUIDE.md) has the names and steps. Code must never depend on a picture's pixel size.
 - [Proposal] Enemies use sprites as well. Huge bosses may be built from several sprites so that they fill many cells convincingly.
 - [Proposal] The interface borrows from polished Japanese gacha games: bright, layered, animated, readable at phone size.
 

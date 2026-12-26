@@ -1,0 +1,103 @@
+extends RefCounted
+## Checks the pictures in assets/characters against docs/ART_GUIDE.md.
+##
+## Errors are pictures the game would not find or would show wrongly.
+## Warnings are pictures that work but could look bad or run slowly.
+
+const MAX_SIDE: int = 4096
+const MIN_BATTLE_HEIGHT: int = 512
+const IGNORED_FILES: Array[String] = [".gitkeep", "README.md"]
+const PNG_SIGNATURE: Array[int] = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]
+
+var errors: Array[String] = []
+var warnings: Array[String] = []
+var picture_count: int = 0
+
+var _character_name: RegEx = RegEx.create_from_string("^[a-z0-9]+(_[a-z0-9]+)*$")
+var _form_name: RegEx = RegEx.create_from_string("^(civilian|form_[1-9][0-9]*)$")
+var _battle_name: RegEx = RegEx.create_from_string("^battle_(front|back)(_[a-z0-9]+)*\\.png$")
+var _portrait_name: RegEx = RegEx.create_from_string("^portrait(_[a-z0-9]+)*\\.png$")
+var _other_name: RegEx = RegEx.create_from_string("^(gacha|icon|cutin)\\.png$")
+
+
+func check(root: String) -> void:
+	errors.clear()
+	warnings.clear()
+	picture_count = 0
+	if not DirAccess.dir_exists_absolute(root):
+		errors.append("%s: this folder does not exist" % root)
+		return
+	_reject_loose_files(root)
+	for character: String in DirAccess.get_directories_at(root):
+		var character_path: String = root.path_join(character)
+		if _character_name.search(character) == null:
+			errors.append("%s: use only lowercase letters, numbers and _ in the folder name" % character_path)
+		_reject_loose_files(character_path)
+		for form: String in DirAccess.get_directories_at(character_path):
+			_check_form(character_path.path_join(form))
+
+
+func _check_form(path: String) -> void:
+	if _form_name.search(path.get_file()) == null:
+		errors.append("%s: name the folder civilian, form_1, form_2 and so on" % path)
+	for folder: String in DirAccess.get_directories_at(path):
+		errors.append("%s: put pictures directly in the form's folder" % path.path_join(folder))
+	var sizes: Dictionary[String, Vector2i] = {}
+	for file: String in _files(path):
+		var size: Vector2i = _check_picture(path.path_join(file))
+		if size != Vector2i.ZERO:
+			sizes[file] = size
+	_compare_poses(path, sizes)
+
+
+## Returns the picture's size, or zero if it cannot be used.
+func _check_picture(path: String) -> Vector2i:
+	var file: String = path.get_file()
+	var is_battle: bool = _battle_name.search(file) != null
+	var is_portrait: bool = _portrait_name.search(file) != null
+	if not is_battle and not is_portrait and _other_name.search(file) == null:
+		errors.append("%s: the game does not use this file name" % path)
+		return Vector2i.ZERO
+	var bytes: PackedByteArray = FileAccess.get_file_as_bytes(path)
+	if bytes.slice(0, 8) != PackedByteArray(PNG_SIGNATURE):
+		errors.append("%s: this is not really a PNG. Export it as PNG instead of renaming it" % path)
+		return Vector2i.ZERO
+	var image: Image = Image.new()
+	if image.load_png_from_buffer(bytes) != OK or image.is_empty():
+		errors.append("%s: the picture is damaged" % path)
+		return Vector2i.ZERO
+	picture_count += 1
+	var size: Vector2i = image.get_size()
+	if is_battle or is_portrait:
+		if image.detect_alpha() == Image.ALPHA_NONE:
+			errors.append("%s: the background is not transparent" % path)
+		elif not image.get_used_rect().has_area():
+			errors.append("%s: the picture is empty" % path)
+	if maxi(size.x, size.y) > MAX_SIDE:
+		warnings.append("%s: %d x %d is too large for some phones. Keep each side to %d or less" % [path, size.x, size.y, MAX_SIDE])
+	if is_battle and size.y < MIN_BATTLE_HEIGHT:
+		warnings.append("%s: only %d pixels tall, so it may look blurry. Use %d or more" % [path, size.y, MIN_BATTLE_HEIGHT])
+	return size
+
+
+func _compare_poses(path: String, sizes: Dictionary[String, Vector2i]) -> void:
+	for view: String in ["battle_front", "battle_back"]:
+		var base: String = view + ".png"
+		if not sizes.has(base):
+			continue
+		for file: String in sizes:
+			if file.begins_with(view + "_") and sizes[file] != sizes[base]:
+				warnings.append("%s: not the same size as %s, so she may change size in this pose" % [path.path_join(file), base])
+
+
+func _reject_loose_files(path: String) -> void:
+	for file: String in _files(path):
+		errors.append("%s: put pictures inside a form's folder, such as form_1" % path.path_join(file))
+
+
+func _files(path: String) -> Array[String]:
+	var result: Array[String] = []
+	for file: String in DirAccess.get_files_at(path):
+		if file not in IGNORED_FILES and not file.ends_with(".import"):
+			result.append(file)
+	return result
