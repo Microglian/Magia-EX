@@ -1,4 +1,4 @@
-# S2-AIRHEAD: 綿貫くるみ (Watanuki Kurumi) [Proposal]
+# S2-AIRHEAD: 綿貫くるみ (Watanuki Kurumi)
 
 - **School and year:** Koigaura High School, first year, 16
 - **Archetype:** the hyper-feminine airhead, sugar and ribbons all the way through

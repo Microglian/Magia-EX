@@ -423,24 +423,15 @@ Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
 
 ### Design and writing (can begin at any time)
 
-### CHAR-12: Write school 2's character sheets
-Depends on: none
-
-Schools 3 and 1 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
-
-The five sheets and scripts are written and marked [Proposal]. Only the user's approval is missing.
-
-- [ ] Get the user's decision on the five characters, their names and the school's name, and make the changes they ask for
-- [ ] After approval, remove the [Proposal] marks in `docs/characters/` and Concept 8, and update Concept 7 and Q6
-- **Done when:** the user has approved all five
-
 ### CHAR-13: Write school 4's character sheets
 Depends on: none
 
-- [ ] Write the kind, enthusiastic, airheaded idol leader
-- [ ] Propose the four other idols, at least 2 options for each, based on idol unit tropes
-- [ ] Propose the unit's name, image colours and first song idea
-- [ ] Propose forms and combat roles in which even attackers help the team
+Schools 1, 2 and 3 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
+
+The five sheets and scripts are written and marked [Proposal], with the unit's name, idol colours, a first song idea, and a second option for each of the four undecided idols. Only the user's approval is missing.
+
+- [ ] Get the user's decision on the five characters, their names, the school's name and the unit's name, and make the changes they ask for
+- [ ] After approval, remove the [Proposal] marks and second options in `docs/characters/`, and update Concept 7 and 8, Q6 and Q15
 - **Done when:** the user has approved all five
 
 ### CHAR-14: Write school 5's character sheets
@@ -506,7 +497,7 @@ Split this into one task per character when it begins. The same applies to CHAR-
 - **Done when:** the route can be won, and simulations show that it rewards planning over raw power
 
 ### CHAR-21: Produce school 2
-Depends on: QA-01, CHAR-12
+Depends on: QA-01
 
 - [ ] Build abilities with several visible outcomes, strong drawbacks, jealousy effects and spell nullification
 - [ ] Create all units with abilities, constellations, art, voice slots and tests

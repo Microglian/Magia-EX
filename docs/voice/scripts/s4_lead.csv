@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s4_lead_form_1_transform_01,くもりのち？ ハレ！ 晴海かなた、きみの街まで、生中継でお届けしますっ！ ……あ、カメラ、こっち？,晴海＝はるみ、街＝まち、生中継＝なまちゅうけい,"Cloudy, and then? Sunny! Harumi Kanata, broadcasting live, all the way to your town! ...Ah, is the camera over here?","A perfect idol opening, to the wrong side."
+s4_lead_form_1_transform_02,変身っ！ みんな、見えてる〜？,,"Transform! Everyone, can you see me?",Waving with both arms.
+s4_lead_form_1_battle_start_01,ハレノチ生中継、はじまるよっ！ 今日も最後まで、いっしょにいてね！,生中継＝なまちゅうけい、最後＝さいご,"The Harenochi live broadcast is starting! Stay with us to the end today, too!",Sparkling. Speaks to people in shelters.
+s4_lead_form_1_battle_start_02,こわいよね。わたしもこわい。……だから、歌うね。みんなの声が聞こえるまで、ずっと歌うから。,歌う＝うたう、声＝こえ,"It's scary, isn't it? I'm scared, too. ...So I'll sing. I'll keep singing until I can hear your voices.",Slow and simple. No idol voice.
+s4_lead_form_1_turn_start_01,わたしの番だね、いっくよー！,番＝ばん,"It's my turn, here I go!",Bouncing.
+s4_lead_form_1_turn_start_02,えーっと、次の振り付けは……なんだっけ！,次＝つぎ、振り付け＝ふりつけ,"Umm, the next step of the dance is... what was it!",Cheerful about having forgotten.
+s4_lead_form_1_move_01,雲の上まで、ジャーンプ！,雲＝くも、上＝うえ,"Up above the clouds, ju~mp!",Joyful.
+s4_lead_form_1_attack_01,えいっ！,,Ei!,Bright.
+s4_lead_form_1_attack_02,とどけーっ！,,Reach them!,Throwing her voice far.
+s4_lead_form_1_skill_1_01,みんな、声ちょうだい！ 晴れやかコール！,声＝こえ、晴れやか＝はれやか,"Everyone, let me hear you! Hareyaka Kōru!",Call and response.
+s4_lead_form_1_skill_2_01,ここが、わたしたちの特等席！ みんなのステージ！,特等席＝とくとうせき,This is our very best seat! Minna no Sutēji!,Welcoming everybody up.
+s4_lead_form_1_skill_3_01,もう一回！ もう一回、見たいよね！？ アンコール！,一回＝いっかい,"Once more! You want to see it once more, right?! Ankōru!",Whipping up the crowd.
+s4_lead_form_1_ex_ready_01,コメント、いっぱい来てる……！ 胸が、ぽかぽかする！,胸＝むね,So many comments are coming in! My heart's all warm!,Truly moved.
+s4_lead_form_1_ex_01,聞こえますか！ ひとりじゃないよ！ 朝が来るまで、わたしたちがここにいるよ！,朝＝あさ,"Can you hear me?! You're not alone! Until morning comes, we'll be here!","The voice from the radio, passed on."
+s4_lead_form_1_ex_02,生中継！ きみの、街までーっ！,生中継＝なまちゅうけい、街＝まち,Namachūkei! Kimi no Machi made!,As far as a voice can go. The last note may wobble.
+s4_lead_form_1_kill_01,ご視聴、ありがとうございましたっ！,視聴＝しちょう,Thank you very much for watching!,"To the monster, with a bow."
+s4_lead_form_1_hit_01,あうっ！,,Au!,Surprised.
+s4_lead_form_1_hit_02,うああっ……！ だ、だいじょうぶ！ 放送は、つづくよっ！,放送＝ほうそう,Uaah! I-I'm all right! The broadcast goes on!,Smiling for the people watching.
+s4_lead_form_1_low_hp_01,はぁ、はぁ……ちょっとだけ、音声が、みだれてます……えへへ……。,音声＝おんせい,"Haa, haa... The sound is... breaking up a little... ehehe...",Pretending it is a technical problem.
+s4_lead_form_1_healed_01,わぁ、元気百倍！ ありがとう！,元気＝げんき、百倍＝ひゃくばい,"Waah, my energy's up a hundredfold! Thank you!",Shining again.
+s4_lead_form_1_ally_down_01,おつかれさま！ 楽屋で休んでて。アンコールまでには、起きてきてね！,楽屋＝がくや、休んで＝やすんで,Good work! Rest in the dressing room. Be sure to be up in time for the encore!,Warm. She believes it.
+s4_lead_form_1_ally_last_form_01,……配信、止めて。……お願い、あの子を助けて。お願いだから、誰か……！,配信＝はいしん、止めて＝とめて、誰か＝だれか,"...Stop the stream. ...Please, save her. Please, somebody!",She has never once asked for the camera to stop.
+s4_lead_form_1_defeated_01,ごめんね……ここで、いったん、CMです……。,,"I'm sorry... We'll be... right back, after a commercial...",A smile in a fading voice.
+s4_lead_form_1_defeated_last_01,まだ……朝、来てないのに……。歌、とぎれちゃう……。やだ……。,朝＝あさ、歌＝うた,But... it isn't morning yet... The song's going to stop... No...,A six-year-old in the dark.
+s4_lead_form_1_revived_01,おまたせっ！ 第二部、はじめますっ！,第二部＝だいにぶ,Thanks for waiting! Now starting part two!,Leaping back on stage.
+s4_lead_form_1_victory_01,やったー！ みんなの応援のおかげだよっ！ せーのっ、くもりのち？ ……ハレ！,応援＝おうえん,"We did it! It's thanks to everyone cheering! Ready, cloudy, and then? ...Sunny!",Leaves a pause for the viewers.
+s4_lead_form_1_victory_02,か、勝ったぁ……。あれ？ マイク入ってる？ 今の「死ぬかと思った」、入っちゃった！？,勝った＝かった、死ぬ＝しぬ,"W-We won... Huh? Is my microphone on? Did that ""I thought we'd die"" just now go out?!","Relief, then panic."
+s4_lead_form_1_gacha_01,彩音芸術学園二年、晴海かなたですっ！ 歌って戦う、ハレノチのリーダーだよ！ ……歌は、練習中ですっ！,彩音＝さいおん、晴海＝はるみ、練習中＝れんしゅうちゅう,"I'm Harumi Kanata, second year at Saion Academy of Arts! I'm the leader of Harenochi, who sing and fight! ...I'm still practising the singing part!",Proud and honest at once.
+s4_lead_form_1_constellation_01,わぁ、星がひとつ増えた！ これって、照明さんのおかげ？,星＝ほし、増えた＝ふえた、照明＝しょうめい,"Waah, there's one more star! Is this thanks to the lighting crew?",Sincere question.
+s4_lead_form_1_upgrade_01,もっと遠くまで、声が届きそう！,遠く＝とおく、届き＝とどき,I feel like my voice could reach even farther!,Arms spread.
+s4_lead_civilian_home_first_01,はじめましてっ、晴海かなたです！ 「石の上にも……えっと、五人」って言うよね！ いっしょに座ろ！,石＝いし、五人＝ごにん、座ろ＝すわろ,"Nice to meet you, I'm Harumi Kanata! You know the saying, ""Sit on a stone for... um, five people""! Let's sit together!","Mangles the proverb ""three years on a stone"" with full confidence."
+s4_lead_civilian_home_morning_01,おはようございますっ！ 今日の天気は、晴れ！ のち、もっと晴れ！,天気＝てんき、晴れ＝はれ,"Good morning! Today's weather is sunny! Later, even sunnier!",A weather forecast. It may be raining.
+s4_lead_civilian_home_day_01,カレーパン、半分こしよ！ ……あれ、三つに割れちゃった。じゃあ、もうひとり呼ぼっ！,半分＝はんぶん、割れ＝われ、呼ぼ＝よぼ,"Let's halve this curry bread! ...Huh, it broke into three. Then let's call one more person!",Finds this lucky.
+s4_lead_civilian_home_evening_01,今日のコメント、ぜんぶ読むの。「初めて見ました」って人がいるとね、うれしくて、三回読んじゃう。,初めて＝はじめて、三回＝さんかい,"I read all of today's comments. When someone says ""I watched for the first time"", I'm so happy I read it three times.",Soft and glowing.
+s4_lead_civilian_home_night_01,眠れない夜は、配信しよっか？ 見てる人、ゼロ人でもいいの。あとから、ひとりになるかもしれないでしょ？,眠れない＝ねむれない、配信＝はいしん、ゼロ人＝ぜろにん,"On nights you can't sleep, shall we stream? It's fine if nobody's watching. Later on, there might be one person, right?",Quiet faith.
+s4_lead_civilian_home_spring_01,桜前線、生中継ですっ！ ……わわ、花びら、口に入っちゃった！,桜前線＝さくらぜんせん、花びら＝はなびら、口＝くち,"Broadcasting live from the cherry blossom front! ...Wawa, a petal flew into my mouth!","Reporter, then coughing."
+s4_lead_civilian_home_summer_01,てるてる坊主、五十個作ったよ！ これで夏フェスは、ぜったい晴れ！,坊主＝ぼうず、五十個＝ごじゅっこ、夏＝なつ,I made fifty teru teru bōzu! Now it'll definitely be sunny for the summer festival!,Utter confidence.
+s4_lead_civilian_home_autumn_01,芸術の秋だね！ 今日はことちゃんの絵を描いたの。……え？ これは、じゃがいもじゃなくて、ことちゃん！,芸術＝げいじゅつ、秋＝あき、絵＝え,"Autumn is for art! Today I drew a picture of Koto-chan. ...Eh? This isn't a potato, it's Koto-chan!",Hurt on behalf of the picture.
+s4_lead_civilian_home_winter_01,雪の日のライブってね、拍手の音が、ふかふかするんだよ。手袋してるから！,拍手＝はくしゅ、音＝おと、手袋＝てぶくろ,"At a concert on a snowy day, you know, the clapping sounds fluffy. Because everyone's wearing gloves!",A lovely small discovery.
+s4_lead_civilian_home_touch_01,はいっ、呼ばれましたっ！,呼ばれ＝よばれ,"Yes, you called!",Springs round.
+s4_lead_civilian_home_touch_02,えへへ、このしっぽ、アンテナなの。みんなの声が、届くんだよ！,声＝こえ、届く＝とどく,"Ehehe, this ponytail is an antenna. Everyone's voices reach me through it!",She half believes this.
+s4_lead_civilian_about_self_01,ちっちゃいころ、暗いシェルターでね、ラジオの人が、朝までずーっと歌ってくれたの。へたっぴで……世界でいちばん、うれしい歌だった。,暗い＝くらい、朝＝あさ、世界＝せかい,"When I was little, in a dark shelter, somebody on the radio sang for us all the way until morning. They were terrible at it... and it was the happiest song in the world.",Very quiet. The reason for everything she does.
+s4_lead_civilian_about_b_01,ゆめちゃんね、楽屋だと声が低いの！ かっこいいよね！ どっちのゆめちゃんも、ほんとに優しいんだよっ。,楽屋＝がくや、低い＝ひくい、優しい＝やさしい,Yume-chan's voice is low in the dressing room! Isn't it cool?! Both Yume-chans are really kind.,Reveals the secret without knowing it is one.
+s4_lead_civilian_about_c_01,あきら先輩って、いつもちがう道から来るの。きっと、街の平和を見回ってるんだよ！,先輩＝せんぱい、道＝みち、平和＝へいわ、見回って＝みまわって,Akira-senpai always comes from a different road. I'm sure she's patrolling to keep the peace!,Admiration. Akira was lost.
+s4_lead_civilian_about_d_01,ことちゃんはね、わたしがなにか言うと、ぜったいお返事してくれるの！ 「なんでやねん」って、「大好き」って意味だよね？,返事＝へんじ、大好き＝だいすき、意味＝いみ,"Whenever I say something, Koto-chan always answers me! ""Nande ya nen"" means ""I love you"", right?",Not entirely wrong.
+s4_lead_civilian_about_e_01,ひかるちゃんね、いっつもカメラの後ろに隠れるの。だから、カメラごと、こっち向けちゃった！,後ろ＝うしろ、隠れる＝かくれる、向け＝むけ,"Hikaru-chan always hides behind the camera. So I turned it round, camera and all!",A mischievous giggle.
+s4_lead_civilian_run_start_01,中継車、しゅっぱーつ！ ……え、歩き？ じゃあ、中継足、しゅっぱーつ！,中継車＝ちゅうけいしゃ、歩き＝あるき、中継足＝ちゅうけいあし,"Broadcast van, off we go! ...Eh, we're walking? Then, broadcast feet, off we go!",Unstoppable.
+s4_lead_civilian_run_win_01,本日の中継は、これでおしまいっ！ みんなの街に、おひさまが届きますように！,本日＝ほんじつ、中継＝ちゅうけい、届き＝とどき,That's all for today's broadcast! May the sun reach every one of your towns!,Closing words of the stream. A real wish.
+s4_lead_civilian_run_loss_01,……今日は、くもりのち、くもり。でもね、天気予報は、明日もあるよ。,天気予報＝てんきよほう、明日＝あした,"...Today was cloudy, then cloudy. But there'll be a forecast tomorrow, too.","Tears held back, voice steady for the viewers."
+s4_lead_civilian_camp_01,キャンプファイヤーといえば、歌だよね！ ……ことちゃん、耳ふさがないで〜！,歌＝うた、耳＝みみ,"When you say campfire, you say songs! ...Koto-chan, don't cover your ears!",Already singing.
+s4_lead_civilian_memory_01,録画、してくれるの？ ……じゃあね、いちばんいい笑顔で。せーのっ！,録画＝ろくが、笑顔＝えがお,"You're going to record me? ...Then, with my very best smile. Ready, now!","Beaming, a little tearful."

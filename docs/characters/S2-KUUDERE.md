@@ -1,4 +1,4 @@
-# S2-KUUDERE: 早瀬澪 (Hayase Mio) [Proposal]
+# S2-KUUDERE: 早瀬澪 (Hayase Mio)
 
 - **School and year:** Koigaura High School, third year, 18
 - **Archetype:** the athletic kuudere, ace of the swimming club, whose face never moves

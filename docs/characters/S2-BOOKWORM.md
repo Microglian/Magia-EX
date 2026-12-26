@@ -1,4 +1,4 @@
-# S2-BOOKWORM: 宵町しおり (Yoimachi Shiori) [Proposal]
+# S2-BOOKWORM: 宵町しおり (Yoimachi Shiori)
 
 - **School and year:** Koigaura High School, second year, 17
 - **Archetype:** the gloomy bookworm, always one step away from going yandere

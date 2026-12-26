@@ -1,4 +1,4 @@
-# S2-TSUNDERE: 緋山かりん (Hiyama Karin) [Proposal]
+# S2-TSUNDERE: 緋山かりん (Hiyama Karin)
 
 - **School and year:** Koigaura High School, second year, 16
 - **Archetype:** the twintailed tsundere childhood friend, in its purest form
