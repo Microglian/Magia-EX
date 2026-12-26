@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s4_e_form_1_transform_01,せ、拙者のような者が変身など……！ ええい、推しのためなら火の中水の中！ 押上ひかる、点灯でござる！,拙者＝せっしゃ、者＝もの、推し＝おし、火＝ひ、水＝みず、押上＝おしあげ、点灯＝てんとう,"F-For someone like me to transform! Ah, for my oshi, I'd go through fire and water! Oshiage Hikaru, lit up and ready!",Self-doubt swept away by devotion.
+s4_e_form_1_transform_02,変身でござる！ ……ま、眩しっ。自分が眩しいでござる。,眩し＝まぶし、自分＝じぶん,Transforming! ...S-So bright. I am dazzling myself.,Shielding her eyes.
+s4_e_form_1_battle_start_01,配信よし、照明よし、推し四名、今日も尊し！ 開演でござる！,配信＝はいしん、照明＝しょうめい、推し＝おし、四名＝よんめい、尊し＝とうとし、開演＝かいえん,"Stream, check. Lights, check. My four oshi, precious again today! The show begins!",Checklist sliding into worship.
+s4_e_form_1_battle_start_02,あ、あれは、出禁案件でござるな……。推しに指一本でも触れたら、拙者、許さんでござる。,出禁＝できん、案件＝あんけん、推し＝おし、指一本＝ゆびいっぽん、触れ＝ふれ、許さん＝ゆるさん,"Th-That one ought to be banned from the venue... If it lays even one finger on my oshi, I shall not forgive it.","Trembling knees, burning eyes."
+s4_e_form_1_turn_start_01,せ、拙者の番でござるか！？,拙者＝せっしゃ、番＝ばん,I-Is it my turn?!,Looks round for somebody else.
+s4_e_form_1_turn_start_02,サイリウム、装填！,装填＝そうてん,"Penlights, loaded!",Snaps them on.
+s4_e_form_1_move_01,最前列へ、失礼するでござる！,最前列＝さいぜんれつ、失礼＝しつれい,"Pardon me, coming through to the front row!",Polite even in the air.
+s4_e_form_1_attack_01,はいっ！,,Hai!,A crowd call.
+s4_e_form_1_attack_02,はい、はい、はいはいはい！,,"Hai, hai, hai-hai-hai!",Classic concert call rhythm.
+s4_e_form_1_skill_1_01,鍛えぬいた三年間の成果、とくと見よ！ 光刃ヲタ芸！,鍛え＝きたえ、三年間＝さんねんかん、成果＝せいか、光刃＝こうじん、芸＝げい,Behold the result of three years' training! Kōjin Otagei!,A swordsman's cry for a penlight dance.
+s4_e_form_1_skill_2_01,本日の推しは、あなた様でござる！ 推し活、開始！,本日＝ほんじつ、推し＝おし、様＝さま、推し活＝おしかつ、開始＝かいし,"Today's oshi is you! Oshikatsu, commence!",Ecstatic.
+s4_e_form_1_skill_3_01,受け取ってくだされ、拙者の全財産！ 投げ銭！,受け取って＝うけとって、拙者＝せっしゃ、全財産＝ぜんざいさん、投げ銭＝なげせん,"Please accept it, my entire fortune! Nagesen!",Joyfully ruined.
+s4_e_form_1_ex_ready_01,むり……。尊さで、心臓が、もたぬ……。,尊さ＝とうとさ、心臓＝しんぞう,"I can't... They're so precious, my heart... won't hold out...","Whispered, hands on chest."
+s4_e_form_1_ex_01,箱推しとは！ 一人も欠けることなく、全員を愛し抜く覚悟のことでござる！,箱推し＝はこおし、一人＝ひとり、欠ける＝かける、全員＝ぜんいん、愛し抜く＝あいしぬく、覚悟＝かくご,"To support the whole group means this: the resolve to love every member to the end, without losing even one!","A creed. Noble, absurd, true."
+s4_e_form_1_ex_02,限界突破！ 全員、推しぃーっ！,限界突破＝げんかいとっぱ、全員＝ぜんいん、推し＝おし,Genkai Toppa! Zen'in Oshi!,Voice cracks with love.
+s4_e_form_1_kill_01,ご退場願うでござる。,退場＝たいじょう、願う＝ねがう,I must ask you to leave the venue.,Firm venue staff.
+s4_e_form_1_hit_01,あべしっ！,,Abeshi!,An old-manga cry of pain. She has always wanted to say it.
+s4_e_form_1_hit_02,ぐふっ……！ う、後ろに推しがいる以上……倒れるわけには……！,後ろ＝うしろ、推し＝おし、以上＝いじょう、倒れる＝たおれる,Gufu! W-With my oshi behind me... I cannot fall!,Heroic in spite of herself.
+s4_e_form_1_low_hp_01,視界が、かすむ……。でも、ペンラの光は……見えるで、ござる……。,視界＝しかい、光＝ひかり、見える＝みえる,My sight is blurring... But I can still see... the light of the penlights...,Holding on by the light that always saved her.
+s4_e_form_1_healed_01,ファ、ファンサをいただいてしまった……！ 一生、体を洗わぬ……いや、洗うでござる。,一生＝いっしょう、体＝からだ、洗わぬ＝あらわぬ、洗う＝あらう,"I-I have received special attention from an idol! I shall never wash again... No, I will wash.",Rapture corrected by good manners.
+s4_e_form_1_ally_down_01,推しの休演、しかと受け止めたでござる。……席は、ずっと、空けておくゆえ。,推し＝おし、休演＝きゅうえん、受け止め＝うけとめ、席＝せき、空けて＝あけて,"I accept that my oshi must miss the show. ...I shall keep your seat free, however long it takes.","Brave salute, wet eyes."
+s4_e_form_1_ally_last_form_01,だめ、だめだめ！ わたしが行く！ わたしの代わりはいるけど、あなたの代わりは、どこにもいないの！,代わり＝かわり,"No, no, no! I'll go! There's somebody to replace me, but nobody anywhere can replace you!",The otaku speech is gone. Clear young voice. She is wrong about the first part.
+s4_e_form_1_defeated_01,本日の公演は……拙者都合により……。無念……。,本日＝ほんじつ、公演＝こうえん、拙者＝せっしゃ、都合＝つごう、無念＝むねん,Today's performance is... owing to my own circumstances... How bitter...,A cancellation notice.
+s4_e_form_1_defeated_last_01,あれ……。緑のペンラ……誰か、振ってる……。わたしの、色……？ うそ……。,緑＝みどり、誰か＝だれか、振ってる＝ふってる、色＝いろ,Huh... A green penlight... somebody's waving it... Is that... my colour? No way...,She sees it for the first time as she falls. Barely a breath.
+s4_e_form_1_revived_01,拙者、現場復帰でござる！ グッズは！？ グッズは残っているでござるか！？,拙者＝せっしゃ、現場＝げんば、復帰＝ふっき、残って＝のこって,I am back on the scene! The merchandise?! Is there any merchandise left?!,Priorities.
+s4_e_form_1_victory_01,神回でござる！ 切り抜き動画、五分で上げるでござるよ！,神回＝かみかい、切り抜き＝きりぬき、動画＝どうが、五分＝ごふん、上げる＝あげる,What a legendary episode! I'll have the highlights up in five minutes!,Already editing.
+s4_e_form_1_victory_02,語彙力が……。もう、すごい……すごいがすごい……。,語彙力＝ごいりょく,"My vocabulary... It's just, amazing... the amazing is amazing...",Has run out of language.
+s4_e_form_1_gacha_01,彩音芸術学園一年、押上ひかるでござる。……あの、引き直したほうが。当たりは、あちらの四名でござるよ？,彩音＝さいおん、押上＝おしあげ、引き直した＝ひきなおした、当たり＝あたり、四名＝よんめい,"I am Oshiage Hikaru, first year at Saion Academy of Arts. ...Um, you ought to draw again. The winners are the four over there, you know?",Honestly trying to be helpful.
+s4_e_form_1_constellation_01,推しの供給が、過多でござる……！,推し＝おし、供給＝きょうきゅう、過多＝かた,My oshi are giving me far too much!,Overwhelmed by joy.
+s4_e_form_1_upgrade_01,せ、拙者に課金を！？ その金額、かなた様に使うべきでは！？,拙者＝せっしゃ、課金＝かきん、金額＝きんがく、様＝さま、使う＝つかう,Y-You spent money on me?! Should you not have used it on Kanata-sama?!,Horrified gratitude.
+s4_e_civilian_home_first_01,お初にお目にかかる。拙者、ただの裏方でござる。……アイドル？ 誰が？ 後ろに誰か……いない？,初＝はつ、目＝め、拙者＝せっしゃ、裏方＝うらかた、誰＝だれ、後ろ＝うしろ,How do you do. I am only backstage staff. ...An idol? Who? Behind me... nobody's there?,Turns round twice.
+s4_e_civilian_home_morning_01,おはようでござる。目覚ましは、四人分のおはようボイス。……つまり、毎朝、昇天でござる。,目覚まし＝めざまし、四人分＝よにんぶん、毎朝＝まいあさ、昇天＝しょうてん,"Good morning. My alarm clock is a good-morning message from each of the four. ...In short, I go to heaven every morning.",Blissful report.
+s4_e_civilian_home_day_01,ゆめ様が、サンドイッチを食しておられる。……尊い。パンになりたい。,様＝さま、食して＝しょくして、尊い＝とうとい,Yume-sama is eating a sandwich. ...Precious. I want to be bread.,Whispered nature documentary.
+s4_e_civilian_home_evening_01,拙者の映ってる場面、消しておいたでござる。……え、コメント欄で怒られてる？ なぜ？,拙者＝せっしゃ、映ってる＝うつってる、場面＝ばめん、消して＝けして、欄＝らん、怒られ＝おこられ,"I have removed the scenes with me in them. ...Eh, people are angry in the comments? Why?",Truly baffled.
+s4_e_civilian_home_night_01,眠れない夜は、ライブ映像でござる。……三年間、これで朝まで、生きてたから。……な、なんでもないでござる！,眠れない＝ねむれない、夜＝よる、映像＝えいぞう、三年間＝さんねんかん、朝＝あさ、生きて＝いきて,"For sleepless nights, concert footage is the thing. ...For three years, that's how I got through to morning. ...I-It's nothing!",The clear voice slips out for one sentence.
+s4_e_civilian_home_spring_01,新学期……自己紹介……うっ、頭が。……でも今年は、「アイドル部です」と、言えたのでござるよ。,新学期＝しんがっき、自己紹介＝じこしょうかい、頭＝あたま、今年＝ことし、部＝ぶ,"New term... introducing oneself... ugh, my head. ...But this year, I managed to say ""I'm in the idol club"".","Small, enormous victory."
+s4_e_civilian_home_summer_01,夏の野外は、水分、塩分、推し成分でござる！,夏＝なつ、野外＝やがい、水分＝すいぶん、塩分＝えんぶん、推し＝おし、成分＝せいぶん,"For outdoor concerts in summer, one needs water, salt and oshi!",Safety announcement.
+s4_e_civilian_home_autumn_01,手作りうちわ、四人分完成！ 「指さして」「投げキッスして」「長生きして」……最後のが、本音でござる。,手作り＝てづくり、四人分＝よにんぶん、完成＝かんせい、指＝ゆび、投げ＝なげ、長生き＝ながいき、最後＝さいご、本音＝ほんね,"My home-made fans for all four are done! ""Point at me"", ""Blow me a kiss"", ""Live a long life""... The last one is what I really mean.","Funny, until the end."
+s4_e_civilian_home_winter_01,こたつに推しが四人。拙者は、みかん係。……ここが、天国の最前列でござるか。,推し＝おし、四人＝よにん、拙者＝せっしゃ、係＝がかり、天国＝てんごく、最前列＝さいぜんれつ,Four oshi in the kotatsu. I am in charge of mandarins. ...Is this the front row of heaven?,Peeling with trembling hands.
+s4_e_civilian_home_touch_01,ひぃっ！ お、お時間でござるか！？ 剥がしの方が来たでござるか！？,時間＝じかん、剥がし＝はがし、方＝かた,Hii! I-Is my time up?! Have the staff come to move me along?!,A fan's reflex from handshake events. It was only a tap on the shoulder.
+s4_e_civilian_home_touch_02,め、眼鏡の指紋は、武士の恥……。,眼鏡＝めがね、指紋＝しもん、武士＝ぶし、恥＝はじ,F-Fingerprints on one's glasses are a warrior's shame...,Polishing them at speed.
+s4_e_civilian_about_self_01,わたし、三年間、教室で一回もしゃべれなかったんだ。……画面の向こうで、「また明日ね」って言ってくれる人がいたから、明日まで、行けたの。,三年間＝さんねんかん、教室＝きょうしつ、一回＝いっかい、画面＝がめん、向こう＝むこう、明日＝あした,"For three years, I couldn't speak once in my classroom. ...There was someone on the other side of the screen who said ""See you tomorrow"". So I could make it to tomorrow.","Clear, natural voice, all the way through."
+s4_e_civilian_about_lead_01,かなた様は、拙者にマイクを向けて、「きみの声、すきだな」と……。五月十四日、くもりのち晴れ。マイクの製造番号、〇〇七二。,様＝さま、拙者＝せっしゃ、向けて＝むけて、声＝こえ、五月十四日＝ごがつじゅうよっか、晴れ＝はれ、製造番号＝せいぞうばんごう、〇〇七二＝ぜろぜろななに,"Kanata-sama turned the microphone to me and said, ""I like your voice""... The fourteenth of May, cloudy, then sunny. Microphone serial number 0072.",Sacred scripture.
+s4_e_civilian_about_b_01,ゆめ様のことは、四歳の頃から存じて……い、いや！ 何も言ってないでござる！ お便りなど、二百通も出してないでござる！,様＝さま、四歳＝よんさい、頃＝ころ、存じて＝ぞんじて、何も＝なにも、便り＝たより、二百通＝にひゃくつう、出して＝だして,I have known of Yume-sama since she was four... N-No! I said nothing! I never sent two hundred letters!,Confesses everything.
+s4_e_civilian_about_c_01,あきら様の手の甲キッス、耐久記録、本日〇・八秒でござる。……昨日より、〇・一秒、のびた。,様＝さま、手の甲＝てのこう、耐久＝たいきゅう、記録＝きろく、本日＝ほんじつ、〇・八秒＝れいてんはちびょう、昨日＝きのう、〇・一秒＝れいてんいちびょう,"My endurance record against Akira-sama's kiss on the hand: today, 0.8 seconds. ...That is 0.1 seconds longer than yesterday.",An athlete in training.
+s4_e_civilian_about_d_01,ことり様の、あの秘密……。拙者、墓まで持っていくでござる。……うっ、三番のサビ、思い出しただけで涙が。,様＝さま、秘密＝ひみつ、拙者＝せっしゃ、墓＝はか、持って＝もって、三番＝さんばん、思い出し＝おもいだし、涙＝なみだ,"That secret of Kotori-sama's... I shall take it to my grave. ...Ugh, just remembering the third chorus brings me to tears.",Loyal and weeping.
+s4_e_civilian_run_start_01,遠征でござる！ 着替え、充電器、ペンラ予備四十本。……武器？ これが武器でござるよ。,遠征＝えんせい、着替え＝きがえ、充電器＝じゅうでんき、予備＝よび、四十本＝よんじゅっぽん、武器＝ぶき,"We go on tour! Change of clothes, chargers, forty spare penlights. ...Weapons? These are my weapons.",Veteran traveller.
+s4_e_civilian_run_win_01,千秋楽、おめでとうございまする……！ ……え、拙者も真ん中に？ む、無理無理！ ……は、はい。,千秋楽＝せんしゅうらく、拙者＝せっしゃ、真ん中＝まんなか、無理＝むり,"Congratulations on the final performance! ...Eh, me in the middle, too? I-I can't, I can't! ...Y-Yes.",Pulled into the photograph by four pairs of hands.
+s4_e_civilian_run_loss_01,満員の日も、そうでない日も、応援するのがファンでござる。……だから、わたしも、わたしたちを、応援する。,満員＝まんいん、日＝ひ、応援＝おうえん,"On days with a full house and days without, a fan keeps cheering. ...So I'll cheer for us, too.","The clear voice arrives on ""I"", and she says ""us"" for the first time."
+s4_e_civilian_camp_01,推しが四人とも、拙者の淹れたお茶を飲んでおられる……。この水筒、家宝にするでござる。,推し＝おし、四人＝よにん、拙者＝せっしゃ、淹れた＝いれた、水筒＝すいとう、家宝＝かほう,All four of my oshi are drinking tea that I made... This flask shall be a family treasure.,Holding it up to the firelight.
+s4_e_civilian_memory_01,拙者を、推してくださる……？ ……そんなこと、言われたら……わたし、アイドルに、なっちゃうよ……。,拙者＝せっしゃ、推して＝おして、言われ＝いわれ,You would make me your oshi? ...If you say something like that... I'll really become an idol...,"From sessha to watashi, crying and laughing."

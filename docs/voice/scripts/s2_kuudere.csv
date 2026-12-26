@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s2_kuudere_form_1_transform_01,早瀬澪。……潜る。,早瀬澪＝はやせみお、潜る＝もぐる,Hayase Mio. ...Diving.,"Two words, one breath. The pause is long."
+s2_kuudere_form_1_transform_02,変身。……終わった。,,Transform. ...Done.,Level.
+s2_kuudere_form_1_battle_start_01,位置について。……行ける。,位置＝いち,On your marks. ...I'm ready.,A calm starting line.
+s2_kuudere_form_1_battle_start_02,……大きい。でも、遅い。,遅い＝おそい,...It's big. But it's slow.,A plain observation. Reassuring.
+s2_kuudere_form_1_turn_start_01,私の番。,,My turn.,Flat.
+s2_kuudere_form_1_turn_start_02,……問題ない。,問題＝もんだい,...No problem.,"Flat, a little kind."
+s2_kuudere_form_1_move_01,速く。,速く＝はやく,Faster.,To herself.
+s2_kuudere_form_1_attack_01,ふっ。,,Fu!,"Short breath out, like a swimmer."
+s2_kuudere_form_1_attack_02,はっ。,,Ha!,Controlled.
+s2_kuudere_form_1_skill_1_01,水切り。……一つ、二つ、三つ。,水切り＝みずきり、一つ＝ひとつ、二つ＝ふたつ、三つ＝みっつ,"Mizukiri. ...One, two, three.",Counting hits like laps.
+s2_kuudere_form_1_skill_2_01,無呼吸で行く。……あとで、休む。,無呼吸＝むこきゅう,Going Mukokyū. ...I'll rest later.,"Takes one audible breath, then holds it."
+s2_kuudere_form_1_skill_3_01,凪。……静かにして。,凪＝なぎ、静か＝しずか,Nagi. ...Be quiet.,Near whisper. The world goes still.
+s2_kuudere_form_1_ex_ready_01,心拍、百八十。……ちょうどいい。,心拍＝しんぱく、百八十＝ひゃくはちじゅう,"Heart rate, one hundred and eighty. ...Just right.",Reads it off the watch.
+s2_kuudere_form_1_ex_01,見えるのは、一本の線だけ。……そこを、泳ぐ。,一本＝いっぽん、線＝せん、泳ぐ＝およぐ,All I can see is a single line. ...I swim along it.,Total focus.
+s2_kuudere_form_1_ex_02,蒼海、一線！,蒼海＝そうかい、一線＝いっせん,"Sōkai, Issen!",The only time she raises her voice. One clean cut.
+s2_kuudere_form_1_kill_01,自己新。,自己新＝じこしん,Personal best.,Checks the watch.
+s2_kuudere_form_1_hit_01,っ。,,Tsu.,Barely a sound.
+s2_kuudere_form_1_hit_02,くっ……。……平気。血圧、下がった、だけ。,平気＝へいき、血圧＝けつあつ,Kuh... ...I'm fine. My blood pressure has dropped... that's all.,"Same level voice, ragged breath."
+s2_kuudere_form_1_low_hp_01,はぁ、はぁ……。ゴールは、まだ。,,"Haa, haa... I haven't reached the finish yet.",The last metres of a race.
+s2_kuudere_form_1_healed_01,……助かった。ありがとう。,助かった＝たすかった,...That helped. Thank you.,Plain. She means it.
+s2_kuudere_form_1_ally_down_01,……泳ぎきった。きれいだった。休んで。,泳ぎきった＝およぎきった,...You swam to the end. It was beautiful. Rest.,"High praise, softly."
+s2_kuudere_form_1_ally_last_form_01,だめ。……だめだ、行かせない！ 私のほうが速い、私が運ぶ！ だから、死なないで！,速い＝はやい、運ぶ＝はこぶ、死なない＝しなない,"No. ...No, I won't let you go! I'm faster, I'll carry you! So don't die!","Words come at once, for the first time in her life. She is shouting."
+s2_kuudere_form_1_defeated_01,……息継ぎ、失敗……。,息継ぎ＝いきつぎ、失敗＝しっぱい,...I missed... my breath...,Fading calmly.
+s2_kuudere_form_1_defeated_last_01,言葉……今ごろ、出てきた……。みんなに……好きだって、言って、おけば……。,言葉＝ことば、今ごろ＝いまごろ,The words... come only now... I should have... told everyone... that I love them...,"Hours too late, as always. Gentle regret."
+s2_kuudere_form_1_revived_01,……浮上。続ける。,浮上＝ふじょう、続ける＝つづける,...Surfacing. I'll continue.,A deep breath in first.
+s2_kuudere_form_1_victory_01,終わり。……みんな、速かった。,速かった＝はやかった,Finished. ...Everyone was fast.,"This is a warm speech, for her."
+s2_kuudere_form_1_victory_02,……心拍、二百。戦闘のせい。……たぶん。,心拍＝しんぱく、二百＝にひゃく、戦闘＝せんとう,"...Heart rate, two hundred. Because of the battle. ...Probably.",Mahiru is holding her hand.
+s2_kuudere_form_1_gacha_01,恋ヶ浦高校三年、早瀬澪。……よろしく。……以上。,恋ヶ浦＝こいがうら、早瀬澪＝はやせみお、以上＝いじょう,"Hayase Mio, third year at Koigaura High. ...Nice to meet you. ...That's all.",Has clearly run out of words.
+s2_kuudere_form_1_constellation_01,……水が、軽くなった。,軽く＝かるく,...The water's become lighter.,Faint wonder.
+s2_kuudere_form_1_upgrade_01,記録、更新。……もう一本。,記録＝きろく、更新＝こうしん、一本＝いっぽん,A new record. ...One more length.,Already turning round.
+s2_kuudere_civilian_home_first_01,早瀬澪。……水泳部。……これ、飲む？ あずきプロテイン。,早瀬澪＝はやせみお、水泳部＝すいえいぶ,Hayase Mio. ...Swimming club. ...Want this? Red bean protein.,Her way of being friendly.
+s2_kuudere_civilian_home_morning_01,おはよう。……五キロ、泳いだ。朝ごはん、これから。,朝＝あさ,Good morning. ...I swam five kilometres. Breakfast is next.,As ordinary as brushing her teeth.
+s2_kuudere_civilian_home_day_01,くるみのクッキー。……黒い。……おいしい。,黒い＝くろい,Kurumi's biscuits. ...They're black. ...They're good.,Crunching like gravel. Sincere.
+s2_kuudere_civilian_home_evening_01,帰り道、こっち。……遠回り？ ……そう。知らなかった。,帰り道＝かえりみち、遠回り＝とおまわり,This is my way home. ...It's the long way round? ...I see. I didn't know.,She knew.
+s2_kuudere_civilian_home_night_01,さっきの返事、今、できた。……「私も、楽しかった」。……寝る。,返事＝へんじ、楽しかった＝たのしかった,"My answer to what you said earlier. I have it now. ...""I had fun, too."" ...Good night.",Six hours late and very precious.
+s2_kuudere_civilian_home_spring_01,プールの水、抜く日。……ちょっと、さみしい。,水＝みず、抜く＝ぬく,The day they drain the pool. ...I'm a little lonely.,Looking at an empty pool.
+s2_kuudere_civilian_home_summer_01,夏。……私の、季節。……泳ぎ、教えようか。,季節＝きせつ、泳ぎ＝およぎ、教え＝おしえ,Summer. ...My season. ...Shall I teach you to swim?,Almost cheerful. The nearest she gets to smiling.
+s2_kuudere_civilian_home_autumn_01,体育祭、リレー。アンカー。……バトン、まひるから。……がんばる。,体育祭＝たいいくさい,"Sports festival, relay. I'm the anchor. ...The baton comes from Mahiru. ...I'll do my best.",The watch beeps at the third sentence.
+s2_kuudere_civilian_home_winter_01,寒中水泳。……来る？ ……そう。普通、来ない。,寒中水泳＝かんちゅうすいえい、普通＝ふつう,Midwinter swimming. ...Coming? ...I see. People normally don't.,A tiny drop in the voice at the end.
+s2_kuudere_civilian_home_touch_01,……何。,何＝なに,...What.,Not unfriendly.
+s2_kuudere_civilian_home_touch_02,……なでるの？ ……続けて、いい。,続けて＝つづけて,...You're patting my head? ...You may continue.,Frozen face. The watch goes wild.
+s2_kuudere_civilian_about_self_01,言葉が、遅い。いつも、あとから来る。……待ってくれると、うれしい。,言葉＝ことば、遅い＝おそい、待って＝まって,My words are slow. They always come afterwards. ...I'm happy when somebody waits.,Each phrase carefully found.
+s2_kuudere_civilian_about_lead_01,まひるは、待つ。五分でも、十分でも。……寝てることも、多いけど。,五分＝ごふん、十分＝じゅっぷん、多い＝おおい,"Mahiru waits. Five minutes, ten minutes. ...Often, she's asleep.",Beeping begins at the name.
+s2_kuudere_civilian_about_tsundere_01,かりんは、いつも怒ってる。……カルシウム、渡した。もっと、怒った。,怒ってる＝おこってる、渡した＝わたした,Karin's always angry. ...I gave her calcium. She got angrier.,A true mystery to her.
+s2_kuudere_civilian_about_airhead_01,くるみは、よく抱きつく。……あたたかい。どうすればいいか、わからない。から、立ってる。,抱きつく＝だきつく,Kurumi often hugs me. ...She's warm. I don't know what to do. So I stand there.,Helpless and content.
+s2_kuudere_civilian_about_bookworm_01,しおりと、二時間、話した。……ひとことも、しゃべらなかった。いい会話だった。,二時間＝にじかん、会話＝かいわ,I talked with Shiori for two hours. ...We didn't say a word. It was a good conversation.,Completely serious.
+s2_kuudere_civilian_run_start_01,準備運動、した？ ……大事。やって。,準備運動＝じゅんびうんどう、大事＝だいじ,Did you warm up? ...It matters. Do it.,Quietly strict.
+s2_kuudere_civilian_run_win_01,勝った。……うれしい。……顔に、出てる？,顔＝かお,We won. ...I'm happy. ...Does it show on my face?,It does not.
+s2_kuudere_civilian_run_loss_01,……負けた。くやしい。……今日は、すぐ、言えた。,負けた＝まけた,"...We lost. It's frustrating. ...Today, I could say it at once.",A small step forward inside a defeat.
+s2_kuudere_civilian_camp_01,見張り、する。……星、水みたい。,見張り＝みはり、星＝ほし,I'll keep watch. ...The stars look like water.,A rare extra sentence.
+s2_kuudere_civilian_memory_01,……ここに、いていいの。……返事は、あとで。長くなるから。,返事＝へんじ、長く＝ながく,...I may stay here? ...I'll answer later. It'll be long.,Watch beeping. She will spend all night on that answer.
