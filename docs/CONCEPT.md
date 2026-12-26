@@ -476,7 +476,8 @@ There are two separate gachas, with separate tickets.
 - [Proposal] Sprites always face the camera and stay upright. Each unit is drawn from two angles, front three-quarter and back three-quarter, and mirrored to give four facings. Designs with an asymmetrical feature, such as a side ponytail, may be mirrored too, as is usual in sprite games.
 - [Proposal] Sprites are layered 2D art animated by moving the parts, with extra drawn frames for key poses. This costs less than drawing every frame. The prototype decides whether it looks good enough.
 - [Proposal] Sprites keep normal anime proportions, with the head slightly enlarged so faces read on a phone.
-- **Art is AI-generated, and the user can swap any character picture for their own.** Each picture is a PNG with a fixed name in `assets/characters/<character>/<form>/`. A replacement works without code changes, even at a different size. [ART_GUIDE.md](ART_GUIDE.md) has the names and steps. Code must never depend on a picture's pixel size.
+- **Art is AI-generated with PixAI, within the user's credit limits.** One picture per run, at most 10 runs for any one picture, and every prompt recorded in `docs/art_prompts/`. [ART_GUIDE.md](ART_GUIDE.md) has the steps.
+- **The user can swap any character picture for their own.** Each picture is a PNG with a fixed name in `assets/characters/<character>/<form>/`. A replacement works without code changes, even at a different size. [ART_GUIDE.md](ART_GUIDE.md) has the names and steps. Code must never depend on a picture's pixel size.
 - [Proposal] Enemies use sprites as well. Huge bosses may be built from several sprites so that they fill many cells convincingly.
 - [Proposal] The interface borrows from polished Japanese gacha games: bright, layered, animated, readable at phone size.
 
@@ -524,7 +525,6 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | Q10 | Should there be elements, and which? | The six in section 6 |
 | Q11 | Can another form of a defeated character join later in the same battle? | No, only from the next battle |
 | Q12 | How are new magical girls unlocked as possible starting units, and can the in-run gacha drop girls not yet unlocked? | First out-of-run copy unlocks her. The in-run gacha can drop units not yet unlocked |
-| Q13 | Which AI image generator makes the art? The user has decided that art is AI-generated, that agents write the voice lines and the user finds the voice acting, and that music waits until later | Google Nano Banana 3, once the user provides a key. Placeholders until then |
 | Q14 | How large should the cast be at release? | 5 per school plus 6 lone operatives, 36 characters, about 50 units |
 | Q15 | What are the personalities of the 12 undecided team members in schools 4, 5 and 6? | None yet. Agents propose, the user approves |
 

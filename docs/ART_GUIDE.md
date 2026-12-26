@@ -61,6 +61,36 @@ A copy of the game that was already exported keeps its old pictures until it is 
 
 All pictures follow section 2 of the [concept document](CONCEPT.md): the cast are school students, so art is never sexual and shows no nudity.
 
+## Making pictures with PixAI
+
+The user has chosen [PixAI](https://pixai.art) to make the art. **Credits are limited, so these are the user's rules for every agent:**
+
+- Make **one picture per run**, never a set of four.
+- Make **at most 10 runs for any one picture**. If the tenth is not good enough, choose the best of the ten.
+- **Record every prompt**, so that the user can make new versions themselves.
+
+`tools/art/pixai.py` follows these rules by itself. Always use it, and do not get around its limits.
+
+**For the user:** the prompts and settings of every run are in `docs/art_prompts/`, one readable `.md` file for each character. Copy a prompt into PixAI, change what you like, and swap the result in as described above. PixAI pictures have a background, so remove it before using one as a battle picture or portrait.
+
+**For agents**
+
+1. Read the character's sheet in `docs/characters/` and use only approved designs.
+2. Install the tools once: `pip install pillow "rembg[cpu]"`.
+3. Write the prompt in a text file. Ask for a plain, flat background and the whole body, with modest clothes.
+4. Make one picture and look at it before making another:
+
+   ```
+   python3 tools/art/pixai.py generate s3_hero form_1/battle_front --prompt-file front.txt
+   ```
+
+5. Write down what was good or wrong: `python3 tools/art/pixai.py note s3_hero form_1/battle_front --run 1 "..."`.
+6. For other pictures of the same girl, add a finished one as a reference, so that she looks the same: `--reference form_1/battle_front:1`. A reference cannot be combined with `--negative`.
+7. Put the best one in the game: `python3 tools/art/pixai.py choose s3_hero form_1/battle_front --run 1`. This removes the background. It refuses to replace a picture that the user swapped in.
+8. Commit the picture together with `docs/art_prompts/`.
+
+The first test picture (768 x 1280, Tsubaki 3.5, pro mode) cost 4,000 credits. PixAI deletes pictures after a while, so download them right away. If a download fails, use `fetch`, which costs nothing. The PixAI key is never written in the repository or in a chat.
+
 ## Checking the pictures
 
 This finds wrong names, missing transparency and files that are not really PNGs:

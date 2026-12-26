@@ -342,10 +342,11 @@ Agree with the user how these differ from main runs. Open points are how many sa
 The purpose is to set the quality level for all later content.
 
 ### ART-01: Create the style guide
-Depends on: none (Q13 must be answered to finish)
+Depends on: none
 
-- [ ] Get the user's choice of AI image generator (Q13). They have been asked, with Google Nano Banana 3, NovelAI V5 and Animagine XL 4.0 as the options. The key must never be committed or pasted into a chat
-- [ ] Generate one test character, front and back, and show the user before making more
+The user chose PixAI. Follow "Making pictures with PixAI" in `docs/ART_GUIDE.md`, including the user's credit limits.
+
+- [ ] Finish the test character, `s3_hero` `form_1`, front and back (`docs/art_prompts/s3_hero.md` has the runs so far), and show the user before making more
 - [ ] Define line, colour, proportions and shading for magical girls, and the contrasting style for enemies
 - [ ] Define the look of battles: 2D anime sprites in a 3D world (Concept 15), and how terrain is shaded so that sprites and 3D scenery belong together
 - [ ] Define the look of the interface, logo, manga and dialogue portraits
@@ -361,7 +362,6 @@ Depends on: ART-01, SETUP-05
 - [ ] Build a reusable sprite scene with front and back views and mirroring, sharing animations between units where possible
 - [ ] Define the animations: idle hover, fly, attack, cast, hit, defeat, victory, EX technique
 - [ ] List the expressions and battle poses every unit needs, and add them to `docs/ART_GUIDE.md`
-- [ ] Save the prompt, generator, seed and reference images for each picture beside the character's sheet, so that a picture can be made again in the same style
 - [ ] Add a scene for checking one character's complete set
 - [ ] Write the steps and file naming in `docs/CONTENT_GUIDE.md`
 - **Done when:** one character has gone through every step and appears properly in a battle on Android
