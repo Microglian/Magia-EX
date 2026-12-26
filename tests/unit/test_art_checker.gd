@@ -1,5 +1,5 @@
 extends GutTest
-## Checks the character pictures in the project, and the checker itself.
+## Checks the character and enemy pictures in the project, and the checker itself.
 
 const ArtChecker: GDScript = preload("res://tools/art/art_checker.gd")
 const ROOT: String = "user://test_art"
@@ -19,7 +19,8 @@ func after_all() -> void:
 
 
 func test_project_pictures_have_no_errors() -> void:
-	_checker.check("res://assets/characters")
+	_checker.check_characters("res://assets/characters")
+	_checker.check_enemies("res://assets/enemies")
 	assert_eq(_checker.errors, [] as Array[String])
 
 
@@ -28,7 +29,7 @@ func test_good_pictures_pass() -> void:
 	_save(FORM + "/battle_front_attack.png", _figure(Vector2i(600, 900)))
 	_save(FORM + "/portrait_smile.png", _figure(Vector2i(300, 400)))
 	_save(FORM + "/gacha.png", _opaque())
-	_checker.check(ROOT)
+	_checker.check_characters(ROOT)
 	assert_eq(_checker.errors, [] as Array[String])
 	assert_eq(_checker.warnings, [] as Array[String])
 	assert_eq(_checker.picture_count, 4)
@@ -51,7 +52,7 @@ func test_wrong_character_folder_is_an_error() -> void:
 
 func test_picture_outside_a_form_is_an_error() -> void:
 	_save("test_girl/icon.png", _opaque())
-	_expect_one_error("inside a form's folder")
+	_expect_one_error("form folder")
 
 
 func test_opaque_battle_picture_is_an_error() -> void:
@@ -73,13 +74,26 @@ func test_renamed_jpg_is_an_error() -> void:
 func test_small_picture_and_uneven_pose_are_warnings() -> void:
 	_save(FORM + "/battle_front.png", _figure(Vector2i(600, 900)))
 	_save(FORM + "/battle_front_hit.png", _figure(Vector2i(200, 300)))
-	_checker.check(ROOT)
+	_checker.check_characters(ROOT)
 	assert_eq(_checker.errors, [] as Array[String])
 	assert_eq(_checker.warnings.size(), 2)
 
 
+func test_enemy_pictures_need_no_form_folder() -> void:
+	_save("test_ghoul/battle_front.png", _figure(Vector2i(600, 900)))
+	_checker.check_enemies(ROOT)
+	assert_eq(_checker.errors, [] as Array[String])
+	assert_eq(_checker.picture_count, 1)
+
+
+func test_wrong_enemy_file_name_is_an_error() -> void:
+	_save("test_ghoul/front.png", _figure(Vector2i(600, 900)))
+	_checker.check_enemies(ROOT)
+	assert_eq(_checker.errors.size(), 1)
+
+
 func _expect_one_error(text: String) -> void:
-	_checker.check(ROOT)
+	_checker.check_characters(ROOT)
 	assert_eq(_checker.errors.size(), 1)
 	assert_string_contains("\n".join(_checker.errors), text)
 
