@@ -89,7 +89,7 @@ The user has chosen [PixAI](https://pixai.art) to make the art. **Credits are li
 7. Put the best one in the game: `python3 tools/art/pixai.py choose s3_hero form_1/battle_front --run 1`. This removes the background. It refuses to replace a picture that the user swapped in.
 8. Commit the picture together with `docs/art_prompts/`.
 
-The first test picture (768 x 1280, Tsubaki 3.5, pro mode) cost 4,000 credits. PixAI deletes pictures after a while, so download them right away. If a download fails, use `fetch`, which costs nothing. The PixAI key is never written in the repository or in a chat.
+At 768 x 1280 with Tsubaki 3.5 in pro mode, a run costs 4,000 credits, or 4,900 with one reference picture. PixAI deletes pictures after a while, so download them right away. If a download fails, use `fetch`, which costs nothing. The PixAI key is never written in the repository or in a chat.
 
 ## Checking the pictures
 
