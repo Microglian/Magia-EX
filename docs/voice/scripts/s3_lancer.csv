@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s3_lancer_form_1_transform_01,夜を裂け、紫電。――日和坂、鳴瀬冴。推して参る。,裂け＝さけ、紫電＝しでん、推して参る＝おしてまいる,"Split the night, violet lightning. Naruse Sae of Hiyorizaka. I'm coming through.",Low and controlled. A clear pause before the name.
+s3_lancer_form_1_transform_02,変身。……すぐに終わらせるわ。,,Transform. ...I'll end this quickly.,"Flat, efficient."
+s3_lancer_form_1_battle_start_01,始めましょう。無茶はしないこと。いいわね、こはる。,無茶＝むちゃ,"Let's begin. No recklessness. Understood, Koharu?",Calm. The last phrase is pointed.
+s3_lancer_form_1_battle_start_02,これが今回の標的ね。……ここで止める。これ以上、一人も犠牲は出させない。,標的＝ひょうてき、犠牲＝ぎせい,So this is our target. ...We stop it here. I won't allow one more victim.,Cold anger.
+s3_lancer_form_1_turn_start_01,私の間合いよ。,間合い＝まあい,You're within my reach.,Quiet threat.
+s3_lancer_form_1_turn_start_02,隙だらけね。,隙＝すき,You're wide open.,Unimpressed.
+s3_lancer_form_1_move_01,遅い。,,Too slow.,Clipped.
+s3_lancer_form_1_attack_01,はっ！,,Ha!,Sharp martial kiai.
+s3_lancer_form_1_attack_02,せいっ！,,Sei!,Heavier kiai.
+s3_lancer_form_1_skill_1_01,貫け――紫電突き！,貫け＝つらぬけ、紫電突き＝しでんづき,Pierce! Shiden-zuki!,"Hold the first word, then strike."
+s3_lancer_form_1_skill_2_01,雷歩。……もう、そこにはいないわ。,雷歩＝らいほ,Raiho. ...I'm no longer there.,Almost a whisper.
+s3_lancer_form_1_skill_3_01,外しても構わない。二の刃が控えているわ。,構わない＝かまわない、二の刃＝にのやいば,It doesn't matter if you miss. Ni no Yaiba is waiting.,"Reassuring, in her way."
+s3_lancer_form_1_ex_ready_01,……満ちたわ。いつでもいける。,満ちた＝みちた,...It's full. I can go at any time.,Composed.
+s3_lancer_form_1_ex_01,天より落ちるは、裁きにあらず。ただ、一振りの刃なり。,天＝てん、裁き＝さばき、一振り＝ひとふり、刃＝やいば,What falls from heaven is no judgement. It is but a single blade.,"Classical, formal delivery."
+s3_lancer_form_1_ex_02,奥義――鳴神、落とし！,奥義＝おうぎ、鳴神＝なるかみ,Ōgi: Narukami Otoshi!,The one time she truly shouts.
+s3_lancer_form_1_kill_01,一つ。次。,,One. Next.,No emotion.
+s3_lancer_form_1_hit_01,くっ……！,,Kuh!,Held back.
+s3_lancer_form_1_hit_02,うぐっ……！ 浅い、わ……。,浅い＝あさい,Ugh! It's... shallow.,She is lying. It hurts badly.
+s3_lancer_form_1_low_hp_01,……騒がないで。まだ、刃は握れる。,騒がないで＝さわがないで、握れる＝にぎれる,...Don't make a fuss. I can still hold my blade.,Breath ragged under control.
+s3_lancer_form_1_healed_01,助かったわ。……ありがとう。,,You saved me. ...Thank you.,Plain and sincere.
+s3_lancer_form_1_ally_down_01,下がりなさい。あなたの分は、私が斬る。,斬る＝きる,Fall back. I'll cut down your share too.,Steady. She trusts her friend will recover.
+s3_lancer_form_1_ally_last_form_01,もう変身が残っていない……？ 今すぐ退避させて！ 早く！！,退避＝たいひ,She has no forms left? Get her out of here now! Hurry!!,Her composure breaks. She knows exactly how this feels.
+s3_lancer_form_1_defeated_01,ここまで、か……。二の手は、打って、あるから……。,,So this is as far as I go... My second plan... is already in place...,"Fading, still thinking ahead."
+s3_lancer_form_1_defeated_last_01,また、あの時みたいに……。いや……置いて、いかないで……。,時＝とき,Just like that time again... No... Don't leave me behind...,"Her real fear, small and young. She never speaks like this."
+s3_lancer_form_1_revived_01,借りができたわね。すぐに返すわ。,借り＝かり,I owe you one. I'll repay it at once.,"Cool, a hint of a smile."
+s3_lancer_form_1_victory_01,終わりよ。残敵なし。帰りましょう。,残敵＝ざんてき,It's over. No enemies remaining. Let's go home.,Relaxes slightly on the last phrase.
+s3_lancer_form_1_victory_02,……こはる。あとで話があるわ。長い話よ。,,...Koharu. I need to talk to you later. It will be a long talk.,Frighteningly calm. Comedy.
+s3_lancer_form_1_gacha_01,日和坂高校二年、鳴瀬冴。勘違いしないで。無茶な作戦には、はっきり反対するから。,勘違い＝かんちがい,"Naruse Sae, second year at Hiyorizaka High. Don't misunderstand. I will clearly oppose any reckless plan.","Businesslike. A statement of fact, not flustered."
+s3_lancer_form_1_constellation_01,……刃が、澄んできた。,澄んで＝すんで,...My blade is growing clearer.,Quiet satisfaction.
+s3_lancer_form_1_upgrade_01,悪くないわ。でも、慢心はしない。,慢心＝まんしん,Not bad. But I won't become conceited.,Level.
+s3_lancer_civilian_home_first_01,鳴瀬冴よ。先に言っておくわ。私は、思ったことは口に出すほうなの。,,I'm Naruse Sae. Let me tell you in advance: I'm the type to say what I think.,"Direct, not hostile."
+s3_lancer_civilian_home_morning_01,おはよう。もう朝稽古は済ませたわ。あなたは……寝ぐせ、ついてるわよ。,朝稽古＝あさげいこ,Good morning. I've already finished morning practice. You... have bed hair.,"Notices, amused."
+s3_lancer_civilian_home_day_01,ここ、日当たりがいいでしょう。だから猫が……いえ、なんでもないわ。,日当たり＝ひあたり、猫＝ねこ,"It's sunny here, isn't it? So the cats... No, never mind.",Nearly gives herself away.
+s3_lancer_civilian_home_evening_01,暗くなる前に帰りなさい。……方向が同じだから、送るわ。,送る＝おくる,"Go home before it gets dark. ...I'm going the same way, so I'll walk you.",It is not the same way.
+s3_lancer_civilian_home_night_01,眠れないの？ ……そう。なら、少しだけ付き合ってあげる。,付き合って＝つきあって,"You can't sleep? ...I see. Then I'll keep you company, just for a little.",Gentle and slow.
+s3_lancer_civilian_home_spring_01,花びら、髪についてるわ。……動かないで。取ってあげる。,髪＝かみ,There's a petal in your hair. ...Don't move. I'll get it.,Close and calm. She does not realise the effect.
+s3_lancer_civilian_home_summer_01,暑いからって、だらしない格好をしないの。……麦茶、飲む？,格好＝かっこう、麦茶＝むぎちゃ,Don't dress sloppily just because it's hot. ...Barley tea?,"Scolding, then kind."
+s3_lancer_civilian_home_autumn_01,読書の秋ね。……『猫と仲良くなる百の方法』？ し、知らない本だわ。,百＝ひゃく,"Autumn is for reading. ...""One Hundred Ways to Befriend a Cat""? I-I've never seen that book.",Caught out. A rare stammer.
+s3_lancer_civilian_home_winter_01,手が冷たいと、刃が鈍るの。……だから、手袋を貸すだけよ。はい。,鈍る＝にぶる、手袋＝てぶくろ、貸す＝かす,Cold hands dull the blade. ...So I'm just lending you gloves. Here.,Matter of fact.
+s3_lancer_civilian_home_touch_01,……何か用？,用＝よう,...Do you need something?,Neutral.
+s3_lancer_civilian_home_touch_02,髪紐には触らないで。結び直すの、大変なのよ。,髪紐＝かみひも、触らないで＝さわらないで,Don't touch my hair cord. It's hard work to tie again.,Mild complaint.
+s3_lancer_civilian_about_self_01,反対するのは、信じていないからじゃないわ。信じているから、失敗したときのことまで考えるの。,,"I don't object because I don't believe in her. I believe in her, so I think as far as what happens if she fails.",Slow and honest.
+s3_lancer_civilian_about_hero_01,こはるは正しいわ。いつだって。……ただ、助ける人数の中に、自分を入れ忘れるのよ。,人数＝にんずう,Koharu is right. Always. ...She just forgets to count herself among the people to save.,Affection and frustration together.
+s3_lancer_civilian_about_brains_01,つぐみの数字は信用できる。だから、あの子が黙ったときは、覚悟を決めるの。,黙った＝だまった、覚悟＝かくご,"I can trust Tsugumi's numbers. So when she goes silent, I prepare myself.",Respectful.
+s3_lancer_civilian_about_brawn_01,ひめかとは四十八勝四十八敗。……次で勝ち越すわ。,四十八勝四十八敗＝よんじゅうはっしょうよんじゅうはっぱい、勝ち越す＝かちこす,Himeka and I stand at 48 wins and 48 losses. ...I'll take the lead next time.,Competitive spark.
+s3_lancer_civilian_about_heart_01,なごみ先輩に逆らう？ ……あなた、命知らずね。,逆らう＝さからう、命知らず＝いのちしらず,Defy Nagomi-senpai? ...You have no fear for your life.,Dead serious.
+s3_lancer_civilian_run_start_01,出るわよ。装備、退路、合図。すべて確認済み。,退路＝たいろ、合図＝あいず、確認済み＝かくにんずみ,"We're moving out. Equipment, escape route, signals. All confirmed.",Crisp.
+s3_lancer_civilian_run_win_01,標的の撃破を確認。……よくやったわ、みんな。,撃破＝げきは,"Target's defeat confirmed. ...Well done, everyone.","Formal, then truly warm."
+s3_lancer_civilian_run_loss_01,負けは負けよ。原因を洗い出す。……泣くのは、そのあとでいい。,洗い出す＝あらいだす,A loss is a loss. We'll find the cause. ...Crying can come after that.,"Severe on herself, kind to others."
+s3_lancer_civilian_camp_01,見張りは私がするわ。眠れるときに眠りなさい。,見張り＝みはり,I'll keep watch. Sleep while you can.,Soft.
+s3_lancer_civilian_memory_01,この刃、あなたに預けるわ。錆びさせないで。,預ける＝あずける、錆び＝さび,I entrust this blade to you. Don't let it rust.,Solemn trust.

@@ -56,34 +56,11 @@ Why it matters and what a new agent needs to know.
 | **M5 Content** | All six schools, enemies, stories and memory modes |
 | **M6 Release** | Balanced, polished and packaged |
 
-Do not start mass content production (M5) before the user has approved M1 and M4. The writing and design tasks at the start of M5 can begin at any time. `CHAR-10` and `ENEMY-10` are needed for M2, so do those early.
+Do not start mass content production (M5) before the user has approved M1 and M4. The writing and design tasks at the start of M5 can begin at any time. `ENEMY-10` is needed for M2, so do it early.
 
 ---
 
 ## M0 Foundation
-
-### SETUP-01: Create the Godot project
-Depends on: none
-
-The repository contains only documents. Concept 15 lists the proposed engine version, language, renderer and architecture.
-
-- [ ] Create the project in the repository root with Godot 4.8, using the Mobile renderer and landscape orientation
-- [ ] Add `.gitignore` and `.gitattributes` for Godot, with Git LFS rules for large binary files
-- [ ] Create folders: `core/` (rules without nodes), `game/` (scenes and display), `ui/`, `data/` (content resources), `assets/`, `tests/`, `tools/`
-- [ ] Turn on warnings for untyped GDScript
-- [ ] Create `docs/ASSET_LICENCES.md` with columns for file, source, author, licence and date
-- [ ] Add a title scene that shows the version number
-- [ ] Explain in `README.md` how to open and run the project
-- **Done when:** a fresh clone opens in Godot 4.8 with no errors or warnings and runs the title scene
-
-### SETUP-02: Add automated tests
-Depends on: SETUP-01
-
-- [ ] Compare the GUT and gdUnit4 test frameworks for Godot 4.8 support, and add one
-- [ ] Add one example test for `core/`
-- [ ] Add one script that runs all tests without graphics and returns a failing exit code when a test fails
-- [ ] Document the command in `README.md` and `CLAUDE.md`
-- **Done when:** the command passes on a clean clone, and fails when a test is deliberately broken
 
 ### SETUP-03: Export to Windows, Linux and Android
 Depends on: SETUP-01
@@ -97,7 +74,9 @@ Depends on: SETUP-01
 ### SETUP-04: Run tests and builds on GitHub
 Depends on: SETUP-02, SETUP-03
 
-- [ ] Run the tests on every pull request
+The user wants pull requests merged automatically once appropriate tests and checks pass.
+
+- [x] Run the tests on every pull request (`.github/workflows/tests.yml`)
 - [ ] Build all three platforms on the main branch and keep the builds as downloads
 - [ ] Cache Godot and its export templates
 - **Done when:** a pull request shows a test result, and the main branch gives three downloadable builds
@@ -141,6 +120,7 @@ Depends on: SETUP-01
 Use simple flat sprites as placeholders for characters and plain blocks for terrain. The purpose is to prove that a 3D grid battle is fun and easy to read before making art.
 
 ### GRID-01: Build the 3D grid model
+**In progress:** claude/project-thread-ihiut4, 2026-12-26
 Depends on: SETUP-02
 
 See Concept 6. This is pure logic in `core/`. Cells are `Vector3i`, and Y is up.
@@ -172,12 +152,12 @@ Depends on: GRID-01
 ### BATTLE-01: Build turn order and the command system
 Depends on: GRID-02, SETUP-06
 
-Q4 asks whether turns use a timeline. The working assumption is yes. Keep turn order replaceable.
+The user chose an initiative system based on speed, following *Honkai: Star Rail*'s action value. Concept 6, "Turns", has the exact rules.
 
 - [ ] Hold the whole battle in one state object that can be copied and saved
 - [ ] Accept commands: move, use ability, wait
 - [ ] Give out ordered events for the display to animate
-- [ ] Build the speed timeline, including effects that move a unit along it
+- [ ] Build the action value timeline: speed changes during a cycle, advance, delay, act immediately, extra turns and tie-breaking
 - [ ] Support undoing a move
 - **Done when:** a scripted battle runs from start to finish without graphics, and replaying its commands gives an identical result
 
@@ -337,14 +317,16 @@ See Concept 9. Soldiers cannot be controlled directly.
 - **Done when:** a test shows soldiers changing target after a priority ability, only when they are able to attack it
 
 ### CHAR-01: Create school 3's playable team
-Depends on: ABIL-01, CHAR-10
+Depends on: ABIL-01
 
 School 3 is the learning route: clear roles and good recovery. See Concept 8.
 
 - [ ] Create units for `S3-HERO`, `S3-LANCER`, `S3-BRAINS`, `S3-BRAWN` and `S3-HEART`
 - [ ] Include healing, shields, revival and the once-per-battle turn reversal
 - [ ] Give each an EX technique and at least 2 alternative abilities
-- [ ] Give at least two of them a second form
+- [ ] Give at least two of them a second form. The sheets in `docs/characters/` outline abilities, and second forms for the hero and lancer
+- [ ] Write voice lines for each second form, using the magical slots in `docs/voice/slots.csv`
+- [ ] If an ability's name or effect changes, change its voice line too, and tell the user if that line was already recorded
 - **Done when:** the validator passes, each ability is tested, and no two units play the same way
 
 ### ENEMY-01: Create the first area's enemies and witch boss
@@ -482,12 +464,17 @@ Depends on: ART-02, CHAR-01, ENEMY-01
 ### AUDIO-01: Build audio and set its direction
 Depends on: SETUP-07
 
-- [ ] Ask the user how music and Japanese voices will be produced (Q13)
-- [ ] Build music, effects, ambience and voice playback with separate volumes
-- [ ] Define the list of voice lines each unit needs, such as transformation, abilities, EX technique, injury, victory, home screen and gacha
-- [ ] Write voice scripts in Japanese with translations, and have the Japanese checked by a fluent speaker
-- [ ] Add a battle theme, a menu theme and basic effects
-- **Done when:** one character is fully voiced in Japanese or has placeholders in every slot, and the volumes work
+The user finds the voice acting, and agents write the lines. Music is on hold until the user asks for it, so do not make or search for any. `docs/voice/README.md` explains the scripts, line IDs and recordings.
+
+- [x] Define the list of voice lines each unit needs (`docs/voice/slots.csv`)
+- [ ] Have school 3's Japanese lines checked by a fluent speaker before recording. A voice actor's corrections count
+- [ ] Build effects, ambience and voice playback with separate volumes, and a music channel for later
+- [ ] Play `assets/voice/<character>/<line ID>.wav` when its situation happens, choosing among numbered versions, and stay silent if the file is missing
+- [ ] Make the most important line win when several happen at once, such as an ally losing her last form over an ordinary hit
+- [ ] Show the English meaning as a subtitle, using translation keys made from the script files
+- [ ] Choose compressed import settings for recordings, to keep the Android build small
+- [ ] Add basic sound effects
+- **Done when:** a recording placed in the folder plays in the right situation with its subtitle, a missing one causes no error, and the volumes work
 
 ### STORY-02: Build the manga reader
 Depends on: SETUP-07
@@ -521,20 +508,10 @@ Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
 
 ### Design and writing (can begin at any time)
 
-### CHAR-10: Write school 3's character sheets
-Depends on: none
-
-Use the sheet in Concept 7 and the school details in Concept 8. Follow this order for every school: propose, get the user's approval, then record it in `docs/characters/<ID>.md`.
-
-- [ ] Write sheets for the hero, lancer, brains, brawn and heart
-- [ ] Develop the lancer's trust in the hero, and her disagreements with the hero's way of doing things
-- [ ] Give the brawn tomboy and feminine sides, if she is written as a tomboy
-- [ ] Propose names for the school and characters
-- [ ] Outline forms and combat roles
-- **Done when:** the user has approved all five
-
 ### CHAR-11: Write school 1's character sheets
 Depends on: none
+
+School 3 is finished and shows the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
 
 - [ ] Write the student morals committee head and the student council president in full
 - [ ] Propose the three weirdos the president brought, at least 2 options for each
@@ -705,8 +682,10 @@ Split this into one task per school when it begins.
 ### AUDIO-02: Produce the remaining music and voices
 Depends on: AUDIO-01, QA-01
 
+- [ ] Ask the user whether music is still on hold
 - [ ] Create a battle theme for each school, boss themes, insert songs for school 4, and an opening theme
-- [ ] Produce Japanese voices for every unit and witch
+- [ ] Write voice scripts for every other unit, once her sheet is approved, and for every witch, with a separate set of slots for enemies. The user finds the voice acting
+- [ ] Add the user's recordings, and list what is missing
 - [ ] Have a fluent speaker check all the Japanese
 - **Done when:** no placeholder audio remains
 

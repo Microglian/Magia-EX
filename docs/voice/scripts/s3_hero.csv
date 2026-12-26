@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s3_hero_form_1_transform_01,明日へつなぐ、小さな灯！ 日和坂の明日見こはる、ただいま参上！,灯＝ともしび、参上＝さんじょう,"A small light, carried on to tomorrow! Asumi Koharu of Hiyorizaka, here I am!",Full of energy. A slight breath before the name.
+s3_hero_form_1_transform_02,行くよ、変身っ！,,Here I go. Transform!,Short and quick.
+s3_hero_form_1_battle_start_01,みんな、準備はいい？ それじゃあ、行こう！,,Is everyone ready? Then let's go!,"Bright, looking round at friends."
+s3_hero_form_1_battle_start_02,……大きい。でも、退かないよ。わたしの後ろには、みんなの街があるから。,退かない＝ひかない,It's huge. But I won't back down. Everyone's town is behind me.,Quiet and serious. No shouting.
+s3_hero_form_1_turn_start_01,わたしの番だね！,,My turn!,Light.
+s3_hero_form_1_turn_start_02,えっと、まずは……うん、決めた！,,"Um, first of all... Yes, I've decided!","Thinking aloud, then certain."
+s3_hero_form_1_move_01,ひとっ飛び！,,One quick flight!,Playful.
+s3_hero_form_1_attack_01,えいっ！,,Ei!,Short effort.
+s3_hero_form_1_attack_02,そこっ！,,There!,Sharp.
+s3_hero_form_1_skill_1_01,照らして、灯火弾！,灯火弾＝ともしびだん,"Shine, Tomoshibi-dan!",Clear attack call.
+s3_hero_form_1_skill_2_01,だいじょうぶ、わたしが守るよ。陽だまりの守り！,陽だまり＝ひだまり,"It's all right, I'll protect you. Hidamari no Mamori!","Gentle first, then firm."
+s3_hero_form_1_skill_3_01,お願い、もう一度だけ……！ 鳴って、もう一度の鐘！,,"Please, just one more time! Ring, Mō Ichido no Kane!","Desperate prayer, then a call."
+s3_hero_form_1_ex_ready_01,灯が、こんなに大きく……！ 今ならいける！,灯＝ひ,The light has grown so big! I can do it now!,Surprise turning to confidence.
+s3_hero_form_1_ex_01,どんなに長い夜だって、朝は必ずやって来る！,朝＝あさ,"However long the night, morning always comes!",Building steadily.
+s3_hero_form_1_ex_02,暁光！ はじまりの、朝ぁーっ！,暁光＝ぎょうこう,Gyōkō! Hajimari no Asa!,"Full-power shout, stretch the last vowel."
+s3_hero_form_1_kill_01,やった！ ……ううん、まだ気を抜いちゃだめだよね。,,"Yes! ...No, I can't let my guard down yet.","Happy, then corrects herself."
+s3_hero_form_1_hit_01,きゃっ！,,Kya!,Small yelp.
+s3_hero_form_1_hit_02,うああっ！ ……まだ、立てる！,,Uaah! ...I can still stand!,"Real pain, then through clenched teeth."
+s3_hero_form_1_low_hp_01,はぁ、はぁ……へへ、ちょっとだけ、ピンチかも。,,"Haa, haa... Hehe, I might be in just a little trouble.","Out of breath, forcing a smile."
+s3_hero_form_1_healed_01,あったかい……ありがとう！,,So warm... Thank you!,Relieved.
+s3_hero_form_1_ally_down_01,そんな……！ あとは任せて、ゆっくり休んでて！,,"Oh no! Leave the rest to me, and take it easy!","Worried, but she knows her friend will be all right."
+s3_hero_form_1_ally_last_form_01,うそ、もう変身できないの……！？ 誰も近づけさせない。絶対に、わたしが守る！,,"No, she can't transform any more?! I won't let anyone near her. I'll protect her, no matter what!","Real fear. Her friend could die here. Voice shakes, then hardens."
+s3_hero_form_1_defeated_01,ごめん、みんな……変身、解けちゃった……。,解けちゃった＝とけちゃった,"I'm sorry, everyone... My transformation came undone.","Weak, apologetic."
+s3_hero_form_1_defeated_last_01,灯が、消えちゃう……。お願い、みんなは、逃げて……。,灯＝ひ,"The light is going out... Please, all of you, run...",Barely audible. Thinking only of others.
+s3_hero_form_1_revived_01,ただいま！ さあ、もう一回がんばろう！,,"I'm back! Now, let's do our best one more time!",Bursting with energy.
+s3_hero_form_1_victory_01,勝ったー！ みんな、お疲れさま！,,"We won! Good work, everyone!",Joyful.
+s3_hero_form_1_victory_02,あ、危なかったぁ……。冴ちゃん、怒ってる？ 怒ってるよね？,冴ちゃん＝さえちゃん,"Th-That was close... Sae-chan, are you angry? You're angry, aren't you?","Limp with relief, then comic dread."
+s3_hero_form_1_gacha_01,日和坂高校二年、明日見こはる！ 困ってる人がいるなら、どこへだって飛んでいくよ！,二年＝にねん,"Asumi Koharu, second year at Hiyorizaka High! If someone's in trouble, I'll fly anywhere!",Introduction. Big smile.
+s3_hero_form_1_constellation_01,わたしの灯が、またひとつ明るくなったみたい！,灯＝ひ,It feels like my light got a little brighter again!,Delighted.
+s3_hero_form_1_upgrade_01,すごい、力がわいてくる！ これならもっとたくさんの人を助けられるね。,,"Wow, I can feel the strength rising! Now I can help even more people.","Excited, then warm."
+s3_hero_civilian_home_first_01,はじめまして！ わたし、明日見こはる。今日からよろしくね！,,Nice to meet you! I'm Asumi Koharu. I'm looking forward to working with you!,Friendly first meeting.
+s3_hero_civilian_home_morning_01,おはよう！ 見て見て、今日は遅刻してないよ！ ……え、日曜日？,,"Good morning! Look, look, I'm not late today! ...Eh, it's Sunday?","Proud, a pause, then deflated."
+s3_hero_civilian_home_day_01,お昼だー！ 購買のメロンパン、今日こそ買えるかな？,購買＝こうばい,Lunchtime! Will I finally manage to buy the school shop's melon bread today?,Hungry and hopeful.
+s3_hero_civilian_home_evening_01,夕焼け、きれいだね。……ううん、なんでもない。帰ろっか。,,"The sunset's pretty, isn't it? ...No, it's nothing. Shall we go home?",Her smile fades for a moment and returns.
+s3_hero_civilian_home_night_01,まだ起きてたの？ ちゃんと寝ないと、明日が来るのが遅くなっちゃうよ？,,"You're still up? If you don't sleep properly, tomorrow will take longer to come, you know?",Soft night voice.
+s3_hero_civilian_home_spring_01,桜だぁ！ ねえ、お花見しようよ！ お団子、何本食べる？,何本＝なんぼん,"Cherry blossoms! Hey, let's do hanami! How many dango will you eat?",Bouncing.
+s3_hero_civilian_home_summer_01,あつーい……。よし、任務が終わったら、みんなでかき氷だ！,,"So hot... All right, when the mission's over, it's shaved ice for everyone!","Melting, then revived."
+s3_hero_civilian_home_autumn_01,焼き芋の匂いがする……。あっちだ！ 行こう！,匂い＝におい,I smell roasted sweet potatoes... That way! Let's go!,"Sniffing, then running."
+s3_hero_civilian_home_winter_01,はぁー……息、真っ白！ 手、つなご？ あったかいよ。,,Haaa... My breath's all white! Hold hands? It's warm.,Innocent and natural.
+s3_hero_civilian_home_touch_01,わっ！ び、びっくりしたぁ。,,Wah! Y-You surprised me.,"Startled, then laughing."
+s3_hero_civilian_home_touch_02,この寝ぐせ？ 直しても直しても立っちゃうんだよね。,,"This cowlick? However often I fix it, it stands back up.",Embarrassed laugh. About her ahoge.
+s3_hero_civilian_about_self_01,わたしね、特別な力なんてないんだ。ただ、見なかったことにするのが、すごく苦手なだけ。,,"You know, I don't have any special power. I'm just really bad at pretending I didn't see.",Honest and quiet.
+s3_hero_civilian_about_lancer_01,冴ちゃんはね、いっつも怒ってるけど、いっつも隣にいてくれるの。……あのときも、そうだった。,隣＝となり,"Sae-chan's always angry with me, but she's always beside me too. ...She was that time, as well.","Fond, then a shadow of guilt."
+s3_hero_civilian_about_brains_01,つぐみちゃんのお話、楽しいよ！ 半分くらいしかわからないけど、楽しいよ！,,"Tsugumi-chan's talks are fun! I only understand about half, but they're fun!",Completely sincere.
+s3_hero_civilian_about_brawn_01,ひめちゃんって、すっごくかわいいよね！ ……あれ？ なんで真っ赤になってるの？,,"Hime-chan is super cute, isn't she? ...Huh? Why are you bright red?",Speaks as if Himeka is in the room.
+s3_hero_civilian_about_heart_01,なごみ先輩には、うそがつけないんだ。おにぎり渡されると、ぜんぶ話しちゃうの。,,"I can't lie to Nagomi-senpai. When she hands me a rice ball, I end up telling her everything.",Sheepish.
+s3_hero_civilian_run_start_01,よーし、任務開始！ みんなで行って、みんなで帰ってこよう！,,"All right, mission start! We'll all go, and we'll all come back!",Leader's call.
+s3_hero_civilian_run_win_01,任務完了！ 今日もちゃんと、明日を守れたね。,,Mission complete! We properly protected tomorrow again today.,Proud and content.
+s3_hero_civilian_run_loss_01,……負けちゃった。でも、みんな生きてる。だから、次は勝つよ。,,"...We lost. But everyone's alive. So next time, we'll win.","Quiet. Hurt, but not broken."
+s3_hero_civilian_camp_01,ふう、ひと休み。はい、半分こしよ！,,"Phew, a little rest. Here, let's go halves!",Offering food.
+s3_hero_civilian_memory_01,今日のこと、ずっと忘れないよ。わたしの灯、ここに残しておくね。,灯＝ひ,I'll never forget today. I'll leave my light here.,Tender. She is being saved to memory.

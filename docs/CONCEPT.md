@@ -173,9 +173,25 @@ The overall loop:
 
 Abilities use shapes that make all three axes matter: line, beam, column, plane, cone, cube, sphere, cross (all 6 directions), ring and chain. Every shape can be rotated or aimed on all axes unless its description says otherwise.
 
-### Turns [Proposal]
+### Turns
 
-- Units act one at a time in a visible **timeline** ordered by speed. Some abilities move units along the timeline. See Q4.
+- Turn order is an **initiative system based on each unit's speed stat**, following *Honkai: Star Rail*'s approach to action value and turn speed.
+- Units act one at a time, in an order the player can always see.
+
+The rules, matching [that game's documented behaviour](https://srl.keqingmains.com/combat-mechanics/turn-order/turn-order-mechanics):
+
+- Every unit has an **action gauge** of 10,000, which runs down at a rate equal to her speed. **Action value** (AV) is the time left until she acts: `remaining gauge ÷ speed`. A unit with 100 speed acts every 100 AV, and one with 160 speed every 62.5 AV.
+- The unit with the lowest AV acts next, and that AV passes for everyone. After her turn, her gauge refills to 10,000.
+- **A speed change takes effect at once.** The remaining gauge stays the same, so `new AV = old AV × old speed ÷ new speed`. A percentage speed bonus is worked out from base speed.
+- **Advance** and **delay** change the remaining gauge by a percentage of the full 10,000, whatever the unit's speed. An advance cannot take the gauge below 0. A delay can push it above 10,000.
+- **Act immediately** sets the gauge to 0, even for a unit that was delayed. This is different from "advance 100%".
+- A unit whose turn was brought to 0 by an effect acts before others at 0. Other ties go to the player's side first, then to the earlier team slot.
+- An **extra turn** does not use or refill the gauge.
+- [Proposal] Time is counted in **rounds** for reinforcements and "survive" objectives. The first lasts 150 AV and each later one 100 AV.
+- [Proposal] EX techniques are used on the girl's own turn, for now. *Star Rail* lets ultimates interrupt at any time, which the prototype should be used to judge.
+
+What a unit does with her turn [Proposal]:
+
 - On her turn a magical girl can move and use one action, in either order. Some abilities allow extra movement or actions.
 - Enemies show their **intent** (target and affected cells) where possible, so that planning matters.
 - Moves can be undone until something has been revealed or an action has been used.
@@ -187,7 +203,7 @@ Abilities use shapes that make all three axes matter: line, beam, column, plane,
 | HP | Reaching 0 means defeat |
 | Attack / Magic | Strength of physical and magical abilities |
 | Defence / Resistance | Reduces physical and magical damage |
-| Speed | Position in the timeline |
+| Speed | How often she acts (see Turns) |
 | Move | Cells she can fly in a turn |
 | Mana | Spent on abilities, partly regained each turn |
 | EX gauge | Fills through fighting, spent on her **EX technique**, a flashy ultimate with a cut-in |
@@ -244,7 +260,7 @@ Every character needs: ID, name in kanji and romaji, school, year, archetype, fi
 
 ### Naming
 
-No names have been chosen yet for the characters, schools or country. Documents use IDs such as `S1-LEAD` until the user approves names. Do not treat any invented name as canon before then. See Q6.
+School 3 and its five characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
 
 ## 8. Schools and protagonists
 
@@ -289,6 +305,13 @@ Every school is a magical girl training school. Each has its own uniform, its ow
   - **`S3-HERO`, protagonist 3:** the hero.
   - **`S3-LANCER`:** trusts the hero but challenges her way of doing things.
   - **`S3-BRAINS`**, **`S3-BRAWN`** and **`S3-HEART`**.
+- The school is Hiyorizaka High School (日和坂高校). Full sheets are in [characters/](characters/README.md):
+  - Hero: Asumi Koharu, who cannot walk past someone in trouble. Light, all-rounder.
+  - Lancer: Naruse Sae, cool and blunt, who objects to every plan of Koharu's and always prepares a second one. Thunder, single-target attacker.
+  - Brains: Minase Tsugumi, a shy monster researcher who talks at double speed about her subject. Water, weakens and delays enemies.
+  - Brawn: Kumagai Himeka, a tall tomboy who loves frills and wants to be called cute. Flame, protector.
+  - Heart: Yuzuhara Nagomi, a gentle *onee-san* who hides her own injuries. Wind, healer.
+- On the hero and lancer's first mission, the hero went back for a trapped child against orders. The lancer covered her and lost her only form for three months. Their trust and their arguments both come from that day.
 - **Gameplay:** more straightforward and easier to grasp than the other routes, with good tools for recovering from mistakes.
 - **Early game:** the easy route for learning.
 - **Later:** once those options open up and the player has a good few runs behind them, this route has the greatest access to characters from other schools. Its unique function is combining the most unusual teams.
@@ -438,6 +461,9 @@ There are two separate gachas, with separate tickets.
 ### Audio
 
 - Japanese voice lines only.
+- **Agents write the lines, and the user finds the voice acting.** Scripts and recording steps are in [voice/README.md](voice/README.md).
+- **Music is on hold** until the user returns to it.
+- [Proposal] Every line has a permanent ID, and its recording is `assets/voice/<character>/<line ID>.wav`. The game stays silent when a recording is missing.
 - [Proposal] The music is anime-styled: an opening theme, a different battle theme for each school, insert songs for school 4, and uneasy, sparse sound for witches and demons.
 
 ### Technology
@@ -446,6 +472,8 @@ There are two separate gachas, with separate tickets.
 - [Proposal] Godot **4.8** (the stable line as of December 2026). All contributors use the same version.
 - [Proposal] Statically typed **GDScript**. Godot's own documentation still calls C# export to Android [experimental](https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_android.html).
 - [Proposal] The Mobile renderer on all platforms, so the game looks the same everywhere. Fall back to Compatibility if phone testing requires it.
+- [Proposal] Tests use GUT 9.7.1. It was chosen over gdUnit4 because it is smaller, runs from one command and needs no plugin at run time.
+- [Proposal] Images are ordinary Git files, not Git LFS, so art can be replaced through the GitHub website. Layered art sources, 3D models, sound and video use Git LFS.
 - [Proposal] Targets: 60 fps on desktop and at least 30 fps on a mid-range Android phone, landscape orientation.
 
 ### Architecture rules [Proposal]
@@ -464,9 +492,8 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | ID | Question | Working assumption |
 | --- | --- | --- |
 | Q3 | Which three protagonists are available at first? | Protagonists 1, 2 and 3 |
-| Q4 | Do units act one by one on a speed timeline, or does each side move its whole team at once? | Speed timeline |
 | Q5 | Is on-screen text English in fan-subtitle style? Is a Japanese text option wanted too? | English with honorifics, built so Japanese text can be added |
-| Q6 | What are the names of the country, schools and characters? | Use IDs until names are approved |
+| Q6 | What are the names of the country, the schools other than school 3, and their characters? | Use IDs until names are approved |
 | Q7 | Where does magic come from, what do witches want, and how are witches, demons and ghouls related? | Leave unexplained in any writing |
 | Q8 | Is the game free of real-money purchases and fully offline? | Yes to both |
 | Q9 | Does the run end if the protagonist is defeated? | No |
