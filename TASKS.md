@@ -419,10 +419,10 @@ Depends on: none
 
 Schools 1, 2 and 3 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6.
 
-The five sheets and scripts are written and marked [Proposal], with the unit's name, idol colours, a first song idea, and a second option for each of the four undecided idols. Only the user's approval is missing.
+The five sheets and scripts are written. The user likes Yume, Kotori and Hikaru, and asked for Kanata and Akira without traumatic pasts and for Yume's off-screen side to stay likeable. Those changes are made. The new Kanata and Akira, the school's name and the unit's name still need the user's approval.
 
-- [ ] Get the user's decision on the five characters, their names, the school's name and the unit's name, and make the changes they ask for
-- [ ] After approval, remove the [Proposal] marks and second options in `docs/characters/`, and update Concept 7 and 8, Q6 and Q15
+- [ ] Get the user's decision on the new Kanata and Akira, the school's name and the unit's name, and make the changes they ask for
+- [ ] After approval, remove the [Proposal] marks in `docs/characters/`, and update Concept 7 and 8, Q6 and Q15
 - **Done when:** the user has approved all five
 
 ### CHAR-14: Write school 5's character sheets

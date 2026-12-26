@@ -59,6 +59,7 @@ Think around the level of *A Certain Scientific Railgun*. There is plenty of roo
 
 ### Rules for all writing
 
+- The user is not particularly interested in traumatised characters. Do not give characters traumatic pasts as motivation or as a hidden side. Build depth from comedy, obsessions, contradictions, small embarrassments and affection for each other. Danger and dark moments belong to the present story.
 - Use Japanese anime tropes freely. Popular niche tropes have their place too.
 - Nothing may feel localised to western sensibilities or understandings. Do not use English expressions, jokes, memes or references.
 - Any voice lines are in Japanese.
@@ -364,10 +365,10 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **Uniform note:** similar in style to *YuruYuri*. The final design must be original.
 - **`S4-LEAD`, protagonist 4:** a kind, enthusiastic, airheaded girl who has assembled a magical girl idol team, because she believes livestreaming their battles will inspire hope in civilians.
 - **Four more idols** (`S4-B` to `S4-E`).
-- [Proposal] The school is Saion Academy of Arts (彩音芸術学園), and the idol unit is **ハレノチ** (*Harenochi*), from the forecast phrase "cloudy, then sunny". Full sheets are in [characters/](characters/README.md), with a second option for each of the four:
-  - Lead: Harumi Kanata, who sings slightly off key and streams because a voice on the radio once got her through two nights in a shelter. Light, builds stages and gives allies extra actions.
-  - `S4-B`: Aizawa Yume, a retired child actress, sugar on camera and dry off it. Dark, switches between support and attack.
-  - `S4-C`: Mikage Akira, a dazzling prince who is hopeless at daily life, and whose injured ankle ended her ballet until she could fly. Wind, carries allies into position.
+- [Proposal] The school is Saion Academy of Arts (彩音芸術学園), and the idol unit is **ハレノチ** (*Harenochi*), from the forecast phrase "cloudy, then sunny". Full sheets are in [characters/](characters/README.md):
+  - [Proposal] Lead: Harumi Kanata, who sings slightly off key, and started streaming because a battle she broadcast by accident cheered somebody up. Light, builds stages and gives allies extra actions.
+  - `S4-B`: Aizawa Yume, a retired child star, sugar on camera, dry but kind and good company off it. Dark, switches between support and attack.
+  - [Proposal] `S4-C`: Mikage Akira, a dazzling prince who is hopeless at daily life, became a prince by walking into the wrong audition, and never gets lost in the sky. Wind, carries allies into position.
   - `S4-D`: Todoroki Kotori, a tiny Kansai drummer who does all the *tsukkomi* and secretly writes the love songs. Thunder, rhythm and follow-up attacks.
   - `S4-E`: Oshiage Hikaru, an idol otaku who worships her own teammates and cannot believe she is popular. Flame, makes one ally shine.
 - [Proposal] Kanata's floating stages let allies stay in the air without spending mana, and Akira can take off for free.

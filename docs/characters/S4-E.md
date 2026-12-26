@@ -1,4 +1,4 @@
-# S4-E: 押上ひかる (Oshiage Hikaru) [Proposal]
+# S4-E: 押上ひかる (Oshiage Hikaru)
 
 - **School and year:** Saion Academy of Arts, first year, 16
 - **Archetype:** the *genkai* idol otaku who was put on stage beside the idols she worships
@@ -9,7 +9,7 @@
 - **First impression:** hands folded in prayer, tears in her eyes, whispering 「尊い……」 at a teammate who is eating a sandwich.
 - **Her job:** she runs the stream, the camera drone, the lights, the comments and the merchandise, with frightening skill.
 - **Surprising truth:** she is one of the most popular members. She has seen the figures and concluded that they are a system error. She edits herself out of the videos, and the viewers put her back.
-- **Vulnerable moment:** she was not brave enough to speak at school for three years, and watched idols every night to get to the next morning. She is sure that one day the others will notice she does not belong on this side of the stage.
+- **Soft spot:** she is shy with new people, unless somebody asks who her *oshi* is, and then she can talk for three hours. That is how she made her first four friends at Saion. She still thinks of it as the greatest fan event in history.
 - **Likes:** penlights in all colours, front row air, archive footage. **Dislikes:** bad behaviour in the audience, mirrors, the words "you're an idol too".
 
 ## Relationships
@@ -40,10 +40,6 @@ Pronoun 拙者 (*sessha*). Old-school otaku speech: 〜でござる, 〜氏 for 
 - **Role:** supporter, Flame. Pours everything into one ally.
 - **Abilities:** 光刃ヲタ芸 (*Kōjin Otagei*), a whirling penlight dance attack. 推し活 (*Oshikatsu*), chooses one ally as her *oshi*; everything Hikaru does strengthens that ally twice as much. 投げ銭 (*Nagesen*), spends the Cheer gauge to give allies mana.
 - **EX technique:** 限界突破・全員推し (*Genkai Toppa: Zen'in Oshi*). For a time every ally is her *oshi*. Afterwards she is too overwhelmed to act for a turn.
-
-## Second option for this place: the tiny producer
-
-**The strict producer.** A first year who dresses like a company president, carries three phones and a business card case, and has a five-year plan for the group. Falls asleep at nine. Same role: supports one ally at a time, on schedule.
 
 ## Appeal
 

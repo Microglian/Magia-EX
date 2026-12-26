@@ -1,8 +1,8 @@
 id,japanese,reading,english,delivery
 s4_lead_form_1_transform_01,くもりのち？ ハレ！ 晴海かなた、きみの街まで、生中継でお届けしますっ！ ……あ、カメラ、こっち？,晴海＝はるみ、街＝まち、生中継＝なまちゅうけい,"Cloudy, and then? Sunny! Harumi Kanata, broadcasting live, all the way to your town! ...Ah, is the camera over here?","A perfect idol opening, to the wrong side."
 s4_lead_form_1_transform_02,変身っ！ みんな、見えてる〜？,,"Transform! Everyone, can you see me?",Waving with both arms.
-s4_lead_form_1_battle_start_01,ハレノチ生中継、はじまるよっ！ 今日も最後まで、いっしょにいてね！,生中継＝なまちゅうけい、最後＝さいご,"The Harenochi live broadcast is starting! Stay with us to the end today, too!",Sparkling. Speaks to people in shelters.
-s4_lead_form_1_battle_start_02,こわいよね。わたしもこわい。……だから、歌うね。みんなの声が聞こえるまで、ずっと歌うから。,歌う＝うたう、声＝こえ,"It's scary, isn't it? I'm scared, too. ...So I'll sing. I'll keep singing until I can hear your voices.",Slow and simple. No idol voice.
+s4_lead_form_1_battle_start_01,ハレノチ生中継、はじまるよっ！ 今日も最後まで、いっしょにいてね！,生中継＝なまちゅうけい、最後＝さいご,"The Harenochi live broadcast is starting! Stay with us to the end today, too!","Sparkling, straight to the viewers."
+s4_lead_form_1_battle_start_02,こわいよね。わたしもこわい。……だから、歌うね。みんなの声が聞こえるまで、ずっと歌うから。,歌う＝うたう、声＝こえ,"It's scary, isn't it? I'm scared, too. ...So I'll sing. I'll keep singing until I can hear your voices.","Slow, simple and warm. She is there with them."
 s4_lead_form_1_turn_start_01,わたしの番だね、いっくよー！,番＝ばん,"It's my turn, here I go!",Bouncing.
 s4_lead_form_1_turn_start_02,えーっと、次の振り付けは……なんだっけ！,次＝つぎ、振り付け＝ふりつけ,"Umm, the next step of the dance is... what was it!",Cheerful about having forgotten.
 s4_lead_form_1_move_01,雲の上まで、ジャーンプ！,雲＝くも、上＝うえ,"Up above the clouds, ju~mp!",Joyful.
@@ -12,7 +12,7 @@ s4_lead_form_1_skill_1_01,みんな、声ちょうだい！ 晴れやかコー�
 s4_lead_form_1_skill_2_01,ここが、わたしたちの特等席！ みんなのステージ！,特等席＝とくとうせき,This is our very best seat! Minna no Sutēji!,Welcoming everybody up.
 s4_lead_form_1_skill_3_01,もう一回！ もう一回、見たいよね！？ アンコール！,一回＝いっかい,"Once more! You want to see it once more, right?! Ankōru!",Whipping up the crowd.
 s4_lead_form_1_ex_ready_01,コメント、いっぱい来てる……！ 胸が、ぽかぽかする！,胸＝むね,So many comments are coming in! My heart's all warm!,Truly moved.
-s4_lead_form_1_ex_01,聞こえますか！ ひとりじゃないよ！ 朝が来るまで、わたしたちがここにいるよ！,朝＝あさ,"Can you hear me?! You're not alone! Until morning comes, we'll be here!","The voice from the radio, passed on."
+s4_lead_form_1_ex_01,聞こえますかーっ！ 今日もみんなに、とびっきりの晴れ、お届けしますっ！,聞こえ＝きこえ、今日＝きょう、晴れ＝はれ、届け＝とどけ,"Can you hear me?! Today, too, I'm delivering the sunniest of sunshine to you all!","Pure joy, growing with each phrase."
 s4_lead_form_1_ex_02,生中継！ きみの、街までーっ！,生中継＝なまちゅうけい、街＝まち,Namachūkei! Kimi no Machi made!,As far as a voice can go. The last note may wobble.
 s4_lead_form_1_kill_01,ご視聴、ありがとうございましたっ！,視聴＝しちょう,Thank you very much for watching!,"To the monster, with a bow."
 s4_lead_form_1_hit_01,あうっ！,,Au!,Surprised.
@@ -22,7 +22,7 @@ s4_lead_form_1_healed_01,わぁ、元気百倍！ ありがとう！,元気＝�
 s4_lead_form_1_ally_down_01,おつかれさま！ 楽屋で休んでて。アンコールまでには、起きてきてね！,楽屋＝がくや、休んで＝やすんで,Good work! Rest in the dressing room. Be sure to be up in time for the encore!,Warm. She believes it.
 s4_lead_form_1_ally_last_form_01,……配信、止めて。……お願い、あの子を助けて。お願いだから、誰か……！,配信＝はいしん、止めて＝とめて、誰か＝だれか,"...Stop the stream. ...Please, save her. Please, somebody!",She has never once asked for the camera to stop.
 s4_lead_form_1_defeated_01,ごめんね……ここで、いったん、CMです……。,,"I'm sorry... We'll be... right back, after a commercial...",A smile in a fading voice.
-s4_lead_form_1_defeated_last_01,まだ……朝、来てないのに……。歌、とぎれちゃう……。やだ……。,朝＝あさ、歌＝うた,But... it isn't morning yet... The song's going to stop... No...,A six-year-old in the dark.
+s4_lead_form_1_defeated_last_01,まだ……歌い終わって、ないのに……。みんな、待ってるのに……。やだよ……。,歌い終わって＝うたいおわって、待ってる＝まってる,But... I haven't finished singing yet... Everyone's waiting... I don't want this...,Small and bewildered. The sunshine is gone from her voice.
 s4_lead_form_1_revived_01,おまたせっ！ 第二部、はじめますっ！,第二部＝だいにぶ,Thanks for waiting! Now starting part two!,Leaping back on stage.
 s4_lead_form_1_victory_01,やったー！ みんなの応援のおかげだよっ！ せーのっ、くもりのち？ ……ハレ！,応援＝おうえん,"We did it! It's thanks to everyone cheering! Ready, cloudy, and then? ...Sunny!",Leaves a pause for the viewers.
 s4_lead_form_1_victory_02,か、勝ったぁ……。あれ？ マイク入ってる？ 今の「死ぬかと思った」、入っちゃった！？,勝った＝かった、死ぬ＝しぬ,"W-We won... Huh? Is my microphone on? Did that ""I thought we'd die"" just now go out?!","Relief, then panic."
@@ -40,7 +40,7 @@ s4_lead_civilian_home_autumn_01,芸術の秋だね！ 今日はことちゃん�
 s4_lead_civilian_home_winter_01,雪の日のライブってね、拍手の音が、ふかふかするんだよ。手袋してるから！,拍手＝はくしゅ、音＝おと、手袋＝てぶくろ,"At a concert on a snowy day, you know, the clapping sounds fluffy. Because everyone's wearing gloves!",A lovely small discovery.
 s4_lead_civilian_home_touch_01,はいっ、呼ばれましたっ！,呼ばれ＝よばれ,"Yes, you called!",Springs round.
 s4_lead_civilian_home_touch_02,えへへ、このしっぽ、アンテナなの。みんなの声が、届くんだよ！,声＝こえ、届く＝とどく,"Ehehe, this ponytail is an antenna. Everyone's voices reach me through it!",She half believes this.
-s4_lead_civilian_about_self_01,ちっちゃいころ、暗いシェルターでね、ラジオの人が、朝までずーっと歌ってくれたの。へたっぴで……世界でいちばん、うれしい歌だった。,暗い＝くらい、朝＝あさ、世界＝せかい,"When I was little, in a dark shelter, somebody on the radio sang for us all the way until morning. They were terrible at it... and it was the happiest song in the world.",Very quiet. The reason for everything she does.
+s4_lead_civilian_about_self_01,この前ね、カメラ止め忘れて、戦い、ぜんぶ配信しちゃったの！ そしたら「元気出た」って、コメントが来て……これだっ！ って！,前＝まえ、止め＝とめ、忘れて＝わすれて、戦い＝たたかい、配信＝はいしん、元気＝げんき,"You know, once I forgot to stop my camera, and streamed a whole battle! Then a comment came, saying ""This cheered me up""... and I thought, this is it!",A great discovery. No doubts whatsoever.
 s4_lead_civilian_about_b_01,ゆめちゃんね、楽屋だと声が低いの！ かっこいいよね！ どっちのゆめちゃんも、ほんとに優しいんだよっ。,楽屋＝がくや、低い＝ひくい、優しい＝やさしい,Yume-chan's voice is low in the dressing room! Isn't it cool?! Both Yume-chans are really kind.,Reveals the secret without knowing it is one.
 s4_lead_civilian_about_c_01,あきら先輩って、いつもちがう道から来るの。きっと、街の平和を見回ってるんだよ！,先輩＝せんぱい、道＝みち、平和＝へいわ、見回って＝みまわって,Akira-senpai always comes from a different road. I'm sure she's patrolling to keep the peace!,Admiration. Akira was lost.
 s4_lead_civilian_about_d_01,ことちゃんはね、わたしがなにか言うと、ぜったいお返事してくれるの！ 「なんでやねん」って、「大好き」って意味だよね？,返事＝へんじ、大好き＝だいすき、意味＝いみ,"Whenever I say something, Koto-chan always answers me! ""Nande ya nen"" means ""I love you"", right?",Not entirely wrong.
