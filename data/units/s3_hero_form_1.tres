@@ -18,3 +18,4 @@ speed = 104
 ability_ids = PackedStringArray("koharu_strike", "koharu_tomoshibi", "koharu_hidamari", "koharu_kane", "koharu_ex")
 passive_ids = PackedStringArray("koharu_resolve")
 ai_id = "allround"
+take_off_cost = 15

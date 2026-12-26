@@ -148,7 +148,10 @@ func show_mana_cost(unit: BattleUnit, cost: int) -> void:
 
 
 ## The altitude slider, or the button to start flying in its place.
-func show_flight(has_altitude: bool, can_take_off: bool, is_offered: bool) -> void:
+func show_flight(
+	has_altitude: bool, can_take_off: bool, is_offered: bool, take_off_cost: int = 0
+) -> void:
+	_fly.text = tr("UI_FLY").format({"cost": take_off_cost})
 	_altitude_box.visible = has_altitude
 	_fly.visible = is_offered and not has_altitude
 	_fly.disabled = not can_take_off
@@ -347,8 +350,7 @@ func _build_altitude() -> void:
 	_altitude.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	column.add_child(_altitude)
 	_pin(_altitude_box, Vector2(1, 0.5), Vector2(-12, -40))
-	var fly_text: String = tr("UI_FLY").format({"cost": Battle.TAKE_OFF_COST})
-	_pin(_set_up(_fly, fly_text, fly_pressed.emit, Vector2(104, 84)), Vector2(1, 0.5), Vector2(-12, -10))
+	_pin(_set_up(_fly, "", fly_pressed.emit, Vector2(104, 84)), Vector2(1, 0.5), Vector2(-12, -10))
 	for state: String in ["normal", "hover"]:
 		_fly.add_theme_stylebox_override(state, GameTheme.box(Color("ddd0ff"), 14, BattleColors.FLIGHT, 4))
 

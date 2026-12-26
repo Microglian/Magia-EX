@@ -17,3 +17,4 @@ speed = 108
 ability_ids = PackedStringArray("nagomi_breeze", "nagomi_teate", "nagomi_oikaze", "nagomi_okaerinasai", "nagomi_ex")
 passive_ids = PackedStringArray("nagomi_warmth")
 ai_id = "healer"
+take_off_cost = 12

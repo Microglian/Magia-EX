@@ -402,7 +402,7 @@ func _target_cell(other: BattleUnit) -> Vector3i:
 
 func _can_fly_now() -> bool:
 	var unit: BattleUnit = battle.active_unit()
-	return _reach != null and unit.can_fly() and (unit.aloft or unit.mana >= Battle.TAKE_OFF_COST)
+	return _reach != null and unit.can_be_aloft()
 
 
 ## True while the choice on the screen is about flying and not walking.
@@ -489,7 +489,7 @@ func _unit_details(unit: BattleUnit) -> String:
 		"defence": unit.defence(), "resistance": unit.resistance(),
 	}))
 	var footing: String = "INFO_CAN_FLY" if unit.can_fly() else "INFO_GROUNDED"
-	lines.append(tr("INFO_FLYING" if unit.aloft else footing))
+	lines.append(tr("INFO_FLYING" if unit.aloft else footing).format({"cost": unit.data.take_off_cost}))
 	if not unit.data.weak_spot.is_empty():
 		lines.append(tr("INFO_WEAK_SPOT"))
 	for status: BattleUnit.Status in unit.statuses:
@@ -544,7 +544,8 @@ func _refresh() -> void:
 	hud.show_altitude(layer, battle.grid.size.y)
 	var is_cell_aimed: bool = mode == Mode.AIM and ability.aim == AbilityData.Aim.CELL
 	var is_flying: bool = mode == Mode.MOVE and _is_flying_shown()
-	hud.show_flight(is_flying or is_cell_aimed, _can_fly_now(), mode == Mode.MOVE and _reach != null)
+	hud.show_flight(is_flying or is_cell_aimed, _can_fly_now(), mode == Mode.MOVE and _reach != null,
+		unit.data.take_off_cost)
 	if is_flying or is_cell_aimed:
 		_draw_layer_frame()
 	if mode == Mode.MOVE:
@@ -605,7 +606,7 @@ func _move_hint(unit: BattleUnit) -> String:
 	if _reach.needs_flight(picked):
 		var costs: PackedStringArray = []
 		if not unit.aloft:
-			costs.append(tr("HINT_TAKE_OFF").format({"cost": Battle.TAKE_OFF_COST}))
+			costs.append(tr("HINT_TAKE_OFF").format({"cost": unit.data.take_off_cost}))
 		if battle.grid.has_footing(picked):
 			costs.append(tr("HINT_LAND"))
 		else:
