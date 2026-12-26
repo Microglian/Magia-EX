@@ -34,7 +34,9 @@ Read across: the speaker is on the left.
 
 White long-sleeved button-up shirt, beige sleeveless knitted sweater, navy pleated skirt to just above the knee, brown loafers. No tie or ribbon is required, so each girl's choice shows her personality.
 
-## School 1: Hōmeikan Girls' Academy [Proposal]
+## School 1: Hōmeikan Girls' Academy
+
+**Status:** the user has approved Reika, Hana and Utata. Ran and Fumi were rewritten from the user's notes and are a [Proposal] until the user approves the new versions.
 
 **私立鳳鳴館女学院** (*Shiritsu Hōmeikan Jogakuin*), "Hōmeikan" for short. The name means "hall where the phoenix sings". It is an elite private school with a clock tower, a rose garden and a rulebook of 412 articles. Its students top the national written examinations in the laws of magic every year. Their practical results are kept off the school pamphlet.
 
@@ -46,9 +48,9 @@ White long-sleeved button-up shirt, beige sleeveless knitted sweater, navy pleat
 | [S1-D](S1-D.md) | 月夜野うたた, Tsukiyono Utata | 3 | うたた | Water | Sees enemy intentions early, puts enemies to sleep | Pale moon blue |
 | [S1-E](S1-E.md) | 風祭ふみ, Kazamatsuri Fumi | 1 | 自分 (*jibun*) | Wind | Finds weaknesses and scouts ahead | Olive and red |
 
-**What holds them together.** Reika makes the plan, and nobody follows it. But Hana has foreseen it, Utata has dreamed it, Fumi has leaked it, and Ran has broken it exactly where it was weak. The report Reika files afterwards says "All proceeded according to procedure", and is rewritten four times.
+**What holds them together.** Reika makes the plan, and nobody follows it. But Hana has foreseen it, Utata has dreamed it, Fumi has found the part everyone missed, and Ran has broken it exactly where it was weak. The report Reika files afterwards says "All proceeded according to procedure", and is rewritten four times.
 
-**Why Reika stays polite.** A proper lady does not raise her voice, Ran is her senior, and Ran's father paid for the building. So her complaints come out as ever more formal language. The politer she becomes, the closer she is to her limit.
+**Why Reika stays polite.** A proper lady does not raise her voice, Ran is her senior, and Ran's father paid for the building. Ran, for her part, comes to school every morning hoping to be scolded. So her complaints come out as ever more formal language. The politer she becomes, the closer she is to her limit.
 
 ### What they call each other
 

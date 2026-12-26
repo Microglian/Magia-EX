@@ -30,8 +30,8 @@ s1_lead_form_1_gacha_01,鳳鳴館女学院二年、風紀委員長の九重礼�
 s1_lead_form_1_constellation_01,新たな条文が、加わりました。,条文＝じょうぶん、加わりました＝くわわりました,A new article has been added.,Pleased.
 s1_lead_form_1_upgrade_01,日々の積み重ねの成果です。……少しだけ、誇らしいですわ。,積み重ね＝つみかさね、誇らしい＝ほこらしい,This is the result of daily effort. ...I am just a little proud.,Allows herself a small smile.
 s1_lead_civilian_home_first_01,はじめまして。九重礼佳と申します。まずは、こちらの同意書にご署名をお願いいたします。全四十二枚ございます。,同意書＝どういしょ、署名＝しょめい、四十二枚＝よんじゅうにまい,"How do you do. I am Kokonoe Reika. First, please sign this consent form. There are forty-two pages.",Sees nothing strange in this.
-s1_lead_civilian_home_morning_01,おはようございます。始業十五分前。すばらしい心がけですね。,始業＝しぎょう,Good morning. Fifteen minutes before the first bell. An admirable attitude.,Warm approval.
-s1_lead_civilian_home_day_01,昼食は三十回噛んで……会長、ここで湯切りをなさらないでください！,噛んで＝かんで、湯切り＝ゆぎり,"One should chew one's lunch thirty times... President, please do not drain your noodles here!","Teacherly, then a cry."
+s1_lead_civilian_home_morning_01,おはようございます。校門で会長をお待ちして、もう三十分になります。……いえ、楽しみになど、しておりませんけれど。,校門＝こうもん,"Good morning. I have been waiting at the gate for the president for thirty minutes already. ...No, I am not looking forward to it in the least.","Crisp, then a little too quick."
+s1_lead_civilian_home_day_01,昼食は三十回噛んで……会長！ 屋上から、おそうめんが流れてきております！,昼食＝ちゅうしょく、噛んで＝かんで、屋上＝おくじょう,One should chew one's lunch thirty times... President! There is sōmen flowing down from the roof!,"Teacherly, then a cry."
 s1_lead_civilian_home_evening_01,下校時刻です。……あの、今日はもう少しだけ、残っていただけませんか。いえ、書類の件で。,下校時刻＝げこうじこく、書類＝しょるい、件＝けん,"It is time to go home. ...Um, could you stay just a little longer today? No, it is about paperwork.","Lonely, and hiding it badly."
 s1_lead_civilian_home_night_01,夜更かしは、第百二条に……。いえ。眠れない夜くらい、誰にでもございますね。,夜更かし＝よふかし、第百二条＝だいひゃくにじょう,Staying up late is against article 102... No. Everyone has nights when they cannot sleep.,Rule gives way to kindness.
 s1_lead_civilian_home_spring_01,新入生の皆さんに、校則を暗唱して差し上げました。……なぜか、泣かれてしまいました。,暗唱＝あんしょう,"I recited the school rules for the new students. ...For some reason, they cried.",Truly puzzled.
@@ -41,10 +41,10 @@ s1_lead_civilian_home_winter_01,雪合戦は、事前の届け出が……きゃ
 s1_lead_civilian_home_touch_01,ひゃい！？ ……こほん。何かご用でしょうか。,,Hyai?! ...Ahem. May I help you?,"Squeak, then instant recovery."
 s1_lead_civilian_home_touch_02,頭髪検査は、わたくしがする側です……！,頭髪検査＝とうはつけんさ,I am the one who conducts hair inspections!,Flustered protest.
 s1_lead_civilian_about_self_01,規則は、誰かが悲しい思いをしたあとに、生まれるものです。ですから、わたくしは守りたいのです。,,Rules are born after somebody has been made sad. That is why I wish to keep them.,Quiet conviction. The heart of her character.
-s1_lead_civilian_about_president_01,財前会長？ たいへん、個性的で、自由で、独創的で……申し訳ございません、お薬をいただいても？,財前＝ざいぜん、独創的＝どくそうてき、お薬＝おくすり,"President Zaizen? She is most individual, and free, and original... I am sorry, may I take my medicine?",Each compliment costs her something.
+s1_lead_civilian_about_president_01,財前会長？ たいへん、行動的で、独創的で、毎朝新しい違反を……申し訳ございません、お薬をいただいても？,財前＝ざいぜん、独創的＝どくそうてき、違反＝いはん、お薬＝おくすり,"President Zaizen? She is most active, and original, and every morning a new violation... I am sorry, may I take my medicine?",Each compliment costs her something.
 s1_lead_civilian_about_c_01,田中さんの「預言」は、数式に直すと、いつも正しいのです。報告書には、数式だけを書いております。,田中＝たなか、預言＝よげん、数式＝すうしき,"When I turn Tanaka-san's ""prophecies"" into formulas, they are always correct. I write only the formulas in my reports.","Respect, carefully filed."
 s1_lead_civilian_about_d_01,月夜野先輩に校則をお読みすると、必ず眠ってしまわれます。……最後の条まで、聞いていただきたいのですけれど。,月夜野＝つきよの、条＝じょう,"Whenever I read the school rules to Tsukiyono-senpai, she falls asleep. ...I do wish she would hear them to the last article.",A little hurt.
-s1_lead_civilian_about_e_01,風祭さんの記事は、裏付けが丁寧で……ところで、わたくしの写真が千枚あるというのは、本当でしょうか。,風祭＝かざまつり、裏付け＝うらづけ、丁寧＝ていねい、千枚＝せんまい,"Kazamatsuri-san's articles are carefully verified... By the way, is it true that she has a thousand photographs of me?","Praise, then alarm."
+s1_lead_civilian_about_e_01,風祭さんは、決して嘘を書きません。……ただ、「立入禁止」を「入口」とお読みになるのです。どうか、お命を大切に。,風祭＝かざまつり、決して＝けっして、嘘＝うそ、立入禁止＝たちいりきんし、入口＝いりぐち、お命＝おいのち,"Kazamatsuri-san never writes a lie. ...It is only that she reads ""No Entry"" as ""Entrance"". I do beg her to value her life.","Respect, then real worry."
 s1_lead_civilian_run_start_01,点呼を取ります。……四名、行方不明。まだ校門の前なのですが。,点呼＝てんこ、四名＝よんめい、行方不明＝ゆくえふめい,I shall take roll call. ...Four people missing. We are still in front of the school gate.,Flat despair.
 s1_lead_civilian_run_win_01,任務完了です。……皆さんが無事で、本当に、よかった。,無事＝ぶじ,Mission complete. ...I am truly glad that everyone is safe.,The formality slips at the end.
 s1_lead_civilian_run_loss_01,責任は、すべてわたくしに。……次の作戦は、もう書き始めております。,責任＝せきにん,The responsibility is entirely mine. ...I have already begun writing the next plan.,Upright in defeat.

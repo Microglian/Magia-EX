@@ -1,52 +1,52 @@
 id,japanese,reading,english,delivery
-s1_e_form_1_transform_01,号外、号外〜！ 疾風の特報員、風祭ふみ！ 真実を、一面でお届けするっす！,号外＝ごうがい、疾風＝しっぷう、特報員＝とくほういん、風祭＝かざまつり、一面＝いちめん,"Extra, extra! Kazamatsuri Fumi, Special Correspondent of the Gale! Delivering the truth on the front page!",A newspaper seller's call.
+s1_e_form_1_transform_01,号外、号外〜！ 疾風の特報員、風祭ふみ！ 真実は、最後の一行まで、いただくっす！,号外＝ごうがい、疾風＝しっぷう、特報員＝とくほういん、風祭＝かざまつり、一行＝いちぎょう,"Extra, extra! Kazamatsuri Fumi, Special Correspondent of the Gale! I'll be taking the truth, down to its very last line!",A newspaper seller's call. The last phrase is a little too intense.
 s1_e_form_1_transform_02,変身完了、取材開始っす！,取材＝しゅざい,"Transformation complete, coverage starting!",Quick and bright.
 s1_e_form_1_battle_start_01,現場からお伝えするっす！ 敵影、ばっちり確認！,現場＝げんば、敵影＝てきえい,Reporting from the scene! Enemies clearly sighted!,Live broadcast.
-s1_e_form_1_battle_start_02,と、特大スクープっす……！ 生きて帰れたら、の話っすけど……！,特大＝とくだい,"A-A gigantic scoop! That's if we make it home alive, though!","Shaking, camera already raised."
+s1_e_form_1_battle_start_02,あの、お忙しいところ恐縮っす！ ご年齢と、ご出身と、人間を襲う理由を伺っても？,恐縮＝きょうしゅく、出身＝しゅっしん、襲う＝おそう、伺って＝うかがって,"Um, I'm so sorry to bother you when you're busy! May I ask your age, your birthplace and your reason for attacking humans?","Sincere, bright, walking towards it. Zero fear."
 s1_e_form_1_turn_start_01,自分の番っすね、了解っす！,自分＝じぶん、了解＝りょうかい,"My turn, understood!",Salute.
 s1_e_form_1_turn_start_02,シャッターチャンスっす！,,It's a photo opportunity!,Eager.
-s1_e_form_1_move_01,突撃取材っす〜！,突撃＝とつげき、取材＝しゅざい,Charging in for an interview!,Zooming past.
+s1_e_form_1_move_01,もっと近くで見たいっす！,近く＝ちかく,I want to see it from closer up!,Pure appetite.
 s1_e_form_1_attack_01,はい、チーズっ！,,Say cheese!,Flash and wind. A standard Japanese photo call.
 s1_e_form_1_attack_02,もう一枚っ！,一枚＝いちまい,One more shot!,Fast.
 s1_e_form_1_skill_1_01,弱点、いただきっす！ 激写ぁ！,弱点＝じゃくてん、激写＝げきしゃ,I'll be taking that weak point! Gekisha!,Triumphant.
 s1_e_form_1_skill_2_01,号外っす！ 皆さん、狙うなら今っすよ〜！,号外＝ごうがい、皆さん＝みなさん、狙う＝ねらう,"Gōgai! Everyone, now's the time to strike!",Throwing papers into the air.
-s1_e_form_1_skill_3_01,張り込みは、あんぱんと牛乳が基本っす。……しーっ。,張り込み＝はりこみ、牛乳＝ぎゅうにゅう、基本＝きほん,"For a Harikomi, anpan and milk are the basics. ...Shh.",Drops to a whisper.
+s1_e_form_1_skill_3_01,突撃取材っす！ 失礼しまーす、中も見ていいっすか！？,突撃取材＝とつげきしゅざい,"Totsugeki Shuzai! Excuse me, may I look inside, too?!",Straight up to the enemy's face.
 s1_e_form_1_ex_ready_01,輪転機、回ったっす！ いつでも刷れるっすよ！,輪転機＝りんてんき、刷れる＝すれる,The printing press is running! Ready to print any time!,Excited.
-s1_e_form_1_ex_01,証拠よし、裏付けよし、見出しよし！ 言い逃れは、できないっすよ！,証拠＝しょうこ、裏付け＝うらづけ、見出し＝みだし、言い逃れ＝いいのがれ,"Evidence, check. Verification, check. Headline, check! There's no talking your way out of this!",Prosecutor's rhythm.
+s1_e_form_1_ex_01,証言よし、裏付けよし、反対側の言い分よし！ 欠けてるところ、ひとつもなしっす！,証言＝しょうげん、裏付け＝うらづけ、反対側＝はんたいがわ、言い分＝いいぶん、欠けてる＝かけてる,"Testimony, check. Verification, check. The other side's story, check! Not a single piece is missing!","The rhythm of a checklist, ending in ecstasy."
 s1_e_form_1_ex_02,一面トップ！ 大、暴、露ーっ！,一面＝いちめん、暴＝ばく、露＝ろ,Ichimen Toppu! Dai-baku-ro!,Pure exhilaration.
 s1_e_form_1_kill_01,記事、一本いただきっす！,記事＝きじ、一本＝いっぽん,That's one article for me!,Snaps a photo.
-s1_e_form_1_hit_01,わわっ！,,Wawa!,Protects the camera first.
-s1_e_form_1_hit_02,うぐっ……！ か、カメラは、無事っす……！,無事＝ぶじ,Ugh! Th-The camera is safe!,"Hurt, and proud of her priorities."
-s1_e_form_1_low_hp_01,締め切りより、きついっすね……。でも、最後まで見届けるのが、記者っすから……！,締め切り＝しめきり、見届ける＝みとどける、記者＝きしゃ,This is tougher than a deadline... But a reporter sees it through to the end!,"Panting, stubborn."
+s1_e_form_1_hit_01,わ、いいフックっす！ 記録、記録！,記録＝きろく,"Wah, that's a good hook! Note it down, note it down!",Writing while being hit.
+s1_e_form_1_hit_02,うぐっ……！ なるほど、右の爪は、毒なし……っと。,爪＝つめ、毒＝どく,"Ugh! I see, so the right claw... has no poison... noted.","Badly hurt, honestly interested."
+s1_e_form_1_low_hp_01,あれ、ノートが赤いっす。……あ、自分の血っすか。あと一問だけ、いいっすか？,血＝ち、一問＝いちもん,"Huh, my notebook's red. ...Ah, is that my blood? May I ask just one more question?",Cheerful and light-headed. It should worry the listener.
 s1_e_form_1_healed_01,助かったっす！ この恩は記事で返すっす！,恩＝おん,You saved me! I'll repay this with an article!,Bouncing back.
-s1_e_form_1_ally_down_01,先輩！ ……勇姿、ちゃんと撮ってあるっすよ。だから安心して、休んでくださいっす。,勇姿＝ゆうし、撮って＝とって,Senpai! ...I've got your heroic moment on film. So please rest easy.,"Kind, with a catch in her voice."
-s1_e_form_1_ally_last_form_01,カメラなんか、どうでもいい！ あの人、もう変身できないんです！ 早く、早く助けないと！,,"Never mind the camera! She can't transform any more! We have to save her, quickly, quickly!",The っす is gone. She has dropped her camera.
-s1_e_form_1_defeated_01,不覚っす……。続きは……次号に、つづく……っす……。,不覚＝ふかく、次号＝じごう,I was careless... The rest... to be continued... in the next issue...,One last joke.
-s1_e_form_1_defeated_last_01,こんなの……記事に、しないで……。みんな、泣いちゃう、から……。,,Don't... make this an article... Everyone would cry...,No っす. Thinking of her readers.
-s1_e_form_1_revived_01,ふみ、復刊っす！ お待たせしたっす！,復刊＝ふっかん,Fumi is back in print! Sorry for the wait!,Springing up.
-s1_e_form_1_victory_01,速報、我が校の大勝利っす！ 委員長、笑顔くださーい！,速報＝そくほう、大勝利＝だいしょうり、笑顔＝えがお,"Breaking news, a great victory for our school! Iinchō, a smile please!",Click click click.
-s1_e_form_1_victory_02,て、手が震えて、ぜんぶピンボケっす……。,震えて＝ふるえて,"M-My hands are shaking, every photo is out of focus...",Weak laugh.
-s1_e_form_1_gacha_01,鳳鳴館女学院一年、報道部の風祭ふみっす！ 足で稼ぐがモットーっす。で、早速なんすけど、一言もらえるっすか？,鳳鳴館＝ほうめいかん、報道部＝ほうどうぶ、稼ぐ＝かせぐ、早速＝さっそく、一言＝ひとこと,"Kazamatsuri Fumi, first year at Hōmeikan Girls' Academy, press club! My motto is to earn stories on foot. So, right away, could I have a comment?",The introduction turns into an interview.
+s1_e_form_1_ally_down_01,先輩！ ……続きは、自分が全部見ておくっす。起きたら、一から話すっすから。,続き＝つづき、一＝いち,"Senpai! ...I'll watch all the rest for you. When you wake up, I'll tell you everything from the start.",Her way of comforting someone.
+s1_e_form_1_ally_last_form_01,取材なんか、もういい！ あの人、もう変身できないんです！ 早く、早く助けないと！,,"Never mind the story! She can't transform any more! We have to save her, quickly, quickly!","The っす is gone. For the first time, something matters more than the story."
+s1_e_form_1_defeated_01,待って……まだ、結末、見てないっす……。誰か、あとで……詳しく……。,結末＝けつまつ、詳しく＝くわしく,"Wait... I haven't seen the ending yet... Somebody, later... tell me every detail...",Regrets only the missing ending.
+s1_e_form_1_defeated_last_01,あ……これ、こわいって、気持ちなんだ……。メモ、しなきゃ……。手、動かない……。,気持ち＝きもち,Ah... so this feeling is fear... I have to write it down... My hand won't move...,"No っす. Wonder and terror together, very small."
+s1_e_form_1_revived_01,どこまで進んだっすか！？ 自分が寝てた間のこと、一秒ずつお願いするっす！,間＝あいだ、一秒＝いちびょう,"How far did it get?! Tell me what happened while I was out, one second at a time, please!",Sits bolt upright.
+s1_e_form_1_victory_01,勝利の瞬間、撮ったっす！ では委員長、今のお気持ちを、三千字で！,瞬間＝しゅんかん、撮った＝とった、三千字＝さんぜんじ,"I got the moment of victory! Now, Iinchō, how do you feel, in three thousand characters?",Notebook already under Reika's nose.
+s1_e_form_1_victory_02,え、今の、危なかったんすか？ ……みなさん、なんで怒ってるんすか？,危なかった＝あぶなかった、怒って＝おこって,"Eh, was that dangerous just now? ...Everyone, why are you angry?",Truly has no idea.
+s1_e_form_1_gacha_01,鳳鳴館女学院一年、報道部の風祭ふみっす！ 知りたいことがあると、眠れない体質っす。で、質問が百八つあるんすけど。,鳳鳴館＝ほうめいかん、報道部＝ほうどうぶ、風祭＝かざまつり、体質＝たいしつ、百八つ＝ひゃくやっつ,"Kazamatsuri Fumi, first year at Hōmeikan Girls' Academy, press club! I'm the type who can't sleep when there's something I want to know. So, I have one hundred and eight questions.","Too close, not blinking."
 s1_e_form_1_constellation_01,新連載、決定っす！,新連載＝しんれんさい、決定＝けってい,A new serial is confirmed!,Celebrating.
 s1_e_form_1_upgrade_01,部数アップ……じゃなくて、能力アップっす！,部数＝ぶすう、能力＝のうりょく,"Circulation is up... I mean, my abilities are up!",Cheerful slip.
-s1_e_civilian_home_first_01,お、噂の新人さんっすね！ 好きな食べ物、寝る時間、秘密の順でどうぞっす！,噂＝うわさ、新人＝しんじん、順＝じゅん,"Oh, you're the new face I heard about! Favourite food, bedtime and secrets, in that order, please!",Pen ready.
-s1_e_civilian_home_morning_01,朝刊っす！ 今日の一面は「会長、一時間目に登校」っす！,朝刊＝ちょうかん、登校＝とうこう,"Morning edition! Today's front page is ""President Arrives by First Period""!",This is truly major news.
-s1_e_civilian_home_day_01,委員長のため息、今日で千二百四枚目っす。……いや、保存用っすよ？,千二百四枚目＝せんにひゃくよんまいめ、保存用＝ほぞんよう,"Iinchō's sighs: today makes photo number one thousand two hundred and four. ...No, they're for the archive.",Defends herself before anyone accuses her.
-s1_e_civilian_home_evening_01,校了っす〜。……この原稿？ これは、載せないやつっす。誰かが泣く記事は、いらないっすから。,校了＝こうりょう、原稿＝げんこう、載せない＝のせない,The issue is finished~. ...This draft? This one won't be printed. I don't need articles that make someone cry.,"Relief, then quiet principle."
-s1_e_civilian_home_night_01,今、張り込み中っす。購買のメロンパンが消える事件を……あ、会長っすね、犯人。,購買＝こうばい、事件＝じけん、犯人＝はんにん,"I'm on a stakeout. The case of the melon bread vanishing from the school shop... Ah, it's the president. The culprit.",Whisper. Case closed at once.
+s1_e_civilian_home_first_01,あ、噂の人っすね！ 昨日の夕飯、ハンバーグだったっすよね？ なんで知ってるかって？ それより質問いいっすか！,噂＝うわさ、夕飯＝ゆうはん,"Ah, you're the one I've heard about! You had hamburg steak for dinner yesterday, right? How do I know? More importantly, may I ask you some questions?",Friendly. Does not notice that this is alarming.
+s1_e_civilian_home_morning_01,朝刊っす！ 今日の一面は「会長の違反、今朝は靴下の丈」っす！ 委員長、発見まで四秒！,朝刊＝ちょうかん、違反＝いはん、今朝＝けさ、靴下＝くつした、丈＝たけ、四秒＝よんびょう,"Morning edition! Today's front page: ""President's Violation This Morning: Sock Length""! Iinchō spotted it in four seconds!",Sports commentary.
+s1_e_civilian_home_day_01,委員長のため息、千二百四枚目っす！ 原因別に分けると、九割が会長、一割が自分っすね。……自分？,千二百四枚目＝せんにひゃくよんまいめ、原因別＝げんいんべつ、九割＝きゅうわり、一割＝いちわり,"Photo number one thousand two hundred and four of Iinchō sighing! Sorted by cause, ninety per cent is the president and ten per cent is me. ...Me?","Scientific, then surprised."
+s1_e_civilian_home_evening_01,この記事、まだ載せないっす。片方の話しか、聞けてないんで。……半分の本当は、うそっすから。,載せない＝のせない、片方＝かたほう、半分＝はんぶん,This article isn't going in yet. I've only heard one side's story. ...Half a truth is a lie.,The cheer goes flat and serious. Her principle.
+s1_e_civilian_home_night_01,廃病院の前にいるっす！ 立ち入り禁止って書いてあるんで、何かあるのは確実っす！ じゃ、入るっすね！,廃病院＝はいびょういん、立ち入り禁止＝たちいりきんし、確実＝かくじつ,"I'm in front of an abandoned hospital! It says no entry, so there's definitely something here! Okay, I'm going in!",Reporting happily. Somebody should go and fetch her.
 s1_e_civilian_home_spring_01,新入部員、募集中っす！ 現在、部員一名！ 自分っす！,募集中＝ぼしゅうちゅう、一名＝いちめい,"New club members wanted! Current members, one! That's me!",Undaunted.
-s1_e_civilian_home_summer_01,「鳳鳴館七不思議」特集っす！ 夜の校舎、一緒に来てくれるっすよね？ ……ね？,七不思議＝ななふしぎ、特集＝とくしゅう,"A special on ""The Seven Mysteries of Hōmeikan""! You'll come to the school with me at night, won't you? ...Won't you?",Enthusiasm cracking into fear.
+s1_e_civilian_home_summer_01,「鳳鳴館七不思議」、六つまで解いたっす！ 七つ目は、自分の後ろに立ってるらしいっす！ ……楽しみっすね！,七不思議＝ななふしぎ、六つ＝むっつ、解いた＝といた、七つ目＝ななつめ,"I've solved six of ""The Seven Mysteries of Hōmeikan""! Apparently the seventh is standing behind me! ...I can't wait!","Beaming. Does not turn round, to keep the best for last."
 s1_e_civilian_home_autumn_01,食欲の秋、読書の秋、スクープの秋っす！,食欲＝しょくよく、読書＝どくしょ,"Autumn for eating, autumn for reading, autumn for scoops!",Slogan.
 s1_e_civilian_home_winter_01,今年の十大ニュース、九つが会長っす。残りひとつは……へへ、五人で撮った写真っす。,十大＝じゅうだい、九つ＝ここのつ,"This year's top ten news stories: nine are the president. The last one is... hehe, the photo of the five of us.",Comedy softening into affection.
-s1_e_civilian_home_touch_01,取材なら、逆に受けるっすよ！,逆＝ぎゃく,An interview? I'm happy to be the one answering!,Poses at once.
+s1_e_civilian_home_touch_01,はい、なんでも聞いてくださいっす！ 自分も聞くんで！,,"Yes, ask me anything! I'll be asking you, too!","A fair exchange, in her view."
 s1_e_civilian_home_touch_02,帽子はだめっす！ 寝ぐせが、寝ぐせがスクープされるっす！,帽子＝ぼうし,Not my hat! My bed hair will become a scoop!,Holding it down with both hands.
-s1_e_civilian_about_self_01,自分、昔、間違った記事を書いたんです。……だから今は、三回、確かめるんっす。三回っす。,昔＝むかし、確かめる＝たしかめる,"A long time ago, I wrote an article that was wrong. ...So now I check three times. Three times.","The っす drops, and returns as armour."
-s1_e_civilian_about_lead_01,委員長は、自分の鬼編集長っす。赤ペンで真っ赤っすよ。……おかげで、うそのない新聞っす。,鬼編集長＝おにへんしゅうちょう、真っ赤＝まっか,"Iinchō is my demon editor-in-chief. Everything comes back covered in red pen. ...Thanks to her, there are no lies in my paper.","Mock terror, real respect."
-s1_e_civilian_about_president_01,会長、自分をほめたら廃刊って言うんっす。だから見出しは毎回、「会長、またサボる」っす。,廃刊＝はいかん、見出し＝みだし、毎回＝まいかい,"The president says she'll shut us down if I praise her. So the headline is always ""President Skips Again"".","There is praise in it, for those who can read."
-s1_e_civilian_about_c_01,ノクス先輩の連載、人気一位なんっす！ ご実家のことは……取材源の秘匿っす。絶対、言わないっす。,人気＝にんき、一位＝いちい、ご実家＝ごじっか、取材源＝しゅざいげん、秘匿＝ひとく,Nox-senpai's serial is number one in popularity! As for her family home... sources are confidential. I'll never tell.,Fierce loyalty.
-s1_e_civilian_about_d_01,うたた先輩、寝ながら明日のニュースをしゃべるんっすよ！ 足で稼ぐ自分の立場は！？,稼ぐ＝かせぐ、立場＝たちば,"Utata-senpai talks tomorrow's news in her sleep! What about me, who works for it on foot?!",Professional despair.
-s1_e_civilian_run_start_01,密着取材、開始っす！ 題して、「風紀委員長の長い一日」！,密着＝みっちゃく、題して＝だいして,"Close coverage begins! The title is ""The Morals Chief's Long Day""!",Reika can be imagined sighing.
+s1_e_civilian_about_self_01,昔、本当のことを、半分だけ書いたんっす。友達が、転校しました。……だから、残りの半分を知らないままなのは、もう、だめなんです。,昔＝むかし、転校＝てんこう,"A long time ago, I wrote something true, but only half of it. My friend had to change schools. ...So leaving the other half unknown is something I can't do any more.",The っす falls away partway through.
+s1_e_civilian_about_lead_01,委員長は「言わないほうが優しいこともある」って言うんっす。自分は、そうは思わないっす。……でも、委員長の赤ペンは、信用してるっす。,優しい＝やさしい、信用＝しんよう,Iinchō says some things are kinder left unsaid. I don't think so. ...But I trust her red pen.,Disagreement with deep respect.
+s1_e_civilian_about_president_01,会長に襟をつかまれたせいで、あの組の会合、まだ取材できてないんっすよ。……もう一回行くって言ったら、全員に怒られたっす。,襟＝えり、組＝くみ、会合＝かいごう,"Because the president grabbed me by the collar, I still haven't covered that gang's meeting. ...When I said I'd go again, everyone got angry with me.",Lingering professional regret.
+s1_e_civilian_about_c_01,ノクス先輩のご実家、一日で突き止めたっす！ 最初に本人に言って、「書かないで」って頼まれたんで、書かないっす。……本人の気持ちまで入れて、全部っすから。,ご実家＝ごじっか、突き止めた＝つきとめた、本人＝ほんにん、頼まれた＝たのまれた,"I tracked down Nox-senpai's family home in a day! I told her first, and she asked me not to write it, so I won't. ...How the person feels is part of the whole story, too.","Proud, then gently serious."
+s1_e_civilian_about_d_01,うたた先輩、「あした、たいへんだよぉ」で寝ちゃうんっすよ！ 何が！？ どこで！？ 誰が！？ ……気になって三日寝てないっす。,三日＝みっか,"Utata-senpai says ""Tomorrow's going to be terrible~"" and falls asleep! What is?! Where?! For whom?! ...I'm so curious I haven't slept for three days.",Closest she ever comes to despair.
+s1_e_civilian_run_start_01,今日の敵、好きな食べ物がまだ不明なんっす。……直接聞けばいいんすよね！,不明＝ふめい、直接＝ちょくせつ,"We still don't know today's enemy's favourite food. ...I can just ask it directly, right?!",A wonderful idea. It is not.
 s1_e_civilian_run_win_01,任務成功、これは増刷っす！ ……でも、最初の一部は、皆さんに。,増刷＝ぞうさつ、一部＝いちぶ,"Mission success, this calls for a second printing! ...But the first copy goes to all of you.","Bright, then sincere."
-s1_e_civilian_run_loss_01,負けた記事も、ちゃんと書くっす。……次に勝ったとき、並べて載せるために。,並べて＝ならべて、載せる＝のせる,"I'll properly write up our defeat, too. ...So I can print it beside the next victory.","Wiping her eyes, still writing."
-s1_e_civilian_camp_01,あんぱん、どうぞっす。張り込みの夜は、分け合うのが決まりっすから。,分け合う＝わけあう、決まり＝きまり,"Here, have an anpan. On stakeout nights, sharing is the rule.",Cosy.
-s1_e_civilian_memory_01,永久保存版っすね！ ……自分も、忘れられたくないんで。うれしいっす。,永久保存版＝えいきゅうほぞんばん,A permanent collector's edition! ...I don't want to be forgotten either. So I'm happy.,"A small, honest voice at the end."
+s1_e_civilian_run_loss_01,負けた理由、まだ半分しかわからないっす。……残りも、必ず見つけます。絶対に。,理由＝りゆう、必ず＝かならず,"I only know half the reason we lost. ...I'll find the rest, too. Without fail.",Cheer gone. The っす drops at the end.
+s1_e_civilian_camp_01,みなさん寝ててくださいっす。自分、さっきの足跡がどこに続くか、ちょっと見て……わ、襟はだめっす、襟は！,足跡＝あしあと、襟＝えり,"Everyone, please get some sleep. I'll just go and see where those footprints from earlier lead... Wah, not the collar, not the collar!","Setting off, then dragged back."
+s1_e_civilian_memory_01,自分のこと、覚えててくれるんすか？ じゃあ、全部でお願いするっす。いいところだけじゃなくて、全部。,覚えてて＝おぼえてて、全部＝ぜんぶ,"You're going to remember me? Then please make it all of me. Not only the good parts, all of it.","Smiling, very sincere."
