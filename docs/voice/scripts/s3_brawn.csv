@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s3_brawn_form_1_transform_01,燃えろ、あたしの乙女心！ 日和坂の熊谷ひめか、守りは任せろ！,乙女心＝おとめごころ,"Burn, my maiden's heart! Kumagai Himeka of Hiyorizaka. Leave the defence to me!","Loud and proud. She means ""maiden's heart"" sincerely."
+s3_brawn_form_1_transform_02,変身！ ……へへっ、やっぱこのフリル、最高だな！,最高＝さいこう,"Transform! ...Hehe, these frills really are the best!","Heroic, then giddy."
+s3_brawn_form_1_battle_start_01,よっしゃ、暴れるぞ！ みんな、あたしの後ろにいろ！,暴れる＝あばれる,"All right, let's go wild! Everyone, stay behind me!",Roaring.
+s3_brawn_form_1_battle_start_02,でっけえな……。上等だ。一歩も通さねえ！,上等＝じょうとう、一歩＝いっぽ,You're a big one... Good. You won't get one step past!,"Low, then fierce."
+s3_brawn_form_1_turn_start_01,おう、あたしの出番だな！,出番＝でばん,"Oh, I'm up!",Hearty.
+s3_brawn_form_1_turn_start_02,さあて、どいつからだ？,,"Now then, who's first?",Grinning.
+s3_brawn_form_1_move_01,どいたどいたー！,,"Out of the way, out of the way!",Charging.
+s3_brawn_form_1_attack_01,おらっ！,,Ora!,Punch.
+s3_brawn_form_1_attack_02,どりゃあ！,,Dorya!,Heavier punch.
+s3_brawn_form_1_skill_1_01,ぶっ飛べ！ 爆炎、正拳！,爆炎＝ばくえん、正拳＝せいけん,Fly! Bakuen Seiken!,Karate-style shout on the last word.
+s3_brawn_form_1_skill_2_01,仁王立ちだ！ 殴るなら、あたしにしな！,仁王立ち＝におうだち、殴る＝なぐる,"Niōdachi! If you're going to hit someone, hit me!","Feet planted, immovable."
+s3_brawn_form_1_skill_3_01,高いとこ、連れてってやるよ！ 打ち上げ花火ぃ！,打ち上げ花火＝うちあげはなび,I'll take you somewhere high! Uchiage Hanabi!,Festival spirit.
+s3_brawn_form_1_ex_ready_01,きたきたきたぁ！ 全開でいくぜ！,全開＝ぜんかい,Here it comes! I'm going all out!,Fired up.
+s3_brawn_form_1_ex_01,強くて、かわいい！ 両方あたしだ、文句あるかぁ！,両方＝りょうほう、文句＝もんく,"Strong and cute! I'm both, got a problem with that?!",The heart of her character. No embarrassment at all.
+s3_brawn_form_1_ex_02,紅蓮！ 百花、繚乱ーっ！,紅蓮＝ぐれん、百花＝ひゃっか、繚乱＝りょうらん,Guren! Hyakka Ryōran!,Full-power roar.
+s3_brawn_form_1_kill_01,いっちょ上がり！,上がり＝あがり,One down!,Dusting off her hands.
+s3_brawn_form_1_hit_01,いってぇ！,,Ow!,More annoyed than hurt.
+s3_brawn_form_1_hit_02,ぐああっ！ ……軽い、軽い！,軽い＝かるい,"Guaah! ...Light, too light!",Bluffing through real pain.
+s3_brawn_form_1_low_hp_01,はぁ、はぁ……まだだ。あたしが倒れたら、後ろに通っちまうだろ……！,倒れたら＝たおれたら,"Haa, haa... Not yet. If I fall, they'll get through to the others!",Worn down but immovable.
+s3_brawn_form_1_healed_01,おお、生き返るー！ サンキューな！,生き返る＝いきかえる,"Ooh, that brings me back to life! Thanks!",Like sinking into a hot bath.
+s3_brawn_form_1_ally_down_01,おい、しっかりしろ！ ……あとであたしが担いで帰る。それまで休んでろ。,担いで＝かついで,"Hey, stay with me! ...I'll carry you home later. Rest until then.",Gruff kindness.
+s3_brawn_form_1_ally_last_form_01,変身が、もうねえのか！？ くそっ、全員集まれ！ あいつを囲んで守るぞ！,全員＝ぜんいん、囲んで＝かこんで,"She's got no transformation left?! Damn it, gather round, everyone! We'll shield her on all sides!","Alarm, then instant command."
+s3_brawn_form_1_defeated_01,わりぃ……服、破けちまった……。せっかく、かわいかったのに……。,服＝ふく、破けちまった＝やぶけちまった,"Sorry... My outfit got torn... And it was so cute, too...",A weak joke that is half true.
+s3_brawn_form_1_defeated_last_01,守れなかった……。ごめん……ごめんな……。,守れなかった＝まもれなかった,I couldn't protect you... Sorry... I'm so sorry...,"Crying quietly, all the boyishness gone."
+s3_brawn_form_1_revived_01,おっしゃあ、復活！ さっきの奴、どこ行った！？,復活＝ふっかつ、奴＝やつ,"All right, I'm back! Where did that one from before go?!",Comic fury.
+s3_brawn_form_1_victory_01,大勝利！ よーし、パフェ食いに行くぞ、パフェ！,大勝利＝だいしょうり、食い＝くい,"A great victory! Right, we're going for parfait, parfait!",Triumphant.
+s3_brawn_form_1_victory_02,あっぶねえ……。へへ、でも誰も通さなかったぜ。,,"That was close... Hehe, but nobody got past me.",Exhausted satisfaction.
+s3_brawn_form_1_gacha_01,日和坂高校二年、熊谷ひめか！ クマでいいぜ。……ひ、ひめでも、いいけど。,,"Kumagai Himeka, second year at Hiyorizaka High! Kuma is fine. ...H-Hime is fine, too, though.","Booming, then suddenly tiny."
+s3_brawn_form_1_constellation_01,おおっ、フリルが一段増えた！？ ……え、増えてない？ 気のせいか。,一段＝いちだん、増えた＝ふえた,"Ooh, did I get another layer of frills?! ...Eh, I didn't? Must be my imagination.","Hope, then a slump."
+s3_brawn_form_1_upgrade_01,力がみなぎるぜ！ もっと重いもんも守れそうだ！,重い＝おもい,I'm overflowing with power! I could protect something even heavier!,Flexing.
+s3_brawn_civilian_home_first_01,おう、あたしは熊谷ひめか！ 重いもんがあったら言えよ、運んでやるから！,運んで＝はこんで,"Hey, I'm Kumagai Himeka! If you've got anything heavy, tell me. I'll carry it!",Friendly handshake.
+s3_brawn_civilian_home_morning_01,おっはよー！ 朝飯食ったか？ 食ってない！？ だめだろ、それは！,朝飯＝あさめし、食った＝くった,Morning! Did you eat breakfast? You didn't?! That's no good!,Loud concern.
+s3_brawn_civilian_home_day_01,助っ人、三件終わらせてきた！ 次はバレー部だな。,助っ人＝すけっと、三件＝さんけん,I've finished helping out at three clubs! Next is volleyball.,Not tired at all.
+s3_brawn_civilian_home_evening_01,手芸部？ あ、ああ、その、忘れ物を届けに行っただけだって！,手芸部＝しゅげいぶ、忘れ物＝わすれもの、届け＝とどけ,"The handicraft club? Ah, well, I was just returning something someone left behind!",Terrible liar.
+s3_brawn_civilian_home_night_01,まだ起きてんのか。……あたし？ あ、あと一段、レース編んだら寝る。,編んだら＝あんだら,You're still up? ...Me? I-I'll sleep once I've crocheted one more row of lace.,"Caught, then softly content."
+s3_brawn_civilian_home_spring_01,新しいワンピース、作ったんだ。……に、似合うか？ 笑うなよ！？,似合う＝にあう、笑うな＝わらうな,"I made a new dress. ...D-Does it suit me? Don't laugh, okay?!",Vulnerable. Her high voice.
+s3_brawn_civilian_home_summer_01,夏だ！ 海だ！ スイカ割りだ！ 棒なんかいらねえ、拳でいくぜ！,棒＝ぼう、拳＝こぶし,"It's summer! It's the sea! It's watermelon splitting! I don't need a stick, I'll use my fist!",Unstoppable.
+s3_brawn_civilian_home_autumn_01,体育祭、赤組で出るぞ！ 騎馬戦は……あたしが馬か。そうだよな……姫、やりたかったな。,体育祭＝たいいくさい、赤組＝あかぐみ、騎馬戦＝きばせん、姫＝ひめ,"I'm on the red team for the sports festival! In the cavalry battle... I'm the horse, huh. Of course... I wanted to be the princess.",Energy drains to a murmur.
+s3_brawn_civilian_home_winter_01,マフラー編んだから、やる。……余っただけだからな！ 色とか、選んでないからな！,余った＝あまった、選んで＝えらんで,"I knitted a scarf, so have it. ...It was just left over! I didn't choose the colour or anything!",She chose the colour very carefully.
+s3_brawn_civilian_home_touch_01,お、なんだ？ 腕相撲か？,腕相撲＝うでずもう,"Oh, what is it? Arm wrestling?",Eager.
+s3_brawn_civilian_home_touch_02,あ、頭なでんな！ ……や、やめろとは、言ってねえ。,頭＝あたま,D-Don't pat my head! ...I-I didn't say stop.,"Flustered, high-pitched, then muttering."
+s3_brawn_civilian_about_self_01,かっこいいって言われるの、嬉しいよ。ほんとに。……ただ、たまには、もう一個のほうも聞きたいなって。,嬉しい＝うれしい、一個＝いっこ,"I'm happy when people call me cool. Really. ...It's just, once in a while, I'd like to hear the other one, too.","Soft, laughing it off."
+s3_brawn_civilian_about_hero_01,あいつだけなんだよ。最初から「ひめちゃん」って呼んだの。……一生守るって決めたね、あのとき。,最初＝さいしょ、一生＝いっしょう,"She's the only one. She called me ""Hime-chan"" from the very start. ...I decided right then to protect her for life.","Tender, a little shy."
+s3_brawn_civilian_about_lancer_01,冴とは四十八勝四十八敗だ。次勝ったら、猫カフェおごらせる。あいつ、絶対喜ぶぞ。,四十八勝四十八敗＝よんじゅうはっしょうよんじゅうはっぱい、喜ぶ＝よろこぶ,"Sae and I are at 48 wins and 48 losses. When I win next time, she's paying for a cat café. She'll love it.",Scheming on a friend's behalf.
+s3_brawn_civilian_about_brains_01,つぐみは軽いなあ。ちゃんと食ってんのか？ でも、いざって時は、あたしより根性あるぜ。,時＝とき、根性＝こんじょう,"Tsugumi's so light. Is she eating properly? But when it counts, she has more konjō than me.",Big-sisterly.
+s3_brawn_civilian_about_heart_01,なごみ先輩、会うたびに「かわいい」って言うんだよ。……う、嬉しくねえし！ 毎日会いに行ってるけど！,毎日＝まいにち,"Nagomi-senpai calls me ""cute"" every time we meet. ...I-I'm not happy about it! I do go to see her every day, though!",Denial that collapses.
+s3_brawn_civilian_run_start_01,出発だ！ 荷物は全部あたしが持つ！,荷物＝にもつ,We're off! I'll carry all the bags!,Marching out.
+s3_brawn_civilian_run_win_01,任務完了！ 全員無事！ それが一番だ！,無事＝ぶじ、一番＝いちばん,Mission complete! Everyone's safe! That's what matters most!,Pure joy.
+s3_brawn_civilian_run_loss_01,くっそぉ……！ 特訓だ、特訓！ 次は絶対、全部守る！,特訓＝とっくん,"Damn it! Special training, special training! Next time I'll protect everything!",Frustrated tears turned into energy.
+s3_brawn_civilian_camp_01,ほら、破れたとこ貸せよ。縫ってやる。……すぐ終わるからな。,破れた＝やぶれた、貸せ＝かせ、縫って＝ぬって,"Here, give me that torn part. I'll sew it. ...It won't take long.",Her sewing voice: gentle.
+s3_brawn_civilian_memory_01,覚えててくれんのか？ じゃあ、いちばんかわいく撮ってくれよな！,覚えて＝おぼえて、撮って＝とって,You're going to remember me? Then make sure you get my cutest side!,"Bright, only a little embarrassed."

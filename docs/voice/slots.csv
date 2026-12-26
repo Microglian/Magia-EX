@@ -1,0 +1,48 @@
+slot,form,situation
+transform_01,magical,"Full transformation scene, when a unit is first deployed in a run"
+transform_02,magical,Short transformation in later battles
+battle_start_01,magical,An ordinary battle begins
+battle_start_02,magical,A battle against a boss or other powerful enemy begins
+turn_start_01,magical,Her turn begins
+turn_start_02,magical,"Her turn begins, second version"
+move_01,magical,She flies to another cell
+attack_01,magical,Basic attack
+attack_02,magical,"Basic attack, second version"
+skill_1_01,magical,She uses her first ability
+skill_2_01,magical,She uses her second ability
+skill_3_01,magical,She uses her third ability
+ex_ready_01,magical,Her EX gauge becomes full
+ex_01,magical,"EX technique cut-in, words before the attack"
+ex_02,magical,"EX technique, the name of the attack as it lands"
+kill_01,magical,She defeats an enemy
+hit_01,magical,She takes light damage
+hit_02,magical,She takes heavy damage
+low_hp_01,magical,Her turn begins with very low HP
+healed_01,magical,An ally heals her
+ally_down_01,magical,An ally is defeated but still has other forms. A concern and not a terror
+ally_last_form_01,magical,An ally loses her last form and is now a defenceless civilian at real risk of death
+defeated_01,magical,She is defeated but still has other forms
+defeated_last_01,magical,She is defeated and has no forms left. She may die if nobody protects her
+revived_01,magical,She is revived during a run
+victory_01,magical,The battle is won
+victory_02,magical,The battle is won narrowly
+gacha_01,magical,She is drawn from the gacha and introduces herself
+constellation_01,magical,A constellation is unlocked
+upgrade_01,magical,She is upgraded between runs
+home_first_01,civilian,First meeting on the home screen or in the collection
+home_morning_01,civilian,Greeting in the morning
+home_day_01,civilian,Greeting around midday
+home_evening_01,civilian,Greeting in the evening
+home_night_01,civilian,Greeting late at night
+home_spring_01,civilian,Spring
+home_summer_01,civilian,Summer
+home_autumn_01,civilian,Autumn
+home_winter_01,civilian,Winter
+home_touch_01,civilian,The player taps her on the home screen
+home_touch_02,civilian,The player taps her head
+about_self_01,civilian,She talks about herself
+run_start_01,civilian,A run begins
+run_win_01,civilian,A run is won
+run_loss_01,civilian,A run is lost
+camp_01,civilian,The team rests at a camp
+memory_01,civilian,The player saves her to memory after a won run

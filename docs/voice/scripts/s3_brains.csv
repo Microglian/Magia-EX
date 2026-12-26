@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s3_brains_form_1_transform_01,み、水面に映る、すべての真実を……！ 水無瀬つぐみ、観測を、開始します！,水面＝みなも、映る＝うつる、観測＝かんそく,"A-All truth reflected on the water! Minase Tsugumi, beginning observation!",Nervous start. Finds her courage by the last word.
+s3_brains_form_1_transform_02,へ、変身します……！,,I-I'm transforming!,Shy but determined.
+s3_brains_form_1_battle_start_01,えっと、敵の配置、記録しました。い、いつでもどうぞ！,配置＝はいち,"Um, I've recorded the enemy positions. R-Ready when you are!",Anxious to be useful.
+s3_brains_form_1_battle_start_02,うそ……文献でしか見たことない個体です！ こわい、けど、すごい……！,文献＝ぶんけん、個体＝こたい,"No way... I've only ever seen this specimen in the literature! It's scary, but amazing!",Terror and an otaku's joy at once.
+s3_brains_form_1_turn_start_01,計算、終わってます。,,My calculations are done.,Quiet pride.
+s3_brains_form_1_turn_start_02,ボ、ボクの番ですか！？,,I-It's my turn?!,Jumps.
+s3_brains_form_1_move_01,う、浮いてます……下は見ない、下は見ない……。,浮いて＝ういて,"I-I'm floating... Don't look down, don't look down...",Muttered to herself.
+s3_brains_form_1_attack_01,えいっ、です！,,Ei! ...desu!,Awkward effort.
+s3_brains_form_1_attack_02,あ、当たって！,,P-Please hit!,Eyes shut.
+s3_brains_form_1_skill_1_01,映して、水鏡。弱点は……そこです！,水鏡＝みずかがみ,"Reflect, Mizukagami. The weak point is... there!",Focused. No stammer when she is analysing.
+s3_brains_form_1_skill_2_01,閉じて、水牢！ しばらく、動かないでください！,水牢＝すいろう,"Close, Suirō! Please don't move for a while!",Polite even to monsters.
+s3_brains_form_1_skill_3_01,見えなければ、狙えません。霧隠れ！,狙えません＝ねらえません、霧隠れ＝きりがくれ,What can't be seen can't be targeted. Kirigakure!,"Logical, calm."
+s3_brains_form_1_ex_ready_01,必要なデータ、全部そろいました……！,,I have all the data I need!,Trembling with excitement.
+s3_brains_form_1_ex_01,体長、質量、魔力分布、弱点部位、全部、全部見えてます！ だから、もう、こわくない！,質量＝しつりょう、魔力分布＝まりょくぶんぷ、部位＝ぶい,"Length, mass, magic distribution, weak points: I can see everything, everything! So I'm not scared any more!",The list at double speed. The last phrase slow and strong.
+s3_brains_form_1_ex_02,全観測、完了！ 大、瀑、布ーっ！,全観測＝ぜんかんそく、瀑＝ばく,"Zen Kansoku, complete! Dai-baku-fu!",The loudest she has ever been. Voice may crack.
+s3_brains_form_1_kill_01,た、倒せました……！ 標本、少しだけ採ってもいいですか？,標本＝ひょうほん、採って＝とって,W-We beat it! May I take just a small sample?,"Relief, then sparkling eyes."
+s3_brains_form_1_hit_01,ひゃうっ！,,Hyau!,Tiny squeak.
+s3_brains_form_1_hit_02,うあっ……！ い、痛いの、記録……しなきゃ……。,,Uah! The p-pain... I have to... record it...,Dazed.
+s3_brains_form_1_low_hp_01,せ、生存確率が……。言いません。言ったら、本当になっちゃうから……。,生存確率＝せいぞんかくりつ,"O-Our survival probability is... I won't say it. If I say it, it will come true...",Frightened whisper.
+s3_brains_form_1_healed_01,あ、ありがとうございます……。回復量も、ばっちり記録しました。,回復量＝かいふくりょう,"Th-Thank you very much... I've recorded the amount healed, too.","Grateful, then practical."
+s3_brains_form_1_ally_down_01,せ、先輩っ！ ……だいじょうぶ、少し休めば治る傷です。だから、今は前を……！,治る＝なおる、傷＝きず,"S-Senpai! ...It's all right, that wound will heal with some rest. So for now, eyes forward!",Calms herself with facts.
+s3_brains_form_1_ally_last_form_01,残り形態、ゼロ……？ だめ、だめです、死んじゃいます！ 誰か、早くあの人をっ！,残り形態＝のこりけいたい,"Forms remaining, zero...? No, no, she'll die! Somebody, get her away, quickly!",Panic. Every statistic she knows is in her head.
+s3_brains_form_1_defeated_01,データは、ノートに……。あとは、お願い、します……。,,The data is... in my notebook... Please... take care of the rest...,"Faint, dutiful."
+s3_brains_form_1_defeated_last_01,お守り、九つも持ってたのに……。やだ……こわいよ……。,お守り＝おまもり、九つ＝ここのつ,I even had nine charms with me... No... I'm scared...,Drops all polite speech. Childlike.
+s3_brains_form_1_revived_01,い、生きてます……！ 再計算、します！,再計算＝さいけいさん,I-I'm alive! Recalculating!,Amazed.
+s3_brains_form_1_victory_01,か、勝ちました！ 予測より三十二秒も早いです！,三十二秒＝さんじゅうにびょう,W-We won! Thirty-two seconds faster than predicted!,Thrilled.
+s3_brains_form_1_victory_02,し、心臓が、もちません……。今日の運勢、最下位だったんです……。,心臓＝しんぞう、運勢＝うんせい、最下位＝さいかい,M-My heart can't take this... My horoscope was in last place today...,Collapsing in relief.
+s3_brains_form_1_gacha_01,日和坂高校一年、水無瀬つぐみです。魔物のことなら、その、三時間くらい話せます……。あ、短くもできます！,魔物＝まもの,"I'm Minase Tsugumi, first year at Hiyorizaka High. If it's about monsters, um, I can talk for about three hours... Ah, I can keep it short, too!","Whispered introduction, then a hurried correction."
+s3_brains_form_1_constellation_01,新しい項目が、増えました……！,項目＝こうもく,A new entry has been added!,Quiet delight.
+s3_brains_form_1_upgrade_01,数値が全部、上がってます！ グラフにしてもいいですか！？,数値＝すうち,All my values have gone up! May I make a graph?!,Fast and happy.
+s3_brains_civilian_home_first_01,あ、あの……水無瀬つぐみ、です。水が無い瀬って書くのに、属性は水、です……。い、以上です。,瀬＝せ、属性＝ぞくせい,"U-Um... I'm Minase Tsugumi. It's written as shallows without water, but my element is Water... Th-That's all.",A prepared joke that she loses faith in.
+s3_brains_civilian_home_morning_01,おはようございます。今日のラッキーアイテムは……ち、ちくわ！？,,Good morning. Today's lucky item is... ch-chikuwa?!,"Reads it out solemnly, then alarm."
+s3_brains_civilian_home_day_01,あ、ここ、ボクの席……い、いえ！ 半分どうぞ。,席＝せき,"Ah, that's my seat... N-No! Please, have half.",Shy offer.
+s3_brains_civilian_home_evening_01,図書室、もう閉まっちゃいました。……あの、もう少しだけ、お話しても、いいですか？,図書室＝としょしつ,"The library has closed already. ...Um, may I talk with you just a little longer?",Hopeful.
+s3_brains_civilian_home_night_01,夜行性の魔物について知りたいですか？ ……あ、寝る時間ですよね。すみません。,夜行性＝やこうせい,"Would you like to know about nocturnal monsters? ...Ah, it's bedtime, isn't it? I'm sorry.","Lights up, then shrinks."
+s3_brains_civilian_home_spring_01,クラス替え、終わりました……。自己紹介で魔物の話をして、しーんってなりました……。,クラス替え＝くらすがえ、自己紹介＝じこしょうかい,"The new classes have started... I talked about monsters in my self-introduction, and everyone went silent...",Hollow. Comedy.
+s3_brains_civilian_home_summer_01,海、ですか？ 海棲型の魔物が出るなら、行きます！,海棲型＝かいせいがた,"The sea? If there are marine-type monsters, I'll go!",Has missed the point.
+s3_brains_civilian_home_autumn_01,文化祭で、魔物の展示をするんです。……お客さん、来てくれるでしょうか。,文化祭＝ぶんかさい、展示＝てんじ,I'm doing a monster exhibition for the bunkasai. ...Do you think any visitors will come?,Nervous hope.
+s3_brains_civilian_home_winter_01,こたつは、危険です。論文によると……すぅ……。,論文＝ろんぶん,The kotatsu is dangerous. According to the research... suu...,Falls asleep in the middle.
+s3_brains_civilian_home_touch_01,ひゃっ！？ な、なんでしょうか……！,,Hya?! Wh-What is it?!,Startled.
+s3_brains_civilian_home_touch_02,め、眼鏡はだめです！ 何も見えなくなります……どこですか、そこですか？,眼鏡＝めがね,N-Not my glasses! I can't see anything... Where are you? There?,Fumbling about.
+s3_brains_civilian_about_self_01,名前がわからないものって、こわいです。だからボク、全部に名前をつけたいんです。,,Things without names are scary. So I want to give everything a name.,Calm. No stammer.
+s3_brains_civilian_about_hero_01,こはる先輩は、ボクの話を最後まで聞いて、「もっと」って言ってくれたんです。……そんな人、初めてでした。,最後＝さいご、初めて＝はじめて,"Koharu-senpai listened to me right to the end, and said ""more"". ...Nobody had ever done that.",Treasured memory.
+s3_brains_civilian_about_lancer_01,冴先輩、こわい人だと思ってました。でも、校舎裏で猫に「にゃあ」って……あ、これ、秘密です！,校舎裏＝こうしゃうら、秘密＝ひみつ,"I thought Sae-senpai was scary. But behind the school, she said ""nyaa"" to a cat... Ah, that's a secret!",Too late.
+s3_brains_civilian_about_brawn_01,ひめか先輩の小脇、意外と安定するんです。揺れも少ないですし。,小脇＝こわき、安定＝あんてい、揺れ＝ゆれ,"It's surprisingly stable under Himeka-senpai's arm. There's not much shaking, either.",A serious review of being carried.
+s3_brains_civilian_about_heart_01,なごみ先輩のおにぎり、具が書いてあるんです。未知のものが入ってないって、大事です。,具＝ぐ、未知＝みち,Nagomi-senpai's rice balls have the filling written on them. It's important that nothing unknown is inside.,Deeply moved.
+s3_brains_civilian_run_start_01,お守り、九つ、よし。ノート、よし。心の準備……ま、まだです！,九つ＝ここのつ,"Nine charms, check. Notebook, check. Emotional preparation... n-not yet!","Checklist, then panic."
+s3_brains_civilian_run_win_01,任務、成功です！ この記録、一生の宝物にします！,一生＝いっしょう、宝物＝たからもの,The mission is a success! I'll treasure this record all my life!,Overflowing.
+s3_brains_civilian_run_loss_01,ボクが、もっと早く気づいていれば……。……いえ。次は、気づきます。絶対に。,,"If only I had noticed sooner... No. Next time, I will notice. Without fail.","Tears, then resolve."
+s3_brains_civilian_camp_01,あのグール、関節の数がですね、通常より二つ多くて、つまり歩行の起源が……す、すみません、しゃべりすぎました。,関節＝かんせつ、起源＝きげん,"That ghoul, you see, had two more joints than normal, which means the origin of its gait... I-I'm sorry, I talked too much.","One breath, very fast. Long pause before the apology."
+s3_brains_civilian_memory_01,ボクの記録、残してくれるんですか……？ う、うれしいです。大事に、してください。,,You're going to keep my record? I-I'm happy. Please take good care of it.,"Moved, near tears."
