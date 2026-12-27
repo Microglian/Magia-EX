@@ -17,3 +17,12 @@ enum Kind { BATTLE, ELITE, RESCUE, BOSS }
 @export var map_id: String = ""
 ## Rescue only: how many people need protection.
 @export var civilians: int = 0
+
+@export_group("Tutorial")
+## Only for the tutorial, so it appears in no area.
+@export var is_tutorial: bool = false
+## Percent added to the usual strength of the enemies.
+@export var enemy_hp_change: int = 0
+@export var enemy_attack_change: int = 0
+## Every magical girl starts with at least this much EX.
+@export var start_ex: int = 0

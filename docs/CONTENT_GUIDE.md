@@ -35,7 +35,7 @@ She waves until they turn the corner.
 
 | Word | Meaning |
 | --- | --- |
-| `kind` | `event` (the default), `camp` for talks at a camp, or `join` where soldiers offer to help |
+| `kind` | `event` (the default), `camp` for talks at a camp, `join` where soldiers offer to help, or `tutorial` |
 | `areas` | The areas it can appear in, from 1 to 3. Without it, all of them |
 | `needs` | Characters who must be able to fight |
 | `leads` | Protagonists whose runs it belongs to |
@@ -66,6 +66,39 @@ She waves until they turn the corner.
 Who: `all`, `lead`, `weakest`, `target` (the player chooses) or a character ID. Most stats are raised in percent. `move`, `max_mana`, `mana_regen`, `take_off_cost`, `start_ex` and `start_shield` are raised by the number itself.
 
 The game writes the description of each result by itself, and shows it before the player chooses.
+
+## The tutorial run
+
+`data/tutorials/first_run.txt` holds the whole tutorial: the team, the route, the fixed rewards and pulls, and every step that is explained. Its battles are encounters with `is_tutorial` on, on maps made by hand, and its scene is an event of the kind `tutorial`. None of them appear in other runs.
+
+**Above the line `---`** is what the run gives. `stop: 2 1 battle tutorial_sky` is a place on the route: its step and lane, counted from 0, its kind, and the encounter or event there. Every stop leads to all stops of the next step. `pulls` is what the gacha gives, in order, and `gacha_after` is the number of won battles before it opens.
+
+**Below it** are parts, each for one screen, and the steps in them.
+
+```
+[battle tutorial_walk]
+s2_tsundere | What she says.
+> What to do, in plain words.
+turn s2_tsundere
+do move 4 0 2
+```
+
+The parts are `[route N]` for the choice of place number N, `[deploy X]`, `[battle X]` and `[reward X]` for encounter X, `[event X]`, `[team]`, `[gacha]`, `[shop]`, `[camp]`, `[won]`, `[retry]` after a lost battle, and `[fallen]` when a girl was defeated.
+
+| Word | Meaning |
+| --- | --- |
+| `do next` | Goes on with a button. This is the default |
+| `do move 4 0 2`, `do ability karin_swords ghoul_crawler`, `do wait` | A command in a battle. The arrow finds the right button or cell by itself |
+| `do inspect ghoul_crawler` | Looking at a unit |
+| `do open team`, `do open gacha` | Opening one of these |
+| `do equip`, `do buy`, `do recruit s2_kuudere_form_1` | What the names say |
+| `do leave` | Whatever ends this screen |
+| `turn s2_lead` | Waits for her turn |
+| `warning` | Waits until an enemy marks cells for an attack |
+| `point gacha_button` | What to point at. The names are in `find_parts()` of each screen in `game/run/`, and in `part()` in `game/battle/battle_hud.gd`. `point unit demon_stilt` points at a unit |
+| `free` | The player may do other things too |
+
+In a battle, a step allows nothing but what it shows, so the turns before the last one always go the same way. After changing a unit's speed, damage or movement, run `tools/run_tests.sh tutorial`: it does every step, once by the rules and once by pressing where the arrow points.
 
 ## Items
 

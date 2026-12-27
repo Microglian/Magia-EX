@@ -2,11 +2,22 @@ class_name CampScreen
 extends RunScreen
 ## One thing can be done at a camp: rest, train or talk.
 
+var _cards := HBoxContainer.new()
+
+
+func find_parts(id: String) -> Array[Control]:
+	var cards: Array[Control] = []
+	if id == "cards":
+		cards.assign(_cards.get_children())
+	return cards
+
+
 
 func build() -> void:
 	var rules: RunRules = Content.run_rules()
 	heading(tr("CAMP_TITLE"), tr("CAMP_HINT"))
-	var cards: HBoxContainer = RunWidgets.row(18)
+	var cards: HBoxContainer = _cards
+	cards.add_theme_constant_override("separation", 18)
 	cards.alignment = BoxContainer.ALIGNMENT_CENTER
 	cards.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	add_child(cards)

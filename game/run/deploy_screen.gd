@@ -5,8 +5,19 @@ extends RunScreen
 var team: PackedInt32Array = []
 
 var _girls := GridContainer.new()
+var _foes: Control
 var _start: Button
 var _problem: Label
+
+
+func find_parts(id: String) -> Array[Control]:
+	match id:
+		"start":
+			return [_start]
+		"enemies":
+			return [_foes]
+	return []
+
 
 
 func build() -> void:
@@ -30,7 +41,8 @@ func build() -> void:
 	var ours_panel: PanelContainer = RunWidgets.panel(ours)
 	ours_panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	sides.add_child(ours_panel)
-	sides.add_child(_enemies(map, encounter))
+	_foes = _enemies(map, encounter)
+	sides.add_child(_foes)
 
 	_problem = GameTheme.label("", 16, true, BattleColors.DANGER)
 	_problem.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER

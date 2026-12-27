@@ -69,23 +69,23 @@ static func _try(random: RandomNumberGenerator, steps: int) -> RunMap:
 		for route: int in ROUTES:
 			var at := Vector2i(step, lanes[route])
 			if not by_place.has(at):
-				by_place[at] = map._add(step, lanes[route], Place.BATTLE)
+				by_place[at] = map.add(step, lanes[route], Place.BATTLE)
 			if step > 0:
-				map._connect(by_place[Vector2i(step - 1, before[route])], by_place[at])
+				map.connect_nodes(by_place[Vector2i(step - 1, before[route])], by_place[at])
 	@warning_ignore("integer_division")
 	var middle: int = LANES / 2
-	var camp: int = map._add(camp_step, middle, Place.CAMP)
+	var camp: int = map.add(camp_step, middle, Place.CAMP)
 	for i: int in map.nodes.size() - 1:
 		if map.nodes[i].step == camp_step - 1:
-			map._connect(i, camp)
-	map._connect(camp, map._add(camp_step + 1, middle, Place.BOSS))
+			map.connect_nodes(i, camp)
+	map.connect_nodes(camp, map.add(camp_step + 1, middle, Place.BOSS))
 	for node: Stop in map.nodes:
 		if node.step > 0 and node.step < camp_step:
 			node.place = map._pick(random, node, camp_step)
 	return map
 
 
-func _add(step: int, lane: int, place: Place) -> int:
+func add(step: int, lane: int, place: Place) -> int:
 	var node := Stop.new()
 	node.step = step
 	node.lane = lane
@@ -94,7 +94,7 @@ func _add(step: int, lane: int, place: Place) -> int:
 	return nodes.size() - 1
 
 
-func _connect(from: int, to: int) -> void:
+func connect_nodes(from: int, to: int) -> void:
 	if to not in nodes[from].next:
 		nodes[from].next.append(to)
 
@@ -119,6 +119,19 @@ func _pick(random: RandomNumberGenerator, node: Stop, camp_step: int) -> Place:
 		if roll <= 0:
 			return place
 	return Place.BATTLE
+
+
+## How many steps the route has.
+func step_count() -> int:
+	var most: int = 0
+	for node: Stop in nodes:
+		most = maxi(most, node.step + 1)
+	return most
+
+
+## True if every way leads through this node.
+func is_only_way(node: int) -> bool:
+	return nodes.filter(func(other: Stop) -> bool: return other.step == nodes[node].step).size() == 1
 
 
 ## Where the player can start.
@@ -191,5 +204,5 @@ static func from_dict(source: Dictionary) -> RunMap:
 		var step: int = saved["step"]
 		var lane: int = saved["lane"]
 		var place: Place = saved["place"]
-		map.nodes[map._add(step, lane, place)].next = saved["next"]
+		map.nodes[map.add(step, lane, place)].next = saved["next"]
 	return map

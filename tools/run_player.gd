@@ -58,7 +58,7 @@ func step() -> void:
 
 ## Pulls, puts on equipment and uses what is in the bag.
 func _prepare() -> void:
-	while run.tickets > 0:
+	while run.tickets > 0 and run.can_pull():
 		run.pull(1)
 	for item_id: String in run.items.keys():
 		var item: ItemData = Content.item(item_id)

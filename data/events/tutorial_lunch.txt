@@ -1,0 +1,16 @@
+title: A Lunch Box Too Many
+kind: tutorial
+---
+The roof of an empty school, a blue sheet, and a cloth bag that is clearly heavier than one girl's lunch.
+s2_tsundere | I made too much. That's all it is. It would be a waste to throw it away!
+s2_airhead | Karin-senpai is so kind! The rice has a rabbit on it, with Mahiru-senpai's name!
+s2_tsundere | That's-! The nori fell that way by itself!
+? Share it between everyone
+= heal all 30
+s2_lead | Mm. It's delicious. You'll make a good bride, Karin.
+Karin does not say anything for four minutes. The tips of her twintails are smoking.
+? Give the largest piece to one girl
+= boost target attack 6
+= boost target magic 6
+s2_lead | Say "aah".
+Somewhere, a lid falls onto the floor. The rabbit on the rice looks away.

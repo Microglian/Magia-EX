@@ -63,6 +63,9 @@ static func build(plan: Dictionary) -> MapData:
 				break
 	map.objective = map.objective.duplicate() if map.objective else BattleObjective.new()
 	var scaling: Dictionary = enemy_scaling(area, step)
+	scaling["percent"]["max_hp"] += encounter.enemy_hp_change
+	for stat: String in ["attack", "magic"]:
+		scaling["percent"][stat] += encounter.enemy_attack_change
 	var enemies: Array[MapUnit] = []
 	for placed: MapUnit in map.enemies:
 		var enemy: MapUnit = placed.duplicate()

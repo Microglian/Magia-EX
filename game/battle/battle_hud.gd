@@ -36,6 +36,7 @@ var _confirm := Button.new()
 var _cancel := Button.new()
 var _turn_shape := Button.new()
 var _speed := Button.new()
+var _view_buttons := HBoxContainer.new()
 var _actions := HBoxContainer.new()
 var _panel := PanelContainer.new()
 var _hint := GameTheme.label("", 17)
@@ -116,6 +117,49 @@ func show_unit(battle: Battle, unit: BattleUnit, chosen: String) -> void:
 		child.queue_free()
 	for id: String in unit.data.ability_ids:
 		_abilities.add_child(_ability_button(battle, unit, Content.ability(id), id == chosen))
+
+
+## A part of the display that the tutorial can point at.
+func part(id: String) -> Control:
+	match id:
+		"timeline":
+			return _timeline
+		"move":
+			return _move
+		"undo":
+			return _undo
+		"end_turn":
+			return _end
+		"confirm":
+			return _confirm
+		"fly":
+			return _fly
+		"up":
+			return _up
+		"down":
+			return _down
+		"view":
+			return _view_buttons
+		"mana", "ex":
+			return _bars[id]
+	return null
+
+
+## The button of an ability of the girl whose turn it is.
+func ability_button(id: String) -> Control:
+	return _find_marked(_abilities, id)
+
+
+## A unit's first card in the turn order.
+func turn_card(id: int) -> Control:
+	return _find_marked(_timeline, id)
+
+
+func _find_marked(parent: Control, id: Variant) -> Control:
+	for child: Node in parent.get_children():
+		if not child.is_queued_for_deletion() and child.get_meta("shows") == id:
+			return child as Control
+	return null
 
 
 func hide_unit() -> void:
@@ -308,6 +352,7 @@ func _timeline_entry(unit: BattleUnit, av: float, is_active: bool) -> Button:
 	sign_label.position = Vector2(54, 14)
 	button.add_child(sign_label)
 	button.tooltip_text = tr(unit.data.name_key)
+	button.set_meta("shows", unit.id)
 	return button
 
 
@@ -317,7 +362,7 @@ func _build_top() -> void:
 	box.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	box.add_child(_objective)
 	_pin(box, Vector2(0.5, 0), Vector2(0, 10))
-	var row := HBoxContainer.new()
+	var row: HBoxContainer = _view_buttons
 	row.add_child(_icon_button("left", rotate_pressed.emit.bind(-1)))
 	row.add_child(_icon_button("right", rotate_pressed.emit.bind(1)))
 	row.add_child(_icon_button("tilt", tilt_pressed.emit))
@@ -442,6 +487,7 @@ func _set_bar(id: String, value: int, most: int, extra: int = 0) -> void:
 func _ability_button(battle: Battle, unit: BattleUnit, ability: AbilityData, is_chosen: bool) -> Button:
 	var button: Button = _button("", ability_pressed.emit.bind(ability.id), Vector2(118, 76))
 	button.toggle_mode = true
+	button.set_meta("shows", ability.id)
 	button.set_pressed_no_signal(is_chosen)
 	var problem: String = battle.ability_problem(unit, ability)
 	button.disabled = problem != "" or not battle.can_act

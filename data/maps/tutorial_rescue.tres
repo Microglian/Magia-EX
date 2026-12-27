@@ -1,0 +1,84 @@
+[gd_resource type="Resource" script_class="MapData" format=3]
+
+[ext_resource type="Script" path="res://core/data/map_block.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/map_unit.gd" id="2"]
+[ext_resource type="Script" path="res://core/data/battle_objective.gd" id="3"]
+[ext_resource type="Script" path="res://core/data/map_data.gd" id="4"]
+
+[sub_resource type="Resource" id="b0"]
+script = ExtResource("1")
+kind = 1
+from = Vector3i(0, 0, 3)
+to = Vector3i(1, 2, 5)
+
+[sub_resource type="Resource" id="b1"]
+script = ExtResource("1")
+kind = 1
+from = Vector3i(6, 0, 2)
+to = Vector3i(6, 0, 3)
+durability = 40
+
+[sub_resource type="Resource" id="b2"]
+script = ExtResource("1")
+kind = 1
+from = Vector3i(8, 0, 7)
+to = Vector3i(9, 1, 8)
+
+[sub_resource type="Resource" id="b3"]
+script = ExtResource("1")
+kind = 1
+from = Vector3i(2, 0, 9)
+to = Vector3i(3, 0, 9)
+durability = 40
+
+[sub_resource type="Resource" id="e0"]
+script = ExtResource("2")
+unit_id = "ghoul_crawler"
+cell = Vector3i(4, 0, 1)
+
+[sub_resource type="Resource" id="e1"]
+script = ExtResource("2")
+unit_id = "ghoul_crawler"
+cell = Vector3i(3, 0, 2)
+
+[sub_resource type="Resource" id="e2"]
+script = ExtResource("2")
+unit_id = "ghoul_crawler"
+cell = Vector3i(5, 0, 2)
+
+[sub_resource type="Resource" id="e3"]
+script = ExtResource("2")
+unit_id = "ghoul_spitter"
+cell = Vector3i(9, 0, 1)
+
+[sub_resource type="Resource" id="e4"]
+script = ExtResource("2")
+unit_id = "ghoul_crawler"
+cell = Vector3i(8, 0, 1)
+
+[sub_resource type="Resource" id="p0"]
+script = ExtResource("2")
+unit_id = "civilian_1"
+cell = Vector3i(2, 0, 6)
+
+[sub_resource type="Resource" id="p1"]
+script = ExtResource("2")
+unit_id = "civilian_2"
+cell = Vector3i(7, 0, 5)
+
+[sub_resource type="Resource" id="o"]
+script = ExtResource("3")
+kind = 0
+
+[resource]
+script = ExtResource("4")
+id = "tutorial_rescue"
+name_key = "MAP_TUTORIAL_RESCUE"
+size = Vector3i(10, 7, 10)
+theme = "street"
+blocks = Array[ExtResource("1")]([SubResource("b0"), SubResource("b1"), SubResource("b2"), SubResource("b3")])
+player_cells = Array[Vector3i]([Vector3i(5, 0, 8), Vector3i(4, 0, 8), Vector3i(3, 0, 7), Vector3i(6, 0, 8), Vector3i(5, 0, 9)])
+helper_cells = Array[Vector3i]([])
+bystanders = Array[ExtResource("2")]([SubResource("p0"), SubResource("p1")])
+enemies = Array[ExtResource("2")]([SubResource("e0"), SubResource("e1"), SubResource("e2"), SubResource("e3"), SubResource("e4")])
+objective = SubResource("o")

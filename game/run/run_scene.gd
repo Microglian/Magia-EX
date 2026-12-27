@@ -20,6 +20,7 @@ var _area := MarginContainer.new()
 var _body := VBoxContainer.new()
 var _bar := HBoxContainer.new()
 var _holder := VBoxContainer.new()
+var _bar_parts: Dictionary[String, Control] = {}
 
 
 func _ready() -> void:
@@ -40,6 +41,10 @@ func _ready() -> void:
 	_holder.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	_body.add_child(_holder)
 	refresh()
+	if RunSession.run is TutorialRun and RunSession.run.phase != Run.Phase.BATTLE:
+		var guide := RunGuide.new()
+		guide.scene = self
+		add_child(guide)
 
 
 ## Shows the run as it is now.
@@ -88,6 +93,13 @@ func _add_screen(new_screen: RunScreen) -> void:
 	new_screen.build()
 
 
+## What the tutorial calls by this name: in the bar at the top, or on the screen.
+func find_parts(id: String) -> Array[Control]:
+	if _bar_parts.has(id):
+		return [_bar_parts[id]]
+	return (overlay if overlay else screen).find_parts(id)
+
+
 func _on_changed() -> void:
 	RunSession.save()
 	if overlay:
@@ -119,6 +131,7 @@ func close_overlay(shows_screen: bool = true) -> void:
 
 func _show_bar() -> void:
 	RunWidgets.clear(_bar)
+	_bar_parts.clear()
 	var run: Run = RunSession.run
 	_bar.visible = run != null and not run.is_over()
 	if not _bar.visible:
@@ -127,26 +140,30 @@ func _show_bar() -> void:
 		tr("RUN_CLOSE") if overlay else tr("RUN_SUSPEND"),
 		(func() -> void: close_overlay()) if overlay else leave, Vector2(130, 54)
 	)
+	_bar_parts["back"] = back
 	_bar.add_child(back)
 	var place: Label = GameTheme.label(tr("RUN_AREA").format({
 		"area": run.area + 1, "areas": Content.run_rules().areas, "name": tr("AREA_%d" % (run.area + 1)),
-	}), 20, true)
+	}) if run is not TutorialRun else tr("TUTORIAL_BAR"), 20, true)
 	place.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	place.clip_text = true
 	_bar.add_child(place)
 	_bar.add_child(_count("RUN_MONEY", run.money, Color("ffd873")))
 	_bar.add_child(_count("RUN_TICKETS", run.tickets, Color("ff9fc8")))
 	if overlay is not TeamScreen:
-		_bar.add_child(RunWidgets.button(
-			tr("RUN_TEAM"), func() -> void: open_overlay(TeamScreen.new()), Vector2(150, 54)))
+		var team: Button = RunWidgets.button(
+			tr("RUN_TEAM"), func() -> void: open_overlay(TeamScreen.new()), Vector2(150, 54))
+		_bar_parts["team_button"] = team
+		_bar.add_child(team)
 	if overlay is not GachaScreen:
 		var open_gacha: Callable = func() -> void: open_overlay(GachaScreen.new())
 		var gacha: Button
-		if run.tickets > 0 and run.is_calm():
+		if run.tickets > 0 and run.can_pull():
 			gacha = RunWidgets.main_button(tr("RUN_GACHA"), open_gacha, Vector2(130, 54))
 		else:
 			gacha = RunWidgets.button(tr("RUN_GACHA"), open_gacha, Vector2(130, 54))
-		gacha.disabled = not run.is_calm()
+		gacha.disabled = not run.can_pull()
+		_bar_parts["gacha_button"] = gacha
 		_bar.add_child(gacha)
 
 

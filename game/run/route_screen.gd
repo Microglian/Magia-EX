@@ -16,6 +16,15 @@ var _field := Control.new()
 var _legend: Label
 
 
+func find_parts(id: String) -> Array[Control]:
+	var open: Array[Control] = []
+	if id == "places":
+		for node: int in run.open_nodes():
+			open.append(spots[node])
+	return open
+
+
+
 func build() -> void:
 	heading(tr("ROUTE_TITLE"), tr("ROUTE_HINT"))
 	_field.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -64,9 +73,9 @@ func _name_of(index: int) -> String:
 
 func _middle_of(index: int) -> Vector2:
 	var stop: RunMap.Stop = run.map.nodes[index]
-	var steps: int = Content.run_rules().steps
+	var steps: int = run.map.step_count()
 	var lane: float = stop.lane
-	if stop.step >= steps - 2:
+	if run.map.is_only_way(index):
 		lane = (RunMap.LANES - 1) / 2.0
 	return Vector2(
 		(stop.step + 0.5) / steps * _field.size.x,

@@ -587,3 +587,17 @@ DETAIL_ENDS_WHEN_HURT,ends when hurt
 ERROR_NOBODY,Choose at least one girl.
 ERROR_TOO_MANY,Too many girls are chosen.
 ERROR_RETIRED,A defeated girl can't fight.
+MAP_TUTORIAL_WALK,The Shopping Street
+MAP_TUTORIAL_SKY,The Shrine by the River
+MAP_TUTORIAL_RESCUE,The Station Square
+MAP_TUTORIAL_ELITE,The Quiet Crossing
+TITLE_TUTORIAL,Tutorial
+TITLE_TUTORIAL_CONTINUE,Continue the tutorial
+TUTORIAL_BAR,Tutorial run
+TUTORIAL_NEXT,Next
+TUTORIAL_END,End tutorial
+TUTORIAL_END_YES,"Yes, end it"
+TUTORIAL_FOLLOW,"First, do what is shown at the top."
+TUTORIAL_WON,The tutorial is complete
+TUTORIAL_WON_HINT,The Colossus falls. There is still time before the shops close.
+ERROR_TUTORIAL_TEAM,"This time, everybody fights."

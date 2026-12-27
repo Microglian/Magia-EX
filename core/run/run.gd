@@ -265,6 +265,7 @@ func start_battle(team: PackedInt32Array) -> bool:
 	battle = Battle.create(BattleMaker.build(plan), units, helpers)
 	for i: int in deployed.size():
 		battle.units[i].hp = members[deployed[i]].hp
+		battle.units[i].ex = maxi(battle.units[i].ex, encounter().start_ex)
 	for i: int in deployed_soldiers.size():
 		battle.units[deployed.size() + i].hp = soldiers[deployed_soldiers[i]].hp
 	phase = Phase.BATTLE
@@ -314,12 +315,11 @@ func finish_battle() -> bool:
 		recovery = maxi(recovery, rules.boss_recovery_percent)
 	for member: RunMember in members + soldiers:
 		member.change_hp(recovery)
-	if kind == EncounterData.Kind.BOSS and area == rules.areas - 1:
+	if kind == EncounterData.Kind.BOSS and is_last_area():
 		phase = Phase.WON
 		return true
 	var random: RandomNumberGenerator = streams.stream("events")
-	var luck: int = lead_data().ticket_luck
-	var won_tickets: int = maxi(1, rules.tickets[kind] + random.randi_range(-luck, luck))
+	var won_tickets: int = _ticket_prize(random, kind)
 	won_tickets += saved * rules.ticket_per_civilian
 	reward = {
 		"tickets": won_tickets, "money": rules.money[kind], "saved": saved,
@@ -329,6 +329,15 @@ func finish_battle() -> bool:
 	money += rules.money[kind]
 	phase = Phase.REWARD
 	return true
+
+
+func is_last_area() -> bool:
+	return area == Content.run_rules().areas - 1
+
+
+func _ticket_prize(random: RandomNumberGenerator, kind: EncounterData.Kind) -> int:
+	var luck: int = lead_data().ticket_luck
+	return maxi(1, Content.run_rules().tickets[kind] + random.randi_range(-luck, luck))
 
 
 func _reward_choices(random: RandomNumberGenerator, kind: EncounterData.Kind) -> Array[String]:
@@ -368,18 +377,26 @@ func give_up() -> void:
 # --- The gacha --------------------------------------------------------------
 
 
+## Whether there is time for the gacha now.
+func can_pull() -> bool:
+	return is_calm()
+
+
+func _draw_one() -> Dictionary:
+	return Gacha.pull(
+		Content.gacha_table(TABLE), streams.stream("gacha"), pulls_since_girl, lead_data())
+
+
 ## Spends one ticket for each pull. Returns the results of Gacha.pull(), each with
 ## "is_new" for a girl who was not here yet. Empty if there are too few tickets.
 func pull(times: int) -> Array[Dictionary]:
 	var results: Array[Dictionary] = []
-	if tickets < times or not is_calm():
+	if tickets < times or not can_pull():
 		return results
 	tickets -= times
 	count("pulls", times)
 	for i: int in times:
-		var result: Dictionary = Gacha.pull(
-			Content.gacha_table(TABLE), streams.stream("gacha"), pulls_since_girl, lead_data()
-		)
+		var result: Dictionary = _draw_one()
 		var id: String = result["id"]
 		if result["kind"] == "girl":
 			pulls_since_girl = 0
@@ -573,13 +590,19 @@ func _fill_shop() -> void:
 	var rules: RunRules = Content.run_rules()
 	var random: RandomNumberGenerator = streams.stream("events")
 	stock.clear()
-	for i: int in rules.items_in_shop:
-		var rarity: int = [1, 1, 2, 2, 3][mini(i, 4)]
-		var id: String = Gacha.pick_item(random, rarity)
-		stock.append({"kind": "item", "id": id, "price": rules.item_prices[rarity - 1], "left": 1})
+	for id: String in _items_for_sale(random):
+		var price: int = rules.item_prices[Content.item(id).rarity - 1]
+		stock.append({"kind": "item", "id": id, "price": price, "left": 1})
 	stock.append({"kind": "ticket", "id": "", "price": rules.ticket_price, "left": rules.tickets_in_shop})
 	stock.append({"kind": "heal", "id": "", "price": rules.heal_price, "left": 1})
 	stock.append({"kind": "revive", "id": "", "price": rules.revive_price, "left": 1})
+
+
+func _items_for_sale(random: RandomNumberGenerator) -> PackedStringArray:
+	var ids: PackedStringArray = []
+	for i: int in Content.run_rules().items_in_shop:
+		ids.append(Gacha.pick_item(random, [1, 1, 2, 2, 3][mini(i, 4)] as int))
+	return ids
 
 
 func can_buy(index: int) -> bool:
@@ -632,7 +655,10 @@ func to_dict() -> Dictionary:
 
 
 static func from_dict(source: Dictionary) -> Run:
-	var run := Run.new()
+	return _restore(Run.new(), source)
+
+
+static func _restore(run: Run, source: Dictionary) -> Run:
 	var streams_saved: Dictionary = source["streams"]
 	var map_saved: Dictionary = source["map"]
 	var battle_saved: Dictionary = source["battle"]

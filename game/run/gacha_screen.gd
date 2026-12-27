@@ -17,8 +17,24 @@ var _buttons := HBoxContainer.new()
 var _one: Button
 var _ten: Button
 var _guarantee := GameTheme.label("", 16, true, Color("ffe27a"))
+var _rates_label: Label
+var _girl_card: Control
 var _show: Tween
 var _results: Array[Dictionary] = []
+
+
+func find_parts(id: String) -> Array[Control]:
+	match id:
+		"guarantee":
+			return [_guarantee]
+		"rates":
+			return [_rates_label]
+		"girl":
+			return [_girl_card]
+		"pull":
+			return [_ten if not _ten.disabled else _one]
+	return []
+
 
 
 func build() -> void:
@@ -39,7 +55,8 @@ func build() -> void:
 	_cards.add_theme_constant_override("v_separation", 12)
 	_stage.add_child(_cards)
 	add_child(RunWidgets.wrapped(_rates(), 14, 600, GameTheme.SOFT))
-	(get_child(-1) as Label).horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_rates_label = get_child(-1) as Label
+	_rates_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_buttons.alignment = BoxContainer.ALIGNMENT_CENTER
 	_buttons.add_theme_constant_override("separation", 16)
 	_one = RunWidgets.main_button("", pull.bind(1))
@@ -64,8 +81,8 @@ func _update() -> void:
 	var many: int = clampi(run.tickets, 2, MOST_AT_ONCE)
 	_one.text = tr("GACHA_PULL").format({"count": 1})
 	_ten.text = tr("GACHA_PULL").format({"count": many})
-	_one.disabled = run.tickets < 1 or not run.is_calm()
-	_ten.disabled = run.tickets < 2 or not run.is_calm()
+	_one.disabled = run.tickets < 1 or not run.can_pull()
+	_ten.disabled = run.tickets < 2 or not run.can_pull()
 
 
 func pull(times: int) -> void:
@@ -126,7 +143,8 @@ func _add_card(result: Dictionary) -> void:
 	words.alignment = BoxContainer.ALIGNMENT_CENTER
 	var size := Vector2(196, 176)
 	var labels: Array[Label] = [GameTheme.label(RunText.stars(rarity), 17, true, color)]
-	if result["kind"] == "girl":
+	var is_girl: bool = result["kind"] == "girl"
+	if is_girl:
 		words.add_child(RunWidgets.full_picture(Content.unit(id), Vector2(0, 88)))
 		labels.append(GameTheme.label(RunText.unit_name(id), 16, true))
 		labels.append(GameTheme.label(
@@ -143,6 +161,8 @@ func _add_card(result: Dictionary) -> void:
 	card.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	card.pivot_offset = size / 2.0
 	_cards.add_child(card)
+	if is_girl:
+		_girl_card = card
 	if is_showing:
 		card.modulate = Color(3, 3, 3, 1) if rarity >= 4 else Color(1.6, 1.6, 1.6, 0.4)
 		card.create_tween().tween_property(card, "modulate", Color.WHITE, 0.6 if rarity >= 4 else 0.2)

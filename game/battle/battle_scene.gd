@@ -40,6 +40,8 @@ var hud := BattleHud.new()
 var camera := CameraRig.new()
 var player := EventPlayer.new()
 var badges := UnitBadges.new()
+## Only in the tutorial run.
+var guide: BattleGuide
 
 var _terrain := TerrainView.new()
 var _tiles := CellOverlay.new()
@@ -100,6 +102,10 @@ func _ready() -> void:
 	player.banner_requested.connect(hud.show_banner)
 	player.cut_in_requested.connect(func(unit: UnitData, used: AbilityData) -> void:
 		hud.show_cut_in(unit, used, 1.5 / player.speed))
+	if is_in_run and RunSession.run is TutorialRun:
+		guide = BattleGuide.new()
+		guide.scene = self
+		add_child(guide)
 	_connect_hud()
 	hud.hide_unit()
 	hud.show_objective(battle)
@@ -173,10 +179,17 @@ func _run(events: Array[Dictionary]) -> void:
 
 
 func _command(command: Dictionary) -> void:
+	if guide and not guide.accepts(command):
+		hud.show_hint(tr("TUTORIAL_FOLLOW"))
+		return
+	var lesson: TutorialRun = RunSession.run as TutorialRun if guide else null
+	var step: TutorialData.Step = lesson.battle_step() if lesson else null
 	var events: Array[Dictionary] = battle.execute(command)
 	if battle.last_error != "":
 		hud.show_hint(tr(battle.last_error))
 		return
+	if lesson:
+		lesson.note_command(command, step)
 	_run(events)
 
 
@@ -187,6 +200,8 @@ func end_turn() -> void:
 
 func undo() -> void:
 	if mode in [Mode.MOVE, Mode.AIM] and battle.undo_move():
+		if guide:
+			(RunSession.run as TutorialRun).note_undo()
 		player.sync()
 		hud.show_timeline(battle)
 		_enter_move()
@@ -430,7 +445,7 @@ func _can_fly_now() -> bool:
 
 
 ## True while the choice on the screen is about flying and not walking.
-func _is_flying_shown() -> bool:
+func is_flying_shown() -> bool:
 	if _reach == null:
 		return false
 	return battle.active_unit().aloft or _wants_to_fly or (picked != NOWHERE and _reach.needs_flight(picked))
@@ -568,7 +583,7 @@ func _refresh() -> void:
 	hud.show_unit(battle, unit, ability.id if ability else "")
 	hud.show_altitude(layer, battle.grid.size.y)
 	var is_cell_aimed: bool = mode == Mode.AIM and ability.aim == AbilityData.Aim.CELL
-	var is_flying: bool = mode == Mode.MOVE and _is_flying_shown()
+	var is_flying: bool = mode == Mode.MOVE and is_flying_shown()
 	hud.show_flight(is_flying or is_cell_aimed, _can_fly_now(), mode == Mode.MOVE and _reach != null,
 		unit.data.take_off_cost)
 	if is_flying or is_cell_aimed:
@@ -586,7 +601,7 @@ func _show_move(unit: BattleUnit) -> void:
 		hud.show_hint(tr("HINT_MOVED") + _hover_hint(unit, unit.mana))
 		return
 	# Walking shows every place at once. Flying shows one altitude at a time.
-	var is_flying: bool = _is_flying_shown()
+	var is_flying: bool = is_flying_shown()
 	var marks: Dictionary[Vector3i, Array] = {}
 	for cell: Vector3i in _reach.cells:
 		if cell.y == layer if is_flying else not _reach.needs_flight(cell):
@@ -876,7 +891,7 @@ func unit_under(at: Vector2) -> int:
 ## The cell at this point on the screen. While flying or aiming, it is one of the
 ## highlighted altitude. While walking, it is the highest place there to stand.
 func cell_under(at: Vector2) -> Vector3i:
-	if mode == Mode.MOVE and _reach != null and not _is_flying_shown():
+	if mode == Mode.MOVE and _reach != null and not is_flying_shown():
 		for y: int in range(battle.grid.size.y - 1, -1, -1):
 			var place: Vector3i = _cell_at_altitude(at, y)
 			if place != NOWHERE and _reach.can_stop(place) and battle.grid.has_footing(place):

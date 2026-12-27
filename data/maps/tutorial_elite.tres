@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="MapData" format=3]
+
+[ext_resource type="Script" path="res://core/data/map_block.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/map_unit.gd" id="2"]
+[ext_resource type="Script" path="res://core/data/battle_objective.gd" id="3"]
+[ext_resource type="Script" path="res://core/data/map_data.gd" id="4"]
+
+[sub_resource type="Resource" id="b0"]
+script = ExtResource("1")
+kind = 1
+from = Vector3i(0, 0, 3)
+to = Vector3i(1, 2, 5)
+
+[sub_resource type="Resource" id="b1"]
+script = ExtResource("1")
+kind = 1
+from = Vector3i(7, 0, 4)
+to = Vector3i(8, 2, 5)
+
+[sub_resource type="Resource" id="b2"]
+script = ExtResource("1")
+kind = 1
+from = Vector3i(3, 0, 6)
+to = Vector3i(4, 0, 6)
+durability = 40
+
+[sub_resource type="Resource" id="e0"]
+script = ExtResource("2")
+unit_id = "demon_stilt"
+cell = Vector3i(4, 0, 1)
+
+[sub_resource type="Resource" id="e1"]
+script = ExtResource("2")
+unit_id = "ghoul_crawler"
+cell = Vector3i(7, 0, 2)
+
+[sub_resource type="Resource" id="o"]
+script = ExtResource("3")
+kind = 0
+
+[resource]
+script = ExtResource("4")
+id = "tutorial_elite"
+name_key = "MAP_TUTORIAL_ELITE"
+size = Vector3i(10, 8, 10)
+theme = "street"
+blocks = Array[ExtResource("1")]([SubResource("b0"), SubResource("b1"), SubResource("b2")])
+player_cells = Array[Vector3i]([Vector3i(5, 0, 8), Vector3i(4, 0, 8), Vector3i(3, 0, 8), Vector3i(6, 0, 8), Vector3i(5, 0, 9)])
+helper_cells = Array[Vector3i]([Vector3i(2, 0, 9), Vector3i(7, 0, 9)])
+enemies = Array[ExtResource("2")]([SubResource("e0"), SubResource("e1")])
+objective = SubResource("o")
