@@ -4,7 +4,7 @@ extends Node3D
 ## The node's origin is the middle of the underside of the unit's body.
 
 const HOVER: float = 0.05
-## Pictures of units one cell tall are drawn larger than their cell, so that they are
+## Units one cell tall are drawn larger than their cell, so that they are
 ## easy to see. Giants already fill theirs.
 const SMALL_UNIT_SCALE: float = 1.55
 

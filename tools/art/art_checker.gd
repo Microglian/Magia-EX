@@ -6,12 +6,17 @@ extends RefCounted
 
 const MAX_SIDE: int = 4096
 const MIN_BATTLE_HEIGHT: int = 512
+## Head heights in a girl's body. Outside this range, she looks nearer or further away
+## than the other girls.
+const MIN_HEADS: float = 4.7
+const MAX_HEADS: float = 6.8
 const IGNORED_FILES: Array[String] = [".gitkeep", "README.md"]
 const PNG_SIGNATURE: Array[int] = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]
 
 var errors: Array[String] = []
 var warnings: Array[String] = []
 var picture_count: int = 0
+var sizes: PictureSizes = load(PictureSizes.FILE)
 
 var _character_name: RegEx = RegEx.create_from_string("^[a-z0-9]+(_[a-z0-9]+)*$")
 var _form_name: RegEx = RegEx.create_from_string("^(civilian|form_[1-9][0-9]*)$")
@@ -53,6 +58,21 @@ func _check_form(path: String) -> void:
 	if _form_name.search(path.get_file()) == null:
 		errors.append("%s: name the folder civilian, form_1, form_2 and so on" % path)
 	_check_pictures(path)
+	_check_proportions(path)
+
+
+func _check_proportions(path: String) -> void:
+	for view: String in ["battle_front", "battle_back"]:
+		var file: String = path.path_join(view + ".png")
+		var image: Image = Image.new()
+		if not FileAccess.file_exists(file) or image.load_png_from_buffer(FileAccess.get_file_as_bytes(file)) != OK:
+			continue
+		var key: String = "%s/%s/%s" % [path.get_base_dir().get_file(), path.get_file(), view]
+		var girl: Vector2 = sizes.proportions(key, image.get_size(), BattleArt.visible_rect(image))
+		if girl.x <= 0.0 or (view == "battle_front" and girl.y <= 0.0):
+			warnings.append("%s: her head is not measured in %s, so she may be drawn too large or too small" % [file, PictureSizes.FILE])
+		elif girl.y > 0.0 and (girl.x / girl.y < MIN_HEADS or girl.x / girl.y > MAX_HEADS):
+			warnings.append("%s: she is %.1f heads tall. Keep girls between %.1f and %.1f, or she looks nearer or further away than the others" % [file, girl.x / girl.y, MIN_HEADS, MAX_HEADS])
 
 
 func _check_pictures(path: String) -> void:

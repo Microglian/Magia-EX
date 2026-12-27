@@ -13,6 +13,7 @@ const MAX_SIDE: int = 1024
 
 static var _cache: Dictionary[String, BattleArt] = {}
 static var _icons: Dictionary[String, Texture2D] = {}
+static var _sizes: PictureSizes
 
 
 static func folder(unit: UnitData) -> String:
@@ -34,6 +35,7 @@ static func battle(unit: UnitData, is_back: bool, pose: String = "") -> BattleAr
 		art = BattleArt.from_image(image, base) if image else base
 	elif image:
 		art = BattleArt.from_image(image)
+		_fit(art, unit, view, is_back)
 	elif is_back and ResourceLoader.exists(folder(unit) + "battle_front.png"):
 		art = battle(unit, false)
 	else:
@@ -41,6 +43,24 @@ static func battle(unit: UnitData, is_back: bool, pose: String = "") -> BattleAr
 		art.is_placeholder = true
 	_cache[file] = art
 	return art
+
+
+static func _fit(art: BattleArt, unit: UnitData, view: String, is_back: bool) -> void:
+	if unit.family != UnitData.Family.MAGICAL_GIRL:
+		return
+	if _sizes == null:
+		_sizes = load(PictureSizes.FILE)
+	var key: String = "%s/%s/%s" % [unit.character_id, unit.form_id, view]
+	var file_size := Vector2i((load(folder(unit) + view + ".png") as Texture2D).get_size())
+	# Large pictures were made smaller, so the visible part is turned back into file pixels.
+	var scale: Vector2 = Vector2(file_size) / art.texture.get_size()
+	var part := Rect2i(Rect2(Vector2(art.visible_part.position) * scale, Vector2(art.visible_part.size) * scale))
+	var girl: Vector2 = _sizes.proportions(key, file_size, part)
+	if girl.x > 0.0 and girl.y == 0.0 and is_back:
+		var front: BattleArt = battle(unit, false)
+		girl.y = girl.x / front.heads if front.heads > 0.0 else 0.0
+	if girl.x > 0.0 and girl.y > 0.0:
+		art.fit_to_girl(girl.x, girl.y)
 
 
 ## Her face, from icon.png, or cut from the battle picture if there is no icon.

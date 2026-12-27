@@ -66,3 +66,42 @@ func test_every_unit_has_a_picture_or_placeholder() -> void:
 		for is_back: bool in [false, true]:
 			for pose: String in ["", "attack", "hit"]:
 				assert_not_null(CharacterArt.battle(unit, is_back, pose).texture, unit.id)
+
+
+func test_a_long_weapon_does_not_make_her_small() -> void:
+	var plain: BattleArt = BattleArt.from_image(_picture(Vector2i(100, 200), Rect2i(0, 0, 100, 200)))
+	plain.fit_to_girl(1.0, 1.0 / 5.8)
+	var armed: BattleArt = BattleArt.from_image(_picture(Vector2i(100, 250), Rect2i(0, 0, 100, 250)))
+	armed.fit_to_girl(0.8, 0.8 / 5.8)
+	assert_almost_eq(plain.pixel_size, armed.pixel_size, 0.00001)
+	assert_almost_eq(plain.pixel_size * 200.0, BattleArt.GIRL_HEIGHT, 0.001)
+
+
+func test_a_swapped_picture_of_another_size_is_not_measured() -> void:
+	var sizes := PictureSizes.new()
+	sizes.pictures["girl/form_1/battle_front"] = Vector4i(100, 200, 40, 70)
+	var visible := Rect2i(0, 0, 100, 190)
+	assert_almost_eq(sizes.proportions("girl/form_1/battle_front", Vector2i(100, 200), visible).x, 150.0 / 190.0, 0.001)
+	assert_eq(sizes.proportions("girl/form_1/battle_front", Vector2i(101, 200), visible), Vector2.ZERO)
+	assert_eq(sizes.proportions("other/form_1/battle_front", Vector2i(100, 200), visible), Vector2.ZERO)
+
+
+## Girls who stand side by side must not look nearer or further away than each other.
+func test_girls_match_in_height_and_head_size() -> void:
+	CharacterArt.clear_cache()
+	var bodies: Array[float] = []
+	var heads: Array[float] = []
+	for unit: UnitData in Content.units():
+		if unit.family != UnitData.Family.MAGICAL_GIRL:
+			continue
+		var front: BattleArt = CharacterArt.battle(unit, false)
+		if front.is_placeholder:
+			continue
+		assert_gt(front.heads, 0.0, unit.id + " is not measured")
+		var back: BattleArt = CharacterArt.battle(unit, true)
+		assert_almost_eq(back.heads, front.heads, 0.01, unit.id)
+		bodies.append(sqrt(front.heads))
+		heads.append(1.0 / sqrt(front.heads))
+	assert_gt(bodies.size(), 0)
+	assert_lt((bodies.max() as float) / (bodies.min() as float), 1.2, "heights")
+	assert_lt((heads.max() as float) / (heads.min() as float), 1.2, "heads")

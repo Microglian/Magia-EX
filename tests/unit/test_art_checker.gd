@@ -12,6 +12,9 @@ func before_each() -> void:
 	_remove(ROOT)
 	DirAccess.make_dir_recursive_absolute(ROOT)
 	_checker = ArtChecker.new()
+	_checker.sizes = PictureSizes.new()
+	# The test figure covers rows 225 to 675 of 900. This makes her 5 heads tall.
+	_checker.sizes.pictures[FORM + "/battle_front"] = Vector4i(600, 900, 225, 315)
 
 
 func after_all() -> void:
@@ -19,6 +22,7 @@ func after_all() -> void:
 
 
 func test_project_pictures_have_no_errors() -> void:
+	_checker.sizes = load(PictureSizes.FILE)
 	_checker.check_characters("res://assets/characters")
 	_checker.check_enemies("res://assets/enemies")
 	assert_eq(_checker.errors, [] as Array[String])
@@ -33,6 +37,23 @@ func test_good_pictures_pass() -> void:
 	assert_eq(_checker.errors, [] as Array[String])
 	assert_eq(_checker.warnings, [] as Array[String])
 	assert_eq(_checker.picture_count, 4)
+
+
+func test_unusual_proportions_are_a_warning() -> void:
+	_save(FORM + "/battle_front.png", _figure(Vector2i(600, 900)))
+	for chin: int in [275, 375]:
+		_checker.sizes.pictures[FORM + "/battle_front"] = Vector4i(600, 900, 225, chin)
+		_checker.warnings.clear()
+		_checker.check_characters(ROOT)
+		assert_eq(_checker.warnings.size(), 1)
+		assert_string_contains("\n".join(_checker.warnings), "heads tall")
+
+
+func test_unmeasured_picture_is_a_warning() -> void:
+	_save(FORM + "/battle_front.png", _figure(Vector2i(700, 900)))
+	_checker.check_characters(ROOT)
+	assert_eq(_checker.errors, [] as Array[String])
+	assert_string_contains("\n".join(_checker.warnings), "not measured")
 
 
 func test_wrong_file_name_is_an_error() -> void:

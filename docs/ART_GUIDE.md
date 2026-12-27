@@ -55,11 +55,24 @@ A copy of the game that was already exported keeps its old pictures until it is 
 - **PNG with a transparent background.** Renaming a JPG or WebP file to `.png` does not work. Export it as PNG from your image program.
 - **Facing left in battle.** Draw both battle views with her facing the left side of the picture. The game mirrors them when she faces right.
 - **Whole body, feet lowest.** The game measures the visible part of the picture, makes it the right height, and stands its lowest point on the ground. Empty space around her does not matter, and neither do nearly invisible specks left by a background remover, but a long ribbon hanging below her feet makes her float.
+- **Matching proportions.** Draw girls 5 to 6.5 heads tall, from the top of the hair to the chin. A girl with a smaller head looks further away than the others. A long weapon does not matter once her head is measured (see below).
 - **Any size.** About 1024 x 1536 is a good size for battle pictures. Below 512 pixels tall looks blurry, and above 4096 on either side is too large for some phones.
 - **Same canvas for poses.** Give extra battle poses the same canvas size and the same drawing scale as the normal picture, so that she stays the same size when she attacks.
 - **No text, border or shadow.** The game draws those.
 
 All pictures follow section 2 of the [concept document](CONCEPT.md): the cast are school students, so art is never sexual and shows no nudity.
+
+## Measuring her head
+
+The game sizes each girl by her body and head. It reads them from `data/art/picture_sizes.tres`, which has one line for each battle picture:
+
+```
+"s3_hero/form_1/battle_front": Vector4i(635, 1241, 138, 337),
+```
+
+The numbers are the file's width, its height, the row of the top of her hair and the row of her chin, in pixels from the top edge. Leave out ornaments, a stray hair or a ponytail that stands up. In a back picture the chin is 0, because it can't be seen.
+
+This step is optional when you swap a picture. If the new file has a different size from the line, the game ignores the line and makes the whole picture, with any weapon, the normal height. If she then looks too small, measure her or ask an agent to. If the new file has exactly the same size but her head is in another place, change the line.
 
 ## Making pictures with PixAI
 
@@ -77,7 +90,7 @@ The user has chosen [PixAI](https://pixai.art) to make the art. **Credits are li
 
 1. Read the character's sheet in `docs/characters/` and use only approved designs.
 2. Install the tools once: `pip install pillow "rembg[cpu]"`.
-3. Write the prompt in a text file. Start from run 2 of `form_1/battle_front` in `docs/art_prompts/s3_hero.md`, whose style and proportions the user chose for everyone. Ask for a plain, flat background and the whole body, with modest clothes.
+3. Write the prompt in a text file. Start from run 2 of `form_1/battle_front` in `docs/art_prompts/s3_hero.md`, whose style and proportions the user chose for everyone. Ask for a plain, flat background and the whole body, with modest clothes. Ask for "about five and a half heads tall", and never for a tall or slender girl, which gives eight heads. Do not try to enlarge the head of a reference picture, which overshoots.
 4. Make one picture and look at it before making another:
 
    ```
@@ -88,13 +101,14 @@ The user has chosen [PixAI](https://pixai.art) to make the art. **Credits are li
 6. For other pictures of the same girl, add a finished one as a reference, so that she looks the same: `--reference form_1/battle_front:1`. A reference cannot be combined with `--negative`.
 7. Put the best one in the game: `python3 tools/art/pixai.py choose s3_hero form_1/battle_front --run 1`. This removes the background. It refuses to replace a picture that the user swapped in.
 8. Cut her icon from the front picture, which costs no credits: `python3 tools/art/pixai.py icon s3_hero form_1 --box 222,75,330`. The numbers are the left edge, top edge and size of a square around her face.
-9. Open the project in Godot once, then commit the pictures and their `.import` files together with `docs/art_prompts/`.
+9. Measure her head as described above.
+10. Open the project in Godot once, then commit the pictures and their `.import` files together with `docs/art_prompts/`.
 
 At 768 x 1280 with Tsubaki 3.5 in pro mode, a run costs 4,000 credits, or 4,900 with one reference picture. PixAI deletes pictures after a while, so download them right away. If a download fails, use `fetch`, which costs nothing. The PixAI key is never written in the repository or in a chat.
 
 ## Checking the pictures
 
-This finds wrong names, missing transparency and files that are not really PNGs:
+This finds wrong names, missing transparency, files that are not really PNGs, and girls whose heads are not measured or don't match the others:
 
 ```
 godot --headless --script res://tools/art/check_art.gd
