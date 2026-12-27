@@ -81,6 +81,8 @@ Think around the level of *A Certain Scientific Railgun*. There is plenty of roo
 ## 3. World
 
 - The setting is a futuristic world under constant threat from witches, demons and other monsters.
+- **It is strictly humanity, and what humanity has invented, against evil.** There are no aliens. Technology in the setting, however advanced, was made by people.
+- **There is no time travel.** Nobody visits the past or the future, and no story depends on it. Stopping time is allowed. Dreams and calculations may show what is likely, but the future is not fixed.
 - The country has to train many magical girls to defend itself, so there are dedicated **magical girl training schools**. Each fields its own magical girl teams.
 - A run is, in the story, a **mission to search for and defeat an important monster**. Missions are a routine part of life. Most teams do around one a month, more in-demand teams do several a month, or even a couple a week.
 - Magical girls very rarely die, but they can suffer significant injuries, enough to stop them using certain magical girl forms for a while.
@@ -360,7 +362,7 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **Gameplay:** more straightforward and easier to grasp than the other routes, with good tools for recovering from mistakes.
 - **Early game:** the easy route for learning.
 - **Later:** once those options open up and the player has a good few runs behind them, this route has the greatest access to characters from other schools. Its unique function is combining the most unusual teams.
-- [Proposal] Mechanics: healing, shields, revival, taking a turn back once per battle, simple clear numbers, and later a bond bonus for each different school in the team.
+- [Proposal] Mechanics: healing, shields, revival, restoring all allies' condition to that of a turn earlier once per battle (restorative magic, not time travel), simple clear numbers, and later a bond bonus for each different school in the team.
 
 ### School 4: arts school
 
@@ -400,10 +402,10 @@ Every school is a magical girl training school. Each has its own uniform, its ow
   - [Proposal] Her civilian form is her ordinary school self in uniform, with small signs of being artificial. Losing all her forms puts her in the same genuine danger as any other girl.
   - [Proposal] On this route, long combos are her calculations made visible. As her story develops, her best results come from teammates she could not predict.
 - **Four more members** (`S6-B` to `S6-E`).
-- [Proposal] The school is Seikan Academy (星環学園), a white ring floating over the bay whose plaque gives a completion date forty years from now. The team is the After-School Robot Research Club. Full sheets are in [characters/](characters/README.md), with a second option for each of the four:
+- [Proposal] The school is Seikan Academy (星環学園), a white ring floating over the bay, built and constantly rebuilt out of its own students' inventions. The team is the After-School Robot Research Club. Full sheets are in [characters/](characters/README.md):
   - Lead: Shikina Hitoha, built by nine generations of the school's robot club as the friend they wished for. She could use magic from the day she first wished for something, which was to keep the clubroom open. She keeps a numbered list of her feelings as "errors". Thunder, long chains.
-  - `S6-B`: Yamada Futsumi, an alien who insists she is a perfectly normal Earthling, while everyone kindly pretends to believe it. Dark, gates that redirect attacks.
-  - `S6-C`: Tokitō Maki, who can go back ten minutes and uses it to catch the bus. Wind, resets cooldowns and repeats actions.
+  - `S6-B`: Yamada Futsumi, a human girl who is pretty sure she is an alien, investigates it honestly, and can never quite prove it. Dark, gates that redirect attacks.
+  - `S6-C`: Tokitō Maki, who can stop time for as long as she can hold her breath, and uses it to be on time for school. Wind, resets cooldowns and repeats actions.
   - `S6-D`: Kagohara Mayu, a shut-in genius who attends by cleaning robot and works forty hours to save five seconds. Water, stores and converts Charge.
   - `S6-E`: Kudō Rasen, a mad scientist devoted to drills, combining robots and cannons that fire once. Flame, spends everything in one shot.
 - **Gameplay:** resource management and combos. This is the route for players who like coming up with complex plans on the fly and executing them deftly, in the way combo-loving "Jimmy" card game players do.

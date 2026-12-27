@@ -1,4 +1,4 @@
-# S6-E: 工藤らせん (Kudō Rasen) [Proposal]
+# S6-E: 工藤らせん (Kudō Rasen)
 
 - **School and year:** Seikan Academy, third year, 18
 - **Archetype:** the mad scientist whose only scientific principle is *roman*, the romance of impractical machines
@@ -16,8 +16,8 @@
 ## Relationships
 
 - **Hitoha:** her pride. Asks once a week whether she would like a drill. Has the refusals framed.
-- **Futsumi:** a spaceship is standing in the courtyard, and she may not touch it. This is torture.
-- **Maki:** her warning system.
+- **Futsumi:** is building her a spaceship so that she can go and ask in person. It is excellent, apart from the landing.
+- **Maki:** carries her out of explosions so quickly that Rasen believes she is naturally blast-proof.
 - **Mayu:** "Who keeps putting *off* switches on my work?"
 
 ## Speech
@@ -41,10 +41,6 @@ Pronoun 吾輩. Grand and childlike: 〜なのだ！, 〜であるぞ, ふはは
 - **Role:** finisher, Flame. She turns everything the team has saved into one shot.
 - **Abilities:** 螺旋突貫 (*Rasen Tokkan*), a drill charge in a straight line on any axis, through walls. 過充填 (*Kajūten*), stores Charge beyond the normal limit; the more there is, the larger her next attack, and the greater the damage to herself. 緊急合体 (*Kinkyū Gattai*), combines with an ally beside her: for one turn they share a cell, and the ally's next ability covers a larger area.
 - **EX technique:** 浪漫砲・一撃必砕 (*Romanhō: Ichigeki Hissai*). Spends all the team's Charge in one enormous beam. Afterwards the cannon falls apart, and she cannot attack for two turns.
-
-## Second option for this place: the machine doctor
-
-**The surgeon of machines.** A cool, elegant senior who treats broken appliances like patients, with bedside manner, and can take any enemy apart in the correct order. Same role: finisher who prepares one precise blow.
 
 ## Appeal
 

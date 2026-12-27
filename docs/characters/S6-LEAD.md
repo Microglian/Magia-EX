@@ -16,8 +16,8 @@
 
 ## Relationships
 
-- **Futsumi:** has calculated a 99.98% probability that Futsumi is from space. Has promised not to say so, and says so when asked.
-- **Maki:** the only person whose arrival time cannot be predicted, because she arrives twice.
+- **Futsumi:** has examined her thirty-one times. She is human. Hitoha cannot lie, so she reports, truthfully, that "the probability of being an alien is not zero", and leaves out the number of zeros after the decimal point.
+- **Maki:** the only person whose arrival cannot be tracked. She is at the gate, and then she is in her seat.
 - **Mayu:** maintains Hitoha's software from under a blanket. They exchange 400 messages a night without either of them moving.
 - **Rasen:** chief of construction, 主任. Keeps trying to add a drill.
 
