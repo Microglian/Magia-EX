@@ -1,4 +1,4 @@
-# S6-D: 籠原まゆ (Kagohara Mayu) [Proposal]
+# S6-D: 籠原まゆ (Kagohara Mayu)
 
 - **School and year:** Seikan Academy, first year, 16
 - **Archetype:** the shut-in genius hacker who attends school by remote control
@@ -16,8 +16,8 @@
 ## Relationships
 
 - **Hitoha:** reads her error list every night and changes nothing. "Working as intended," she writes in the log.
-- **Futsumi:** made her a family register, a school record and a childhood photograph album.
-- **Maki:** the fastest delivery service in history.
+- **Futsumi:** built her a radio telescope for her balcony. It mostly receives the neighbour's cooking programme.
+- **Maki:** the fastest delivery service in history. The snacks simply appear.
 - **Rasen:** adds an off switch to each of her inventions, in secret.
 
 ## Speech
@@ -41,10 +41,6 @@ Calls herself まゆ. Slow, comfortable and mumbling: 〜だよぉ, 〜でーす
 - **Role:** resource manager, Water. The bank.
 - **Abilities:** 貯めとくね (*Tametoku ne*), stores unused Charge and mana from the whole team and gives it back later with a little more. 変換 (*Henkan*), turns one resource into another: mana, Charge or HP. 自動化 (*Jidōka*), chooses an ability costing little; for three turns it is used by itself when an ally acts.
 - **EX technique:** 完全自動・おやすみ世界 (*Kanzen Jidō: Oyasumi Sekai*). For one round, abilities cost no Charge. Mayu sleeps through it.
-
-## Second option for this place: the ghost in the server
-
-**The school computer's ghost.** A cheerful spirit from an old computer room who cannot tell that she is not a program, and is afraid of being switched off by the cleaning staff. Same role: stores and converts resources.
 
 ## Appeal
 

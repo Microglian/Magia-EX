@@ -418,10 +418,10 @@ Depends on: none
 
 Schools 1 to 5 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6. Follow the writing rules in Concept 2: no traumatic pasts, and sharp characters must stay likeable.
 
-The five sheets and scripts are written and marked [Proposal], with a second option for each of the four undecided members. They also propose who built the android, how she can use magic, and what makes the school unusual. Only the user's approval is missing.
+The five sheets and scripts are written. The user approved Mayu and Rasen, and set two rules for the whole game: no aliens, and no time travel (stopping time is fine). Futsumi and Maki were rewritten to follow them. Hitoha, the new Futsumi and Maki, the school's name and its background, who built the android and how she can use magic still need the user's approval.
 
-- [ ] Get the user's decision on the five characters, their names and the school's name, and make the changes they ask for
-- [ ] After approval, remove the [Proposal] marks and second options in `docs/characters/`, update Concept 7 and 8, and close Q15 and the character part of Q6
+- [ ] Get the user's decision on Hitoha, the new Futsumi and Maki, and the school, and make the changes they ask for
+- [ ] After approval, remove the [Proposal] marks in `docs/characters/`, update Concept 7 and 8, and close Q15 and the character part of Q6
 - [ ] Make sure STORY-10 agrees with how the android came to use magic
 - **Done when:** the user has approved all five
 

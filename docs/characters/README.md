@@ -2,7 +2,7 @@
 
 One sheet per character, named by ID. The fields come from section 7 of the [concept document](../CONCEPT.md).
 
-**Status:** the user has approved schools 1 to 5. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
+**Status:** the user has approved schools 1 to 5, and Mayu and Rasen of school 6. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
 
 ## School 3: Hiyorizaka High School
 
@@ -164,7 +164,7 @@ A short, fitted military jacket in slate blue with a stand collar, silver button
 
 **私立星環学園** (*Shiritsu Seikan Gakuen*), "Seikan" for short. The name means "star ring", after the great white ring, turning slowly in the sky over the bay, that holds its classrooms. Corridors rearrange themselves between lessons, lunch is printed, and the broom cupboard is on the far side of a small gate in space. The technology is decades ahead of anywhere else, and is mostly used for arriving on time and heating *nikuman*.
 
-**What makes it unusual.** Nobody remembers it being built. The plaque at the entrance gives the date of completion, and that date is forty years from now. The government has asked about it. The headmistress says that the paperwork is in order. This is a cheerful mystery which the school's story can answer later.
+**What makes it unusual.** The students built it. Every graduation project for two generations has been bolted on to the school, and nothing has ever been taken off. It floats because a class once tried to make a slightly lighter roof. Nobody has a complete floor plan, and the headmistress carries a compass.
 
 | ID | Name | Year | Pronoun | Element | Role | Colour |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -174,7 +174,7 @@ A short, fitted military jacket in slate blue with a stand collar, silver button
 | [S6-D](S6-D.md) | 籠原まゆ, Kagohara Mayu | 1 | まゆ | Water | Stores, converts and shares Charge | Screen-light aqua |
 | [S6-E](S6-E.md) | 工藤らせん, Kudō Rasen | 3 | 吾輩 (*wagahai*) | Flame | Spends everything in one shot | Warning red |
 
-**What holds them together.** They are the 放課後ロボット研究部 (*Hōkago Robotto Kenkyūbu*, After-School Robot Research Club). An android, an alien, a time traveller, a girl who attends by remote control and a mad scientist share one *kotatsu*. Each of them believes that she is the only normal one there.
+**What holds them together.** They are the 放課後ロボット研究部 (*Hōkago Robotto Kenkyūbu*, After-School Robot Research Club). An android, a girl who is pretty sure she is an alien, a girl who stops time, a girl who attends by remote control and a mad scientist share one *kotatsu*. Each of them believes that she is the only normal one there.
 
 ### What they call each other
 
@@ -188,4 +188,4 @@ A short, fitted military jacket in slate blue with a stand collar, silver button
 
 ### School uniform
 
-A slim, neat, sleeveless white one-piece dress to just above the knee, with thin seams of light that show each student's own colour. A wide, stiff collar covers the shoulders like a short cape, with a small ring-shaped clasp at the throat. White ankle boots. It fits closely but modestly, and it is worn with a cardigan in winter, because the future is badly heated.
+A slim, neat, sleeveless white one-piece dress to just above the knee, with thin seams of light that show each student's own colour. A wide, stiff collar covers the shoulders like a short cape, with a small ring-shaped clasp at the throat. White ankle boots. It fits closely but modestly, and it is worn with a cardigan in winter, because the ring is badly heated.
