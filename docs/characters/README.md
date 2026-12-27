@@ -2,7 +2,7 @@
 
 One sheet per character, named by ID. The fields come from section 7 of the [concept document](../CONCEPT.md).
 
-**Status:** the user has approved schools 1 to 4. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
+**Status:** the user has approved schools 1 to 5. Ability details may still be adjusted for balance, as long as each girl's role and personality stay the same. New characters are marked [Proposal] until the user approves them.
 
 ## School 3: Hiyorizaka High School
 
@@ -130,7 +130,7 @@ The name is from weather forecasts, where くもりのち晴れ means "cloudy, t
 
 A long-sleeved, pleated cream dress to the knee, worn under a short-sleeved sailor-style over-dress in dusty teal with a square collar, two rows of small buttons and a paint-splash school badge. A narrow ribbon at the collar is in each student's own colour. It must look original, not like any existing series.
 
-## School 5: Sōrei National Defence High School [Proposal]
+## School 5: Sōrei National Defence High School
 
 **国立蒼嶺防衛高等学校** (*Kokuritsu Sōrei Bōei Kōtō Gakkō*), "Sōrei" for short. The name means "blue mountain ridge". The day starts with a bugle and radio exercises, and the timetable has lessons in cooking for four hundred. Many students also train soldiers, move supplies or plan operations. It is a proud, busy and oddly cosy place, where the army and the school festival use the same tents.
 
@@ -159,3 +159,33 @@ A long-sleeved, pleated cream dress to the knee, worn under a short-sleeved sail
 ### School uniform
 
 A short, fitted military jacket in slate blue with a stand collar, silver buttons and a braided cord at one shoulder, a matching peaked cap, and a pleated skirt in darker blue to just above the knee. Each girl's armband shows her branch in her own colour. The design and the badges must be original, and must not resemble any real army's uniform.
+
+## School 6: Seikan Academy [Proposal]
+
+**私立星環学園** (*Shiritsu Seikan Gakuen*), "Seikan" for short. The name means "star ring", after the great white ring, turning slowly in the sky over the bay, that holds its classrooms. Corridors rearrange themselves between lessons, lunch is printed, and the broom cupboard is on the far side of a small gate in space. The technology is decades ahead of anywhere else, and is mostly used for arriving on time and heating *nikuman*.
+
+**What makes it unusual.** Nobody remembers it being built. The plaque at the entrance gives the date of completion, and that date is forty years from now. The government has asked about it. The headmistress says that the paperwork is in order. This is a cheerful mystery which the school's story can answer later.
+
+| ID | Name | Year | Pronoun | Element | Role | Colour |
+| --- | --- | --- | --- | --- | --- | --- |
+| [S6-LEAD](S6-LEAD.md) | 識名ひとは, Shikina Hitoha | 2 | 当機 (*tōki*) | Thunder | Long chains that grow with every step | Pale electric blue |
+| [S6-B](S6-B.md) | 山田ふつみ, Yamada Futsumi | 2 | わたし | Dark | Gates that redirect attacks and allies | Nebula violet |
+| [S6-C](S6-C.md) | 時任まき, Tokitō Maki | 2 | あたし | Wind | Resets cooldowns and repeats actions | Mint |
+| [S6-D](S6-D.md) | 籠原まゆ, Kagohara Mayu | 1 | まゆ | Water | Stores, converts and shares Charge | Screen-light aqua |
+| [S6-E](S6-E.md) | 工藤らせん, Kudō Rasen | 3 | 吾輩 (*wagahai*) | Flame | Spends everything in one shot | Warning red |
+
+**What holds them together.** They are the 放課後ロボット研究部 (*Hōkago Robotto Kenkyūbu*, After-School Robot Research Club). An android, an alien, a time traveller, a girl who attends by remote control and a mad scientist share one *kotatsu*. Each of them believes that she is the only normal one there.
+
+### What they call each other
+
+| | Hitoha | Futsumi | Maki | Mayu | Rasen |
+| --- | --- | --- | --- | --- | --- |
+| **Hitoha** | | ふつみさん | まきさん | まゆさん | 主任 |
+| **Futsumi** | ひとはさん | | まきさん | まゆさん | らせん先輩 |
+| **Maki** | ひとは | ふつみん | | まゆっち | らせん先輩 |
+| **Mayu** | ひとはちゃん | ふつみちゃん | まきちゃん | | らせんさん |
+| **Rasen** | ひとは | ふつみくん | まきくん | まゆくん | |
+
+### School uniform
+
+A slim, neat, sleeveless white one-piece dress to just above the knee, with thin seams of light that show each student's own colour. A wide, stiff collar covers the shoulders like a short cape, with a small ring-shaped clasp at the throat. White ankle boots. It fits closely but modestly, and it is worn with a cardigan in winter, because the future is badly heated.

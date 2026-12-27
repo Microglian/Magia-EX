@@ -1,4 +1,4 @@
-# S5-E: 石動かなめ (Isurugi Kaname) [Proposal]
+# S5-E: 石動かなめ (Isurugi Kaname)
 
 - **School and year:** Sōrei National Defence High School, second year, 17
 - **Archetype:** the hot-blooded master builder girl, with a craftsman's pride and a craftsman's temper
@@ -41,10 +41,6 @@ Pronoun オレ. Rough, fast, old Edo craftsman's speech: てやんでぇ, べら
 - **Role:** builder and breaker, Thunder.
 - **Abilities:** 一夜城 (*Ichiyajō*), raises a wall or fort that gives cover. 足場組み (*Ashiba-gumi*), raises scaffolding under allies and soldiers and carries them to rooftop height without mana. 解体 (*Kaitai*), a hammer blow that is far stronger against cover, structures and heavily armoured enemies.
 - **EX technique:** 天守建立 (*Tenshu Konryū*). A castle keep bursts out of the ground. Enemies on the spot are thrown into the air, and allies and soldiers may take their places on its roofs.
-
-## Second option for this place: the demolition lady
-
-**The elegant sapper.** A refined young lady who arranges explosives like flowers and judges each blast by its afterglow. Same role: changes the terrain, mostly by removing it.
 
 ## Appeal
 

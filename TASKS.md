@@ -413,25 +413,16 @@ Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
 
 ### Design and writing (can begin at any time)
 
-### CHAR-14: Write school 5's character sheets
-Depends on: none
-
-Schools 1 to 4 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6. Follow the writing rules in Concept 2: no traumatic pasts, and sharp characters must stay likeable.
-
-The five sheets and scripts are written and marked [Proposal], with a second option for each of the four undecided members. Only the user's approval is missing.
-
-- [ ] Get the user's decision on the five characters, their names and the school's name, and make the changes they ask for
-- [ ] After approval, remove the [Proposal] marks and second options in `docs/characters/`, and update Concept 7 and 8, Q6 and Q15
-- **Done when:** the user has approved all five
-
 ### CHAR-15: Write school 6's character sheets
 Depends on: none
 
-- [ ] Write the protagonist: a deadpan android who calculates perfect sequences and slowly discovers friendship
-- [ ] Propose who made her and why, and how an artificial girl can use magic, in line with STORY-10
-- [ ] Propose the four other members, at least 2 options for each, using sci-fi anime tropes
-- [ ] Explain what makes this school unusual and how it connects to the wider world
-- [ ] Propose forms and combat roles based on resources and combos
+Schools 1 to 5 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6. Follow the writing rules in Concept 2: no traumatic pasts, and sharp characters must stay likeable.
+
+The five sheets and scripts are written and marked [Proposal], with a second option for each of the four undecided members. They also propose who built the android, how she can use magic, and what makes the school unusual. Only the user's approval is missing.
+
+- [ ] Get the user's decision on the five characters, their names and the school's name, and make the changes they ask for
+- [ ] After approval, remove the [Proposal] marks and second options in `docs/characters/`, update Concept 7 and 8, and close Q15 and the character part of Q6
+- [ ] Make sure STORY-10 agrees with how the android came to use magic
 - **Done when:** the user has approved all five
 
 ### CHAR-16: Write the lone operatives
@@ -499,7 +490,7 @@ Depends on: QA-01
 - **Done when:** the route can be won, and simulations show teamwork beating a single strong unit
 
 ### CHAR-23: Produce school 5
-Depends on: QA-01, CHAR-14, AI-02
+Depends on: QA-01, AI-02
 
 - [ ] Build terrain creation, soldier transport, forced positioning and priority targets
 - [ ] Increase soldier access on this route, and add soldier upgrades

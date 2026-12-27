@@ -1,4 +1,4 @@
-# S5-B: 米倉みのり (Yonekura Minori) [Proposal]
+# S5-B: 米倉みのり (Yonekura Minori)
 
 - **School and year:** Sōrei National Defence High School, second year, 17
 - **Archetype:** the cheerful merchant quartermaster who can get hold of anything
@@ -40,10 +40,6 @@ Pronoun あたし. Fast and friendly, with a merchant's 〜っす, まいど！,
 - **Role:** supply and support, Wind.
 - **Abilities:** 空中投下 (*Kūchū Tōka*), drops a crate that hurts enemies below and stays as cover. 特盛弁当 (*Tokumori Bentō*), restores HP and mana to one ally or a squad of soldiers. わらしべ交換 (*Warashibe Kōkan*), swaps the places of any two units in range, friend or enemy, and strengthens the ally moved.
 - **EX technique:** 大補給・天空市場 (*Daihokyū: Tenkū Ichiba*). Crates rain over a wide area. Enemies are hurt, every crate becomes cover, and allies and soldiers beside one are healed.
-
-## Second option for this place: the silent driver
-
-**The delivery maniac.** A girl of very few words who can drive anything with wheels, wings or a sail, and becomes a different person when she holds a steering wheel. Same role: moves supplies and people.
 
 ## Appeal
 
