@@ -191,7 +191,7 @@ Bosses [Proposal]:
 - **Attacks that wind up** mark their cells one turn ahead, for everyone to see, and strike when the boss's next turn starts. The Hell Colossus marks almost the whole ground, so the girls must take off, climb something or hide behind a building.
 - Boss maps have a few high places to land, where hovering costs nothing.
 
-`tools/measure_flight.gd` checks the balance with computer-controlled girls. In 30 battles for each case, girls who may not fly won all normal battles, as girls who may fly did. Against the Hell Colossus they won 17, and girls who may fly won 30. Girls who may fly took off about once each in a battle, and ended 21% of turns in the air on The Riverbank, 29% on Rooftops at Night and 23% against the boss. With hovering at 3 mana and 1 more per level, this rose to about a third in normal battles, so the higher cost stays.
+`tools/measure_flight.gd` checks the balance with computer-controlled girls. In 30 battles for each case, girls who may not fly won all normal battles, as girls who may fly did. Against the Hell Colossus they won 13, and girls who may fly won 30. Girls who may fly took off about once each in a battle, and ended 21% of turns in the air on The Riverbank, 29% on Rooftops at Night and 23% against the boss. With hovering at 3 mana and 1 more per level, this rose to about a third in normal battles, so the higher cost stays.
 
 ### Area shapes [Proposal]
 
