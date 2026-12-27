@@ -1,4 +1,4 @@
-# S5-D: 軍司ほたる (Gunji Hotaru) [Proposal]
+# S5-D: 軍司ほたる (Gunji Hotaru)
 
 - **School and year:** Sōrei National Defence High School, first year, 16
 - **Archetype:** the tiny self-declared master strategist (*gunshi*) who talks like an old man
@@ -41,10 +41,6 @@ Pronoun わし. Old man's speech from period stories: 〜じゃ, 〜のう, 〜�
 - **Role:** trapper and controller, Dark.
 - **Abilities:** 伏兵の計 (*Fukuhei no Kei*), hides one ally or squad; their next attack from hiding is much stronger. 空城の計 (*Kūjō no Kei*), makes a false image of a tempting target that draws enemies to one cell. 落とし穴 (*Otoshiana*), opens a hole that drops enemies to a lower level and grounds those who fly.
 - **EX technique:** 奇門遁甲・八陣図 (*Kimon Tonkō: Hachijinzu*). The ground becomes a glowing maze. Every enemy inside is moved to a cell the player chooses and loses its cover.
-
-## Second option for this place: the sleepless planner
-
-**The spreadsheet strategist.** A quiet girl who has calculated everything including the weather, and is defeated only by things that go better than expected. Same role: controls where enemies go.
 
 ## Appeal
 

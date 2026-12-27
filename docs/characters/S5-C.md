@@ -1,4 +1,4 @@
-# S5-C: 鬼頭のどか (Kitō Nodoka) [Proposal]
+# S5-C: 鬼頭のどか (Kitō Nodoka)
 
 - **School and year:** Sōrei National Defence High School, third year, 18
 - **Archetype:** the soft-spoken, smiling demon instructor (*oni kyōkan*)
@@ -41,10 +41,6 @@ Pronoun 私 (*watashi*). Slow, soft and polite: 〜ましょうね, 〜ですよ
 - **Role:** trainer and controller, Light.
 - **Abilities:** 愛の指導 (*Ai no Shidō*), a blow that sends the enemy to a cell she chooses, where the soldiers are waiting. 特別訓練 (*Tokubetsu Kunren*), promotes one squad of soldiers for the rest of the battle: more attack, more range and one new skill. 整列の笛 (*Seiretsu no Fue*), one note, on which soldiers move at once to cells the player marks, and weak enemies stand still.
 - **EX technique:** 卒業検定・鬼の微笑 (*Sotsugyō Kentei: Oni no Bishō*). She smiles. All enemies in a wide area are struck, lose their courage and delay their turns, and every squad in range is promoted.
-
-## Second option for this place: the crybaby bugler
-
-**The training bugler.** A timid girl whose bugle can move an army, but who apologises after each note. Same role: strengthens and moves soldiers by sound.
 
 ## Appeal
 

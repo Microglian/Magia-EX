@@ -1,4 +1,4 @@
-# S5-LEAD: 日向野司 (Higano Tsukasa) [Proposal]
+# S5-LEAD: 日向野司 (Higano Tsukasa)
 
 - **School and year:** Sōrei National Defence High School, third year, 18
 - **Archetype:** the calm, charismatic commander whom everyone would follow anywhere, and who is unreasonably serious about small things
