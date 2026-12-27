@@ -19,7 +19,9 @@ func test_a_thousand_battles_are_fair_to_start() -> void:
 		if problem != "":
 			wrong.append("%s in area %d: %s" % [encounter.id, area, problem])
 	assert_eq("\n".join(wrong.slice(0, 5)), "")
-	assert_eq(seen.size(), Content.encounters().size(), "every group of enemies appears")
+	for encounter: EncounterData in Content.encounters():
+		assert_eq(seen.has(encounter.id), not encounter.is_tutorial,
+			"%s appears, unless it is part of the tutorial" % encounter.id)
 
 
 func _problem(map: MapData) -> String:

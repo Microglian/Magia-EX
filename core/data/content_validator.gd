@@ -36,6 +36,58 @@ static func problems() -> PackedStringArray:
 			found.append("Gacha table %s: the rates add up to %d instead of 1000" % [table.id, total])
 	for event: EventData in Content.events():
 		found.append_array(event_problems(event))
+	for tutorial: TutorialData in Content.tutorials():
+		found.append_array(tutorial_problems(tutorial))
+	return found
+
+
+static func tutorial_problems(tutorial: TutorialData) -> PackedStringArray:
+	var found: PackedStringArray = []
+	var label: String = "Tutorial %s" % tutorial.id
+	for problem: String in tutorial.problems:
+		found.append("%s: %s" % [label, problem])
+	if not Content.has_protagonist(tutorial.lead):
+		found.append("%s: protagonist \"%s\" does not exist" % [label, tutorial.lead])
+	var units: PackedStringArray = tutorial.team.duplicate()
+	var items: PackedStringArray = tutorial.shop.duplicate()
+	for id: String in tutorial.pulls:
+		(units if Content.has_unit(id) else items).append(id)
+	for id: String in tutorial.rewards:
+		items.append_array(tutorial.rewards[id])
+	if tutorial.stops.is_empty() or tutorial.stops[-1].place != RunMap.Place.BOSS:
+		found.append("%s: the route must end with a boss" % label)
+	for stop: TutorialData.Stop in tutorial.stops:
+		if stop.place in RunMap.FIGHTS:
+			if not Content.has_encounter(stop.content):
+				found.append("%s: encounter \"%s\" does not exist" % [label, stop.content])
+			elif stop.place != RunMap.Place.BOSS and not tutorial.rewards.has(stop.content):
+				found.append("%s: \"%s\" has no reward" % [label, stop.content])
+		elif stop.place in [RunMap.Place.EVENT, RunMap.Place.JOIN] and not Content.has_event(stop.content):
+			found.append("%s: event \"%s\" does not exist" % [label, stop.content])
+	for section: String in tutorial.sections:
+		for step: TutorialData.Step in tutorial.steps(section):
+			var place: String = "%s: \"%s\"" % [label, step.text.left(30)]
+			for character: String in [step.speaker, step.turn]:
+				if character != "" and not Content.units().any(func(unit: UnitData) -> bool:
+					return unit.character_id == character):
+					found.append("%s: character \"%s\" does not exist" % [place, character])
+			match step.task:
+				"ability":
+					if not Content.has_ability(step.wanted):
+						found.append("%s: ability \"%s\" does not exist" % [place, step.wanted])
+					if step.target != "":
+						units.append(step.target)
+				"inspect", "recruit":
+					units.append(step.wanted)
+				"open":
+					if step.wanted not in TutorialData.SCREENS:
+						found.append("%s: screen \"%s\" does not exist" % [place, step.wanted])
+	for id: String in units:
+		if not Content.has_unit(id):
+			found.append("%s: unit \"%s\" does not exist" % [label, id])
+	for id: String in items:
+		if not Content.has_item(id):
+			found.append("%s: item \"%s\" does not exist" % [label, id])
 	return found
 
 
@@ -68,7 +120,7 @@ static func encounter_problems(encounter: EncounterData) -> PackedStringArray:
 		found.append("%s: map \"%s\" does not exist" % [label, encounter.map_id])
 	if encounter.enemy_ids.is_empty() and encounter.map_id == "":
 		found.append("%s: has no enemies" % label)
-	if encounter.areas.is_empty():
+	if encounter.areas.is_empty() and not encounter.is_tutorial:
 		found.append("%s: appears in no area" % label)
 	return found
 
@@ -97,7 +149,7 @@ static func event_problems(event: EventData) -> PackedStringArray:
 	var label: String = "Event %s" % event.id
 	for problem: String in event.problems:
 		found.append("%s: %s" % [label, problem])
-	if event.kind not in ["event", "join", "camp"]:
+	if event.kind not in ["event", "join", "camp", "tutorial"]:
 		found.append("%s: \"%s\" is not a kind of event" % [label, event.kind])
 	var characters: Dictionary[String, bool] = {}
 	for unit: UnitData in Content.units():

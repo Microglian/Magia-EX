@@ -12,6 +12,16 @@ var _bag := GridContainer.new()
 var _hint := GameTheme.label("", 16, true, Color("ffe27a"))
 
 
+func find_parts(id: String) -> Array[Control]:
+	match id:
+		"bag":
+			return [_bag]
+		"details":
+			return [_details.get_parent() as Control]
+	return []
+
+
+
 func build() -> void:
 	member = run.members[0]
 	var parts: HBoxContainer = RunWidgets.row(12)

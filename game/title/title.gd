@@ -11,6 +11,7 @@ var open_scene: Callable = func(path: String) -> void: get_tree().change_scene_t
 var new_run: Button
 var go_on: Button
 var practice: Button
+var tutorial: Button
 
 @onready var _version: Label = %Version
 @onready var _buttons: VBoxContainer = %Buttons
@@ -35,6 +36,10 @@ func _ready() -> void:
 	else:
 		new_run = RunWidgets.main_button(tr("TITLE_NEW_RUN"), _ask_new_run, Vector2(380, 70))
 	_buttons.add_child(new_run)
+	tutorial = RunWidgets.button(
+		tr("TITLE_TUTORIAL_CONTINUE" if RunSession.can_resume_tutorial() else "TITLE_TUTORIAL"),
+		_open_tutorial, Vector2(380, 60))
+	_buttons.add_child(tutorial)
 	practice = RunWidgets.button(tr("TITLE_PRACTICE"), _show_practice, Vector2(380, 60))
 	_buttons.add_child(practice)
 	for id: String in PRACTICE:
@@ -55,6 +60,12 @@ func _practice_text(map: MapData) -> String:
 func _continue() -> void:
 	if RunSession.resume():
 		open_scene.call(RunSession.SCENE)
+
+
+func _open_tutorial() -> void:
+	if not RunSession.resume_tutorial():
+		RunSession.begin_tutorial()
+	open_scene.call(RunSession.SCENE)
 
 
 ## Starting again ends the saved run, so that is asked first.

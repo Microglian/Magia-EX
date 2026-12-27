@@ -17,6 +17,7 @@ static var _map_pieces: Dictionary[String, MapPieceData] = {}
 static var _protagonists: Dictionary[String, ProtagonistData] = {}
 static var _gacha_tables: Dictionary[String, GachaTable] = {}
 static var _events: Dictionary[String, EventData] = {}
+static var _tutorials: Dictionary[String, TutorialData] = {}
 static var _rules: RunRules
 static var _problems: PackedStringArray = []
 
@@ -79,6 +80,11 @@ static func gacha_table(id: String) -> GachaTable:
 static func event(id: String) -> EventData:
 	_load_all()
 	return _events[id]
+
+
+static func tutorial(id: String) -> TutorialData:
+	_load_all()
+	return _tutorials[id]
 
 
 static func run_rules() -> RunRules:
@@ -146,6 +152,11 @@ static func events() -> Array[EventData]:
 	return _events.values()
 
 
+static func tutorials() -> Array[TutorialData]:
+	_load_all()
+	return _tutorials.values()
+
+
 static func has_unit(id: String) -> bool:
 	_load_all()
 	return _units.has(id)
@@ -186,6 +197,11 @@ static func has_event(id: String) -> bool:
 	return _events.has(id)
 
 
+static func has_protagonist(id: String) -> bool:
+	_load_all()
+	return _protagonists.has(id)
+
+
 static func has_map(id: String) -> bool:
 	_load_all()
 	return _maps.has(id)
@@ -208,7 +224,7 @@ static func reset() -> void:
 	_loaded = false
 	for table: Dictionary in [
 		_units, _abilities, _statuses, _passives, _ai, _maps, _items, _encounters, _map_pieces,
-		_protagonists, _gacha_tables, _events,
+		_protagonists, _gacha_tables, _events, _tutorials,
 	]:
 		table.clear()
 	_problems.clear()
@@ -231,6 +247,11 @@ static func _load_all() -> void:
 		if file.ends_with(".txt"):
 			var event_id: String = file.get_basename()
 			_events[event_id] = EventData.parse(event_id, FileAccess.get_file_as_string(ROOT + "events/" + file))
+	for file: String in DirAccess.get_files_at(ROOT + "tutorials/"):
+		if file.ends_with(".txt"):
+			var tutorial_id: String = file.get_basename()
+			_tutorials[tutorial_id] = TutorialData.parse(
+				tutorial_id, FileAccess.get_file_as_string(ROOT + "tutorials/" + file))
 
 
 static func _add(item: Resource, path: String) -> void:

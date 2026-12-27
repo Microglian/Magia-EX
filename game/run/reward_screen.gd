@@ -2,6 +2,19 @@ class_name RewardScreen
 extends RunScreen
 ## After a won battle: what was gained, and one item to choose.
 
+var _gains: Label
+var _cards: Array[Control] = []
+
+
+func find_parts(id: String) -> Array[Control]:
+	match id:
+		"gains":
+			return [_gains]
+		"cards":
+			return _cards
+	return []
+
+
 
 func build() -> void:
 	var reward: Dictionary = run.reward
@@ -15,6 +28,7 @@ func build() -> void:
 	var line: Label = GameTheme.label("     ".join(gains), 21, true, Color("ffe27a"))
 	line.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	add_child(line)
+	_gains = line
 	for unit_id: String in reward["retired"]:
 		var lost: Label = GameTheme.label(_loss(unit_id), 18, false, BattleColors.FOE.lightened(0.3))
 		lost.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -32,6 +46,7 @@ func build() -> void:
 			Content.item(choices[i] as String), 1, take.bind(i), Vector2(272, 220))
 		card.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 		cards.add_child(card)
+		_cards.append(card)
 	var nothing: Button = RunWidgets.button(tr("REWARD_NOTHING"), take.bind(-1))
 	nothing.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 	add_child(nothing)

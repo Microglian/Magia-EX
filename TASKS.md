@@ -85,6 +85,7 @@ Depends on: none
 `core/run/save_file.gd` writes a save safely, with a checksum, a backup and migration between versions. The run is saved with it after every step (`game/run/run_session.gd`). When the content of `Run.to_dict()` changes, raise `Run.VERSION` and pass a migration to `SaveFile.read()`.
 
 - [ ] Create a versioned save for permanent progress and one for settings, using `SaveFile`
+- [ ] Remember whether the tutorial was finished, and suggest it on the title screen until then
 - [ ] Decide what happens when a saved run refers to an item, unit or event that has since been removed. It would fail to load now
 - **Done when:** progress and settings are kept after a restart, and a save with unknown content gives a clear message instead of an error
 
@@ -171,15 +172,6 @@ School 3 is the learning route: clear roles and good recovery. See Concept 8. Ea
 - [ ] If an ability's name or effect changes, change its voice line too, and tell the user if that line was already recorded
 - **Done when:** the validator passes, each ability is tested, and no two units play the same way
 
-### UI-03: Create the tutorial
-Depends on: CHAR-01
-
-- [ ] Teach walking, when flight is worth its mana, altitude, cover, abilities, the timeline and EX techniques in short playable steps
-- [ ] Present it as `S3-HERO`'s training, in character
-- [ ] Introduce gacha, events and equipment when they first appear in a run
-- [ ] Allow skipping and replaying
-- **Done when:** someone new to the game can finish the first battle without outside help
-
 ### RUN-06: Get the user's opinion of the playable run
 Depends on: none
 
@@ -188,6 +180,7 @@ A run can be played from the title screen to victory or defeat. All three protag
 The computer, which plays simply, won about 70% of runs with Koharu, 60% with Mahiru and 30% with Reika (20, 10 and 20 runs or fewer, so these are rough). A run has 10 to 13 battles and about 40 pulls.
 
 - [ ] Ask the user for their opinion of the run: length, difficulty, gacha, events, enemies, and the rules marked [Proposal] in Concept 5
+- [ ] Ask the user for their opinion of the tutorial run (Concept 5, "The tutorial run"; `data/tutorials/first_run.txt`): its length, how much it explains, and what the girls say. Check that a new player can finish it without outside help
 - [ ] Measure run length with a person playing, against the 60 to 90 minute target
 - [ ] Check Reika's difficulty. Her girls rely on planning, which the computer doesn't do, so a person may find her fine. If not, raise her girls' numbers
 - [ ] Play a run on a real Android phone, including closing the game in the middle of a battle
@@ -345,7 +338,7 @@ Depends on: STORY-02, STORY-10, ART-01
 - **Done when:** the chapter can be unlocked and read in the game
 
 ### QA-01: Review the vertical slice with the user
-Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
+Depends on: ART-03, AUDIO-01, STORY-03, META-03
 
 - [ ] Measure frame rate, memory use and battery use on a mid-range Android phone
 - [ ] Give the user builds for all platforms, and record their feedback

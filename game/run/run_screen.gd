@@ -21,6 +21,11 @@ func build() -> void:
 	pass
 
 
+## Parts of the screen that the tutorial can point at.
+func find_parts(_id: String) -> Array[Control]:
+	return []
+
+
 func heading(text: String, details: String = "") -> void:
 	var title: Label = GameTheme.label(text, 30, true)
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER

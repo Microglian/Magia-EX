@@ -163,6 +163,19 @@ Each area has its own places and enemies: the town at dusk (streets and a shrine
 
 Battlefields are put together from hand-made pieces, sometimes with a river or a wall across the middle to give flight a use.
 
+### The tutorial run
+
+A short run, started from the title screen, explains the game step by step and shows everything that matters in a run. It is played with a team of three: Mahiru, Karin and Kurumi. After a few battles Mio joins as the fourth, to show the gacha.
+
+How it works [Proposal]:
+
+- Mahiru slept through the mission briefing, so Karin explains everything again. Kurumi and Mio explain what suits them.
+- It is one area of 8 steps, with 4 or 5 small battles: walking and abilities, flying over a river and diving, a rescue with EX techniques, perhaps strong enemies, and a young Hell Colossus as the boss. In between come a scene, equipment, the gacha, a shop, a choice between soldiers and strong enemies, and a camp.
+- An arrow shows what to press. While a step is shown, only that can be done. After the steps of a battle, the player finishes it freely.
+- Rewards and pulls are fixed. Mio comes with the tenth pull, after the third battle.
+- A lost battle can be tried again and defeated girls come back, with a note that a real run is not so kind.
+- It has its own save, so a run in progress is never lost. It can be left, continued, ended at almost any step and played again.
+
 ### Ending a run
 
 - A run is won by defeating the mission target.

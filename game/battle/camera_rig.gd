@@ -12,7 +12,14 @@ const START: float = 15.0
 ## From farther away than this, units are shown as pins with their faces.
 const PIN_DISTANCE: float = 21.0
 
+## Keeps the subject above the buttons at the bottom of the screen, or below a window
+## at the top. Shares of the distance.
+const HIGH: float = -0.045
+const LOW: float = 0.03
+
 var camera := Camera3D.new()
+## Whether something covers the top of the screen.
+var is_lowered: bool = false
 ## Quarter turns from the starting direction.
 var turns: int = 0
 var tilt_index: int = 1
@@ -23,6 +30,7 @@ var bounds: AABB
 var _yaw: float = PI / 4.0
 var _pitch: float = deg_to_rad(TILTS[1])
 var _distance: float = 24.0
+var _lift: float = HIGH
 
 
 func _init() -> void:
@@ -107,5 +115,5 @@ func _update_view(weight: float) -> void:
 	var direction := Vector3(0.0, sin(_pitch), cos(_pitch)).rotated(Vector3.UP, _yaw)
 	camera.position = direction * _distance
 	camera.basis = Basis.looking_at(-direction)
-	# Keeps the subject above the buttons at the bottom of the screen.
-	camera.v_offset = -_distance * 0.045
+	_lift = lerpf(_lift, LOW if is_lowered else HIGH, weight)
+	camera.v_offset = _distance * _lift

@@ -95,7 +95,7 @@ func _set_altitude(altitude: int) -> void:
 
 func _press_cell(cell: Vector3i) -> void:
 	var is_flight: bool = scene.mode == BattleScene.Mode.MOVE and scene._reach.needs_flight(cell)
-	if is_flight and not scene._is_flying_shown():
+	if is_flight and not scene.is_flying_shown():
 		await _press_button(scene.hud._fly)
 	if is_flight or scene.mode == BattleScene.Mode.AIM:
 		await _set_altitude(cell.y)

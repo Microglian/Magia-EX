@@ -1,0 +1,313 @@
+# The tutorial run. docs/CONTENT_GUIDE.md explains this format.
+lead: s2_lead
+team: s2_lead_form_1, s2_tsundere_form_1, s2_airhead_form_1
+tickets: 4
+money: 60
+gacha_after: 3
+pulls: ramune, onigiri, paper_charm, coin_purse, knit_gloves, tea_set, wooden_beads, wind_chime, omamori_health
+pulls: s2_kuudere_form_1
+pulls: running_shoes, candy, onigiri, hand_warmer
+shop: protein, onigiri, thermos, knee_pads
+stop: 0 1 battle tutorial_walk
+stop: 1 1 event tutorial_lunch
+stop: 2 1 battle tutorial_sky
+stop: 3 1 rescue tutorial_rescue
+stop: 4 1 shop
+stop: 5 0 join join_shield
+stop: 5 3 elite tutorial_elite
+stop: 6 1 camp
+stop: 7 1 boss tutorial_boss
+reward tutorial_walk: hairpin, ribbon_red, lunch_box
+reward tutorial_sky: feather_pin, hand_warmer, kote
+reward tutorial_rescue: grimoire_page, omamori_travel, victory_headband
+reward tutorial_elite: penlight, stopwatch, meteor_blade
+---
+
+[route 1]
+s2_tsundere | Mahiru! You slept through the entire mission briefing! I'm the class representative, so I'll explain it all again. I-it's not for your sake!
+s2_lead | Fuaa... Karin's voice in the morning. How nice. Go on, I'm listening. Mostly.
+s2_tsundere | This is the map of the mission. We go from place to place until we reach the boss at the far end. Defeat the boss, and the run is won.
+point places
+s2_tsundere | Crossed swords mean a battle. Let's start there.
+> Tap the shining place.
+do leave
+point places
+
+[deploy tutorial_walk]
+s2_tsundere | Before a battle you see who is waiting for us, and choose who fights. Up to five girls can go. We are three, so all three of us go.
+point enemies
+s2_airhead | Kurumi's ready! Transformation, transformation!
+> Press "Transform!" to start the battle.
+do leave
+point start
+
+[battle tutorial_walk]
+s2_tsundere | On the left is the turn order. Whoever is on top acts now. The number is the time until each of the others acts. Faster girls act more often.
+point timeline
+turn s2_tsundere
+s2_tsundere | Know your enemy first. That ghoul's numbers, and what it plans to do on its next turn, can always be seen.
+> Tap the ghoul in the turn order.
+do inspect ghoul_crawler
+turn s2_tsundere
+s2_tsundere | It's my turn, so watch closely. A girl can move and use one ability, in either order. Walking costs nothing.
+> Tap the marked cell, then Confirm.
+do move 4 0 2
+turn s2_tsundere
+s2_tsundere | Now I'm beside it. My swords have no cost. The number over the enemy is exactly the damage it will take. Our attacks never miss by chance.
+> Choose Twin Red Swords, then the marked ghoul, then Confirm.
+do ability karin_swords ghoul_crawler
+turn s2_tsundere
+s2_lead | My turn already? Then I'll go closer too. If you change your mind after moving, Undo takes the move back.
+> Tap the marked cell, then Confirm.
+do move 4 0 3
+turn s2_lead
+s2_tsundere | Strong abilities cost mana. Everyone has 60, and gets 15 back each turn. This one hits all enemies near her at once.
+> Choose Momoiro Senpū, then Confirm.
+do ability mahiru_senpu
+turn s2_lead
+s2_airhead | Waa, so strong! Kurumi's turn! The striped cells are the ones that enemies can attack. Kurumi will stay out of those.
+> Tap the marked cell, then Confirm.
+do move 3 0 6
+turn s2_airhead
+s2_airhead | Nobody is close enough for Kurumi, so she's going to rest. Resting is important, Senpai says so.
+> Press End turn.
+do wait
+turn s2_airhead
+s2_tsundere | One is left. You can do that much by yourselves! Drag to move the view, and use the buttons at the top right to turn it or to speed things up.
+> Defeat the last ghoul.
+point view
+
+[reward tutorial_walk]
+s2_tsundere | Each victory gives money and tickets. Everyone also recovers a little HP, but not all of it. Wounds stay with us until the end of the run.
+point gains
+s2_airhead | And a present! Only one, though...
+> Choose one item.
+do leave
+point cards
+
+[route 2]
+s2_tsundere | Equipment does nothing while it lies in the bag. Put it on.
+> Open Team and bag.
+do open team
+point team_button
+s2_lead | Karin made lunch again. She "made too much". Every day, for four years.
+> Tap the speech bubble to go to the event.
+do leave
+point places
+
+[team]
+s2_tsundere | On the left is the team, in the middle everything about the chosen girl, and on the right the bag. Mahiru is chosen now.
+> Tap an item in the bag to put it on.
+do equip
+point bag
+s2_tsundere | Each girl can wear three pieces. Tap one she wears to take it off again. Other items, such as food, are used once.
+point details
+s2_tsundere | You can come here at any time between battles.
+> Press Back.
+do leave
+point back
+
+[event tutorial_lunch]
+s2_tsundere | On the way we meet all kinds of people. Below each answer you can see what it will bring. Nothing is hidden.
+
+[route 3]
+s2_tsundere | The next battle is by the river. This time I'll teach you to fly.
+> Tap the next battle.
+do leave
+point places
+
+[deploy tutorial_sky]
+s2_tsundere | Below each enemy's name is its element. Water beats Flame, Flame beats Wind, Wind beats Thunder, and Thunder beats Water. Light and Dark beat each other. A strong element hits 25% harder, a weak one 20% softer.
+point enemies
+s2_tsundere | I'm Flame, so the Water one is a bad match for me. N-not that I'm afraid of it! Mahiru can have it.
+s2_airhead | Senpai, Senpai, one of them is sitting up on the roof!
+> Press "Transform!"
+do leave
+point start
+
+[battle tutorial_sky]
+s2_tsundere | The river is in the way, and I'm standing on a roof. Taking off costs mana, a different amount for each girl. Landing is free, so I can cross in one move.
+turn s2_tsundere
+s2_tsundere | Coming down two cells or more in flight makes attacks 30% stronger for that turn. That is a dive.
+> Tap the marked cell across the river, then Confirm.
+do move 2 0 2
+turn s2_tsundere
+s2_tsundere | N-now! While I still have the speed!
+> Choose Hibana Chirashi, then the ghoul, then Confirm.
+do ability karin_hibana ghoul_crawler
+turn s2_tsundere
+s2_lead | Karin was cool just now. Mm, my turn? That one is three cells up. I'll go to it. Press Fly, choose altitude 3, then the cell.
+> Follow the arrow: Fly, then ▲, then the marked cell, then Confirm.
+do move 6 3 3
+turn s2_lead
+s2_lead | Now we're at the same height. Hello there.
+> Choose Long Ribbons, then the ghoul on the roof, then Confirm.
+do ability mahiru_ribbon ghoul_spitter
+turn s2_lead
+s2_tsundere | She ended her turn in the air, so she paid mana for it. The higher she is, the more it costs. In normal battles, fly only when it's worth it!
+turn s2_airhead
+s2_airhead | Kurumi can heal! And whoever she heals gets faster, too. It's the sugar.
+> Choose Ama-ama no Omajinai, then Karin, then Confirm.
+do ability kurumi_amaama s2_tsundere_form_1
+turn s2_airhead
+s2_tsundere | Last thing. Someone who stands behind a wall or a crate has cover, and takes 30% less damage. Attack from another side, or from above.
+> Defeat the ghoul on the roof.
+
+[reward tutorial_sky]
+s2_lead | Any of them is fine. They're all a little cute.
+> Choose one item.
+do leave
+point cards
+
+[route 4]
+s2_airhead | Senpai, people are calling for help!
+> Tap the rescue.
+do leave
+point places
+
+[deploy tutorial_rescue]
+s2_tsundere | In a rescue, people are caught between us and the ghouls. Each one who is safe at the end gives one more ticket. That's not why we save them, obviously!
+> Press "Transform!"
+do leave
+point start
+
+[battle tutorial_rescue]
+s2_airhead | Look, look! Everyone's EX gauge is full! It normally fills little by little, when we act and when we're hit. Kurumi was only a tiny bit lucky.
+point ex
+turn s2_tsundere
+s2_tsundere | An EX technique needs the whole gauge, and it's worth it. Mine burns everything within three cells of me. So first, into the middle of them.
+> Tap the marked cell, then Confirm.
+do move 4 0 4
+turn s2_tsundere
+s2_tsundere | Th-the name of the technique has nothing to do with anyone here! Don't read it aloud!
+> Choose Hiiro Ranbu: Honne Bakuhatsu, then Confirm.
+do ability karin_ex
+turn s2_tsundere
+s2_lead | ...Honne. Heh. Now then, that lady over there looks frightened. I fly to someone and shield her.
+> Choose Ohimesama Dakko, then the grandmother, then Confirm.
+do ability mahiru_dakko civilian_2
+turn s2_lead
+s2_tsundere | People run from ghouls by themselves, but they can't fight. Keep yourselves between them and the enemy.
+> Defeat the other ghouls.
+
+[reward tutorial_rescue]
+s2_tsundere | Everyone we saved is counted here.
+> Choose one item.
+do leave
+point cards
+
+[route 5]
+s2_tsundere | We have enough tickets now. Three of us won't be enough for the boss, so it's time for the gacha.
+> Open the gacha.
+do open gacha
+point gacha_button
+s2_kuudere | ...The next one is a shop. I want the strange-flavoured protein.
+> Go on to the shop.
+do leave
+point places
+
+[gacha]
+s2_airhead | Kurumi's favourite part! One ticket is one pull. One to three stars are items. Four and five stars are magical girls, and they join us at once!
+point rates
+s2_tsundere | A magical girl always comes within 12 pulls. The number up here shows how many are left. Tickets are only for this run, so there is no reason to save them for the next.
+point guarantee
+s2_airhead | Leave it to Kurumi! She has never lost a lottery!
+> Pull.
+do recruit s2_kuudere_form_1
+point pull
+s2_kuudere | ...Hayase Mio. I was swimming nearby. ...The watch is only broken.
+point girl
+s2_lead | Mio-senpai! Your hair is still wet. You'll catch a cold.
+s2_tsundere | Why is it always like this?! Listen! Pulling a girl who is already here gives her a constellation, which makes her stronger. If she was defeated, it also brings her back.
+> Press Back.
+do leave
+point back
+
+[shop]
+s2_tsundere | Money is spent here: on items, more tickets, a meal that heals everyone, or a candle that brings back a defeated girl. Money is lost when the run ends, too.
+s2_airhead | Kurumi wants everything! ...We can't? Then what we can pay for!
+> Buy something.
+do buy
+point offers
+s2_kuudere | ...Enough. My hands are full.
+> Buy what you like, then press Leave the shop.
+do leave
+point leave
+free
+
+[route 6]
+s2_tsundere | Here the way divides. Above, soldiers may join us. They fight by themselves, two in each battle. Below are strong enemies, who give better rewards.
+s2_tsundere | We can only take one way. In a real run you choose like this at almost every step.
+> Choose either place.
+do leave
+point places
+
+[event join_shield]
+s2_lead | Soldiers are people too, so be nice. If a soldier falls, he's carried home and doesn't come back in this run.
+
+[deploy tutorial_elite]
+s2_kuudere | ...Four now. Going.
+> Press "Transform!"
+do leave
+point start
+
+[battle tutorial_elite]
+s2_kuudere | ...That one is tall. The top is its weak spot. Attacks there hurt twice as much.
+point unit demon_stilt
+s2_kuudere | An attack on one cell reaches it only from the same altitude or higher. So. Fly.
+> Defeat them all.
+
+[reward tutorial_elite]
+s2_airhead | Shiny ones!
+> Choose one item.
+do leave
+point cards
+
+[route 7]
+s2_tsundere | There is always a camp just before the boss.
+> Tap the camp.
+do leave
+point places
+
+[camp]
+s2_tsundere | There is time for one thing only. Rest if we're hurt. Train one girl if we aren't. Or talk through the evening, and see what happens.
+s2_lead | Rest, train, talk... Can I sleep for all three?
+> Choose one.
+do leave
+point cards
+free
+
+[route 8]
+s2_tsundere | This is it, the Hell Colossus. It's still young and small. Look over the team and the bag once more, if you like.
+> Tap the boss when you're ready.
+do leave
+point places
+free
+
+[deploy tutorial_boss]
+s2_lead | Everyone's here. It's a nice view. ...Let's all go home together afterwards.
+> Press "Transform!"
+do leave
+point start
+free
+
+[battle tutorial_boss]
+s2_kuudere | ...Big. Its armour stops almost everything. The top doesn't have any.
+point unit demon_colossus
+s2_tsundere | Against a boss, flying is worth every bit of mana. Go up, or stand on something high, and strike the weak spot from there. Everything I taught you is for this!
+> Defeat the Hell Colossus.
+s2_tsundere | Red crosses! The boss attacks those cells when its next turn starts. Get off them: into the air, onto a roof, or away. Look at the turn order to see how long we have.
+> Leave the cells with red crosses in time.
+warning
+
+[retry]
+s2_airhead | It's all right! Kurumi's luck is with you! In a real run, losing a battle ends the run. But this is practice, so everybody is well again.
+> Try once more.
+
+[fallen]
+s2_tsundere | When a girl's HP reaches 0, her transformation breaks and she can't fight again in that run, unless something brings her back. Today is practice, so she is back already. D-don't scare me like that!
+
+[won]
+s2_lead | Karin explained everything, and I stayed awake the whole time. Praise me.
+s2_tsundere | ...Y-you did well. A little! In a real run there are three areas, each with a boss, and the places change every time. The girls who come to you change, too.
+s2_airhead | Let's do it again, all together!

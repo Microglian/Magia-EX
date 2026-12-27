@@ -2,10 +2,23 @@ class_name ShopScreen
 extends RunScreen
 ## Spending money.
 
+var _offers := GridContainer.new()
+var _leave_button: Button
+
+
+func find_parts(id: String) -> Array[Control]:
+	match id:
+		"offers":
+			return [_offers]
+		"leave":
+			return [_leave_button]
+	return []
+
+
 
 func build() -> void:
 	heading(tr("SHOP_TITLE"), tr("SHOP_HINT"))
-	var grid := GridContainer.new()
+	var grid: GridContainer = _offers
 	grid.columns = 4
 	grid.add_theme_constant_override("h_separation", 12)
 	grid.add_theme_constant_override("v_separation", 12)
@@ -17,6 +30,7 @@ func build() -> void:
 	center.add_child(grid)
 	add_child(center)
 	var leave: Button = RunWidgets.main_button(tr("SHOP_LEAVE"), _leave)
+	_leave_button = leave
 	leave.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 	add_child(leave)
 

@@ -6,7 +6,10 @@ extends RunScreen
 func build() -> void:
 	var is_won: bool = run.phase == Run.Phase.WON
 	spacer()
-	heading(tr("END_WON" if is_won else "END_LOST"), tr("END_WON_HINT" if is_won else "END_LOST_HINT"))
+	if run is TutorialRun:
+		heading(tr("TUTORIAL_WON"), tr("TUTORIAL_WON_HINT"))
+	else:
+		heading(tr("END_WON" if is_won else "END_LOST"), tr("END_WON_HINT" if is_won else "END_LOST_HINT"))
 	var pictures: HBoxContainer = RunWidgets.row(4)
 	pictures.alignment = BoxContainer.ALIGNMENT_CENTER
 	for member: RunMember in run.members.slice(0, 8):
