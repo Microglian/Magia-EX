@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PictureSizes" format=3]
+
+[ext_resource type="Script" path="res://game/art/picture_sizes.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pictures = Dictionary[String, Vector4i]({
+"s3_brains/form_1/battle_back": Vector4i(522, 1125, 10, 0),
+"s3_brains/form_1/battle_front": Vector4i(577, 1130, 10, 240),
+"s3_brawn/form_1/battle_back": Vector4i(571, 1175, 35, 0),
+"s3_brawn/form_1/battle_front": Vector4i(570, 1203, 28, 224),
+"s3_heart/form_1/battle_back": Vector4i(659, 1222, 160, 0),
+"s3_heart/form_1/battle_front": Vector4i(684, 1252, 167, 328),
+"s3_hero/form_1/battle_back": Vector4i(562, 1227, 142, 0),
+"s3_hero/form_1/battle_front": Vector4i(635, 1241, 138, 337),
+"s3_lancer/form_1/battle_back": Vector4i(375, 1235, 237, 0),
+"s3_lancer/form_1/battle_front": Vector4i(449, 1234, 233, 388)
+})

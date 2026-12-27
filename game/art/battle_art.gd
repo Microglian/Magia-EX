@@ -2,9 +2,16 @@ class_name BattleArt
 extends RefCounted
 ## One battle picture, measured so that any file size and margin works.
 
+## How tall a girl of average proportions is drawn, for a unit one world unit tall.
+const GIRL_HEIGHT: float = 0.97
+## Head heights in the body of a girl of average proportions.
+const AVERAGE_HEADS: float = 5.8
+
 var texture: Texture2D
 ## World units for each pixel, for a unit one world unit tall.
 var pixel_size: float
+## Her height divided by her head's height, or 0 if the picture is not measured.
+var heads: float = 0.0
 ## Moves the picture so that the feet are at the sprite's origin.
 var offset: Vector2
 var is_placeholder: bool = false
@@ -33,6 +40,15 @@ static func from_image(image: Image, base: BattleArt = null) -> BattleArt:
 	image.generate_mipmaps()
 	art.texture = ImageTexture.create_from_image(image)
 	return art
+
+
+## Sizes the picture by the girl in it instead of by its full height, so that a long weapon
+## doesn't make her small. `body` and `head` are parts of the visible picture's height.
+## Girls with small heads would look further away at one shared height, and would tower
+## over the others at one shared head size, so each girl gets the middle between the two.
+func fit_to_girl(body: float, head: float) -> void:
+	heads = body / head
+	pixel_size = GIRL_HEIGHT * sqrt(heads / AVERAGE_HEADS) / (body * visible_part.size.y)
 
 
 ## The part of a picture that people can see. Background removers often leave specks

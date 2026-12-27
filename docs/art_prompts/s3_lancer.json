@@ -1,7 +1,7 @@
 {
   "form_1/battle_front": {
-    "chosen_run": 1,
-    "sha256": "9ba1f107bf2651bbb48b122cc85ec552dbdfc34db38ed3ab769110d4ff5acb32",
+    "chosen_run": 3,
+    "sha256": "06b5dcb1528e4f4246fe7cbdcd69f3ddc3a87ef7d57402ee3cd8c0c12c089664",
     "runs": [
       {
         "run": 1,
@@ -17,13 +17,47 @@
         "task_id": "2093711331154427850",
         "media_id": "803411982017639493",
         "credits": 4000,
-        "note": "Best. Matches her sheet: glowing ponytail tips, hakama-style dress, breastplate, naginata, lightning cords."
+        "note": "Good design, but she is eight heads tall while the others are five to six, so she looks smaller and further away in battle. Replaced."
+      },
+      {
+        "run": 2,
+        "date": "2026-12-27",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "6360557116289732",
+        "prompt": "Redraw the same girl from the reference picture with different body proportions, for a Japanese tactics RPG: about five and a half heads tall, like a teenage heroine in a high-quality anime game. Her head, face and eyes are clearly larger than in the reference, about one third larger, and her neck, torso and legs are clearly shorter. She still has a natural slim teenage figure, a delicate face with a small chin, and properly drawn hands with separate fingers. Not chibi, not a mascot.\n\nKeep exactly the same art style as the reference: thin, elegant outlines of varying width, detailed glossy hair with fine strands and highlights, soft anime cel shading with folds in the cloth.\n\nView: three-quarter front view, her body and face turned toward the left side of the picture, with both eyes visible. She stands upright with very straight, disciplined posture, feet together. Her whole body is visible from the top of her hair to the soles of her boots, with empty space on every side.\n\nKeep the same design: narrow sharp violet eyes, a small mole under her left eye, cool serious expression, waist-length straight black hair in a high ponytail tied with a violet cord, blunt straight fringe, ponytail tips glowing violet. Modest white and deep violet magical girl costume inspired by a hakama: crossed kimono-style collar closed up to the neck, detached wide white sleeves with violet edges, small polished silver breastplate, high-waisted deep violet pleated skirt down to the knee with silver trim, opaque black tights, violet boots with silver heels. Two long thin violet cords trail behind her from her waist, bending like lightning, and end above her boots.\n\nIn the hand on the left side of the picture she holds the same Japanese naginata perfectly vertical, its foot level with her boots and its tip only just above her head, with a dark lacquered shaft and one curved glowing violet blade at the top. Her other hand rests at her side.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "",
+        "references": [
+          "form_1/battle_front:1"
+        ],
+        "task_id": "2093714999427607695",
+        "media_id": "803415679967520256",
+        "credits": 4900,
+        "note": "Not used. The head became far too large, about three and a half heads tall. Asking for a larger head than a reference picture overshoots."
+      },
+      {
+        "run": 3,
+        "date": "2026-12-27",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "8331783134276533",
+        "prompt": "Full-body character art of one high-school-age magical girl for a Japanese anime game, crisp clean anime cel shading, bright clear colours, clean dark outlines.\n\nView: three-quarter front view, her body and face turned toward the left side of the picture. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side. Slightly enlarged head with large eyes, slim everyday anime proportions, about five and a half heads tall. Both eyes are visible.\n\nShe is a slim girl of ordinary height with very straight, disciplined posture, feet together, calm and alert.\nFace: large sharp violet eyes, a small mole under her left eye, cool serious expression, fair skin.\nHair: waist-length straight black hair in a high ponytail tied with a violet cord, blunt straight fringe. The tips of the ponytail turn glowing violet.\nOutfit: an elegant, elaborate magical girl costume inspired by a hakama. White and deep violet, modest: a crossed kimono-style collar closed up to the neck, detached wide white sleeves with violet edges, a small polished silver breastplate, a high-waisted deep violet pleated skirt down to the knee with silver trim, opaque black tights, violet boots with silver heels. Two long thin violet cords trail behind her from her waist, bending like lightning.\nWeapon: in the hand on the left side of the picture she holds a Japanese naginata perfectly vertical beside her, its foot level with her boots and its tip only just above her head, with a dark lacquered shaft and one curved glowing violet blade at the top. Her other hand rests at her side.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, explicit, revealing clothes, cleavage, extra limbs, extra fingers, multiple people, cropped, text, watermark, background scenery, chibi, long legs, tall, small head",
+        "references": [],
+        "task_id": "2093715293376246435",
+        "media_id": "803415789203573037",
+        "credits": 4000,
+        "note": "Best. About six heads tall, like the others, with both eyes visible. The naginata is much taller than she is, which is fine because the game sizes her by her head and body."
       }
     ]
   },
   "form_1/battle_back": {
-    "chosen_run": 1,
-    "sha256": "4a8bff691a43ba2a0aac99e51c05ca6c3ae07270b8f8c9e69262ef9e82bbfc86",
+    "chosen_run": 2,
+    "sha256": "6bdc9e7857b9d2b0ebe1f4128151bb54a32169093899102cb08af8c484cad9e2",
     "runs": [
       {
         "run": 1,
@@ -41,14 +75,32 @@
         "task_id": "2093711690982782872",
         "media_id": "803412222837800948",
         "credits": 4900,
-        "note": "Good, except for a second blade at the foot of the naginata. It was painted out by hand, so a new run of this prompt can show it again."
+        "note": "Good, but her proportions match the first front picture, which was replaced. A second blade at the foot of the naginata was painted out by hand."
+      },
+      {
+        "run": 2,
+        "date": "2026-12-27",
+        "model": "Tsubaki 3.5",
+        "mode": "pro",
+        "width": 768,
+        "height": 1280,
+        "seed": "6453043696354191",
+        "prompt": "Draw the same girl from the reference picture, in exactly the same art style, costume, colours, head size, leg length and body proportions, now seen from behind.\n\nView: three-quarter back view. Her back is toward the viewer and she faces away toward the left side of the picture. Only a little of her left cheek is visible, not her eyes. She stands upright. Her whole body is visible from the top of her hair to the soles of her shoes, with empty space on every side.\n\nFrom behind we see: her high ponytail of straight black hair with glowing violet tips tied with a violet cord, hanging down her back to her waist, the white and violet kimono-style top with a closed back, detached wide white sleeves with violet edges, the high-waisted deep violet pleated skirt down to the knee with silver trim, a flat violet bow at the back of her waist from which two long thin violet cords trail, black tights, violet boots with silver heels.\n\nIn the hand on the left side of the picture she holds the same naginata perfectly vertical, its foot level with her boots, much taller than she is, with one single curved glowing violet blade at the top. The bottom end of the shaft is only a plain silver cap, with no blade.\n\nBackground: completely plain flat light grey, no floor, no shadow, no scenery, no text. One person only.",
+        "negative_prompt": "",
+        "references": [
+          "form_1/battle_front:3"
+        ],
+        "task_id": "2093715452498600479",
+        "media_id": "803416059761748496",
+        "credits": 4900,
+        "note": "Best. Matches run 3 of the front in costume, colours and proportions."
       }
     ]
   },
   "form_1/icon": {
     "chosen_run": null,
-    "sha256": "8fab9e013aabc0fe8a088c18009c20e4c2b75927708d2da62b07a2ded7d6f2b5",
+    "sha256": "4be91cbefd2cccb30f9c547f7cf1fa54af83e480e2829d5a65910fbbc901fb24",
     "runs": [],
-    "cut_from": "form_1/battle_front.png at 116,40, 240 pixels wide"
+    "cut_from": "form_1/battle_front.png at 45,205, 235 pixels wide"
   }
 }
