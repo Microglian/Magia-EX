@@ -52,6 +52,8 @@ enum When {
 	TARGET_BELOW_HALF_HP,
 	TARGET_HAS_STATUS,
 	TARGET_IS_GROUNDED,
+	## In the air for any reason.
+	TARGET_IS_IN_THE_AIR,
 }
 
 @export var kind: Kind = Kind.DAMAGE

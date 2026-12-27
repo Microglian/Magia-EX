@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PassiveData" format=3]
+
+[ext_resource type="Script" path="res://core/data/passive_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 3
+status_id = "attack_up"
+turns = 2
+to = 1
+
+[resource]
+script = ExtResource("1")
+id = "karin_flustered"
+name_key = "PASSIVE_KARIN_FLUSTERED"
+trigger = 4
+effects = Array[ExtResource("2")]([SubResource("1")])

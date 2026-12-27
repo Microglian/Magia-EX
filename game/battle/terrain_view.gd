@@ -17,6 +17,21 @@ const THEMES: Dictionary[String, Dictionary] = {
 		"windows": 0.8, "sky_top": Color("4b3a6e"), "sky_low": Color("ff9a62"),
 		"sun": Color("ffc995"), "sun_energy": 1.2, "ambient": Color("a487a8"),
 	},
+	"shrine": {
+		"wall": Color("6b5548"), "top": Color("8a9a6c"), "line": Color("f3e3b8"),
+		"windows": 0.0, "sky_top": Color("2d5f8c"), "sky_low": Color("f6cfa0"),
+		"sun": Color("fff0c8"), "sun_energy": 1.2, "ambient": Color("a9b4a4"),
+	},
+	"harbor": {
+		"wall": Color("3f5a6e"), "top": Color("7c8f99"), "line": Color("d6f0ff"),
+		"windows": 0.2, "sky_top": Color("10233f"), "sky_low": Color("4f8aa0"),
+		"sun": Color("bfe0ff"), "sun_energy": 0.9, "ambient": Color("86a3b8"),
+	},
+	"corrupted": {
+		"wall": Color("4a2f45"), "top": Color("7a5a70"), "line": Color("ff9fb8"),
+		"windows": 0.3, "sky_top": Color("1c0a18"), "sky_low": Color("8c2f4a"),
+		"sun": Color("ffb0b8"), "sun_energy": 0.9, "ambient": Color("a07a94"),
+	},
 	"sky": {
 		"wall": Color("8d95a8"), "top": Color("a9c79a"), "line": Color("ffffff"),
 		"windows": 0.0, "sky_top": Color("2f78cf"), "sky_low": Color("cfeeff"),

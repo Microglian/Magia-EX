@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="GachaTable" format=3]
+
+[ext_resource type="Script" path="res://core/data/gacha_table.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "in_run"
+rates = Dictionary[int, int]({
+1: 400,
+2: 300,
+3: 200,
+4: 85,
+5: 15
+})
+girl_within = 12

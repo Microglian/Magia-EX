@@ -79,8 +79,9 @@ var _turn_start: Array[BattleUnit] = []
 var _previous_turn_start: Array[BattleUnit] = []
 
 
-## Sets up a battle on a map. `team` fills the map's starting places in order.
-static func create(map: MapData, team: Array[UnitData]) -> Battle:
+## Sets up a battle on a map. `team` fills the map's starting places in order, and
+## `helpers` are soldiers, who act by themselves.
+static func create(map: MapData, team: Array[UnitData], helpers: Array[UnitData] = []) -> Battle:
 	var battle := Battle.new()
 	battle.grid = BattleGrid.new(map.size)
 	battle.grid.has_floor = map.has_floor
@@ -94,9 +95,13 @@ static func create(map: MapData, team: Array[UnitData]) -> Battle:
 	battle.objective_rounds = map.objective.rounds
 	for i: int in mini(team.size(), map.player_cells.size()):
 		battle.add_unit(team[i], PLAYER, map.player_cells[i], true)
+	for i: int in mini(helpers.size(), map.helper_cells.size()):
+		battle.add_unit(helpers[i], PLAYER, map.helper_cells[i], false)
+	for placed: MapUnit in map.bystanders:
+		battle.add_unit(Content.unit(placed.unit_id).with_loadout(placed.loadout), PLAYER, placed.cell, false)
 	for placed: MapUnit in map.enemies:
 		var enemy: BattleUnit = battle.add_unit(
-			Content.unit(placed.unit_id), ENEMY, placed.cell, false
+			Content.unit(placed.unit_id).with_loadout(placed.loadout), ENEMY, placed.cell, false
 		)
 		enemy.is_target = placed.is_target
 	return battle
@@ -810,6 +815,8 @@ func _condition_holds(source: BattleUnit, target: BattleUnit, effect: EffectData
 			return target.find_status(effect.when_status) != null
 		EffectData.When.TARGET_IS_GROUNDED:
 			return not target.aloft
+		EffectData.When.TARGET_IS_IN_THE_AIR:
+			return target.aloft or target.airborne
 	return true
 
 
@@ -846,12 +853,23 @@ func _hurt(source: BattleUnit, target: BattleUnit, amount: int, details: Diction
 	var absorbed: int = mini(target.shield, amount)
 	target.shield -= absorbed
 	target.hp = maxi(0, target.hp - (amount - absorbed))
+	var next_phase: bool = false
+	if target.data.next_phase_id != "":
+		# One attack cannot skip a phase.
+		var line: int = maxi(1, roundi(target.data.max_hp * target.data.next_phase_at / 100.0))
+		next_phase = target.hp <= line
+		target.hp = maxi(target.hp, line)
 	_gain_ex(target, EX_FOR_BEING_HIT)
 	details.merge({
 		"unit": target.id, "amount": amount, "absorbed": absorbed, "hp": target.hp,
 		"shield": target.shield, "ex": target.ex, "source": source.id if source else -1,
 	})
 	_emit("damaged", details)
+	if next_phase:
+		_enter_next_phase(target)
+	for status: BattleUnit.Status in target.statuses.duplicate():
+		if status.data.ends_when_hurt:
+			_remove_status(target, status)
 	if target.hp == 0:
 		_defeat(target)
 		if source and source.side != target.side:
@@ -861,6 +879,19 @@ func _hurt(source: BattleUnit, target: BattleUnit, amount: int, details: Diction
 	_trigger(PassiveData.Trigger.WAS_HIT, target, source)
 	if source and details["cause"] == "ability":
 		_follow_up(source, target)
+
+
+## The unit changes its abilities and behaviour, and shakes off whatever hinders it.
+func _enter_next_phase(unit: BattleUnit) -> void:
+	unit.data = Content.unit(unit.data.next_phase_id).with_loadout(unit.data.loadout)
+	unit.hp = mini(unit.hp, unit.data.max_hp)
+	unit.charging = {}
+	unit.cooldowns.clear()
+	for status: BattleUnit.Status in unit.statuses.duplicate():
+		if not status.data.helpful:
+			_remove_status(unit, status)
+	timeline.set_speed(unit.id, unit.speed())
+	_emit("phase_changed", {"unit": unit.id, "name": unit.data.name_key})
 
 
 ## Lets units that prepared a strike on the target join in.

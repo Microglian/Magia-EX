@@ -66,6 +66,8 @@ static func create(unit_data: UnitData, unit_side: int, is_controlled: bool) -> 
 	unit.controlled = is_controlled
 	unit.hp = unit_data.max_hp
 	unit.mana = unit_data.max_mana
+	unit.ex = mini(FULL_EX, unit_data.start_ex)
+	unit.shield = unit_data.start_shield
 	return unit
 
 
@@ -178,7 +180,7 @@ func to_dict() -> Dictionary:
 			"stacks": status.stacks, "fresh": status.fresh, "source": status.source,
 		})
 	return {
-		"id": id, "unit": data.id, "side": side, "slot": slot, "controlled": controlled,
+		"id": id, "unit": data.id, "loadout": data.loadout.duplicate(true), "side": side, "slot": slot, "controlled": controlled,
 		"is_target": is_target, "cell": cell, "facing": facing, "airborne": airborne, "descended": descended,
 		"defeated": defeated, "defeat_order": defeat_order, "hp": hp, "shield": shield, "mana": mana, "ex": ex,
 		"aloft": aloft, "charging": charging.duplicate(true),
@@ -189,7 +191,8 @@ func to_dict() -> Dictionary:
 static func from_dict(source: Dictionary) -> BattleUnit:
 	var unit_id: String = source["unit"]
 	var result := BattleUnit.new()
-	result.data = Content.unit(unit_id)
+	var loadout: Dictionary = source.get("loadout", {})
+	result.data = Content.unit(unit_id).with_loadout(loadout)
 	for field: String in [
 		"id", "side", "slot", "controlled", "is_target", "cell", "facing",
 		"airborne", "descended", "defeated", "defeat_order", "hp", "shield", "mana", "ex",

@@ -64,6 +64,7 @@ static func effect_line(effect: EffectData) -> String:
 			key += "_%s" % EffectData.Terrain.find_key(effect.terrain)
 		EffectData.Kind.RESOURCE:
 			key += "_%s" % EffectData.Gauge.find_key(effect.gauge)
+			values["power"] = "%+d" % effect.power
 		EffectData.Kind.SUMMON:
 			values["unit"] = _text(Content.unit(effect.summon_id).name_key)
 		EffectData.Kind.DAMAGE:
@@ -106,6 +107,8 @@ static func status_details(status: StatusData) -> String:
 		parts.append(_text("DETAIL_FOLLOW_UP", {"power": status.follow_up_power}))
 	if status.damage_percent > 0:
 		parts.append(_text("DETAIL_DAMAGE", {"power": status.damage_percent}))
+	if status.ends_when_hurt:
+		parts.append(_text("DETAIL_ENDS_WHEN_HURT"))
 	return ", ".join(parts)
 
 

@@ -63,7 +63,9 @@ static func plan(
 					best = option
 					found_action = true
 	var commands: Array[Dictionary] = []
-	if not found_action and battle.can_move and not foes.is_empty():
+	# Those who cannot fight get away instead.
+	var is_fighter: bool = not unit.data.ability_ids.is_empty()
+	if is_fighter and not found_action and battle.can_move and not foes.is_empty():
 		var approach: Vector3i = _approach(battle, unit, foes, places, best.stand)
 		if approach != unit.cell:
 			commands.append({"type": "move", "to": approach})

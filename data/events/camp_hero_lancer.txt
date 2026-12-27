@@ -1,0 +1,15 @@
+title: Two on the Roof
+kind: camp
+leads: s3_hero
+needs: s3_lancer
+---
+s3_hero | Hey, Sae-chan. You can see the sunrise from here, probably.
+s3_lancer | It is two in the morning.
+s3_hero | So it's only three hours!
+Sae sighs, sits down, and takes two cans from her bag. One is black coffee. The other is the sweet kind, the kind Koharu likes. Both are still warm.
+s3_hero | ...You were already going to come up here.
+s3_lancer | It is a precaution.
+? Wait for the sunrise together
+= boost s3_hero start_ex 15
+= boost s3_lancer start_ex 15
+One of them is asleep by three. The other one does not move her shoulder until it is light.

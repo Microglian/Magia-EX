@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 4
+push = 5
+distance = 1
+
+[resource]
+script = ExtResource("1")
+id = "common_blink"
+name_key = "ABILITY_COMMON_BLINK"
+aim = 2
+affects = 1
+attack_range = 5
+needs_sight = false
+mana_cost = 20
+cooldown = 2
+is_quick = true
+effects = Array[ExtResource("2")]([SubResource("1")])

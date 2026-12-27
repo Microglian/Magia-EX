@@ -6,6 +6,7 @@
 script = ExtResource("1_rimln")
 id = "s3_brawn_form_1"
 name_key = "UNIT_S3_BRAWN_FORM_1"
+school = "s3"
 character_id = "s3_brawn"
 element = 1
 max_hp = 200

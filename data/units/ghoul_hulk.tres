@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "ghoul_hulk"
+name_key = "UNIT_GHOUL_HULK"
+family = 2
+form_id = "base"
+rarity = 1
+movement = 1
+max_hp = 215
+attack = 58
+magic = 10
+defence = 26
+resistance = 14
+speed = 72
+move = 4
+ai_id = "swarm"
+character_id = "ghoul_hulk"
+ability_ids = PackedStringArray("ghoul_slam")
+passive_ids = PackedStringArray()

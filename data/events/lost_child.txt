@@ -1,0 +1,15 @@
+title: A Child With a Balloon
+---
+A small boy is standing in the middle of an evacuated street, holding a balloon. He has decided not to cry, and is working very hard at it.
+Boy | I'm not lost. Mama is lost.
+@s3_hero | That's a big problem! Then let's look for your mama together. Can you help me?
+@s1_lead | The guidance manual says to crouch to the child's eye level. ...Like this. Is this correct?
+@s2_lead | A brave boy, hm? Up you go. The view is good from my shoulders.
+s3_brawn | A-a balloon with a bear on it... where did you get that?!
+? Search for his mother from the sky
+= hurt lead 6
+= tickets 2
+His mother is found on the next street, shouting his name at every door. She bows so many times that the team begins to bow back.
+? Take him to the shelter first
+= money 40
+The shelter staff have hot tea, a blanket, and an envelope from the neighbourhood association that they refuse to take back.

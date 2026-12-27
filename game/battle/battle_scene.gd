@@ -19,10 +19,12 @@ const TEAM: PackedStringArray = [
 const NOWHERE := Vector3i(-1, -1, -1)
 ## Pixels a finger may slip before a tap becomes a drag.
 const DRAG_START: float = 14.0
-const MAP_SELECT: String = "res://game/title/title.tscn"
 
-## Set before opening the scene.
+## The practice battle to play when there is no battle of a run. Set before opening the scene.
 static var map_id: String = "rooftops"
+
+## Opens another scene. Tests replace this.
+var open_scene: Callable = func(path: String) -> void: get_tree().change_scene_to_file(path)
 
 var battle: Battle
 var mode: Mode = Mode.BUSY
@@ -60,11 +62,15 @@ var _touches: Dictionary[int, Vector2] = {}
 
 func _ready() -> void:
 	InputActions.register()
-	var map: MapData = Content.map(map_id)
-	var team: Array[UnitData] = []
-	for id: String in TEAM:
-		team.append(Content.unit(id))
-	battle = Battle.create(map, team)
+	var is_in_run: bool = RunSession.is_in_battle()
+	var map: MapData = BattleMaker.build(RunSession.run.plan) if is_in_run else Content.map(map_id)
+	if is_in_run:
+		battle = RunSession.run.battle
+	else:
+		var team: Array[UnitData] = []
+		for id: String in TEAM:
+			team.append(Content.unit(id))
+		battle = Battle.create(map, team)
 	add_child(_terrain)
 	_terrain.build(battle.grid, map.theme)
 	for overlay: Node3D in [_tiles, _path, _column, _warning, _area, _layer_frame]:
@@ -97,7 +103,11 @@ func _ready() -> void:
 	_connect_hud()
 	hud.hide_unit()
 	hud.show_objective(battle)
-	_run(battle.begin())
+	# A battle from a saved run goes on where it stopped.
+	var events: Array[Dictionary] = []
+	if battle.active_id == -1 and battle.result == Battle.Result.ONGOING:
+		events = battle.begin()
+	_run(events)
 
 
 func _connect_hud() -> void:
@@ -119,7 +129,18 @@ func _connect_hud() -> void:
 	hud.direction_pressed.connect(func(on_pad: Vector3i) -> void:
 		choose_direction(_from_pad(on_pad)))
 	hud.unit_pressed.connect(inspect)
-	hud.leave_pressed.connect(func() -> void: get_tree().change_scene_to_file(MAP_SELECT))
+	hud.leave_pressed.connect(leave)
+
+
+## Goes back to the run after the battle, or to the title. A run is saved all the time,
+## so leaving in the middle loses nothing.
+func leave() -> void:
+	open_scene.call(RunSession.SCENE if RunSession.is_in_battle() and mode == Mode.OVER else RunSession.TITLE)
+
+
+func _save() -> void:
+	if RunSession.is_in_battle():
+		RunSession.save()
 
 
 # --- Turns ------------------------------------------------------------------
@@ -131,12 +152,15 @@ func _run(events: Array[Dictionary]) -> void:
 	_clear_marks()
 	hud.hide_unit()
 	hud.show_info("")
+	_save()
 	await player.play(events)
 	while battle.result == Battle.Result.ONGOING and not battle.active_unit().controlled:
 		hud.show_timeline(battle)
 		hud.show_objective(battle)
 		await get_tree().process_frame
-		await player.play(BattleAi.take_turn(battle))
+		var turn: Array[Dictionary] = BattleAi.take_turn(battle)
+		_save()
+		await player.play(turn)
 	player.sync()
 	hud.show_objective(battle)
 	if battle.result != Battle.Result.ONGOING:

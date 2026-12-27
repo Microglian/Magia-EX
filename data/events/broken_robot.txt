@@ -1,0 +1,18 @@
+title: The Delivery Robot That Would Not Stop
+---
+A delivery robot with one wheel left is climbing the stairs. It falls. It bows to the stairs, and starts again.
+Delivery Robot | We apologise for the delay. We apologise for the delay.
+s3_heart | Oh my. You have worked hard, haven't you? Sit down for a moment.
+@s3_hero | The address is... right on the other side of the monsters. Of course it is!
+? Carry the parcel for it
+= hurt weakest 10
+= random_item 2
+The parcel is addressed to "whoever carries this". The robot plays a small fanfare, slightly out of tune.
+? Repair the wheel
+cost 25
+= tickets 2
+Delivery Robot | We thank you for your patronage. We thank you for your patronage.
+It gives everyone a stamp card. All the cards are already full.
+? Push it up the stairs together
+= boost all defence 4
+Forty-two stairs. At the top it bows to each of them in turn, in order of height.

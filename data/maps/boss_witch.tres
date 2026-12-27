@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="MapData" format=3]
+
+[ext_resource type="Script" path="res://core/data/map_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/map_block.gd" id="2"]
+[ext_resource type="Script" path="res://core/data/map_unit.gd" id="3"]
+[ext_resource type="Script" path="res://core/data/battle_objective.gd" id="4"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 1
+from = Vector3i(1, 0, 4)
+to = Vector3i(2, 3, 5)
+durability = -1
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+kind = 1
+from = Vector3i(11, 0, 4)
+to = Vector3i(12, 3, 5)
+durability = -1
+
+[sub_resource type="Resource" id="3"]
+script = ExtResource("2")
+kind = 1
+from = Vector3i(1, 0, 9)
+to = Vector3i(2, 4, 10)
+durability = -1
+
+[sub_resource type="Resource" id="4"]
+script = ExtResource("2")
+kind = 1
+from = Vector3i(11, 0, 9)
+to = Vector3i(12, 4, 10)
+durability = -1
+
+[sub_resource type="Resource" id="5"]
+script = ExtResource("2")
+kind = 1
+from = Vector3i(6, 0, 8)
+to = Vector3i(7, 1, 8)
+durability = 90
+
+[sub_resource type="Resource" id="6"]
+script = ExtResource("2")
+kind = 2
+from = Vector3i(3, 3, 5)
+to = Vector3i(5, 3, 5)
+durability = 40
+
+[sub_resource type="Resource" id="7"]
+script = ExtResource("2")
+kind = 2
+from = Vector3i(8, 3, 5)
+to = Vector3i(10, 3, 5)
+durability = 40
+
+[sub_resource type="Resource" id="8"]
+script = ExtResource("2")
+kind = 2
+from = Vector3i(3, 5, 9)
+to = Vector3i(4, 5, 9)
+durability = 40
+
+[sub_resource type="Resource" id="9"]
+script = ExtResource("2")
+kind = 2
+from = Vector3i(9, 5, 9)
+to = Vector3i(10, 5, 9)
+durability = 40
+
+[sub_resource type="Resource" id="10"]
+script = ExtResource("2")
+kind = 3
+from = Vector3i(5, 0, 6)
+to = Vector3i(5, 0, 6)
+durability = -1
+
+[sub_resource type="Resource" id="11"]
+script = ExtResource("2")
+kind = 3
+from = Vector3i(8, 0, 6)
+to = Vector3i(8, 0, 6)
+durability = -1
+
+[sub_resource type="Resource" id="12"]
+script = ExtResource("3")
+unit_id = "witch_thread"
+cell = Vector3i(6, 0, 2)
+is_target = true
+
+[sub_resource type="Resource" id="13"]
+script = ExtResource("3")
+unit_id = "puppet_thread"
+cell = Vector3i(4, 0, 3)
+is_target = false
+
+[sub_resource type="Resource" id="14"]
+script = ExtResource("3")
+unit_id = "puppet_thread"
+cell = Vector3i(9, 0, 3)
+is_target = false
+
+[sub_resource type="Resource" id="15"]
+script = ExtResource("4")
+kind = 1
+
+[resource]
+script = ExtResource("1")
+id = "boss_witch"
+name_key = "MAP_BOSS_WITCH"
+size = Vector3i(14, 11, 14)
+theme = "corrupted"
+blocks = Array[ExtResource("2")]([SubResource("1"), SubResource("2"), SubResource("3"), SubResource("4"), SubResource("5"), SubResource("6"), SubResource("7"), SubResource("8"), SubResource("9"), SubResource("10"), SubResource("11")])
+player_cells = Array[Vector3i]([Vector3i(7, 0, 12), Vector3i(5, 0, 12), Vector3i(9, 0, 12), Vector3i(6, 0, 13), Vector3i(8, 0, 13)])
+helper_cells = Array[Vector3i]([Vector3i(4, 0, 13), Vector3i(10, 0, 13)])
+enemies = Array[ExtResource("3")]([SubResource("12"), SubResource("13"), SubResource("14")])
+objective = SubResource("15")

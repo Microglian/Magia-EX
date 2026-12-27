@@ -1,0 +1,18 @@
+title: A Shop That Was Not There Yesterday
+areas: 2, 3
+---
+Between two closed buildings there is a shop as narrow as a door. The shopkeeper has fox ears. They might be a headband.
+Fox Shopkeeper | Welcome, welcome. I take money. I also take tiredness, if you happen to have any left.
+@s1_lead | May I see your business licence? ...This is a leaf.
+@s2_lead | Those ears are cute. May I...? No? Understood.
+? Pay with money
+cost 90
+= random_item 3
+Fox Shopkeeper | A good eye. I don't sell that one to people I dislike.
+? Pay with tiredness
+= hurt all 20
+= random_item 3
+It feels like the end of a sports festival, all at once. The shopkeeper stretches and looks ten years younger.
+? Leave politely
+= tickets 1
+Fox Shopkeeper | Polite customers are rare. Here. Come back when the street is here again.

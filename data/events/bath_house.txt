@@ -1,0 +1,15 @@
+title: The Bath House at Closing Time
+---
+The bath house has a hole in its roof, and the owner has put out a sign that says "Open-air bath".
+Owner | You girls smell of smoke. In with you. The boiler still has an hour in it.
+@s1_lead | The rules are posted by the door. Wash first. No running. No towels in the water. I have rarely felt so at home.
+@s3_hero | Everybody lines up and drinks milk afterwards! That's the law!
+@s2_lead | Everyone together...? A-ah. I'll, um. I'll guard the shoe lockers.
+? Use the hour well
+cost 20
+= heal all 40
+Steam, a wooden bucket falling somewhere, and five bottles of coffee milk with one hand on every hip.
+? Mend the roof for him
+= hurt all 5
+= random_item 2
+Owner | An open-air bath with a roof. Nobody will believe me. Here, this was in the lost property for ten years.

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 4
+push = 5
+distance = 1
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+kind = 0
+power = 140
+stat = 1
+
+[resource]
+script = ExtResource("1")
+id = "kurumi_koronja"
+name_key = "ABILITY_KURUMI_KORONJA"
+aim = 2
+is_spell = true
+attack_range = 4
+shape = 7
+reach = 1
+mana_cost = 20
+cooldown = 2
+effects = Array[ExtResource("2")]([SubResource("1"), SubResource("2")])

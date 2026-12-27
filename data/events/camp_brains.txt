@@ -1,0 +1,12 @@
+title: A Hundred Kinds of Ghoul
+kind: camp
+needs: s3_brains
+---
+s3_brains | U-um, there's something I noticed today, about how they walk... it's not important.
+Everyone puts down their chopsticks and turns to her.
+s3_brains | A-ah. Well. The left foot is always first, always, and the ones which hum lead with the head, and if you count from the moment they turn there are one point two seconds in which none of them looks up, not one, I measured thirty-eight of them and
+s3_brains | ...S-sorry. I talked too much.
+? Tell us more
+= boost all attack 3
+= boost all magic 3
+It takes until midnight. In the morning everybody remembers the one point two seconds.

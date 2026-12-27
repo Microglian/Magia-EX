@@ -82,6 +82,7 @@ id = "tower_street"
 name_key = "MAP_TOWER_STREET"
 size = Vector3i(12, 11, 12)
 blocks = Array[ExtResource("1_chflr")]([SubResource("Resource_gafeq"), SubResource("Resource_fwird"), SubResource("Resource_yfblm"), SubResource("Resource_ssdmg"), SubResource("Resource_ohini"), SubResource("Resource_tvjfj"), SubResource("Resource_uc5lw"), SubResource("Resource_l14kv")])
+helper_cells = Array[Vector3i]([Vector3i(2, 0, 10), Vector3i(8, 0, 11)])
 player_cells = Array[Vector3i]([Vector3i(5, 0, 10), Vector3i(3, 0, 11), Vector3i(7, 0, 11), Vector3i(4, 0, 10), Vector3i(6, 0, 11)])
 enemies = Array[ExtResource("2_3hqyb")]([SubResource("Resource_jlteu"), SubResource("Resource_51ct2"), SubResource("Resource_f0v2p"), SubResource("Resource_0sa6f")])
 objective = SubResource("Resource_blquu")

@@ -160,6 +160,12 @@ func _play_one(event: Dictionary) -> void:
 			if event["type"] == "revived":
 				_float_text(view, tr("UI_REVIVED"), BattleColors.HEAL, 24)
 				await _wait(0.4)
+		"phase_changed":
+			view.data = battle.units[view.unit_id].data
+			view.flash(Color(3.0, 1.4, 2.4), 1.0)
+			banner_requested.emit(tr("UI_PHASE").format({"name": tr(event["name"] as String)}))
+			warning.clear()
+			await _wait(1.2)
 		"summoned":
 			var unit_id: int = event["unit"]
 			var summoned: UnitView = add_view(battle.units[unit_id])

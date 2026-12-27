@@ -18,6 +18,109 @@ static func problems() -> PackedStringArray:
 		_check_text(found, "Status %s" % status.id, status.name_key)
 	for map: MapData in Content.maps():
 		found.append_array(map_problems(map))
+	for item: ItemData in Content.items():
+		found.append_array(item_problems(item))
+	for encounter: EncounterData in Content.encounters():
+		found.append_array(encounter_problems(encounter))
+	for piece: MapPieceData in Content.map_pieces():
+		if piece.rows.size() != MapPieceData.SIDE or Array(piece.rows).any(func(row: String) -> bool:
+			return row.length() != MapPieceData.SIDE):
+			found.append("Map piece %s: needs 4 rows of 4 signs" % piece.id)
+	for lead: ProtagonistData in Content.protagonists():
+		found.append_array(protagonist_problems(lead))
+	for table: GachaTable in Content.gacha_tables():
+		var total: int = 0
+		for chance: int in table.rates.values():
+			total += chance
+		if total != 1000:
+			found.append("Gacha table %s: the rates add up to %d instead of 1000" % [table.id, total])
+	for event: EventData in Content.events():
+		found.append_array(event_problems(event))
+	return found
+
+
+static func item_problems(item: ItemData) -> PackedStringArray:
+	var found: PackedStringArray = []
+	var label: String = "Item %s" % item.id
+	_check_text(found, label, item.name_key)
+	for id: String in item.passive_ids:
+		if not Content.has_passive(id):
+			found.append("%s: passive \"%s\" does not exist" % [label, id])
+	for stat: String in item.stat_percent.keys() + item.stat_add.keys():
+		if stat not in UnitData.STATS:
+			found.append("%s: \"%s\" is not a stat" % [label, stat])
+	for line: String in item.use:
+		var problem: String = RunResult.problem(line)
+		if problem != "":
+			found.append("%s: %s" % [label, problem])
+	if item.is_equipment != item.use.is_empty():
+		found.append("%s: must be either worn or used" % label)
+	return found
+
+
+static func encounter_problems(encounter: EncounterData) -> PackedStringArray:
+	var found: PackedStringArray = []
+	var label: String = "Encounter %s" % encounter.id
+	for id: String in encounter.enemy_ids:
+		if not Content.has_unit(id):
+			found.append("%s: unit \"%s\" does not exist" % [label, id])
+	if encounter.map_id != "" and not Content.has_map(encounter.map_id):
+		found.append("%s: map \"%s\" does not exist" % [label, encounter.map_id])
+	if encounter.enemy_ids.is_empty() and encounter.map_id == "":
+		found.append("%s: has no enemies" % label)
+	if encounter.areas.is_empty():
+		found.append("%s: appears in no area" % label)
+	return found
+
+
+static func protagonist_problems(lead: ProtagonistData) -> PackedStringArray:
+	var found: PackedStringArray = []
+	var label: String = "Protagonist %s" % lead.id
+	for key: String in [lead.about_key, lead.school_name_key, lead.route_key]:
+		_check_text(found, label, key)
+	if not Content.has_unit(lead.unit_id):
+		found.append("%s: unit \"%s\" does not exist" % [label, lead.unit_id])
+	var schoolmates: Dictionary[String, bool] = {}
+	for unit: UnitData in Content.units():
+		if unit.school == lead.school:
+			schoolmates[unit.character_id] = true
+	if schoolmates.size() < 3:
+		found.append("%s: her school needs at least 3 characters" % label)
+	for id: String in lead.start_items:
+		if not Content.has_item(id):
+			found.append("%s: item \"%s\" does not exist" % [label, id])
+	return found
+
+
+static func event_problems(event: EventData) -> PackedStringArray:
+	var found: PackedStringArray = []
+	var label: String = "Event %s" % event.id
+	for problem: String in event.problems:
+		found.append("%s: %s" % [label, problem])
+	if event.kind not in ["event", "join", "camp"]:
+		found.append("%s: \"%s\" is not a kind of event" % [label, event.kind])
+	var characters: Dictionary[String, bool] = {}
+	for unit: UnitData in Content.units():
+		characters[unit.character_id] = true
+	var named: Array[String] = []
+	named.assign(Array(event.needs) + Array(event.leads))
+	for line: EventData.Line in event.all_lines():
+		if EventData.is_character(line.speaker):
+			named.append(line.speaker)
+	for choice: EventData.Choice in event.choices:
+		if choice.needs != "":
+			named.append(choice.needs)
+		for result: String in choice.results:
+			var problem: String = RunResult.problem(result)
+			if problem != "":
+				found.append("%s: %s" % [label, problem])
+	for character: String in named:
+		if not characters.has(character):
+			found.append("%s: character \"%s\" does not exist" % [label, character])
+	# Whoever is in the team, there must be something to choose without money.
+	if not event.choices.is_empty() and event.choices.all(func(choice: EventData.Choice) -> bool:
+		return choice.cost > 0 or choice.needs != ""):
+		found.append("%s: needs one choice that is always possible" % label)
 	return found
 
 
@@ -27,7 +130,7 @@ static func unit_problems(unit: UnitData) -> PackedStringArray:
 	_check_text(found, label, unit.name_key)
 	if unit.character_id == "":
 		found.append("%s: has no character ID" % label)
-	if unit.ability_ids.is_empty():
+	if unit.ability_ids.is_empty() and unit.family != UnitData.Family.CIVILIAN:
 		found.append("%s: has no abilities" % label)
 	for id: String in unit.ability_ids:
 		if not Content.has_ability(id):
@@ -40,6 +143,11 @@ static func unit_problems(unit: UnitData) -> PackedStringArray:
 	for part: Vector3i in unit.weak_spot:
 		if part.clamp(Vector3i.ZERO, unit.body - Vector3i.ONE) != part:
 			found.append("%s: the weak spot %s is outside its body" % [label, part])
+	if unit.next_phase_id != "":
+		if not Content.has_unit(unit.next_phase_id):
+			found.append("%s: next phase \"%s\" does not exist" % [label, unit.next_phase_id])
+		elif Content.unit(unit.next_phase_id).body != unit.body:
+			found.append("%s: its next phase has a different body" % label)
 	if unit.max_hp <= 0 or unit.speed <= 0:
 		found.append("%s: HP and speed must be above 0" % label)
 	return found
@@ -83,13 +191,14 @@ static func map_problems(map: MapData) -> PackedStringArray:
 	# Place everyone one by one, to find units inside terrain or each other.
 	var grid: BattleGrid = Battle.create(map, []).grid
 	grid.occupants.fill(BattleGrid.NO_UNIT)
-	for i: int in map.player_cells.size():
-		if not grid.fits(i, map.player_cells[i], Vector3i.ONE):
-			found.append("%s: starting place %s is not free" % [label, map.player_cells[i]])
+	var starts: Array[Vector3i] = map.player_cells + map.helper_cells
+	for i: int in starts.size():
+		if not grid.fits(i, starts[i], Vector3i.ONE):
+			found.append("%s: starting place %s is not free" % [label, starts[i]])
 			continue
-		if not grid.has_footing(map.player_cells[i]):
-			found.append("%s: starting place %s has nothing to stand on" % [label, map.player_cells[i]])
-		grid.place_unit(i, map.player_cells[i], Vector3i.ONE)
+		if not grid.has_footing(starts[i]):
+			found.append("%s: starting place %s has nothing to stand on" % [label, starts[i]])
+		grid.place_unit(i, starts[i], Vector3i.ONE)
 	for i: int in map.enemies.size():
 		var placed: MapUnit = map.enemies[i]
 		var data: UnitData = Content.unit(placed.unit_id)

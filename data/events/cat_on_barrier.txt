@@ -1,0 +1,17 @@
+title: The Cat on the Barrier Tower
+---
+A tortoiseshell cat is sitting on the tip of a barrier tower, forty metres up. It does not look troubled. The crowd below does.
+Shopkeeper | That's Taishō. He goes up every morning, and every morning somebody cries.
+@s3_hero | I'll get him! It's all right, Taishō-san, I'm coming!
+@s1_lead | There is a form for retrieving animals from public towers. It takes three working days. ...Kindly look the other way, everyone.
+@s2_lead | Mm, that's a good place for a nap. He has taste.
+s3_lancer | ...It ran. It saw me and it ran.
+? Fly up and carry him down
+= hurt lead 8
+= random_item 2
+Taishō scratches, yowls, and is then asleep in her arms before they reach the ground.
+Shopkeeper | Take this with you. He brought it home last week and it glows at night.
+? Wait below with dried sardines
+cost 15
+= heal all 15
+He comes down by himself in two minutes. The whole team ends up on the bench, sharing what is left of the sardines.

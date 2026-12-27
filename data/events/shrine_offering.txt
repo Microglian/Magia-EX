@@ -1,0 +1,18 @@
+title: The Shrine Between Buildings
+---
+A shrine no larger than a phone booth stands between two office towers. Someone has left fresh fried tofu.
+s3_brains | N-nine charms already... but a tenth would only be sensible, statistically speaking.
+@s3_hero | Please let everyone come home safely. And, um, melon bread tomorrow.
+@s2_lead | Two bows, two claps, one bow... and one small yawn. Sorry.
+? Offer a coin and pray for safety
+cost 5
+= boost all max_hp 4
+The bell sounds clearer than a bell that size should.
+? Offer a coin and pray for strength
+cost 5
+= boost target magic 8
+A warm wind goes round the shrine once, and then through her sleeves.
+? Clean the shrine
+= heal all 20
+= random_item 1
+There was something under the leaves. It seems to have been waiting for someone who sweeps.

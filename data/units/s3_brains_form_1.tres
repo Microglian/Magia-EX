@@ -6,6 +6,7 @@
 script = ExtResource("1_0e70s")
 id = "s3_brains_form_1"
 name_key = "UNIT_S3_BRAINS_FORM_1"
+school = "s3"
 character_id = "s3_brains"
 element = 2
 max_hp = 110

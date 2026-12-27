@@ -1,0 +1,12 @@
+title: The Field Hospital Tent
+kind: join
+---
+The tent has three beds, and the medic has dark rings under both eyes. She is bandaging a stone statue of a fox. It has been a long week.
+Medic | Next, please. Oh. You're standing. That's nice. I haven't seen standing since Tuesday.
+s3_heart | You are going to sit down, and you are going to eat this. It isn't a request, dear.
+? Ask her to come with you
+= soldier soldier_medic
+Medic | Outside? Is there still an outside? ...I'd like that.
+? Let her treat everyone
+= heal all 40
+She works quickly and hums while she does it. The fox is discharged at the same time.

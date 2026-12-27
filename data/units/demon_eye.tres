@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "demon_eye"
+name_key = "UNIT_DEMON_EYE"
+family = 3
+form_id = "base"
+rarity = 1
+element = 5
+max_hp = 128
+attack = 20
+magic = 46
+defence = 16
+resistance = 26
+speed = 96
+move = 5
+take_off_cost = 10
+ai_id = "caster"
+character_id = "demon_eye"
+ability_ids = PackedStringArray("demon_gaze", "demon_stare")
+passive_ids = PackedStringArray()

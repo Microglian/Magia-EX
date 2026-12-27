@@ -73,22 +73,20 @@ Depends on: none
 ### SETUP-05: Finish the content data system
 Depends on: none
 
-Most content is data, so that it can be added without code. The resource types are in `core/data/`, the entries in `data/`, `Content` finds entries by ID, and `ContentValidator` runs with the tests. Units, abilities, statuses, passives, enemy behaviours and maps are done.
+Content is data, so that it can be added without code. The resource types are in `core/data/`, the entries in `data/`, `Content` finds entries by ID, and `ContentValidator` runs with the tests. `docs/CONTENT_GUIDE.md` explains how to add each kind.
 
-- [ ] Add typed resources for Character, Item, Event, GachaTable and StoryChapter as the tasks that use them are built, following Concept 7
-- [ ] Extend `ContentValidator` to each new type
-- [ ] Document how to add a piece of content in `docs/CONTENT_GUIDE.md`, starting with a magical girl, an ability and a map
-- **Done when:** sample entries of each type load in an exported build, the validator catches deliberate mistakes, and the guide has been followed to add one new ability
+- [ ] Add a type for story chapters when STORY-02 needs it, and one for characters (profile, sheet, names) when META-02 needs it
+- [ ] Extend `ContentValidator` and the guide to each new type
+- **Done when:** both types exist, with checks and a section in the guide
 
-### SETUP-06: Build saving
+### SETUP-06: Save permanent progress and settings
 Depends on: none
 
-Seeded randomness is done in `core/random/random_streams.gd`, including saving the position of each stream. `Battle` can already turn itself into plain data and back exactly.
+`core/run/save_file.gd` writes a save safely, with a checksum, a backup and migration between versions. The run is saved with it after every step (`game/run/run_session.gd`). When the content of `Run.to_dict()` changes, raise `Run.VERSION` and pass a migration to `SaveFile.read()`.
 
-- [ ] Create versioned saves: one for permanent progress, one for the suspended run, one for settings
-- [ ] Write to a temporary file then replace, and keep a backup
-- [ ] Add a migration path between versions, with a test
-- **Done when:** the same seed gives the same results before and after a save and load, and a damaged save falls back to its backup
+- [ ] Create a versioned save for permanent progress and one for settings, using `SaveFile`
+- [ ] Decide what happens when a saved run refers to an item, unit or event that has since been removed. It would fail to load now
+- **Done when:** progress and settings are kept after a restart, and a save with unknown content gives a clear message instead of an error
 
 ### SETUP-07: Finish the settings and interface foundations
 Depends on: SETUP-06
@@ -141,110 +139,40 @@ Depends on: BATTLE-03
 
 ## M2 Playable run
 
-### RUN-01: Build the run state and start
-Depends on: BATTLE-03
+### RUN-03: Add the remaining objectives and more battlefields
+Depends on: none
 
-See Concept 5.
+`core/run/battle_maker.gd` builds battlefields from the pieces in `data/map_pieces/` and picks a group of enemies from `data/encounters/`. The objectives so far are defeating all enemies, defeating a target and surviving. In a rescue the enemies must be defeated, and each civilian left gives a ticket.
 
-- [ ] Hold run state: seed, protagonist, roster, soldiers, items, tickets, money, map position and flags
-- [ ] Choose the protagonist, then add two random unlocked units from her school who are different characters from each other and from her
-- [ ] Handle the case where a school has too few unlocked characters, by always unlocking enough at first
-- [ ] Track retired units and the ways to revive them
-- [ ] Suspend and resume at any point, including during a battle and when Android closes the game
-- **Done when:** tests confirm the starting team rules over 10,000 seeds, and a run resumes exactly after being force-closed
+- [ ] Measure flight on generated maps, as `tools/measure_flight.gd` does for the hand-made ones. Rivers and walls should give flight a use without making it needed in every battle
+- [ ] Add the other objectives in Concept 6: protect a structure, reach or escape an altitude, destroy a ritual, escort soldiers. Teach them to the computer, and use them in encounters
+- [ ] Vary the size and height of battlefields. All are 12 × 8 × 12 now
+- **Done when:** each objective appears in runs, and 1,000 generated battles can be completed by a computer-controlled team
 
-### RUN-02: Generate the run map
-Depends on: RUN-01
+### STORY-01: Finish the dialogue scene player
+Depends on: SETUP-06
 
-- [ ] Generate branching routes for 3 areas with the node types in Concept 5
-- [ ] Add rules for fairness, such as a camp before each boss and no long series of elite battles
-- [ ] Let the protagonist affect the map, with her nemesis and her schoolmates' events
-- [ ] Build the map screen
-- **Done when:** 10,000 generated maps satisfy every rule, and every node can be reached
+`game/run/event_screen.gd` plays the scenes in `data/events/` (format: `docs/CONTENT_GUIDE.md`), with portraits, typed text, skip, a log and choices. The portrait is the battle picture.
 
-### RUN-03: Generate battle maps and encounters
-Depends on: RUN-02, GRID-01
-
-- [ ] Build maps from hand-made pieces, with size, theme and height varied. Everything in a normal battle can be reached on foot, while rivers and walls give flight a reason. Check each kind of map with `tools/measure_flight.gd`
-- [ ] Check that spawn points and objectives can be reached by the units that need them
-- [ ] Choose enemy groups by area, difficulty and theme
-- [ ] Add the remaining objectives in Concept 6, including protecting civilians
-- **Done when:** 1,000 generated battles can all be completed by a computer-controlled team without errors
-
-### STORY-01: Build the dialogue scene player
-Depends on: SETUP-05, SETUP-07
-
-- [ ] Choose a readable text format for scripts that writers and agents can edit
-- [ ] Support portraits, expressions, positions, simple movement, backgrounds, choices, sound and voice
-- [ ] Add auto, skip, backlog and text speed
-- [ ] Add the validator's checks for missing portraits and text
-- **Done when:** a sample scene with a choice plays correctly with mouse and touch
-
-### RUN-04: Build events, camps and shops
-Depends on: RUN-02, STORY-01
-
-- [ ] Define events as data: conditions, dialogue, choices, results
-- [ ] Support results: items, stats, abilities, units, soldiers, tickets, healing, revival, battles
-- [ ] Limit events by protagonist, school, characters present and area
-- [ ] Build the camp and shop screens
-- [ ] Write 15 general events and 5 for school 3
-- **Done when:** each event has been run by an automated test with every choice, and no event repeats within a run
-
-### RUN-05: Build equipment and run rewards
-Depends on: RUN-01, ABIL-01
-
-- [ ] Implement 3 equipment slots per unit, with effects using the ability system
-- [ ] Create 40 items from 1★ to 3★, some of them useful for particular strategies
-- [ ] Build reward and equipment screens with clear comparisons
-- **Done when:** all items work in tests, and equipment can be changed comfortably by touch
-
-### GACHA-01: Build the in-run gacha
-Depends on: RUN-05
-
-See Concept 11. The feeling to aim for is starting a new account on a gacha game.
-
-- [ ] Implement rates, guarantees and tables as data, with odds changed by the protagonist
-- [ ] Recruit any magical girl drawn straight into the run's roster
-- [ ] Handle duplicates within the run
-- [ ] Include units from other schools and lone operatives
-- [ ] Build the pull screen with build-up, rarity hints, results and skip
-- [ ] Show rates and guarantee progress in the game
-- **Done when:** a million simulated pulls match the listed rates, and the guarantees always hold
-
-### AI-02: Build soldier allies
-Depends on: AI-01, RUN-01
-
-See Concept 9. Soldiers cannot be controlled directly.
-
-- [ ] Create rifle, shield, anti-air, medic and engineer soldiers
-- [ ] Make behaviour simple and predictable, and show what each will do next
-- [ ] Support priority targets and other effects from magical girl abilities
-- [ ] Allow soldiers to be added by events, lost and upgraded
-- **Done when:** a test shows soldiers changing target after a priority ability, only when they are able to attack it
+- [ ] Support expressions, several portraits at once, simple movement, backgrounds, sound and voice
+- [ ] Use pictures in school uniform where the scene happens in civilian form
+- [ ] Add auto play and a setting for text speed
+- [ ] Add the validator's checks for missing portraits
+- **Done when:** a sample scene that uses all of these plays correctly with mouse and touch
 
 ### CHAR-01: Create school 3's playable team
-Depends on: ABIL-01
+Depends on: none
 
-School 3 is the learning route: clear roles and good recovery. See Concept 8.
+School 3 is the learning route: clear roles and good recovery. See Concept 8. Each girl's first form is complete.
 
-- [ ] Create units for `S3-HERO`, `S3-LANCER`, `S3-BRAINS`, `S3-BRAWN` and `S3-HEART`
-- [ ] Include healing, shields, revival and the once-per-battle turn reversal
-- [ ] Give each an EX technique and at least 2 alternative abilities
+- [ ] Give each at least 2 alternative abilities
 - [ ] Give at least two of them a second form. The sheets in `docs/characters/` outline abilities, and second forms for the hero and lancer
 - [ ] Write voice lines for each second form, using the magical slots in `docs/voice/slots.csv`
 - [ ] If an ability's name or effect changes, change its voice line too, and tell the user if that line was already recorded
 - **Done when:** the validator passes, each ability is tested, and no two units play the same way
 
-### ENEMY-01: Create the first area's enemies and witch boss
-Depends on: AI-01, ENEMY-10
-
-- [ ] Create 6 ghouls, 3 demons and 2 elite enemies, with some grounded, flying and huge
-- [ ] Create one complete witch boss with several phases, who makes flight critical: weak spots that are out of reach from the ground, and attacks that wind up and are avoided by changing altitude. See "Flight and height" in Concept 6. The Hell Colossus (`data/units/demon_colossus.tres`) is a working example
-- [ ] Create simplified bosses for the ends of areas 1 and 2
-- **Done when:** each enemy calls for a different response, and the witch can be beaten by a range of teams in simulation
-
 ### UI-03: Create the tutorial
-Depends on: CHAR-01, RUN-04
+Depends on: CHAR-01
 
 - [ ] Teach walking, when flight is worth its mana, altitude, cover, abilities, the timeline and EX techniques in short playable steps
 - [ ] Present it as `S3-HERO`'s training, in character
@@ -252,13 +180,19 @@ Depends on: CHAR-01, RUN-04
 - [ ] Allow skipping and replaying
 - **Done when:** someone new to the game can finish the first battle without outside help
 
-### RUN-06: Complete a full run and get the user's opinion
-Depends on: RUN-03, RUN-04, GACHA-01, AI-02, CHAR-01, ENEMY-01
+### RUN-06: Get the user's opinion of the playable run
+Depends on: none
 
-- [ ] Connect everything from protagonist selection to the result screen
-- [ ] Measure run length against the 60 to 90 minute target
-- [ ] Give the user a build and record their feedback
-- **Done when:** a run can be won and lost on all three platforms, and the user has given feedback
+A run can be played from the title screen to victory or defeat. All three protagonists can be chosen. `tests/unit/test_run_screens.gd` plays a whole run through the real screens.
+
+The computer, which plays simply, won about 70% of runs with Koharu, 60% with Mahiru and 30% with Reika (20, 10 and 20 runs or fewer, so these are rough). A run has 10 to 13 battles and about 40 pulls.
+
+- [ ] Ask the user for their opinion of the run: length, difficulty, gacha, events, enemies, and the rules marked [Proposal] in Concept 5
+- [ ] Measure run length with a person playing, against the 60 to 90 minute target
+- [ ] Check Reika's difficulty. Her girls rely on planning, which the computer doesn't do, so a person may find her fine. If not, raise her girls' numbers
+- [ ] Play a run on a real Android phone, including closing the game in the middle of a battle
+- [ ] Add a way to give up a run without starting a new one, and a comparison with worn equipment when choosing a reward
+- **Done when:** a run has been won and lost on all three platforms, and the user's feedback is recorded here and in the concept
 
 ---
 
@@ -274,7 +208,7 @@ Depends on: RUN-06
 - **Done when:** progress is kept after a restart, and a run with improvements at 0% matches one on a new save
 
 ### GACHA-02: Build the out-of-run gacha
-Depends on: GACHA-01, META-01
+Depends on: META-01
 
 - [ ] Implement separate tickets, tables, rates and guarantees
 - [ ] Give new abilities for existing magical girls
@@ -356,8 +290,19 @@ Depends on: ART-01, SETUP-05
 - [ ] Write the steps and file naming in `docs/CONTENT_GUIDE.md`
 - **Done when:** one character has gone through every step and appears properly in a battle on Android
 
+### ART-04: Make battle pictures for the girls of schools 1 and 2, enemies and soldiers
+Depends on: none (agree with the user first, because pictures use their credits)
+
+These 10 girls, 9 enemies, 2 bosses, 5 kinds of soldiers and 3 civilians are playable with simple drawn figures (`game/art/placeholder_art.gd`, `placeholder_others.gd`). Real pictures appear by themselves once the files are in place. Follow "Making pictures with PixAI" in `docs/ART_GUIDE.md`, and record every prompt in `docs/art_prompts/`.
+
+- [ ] Ask the user which to make first. The two protagonists, Reika and Mahiru, and the Thread Witch are seen most
+- [ ] Girls: `battle_front.png`, `battle_back.png` and `icon.png` each, from their sheets in `docs/characters/`
+- [ ] Enemies, after the user approves their designs (ENEMY-10). They must contrast starkly with the girls
+- [ ] Soldiers and civilians
+- **Done when:** a whole run has no placeholder figures
+
 ### ART-03: Create school 3's art and one witch's art
-Depends on: ART-02, CHAR-01, ENEMY-01
+Depends on: ART-02, CHAR-01
 
 - [ ] Design the uniform: white button-up shirt, pleated skirt, beige sleeveless sweater
 - [ ] Create the rest of the 5 characters' art with PixAI (`docs/ART_GUIDE.md`): civilian portraits, magical girl portraits with expressions, and attack and hit poses. Each girl's `form_1` front, back and icon are done
@@ -448,6 +393,10 @@ Depends on: none
 
 See Concept 10. They must contrast starkly with the magical girls.
 
+Six ghouls, four demons, the Hell Colossus, the Mother of Ghouls and the Thread Witch are already in the game, listed in Concept 10 under "Enemies in the game so far". They were made so that a run could be played, and the user has not approved their designs.
+
+- [ ] Get the user's opinion of the enemies that exist
+
 - [ ] Write descriptions of at least 12 ghouls with varied humanoid bodies, all misshapen and apathetic
 - [ ] Write descriptions of at least 10 demons that are truly frightening
 - [ ] Write 9 witches aged from their 30s to 80s and over, some superficially attractive, all visibly horrible people
@@ -470,6 +419,8 @@ Depends on: none (Q7 must be answered to finish)
 ### CHAR-20: Produce school 1
 Depends on: QA-01
 
+The five girls are playable, each with a first form, four abilities, an EX technique and a passive. Three events for this route exist.
+
 Split this into one task per character when it begins. The same applies to CHAR-21 to CHAR-25.
 
 - [ ] Build the information tools: earlier intent display, weakness marks, conditional spells, planned bonuses
@@ -481,6 +432,8 @@ Split this into one task per character when it begins. The same applies to CHAR-
 
 ### CHAR-21: Produce school 2
 Depends on: QA-01
+
+The five girls are playable, each with a first form, four abilities, an EX technique and a passive. Three events for this route exist.
 
 - [ ] Build abilities with several visible outcomes, strong drawbacks, jealousy effects and spell nullification
 - [ ] Create all units with abilities, constellations, art, voice slots and tests
@@ -500,7 +453,7 @@ Depends on: QA-01
 - **Done when:** the route can be won, and simulations show teamwork beating a single strong unit
 
 ### CHAR-23: Produce school 5
-Depends on: QA-01, AI-02
+Depends on: QA-01
 
 - [ ] Build terrain creation, soldier transport, forced positioning and priority targets
 - [ ] Increase soldier access on this route, and add soldier upgrades
@@ -525,7 +478,7 @@ Depends on: QA-01, CHAR-15
 Depends on: QA-01, CHAR-16
 
 - [ ] Create all units with abilities, constellations, art, voice slots and tests
-- [ ] Add them to both gachas and to events
+- [ ] Add them to both gachas and to events. `Gacha.girls()` leaves out girls without a school now
 - **Done when:** each is useful to teams from at least two schools
 
 ### CHAR-26: Complete school 3's cross-school features

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="MapPieceData" format=3]
+
+[ext_resource type="Script" path="res://core/data/map_piece_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "vents"
+themes = PackedStringArray("rooftops")
+weight = 9
+rows = PackedStringArray("0c10", "0110", "0000", "0c00")

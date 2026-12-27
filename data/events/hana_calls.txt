@@ -1,0 +1,15 @@
+title: The Exercise Book in the Wind
+areas: 1, 2
+---
+Pages from an exercise book are blowing across the road. Every page has the same sum on it, worked out again and again in small, neat writing, until it is right.
+@s3_hero | Someone tried really hard at this...
+@s1_lead | The method is unusual. And yet each step follows. I would like to meet this person.
+@s2_lead | Such a cute handwriting. It leans a little when she's sleepy.
+? Collect every page
+= hurt weakest 6
+= boost target magic 9
+At the bottom of the last page there is a cat, drawn in ballpoint pen, giving its approval. The method works.
+? Read only the last page
+= tickets 1
+= money 20
+A bookmark falls out: a full stamp card, and a note that says "For somebody who needs it."

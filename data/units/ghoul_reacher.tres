@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "ghoul_reacher"
+name_key = "UNIT_GHOUL_REACHER"
+family = 2
+form_id = "base"
+rarity = 1
+movement = 1
+element = 4
+max_hp = 96
+attack = 46
+magic = 10
+defence = 12
+resistance = 12
+speed = 118
+move = 6
+ai_id = "hunter"
+character_id = "ghoul_reacher"
+ability_ids = PackedStringArray("ghoul_lash")
+passive_ids = PackedStringArray()

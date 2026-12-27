@@ -1,0 +1,13 @@
+title: A Test of Courage
+kind: camp
+leads: s2_lead
+---
+Camp, summer, an old path through the trees. In Koigaura this can end in only one way. The names are drawn from a box, in pairs.
+s2_tsundere | It's not that I wanted to go with Mahiru! The lot said so! Look! It says so!
+s2_bookworm | ...I made the lots. All of them say "Mahiru".
+s2_kuudere | ...I see. Clever.
+s2_lead | Five people on one path? It'll be narrow. We'll have to hold hands.
+? All five together
+= heal all 20
+= boost all start_ex 8
+Nobody is frightened by a ghost. Everybody is frightened by how quiet it becomes.

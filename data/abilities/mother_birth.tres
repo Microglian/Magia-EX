@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 7
+summon_id = "ghoul_crawler"
+
+[resource]
+script = ExtResource("1")
+id = "mother_birth"
+name_key = "ABILITY_MOTHER_BIRTH"
+aim = 2
+attack_range = 3
+cooldown = 3
+effects = Array[ExtResource("2")]([SubResource("1")])

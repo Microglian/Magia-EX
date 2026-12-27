@@ -1,0 +1,13 @@
+title: Around the Fire
+kind: camp
+---
+The fire crackles. Somebody has stuck sweet potatoes in the ashes, and is turning them with the care of a surgeon.
+@s3_hero | When this is over, let's all go to the sea.
+@s1_lead | Bedtime was eleven minutes ago. ...I suppose the fire must be supervised.
+@s2_lead | The stars are pretty. So is everybody's face in this light. It's not fair, really.
+? Share the potatoes
+= heal all 25
+Burnt outside, golden inside. For a while there is only the sound of blowing on hot food.
+? Talk about tomorrow
+= boost all start_ex 8
+Nobody says that they are nervous. Everybody moves a little closer.

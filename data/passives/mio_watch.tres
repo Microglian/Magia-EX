@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PassiveData" format=3]
+
+[ext_resource type="Script" path="res://core/data/passive_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 5
+power = 3
+shift = 0
+to = 1
+
+[resource]
+script = ExtResource("1")
+id = "mio_watch"
+name_key = "PASSIVE_MIO_WATCH"
+trigger = 1
+within = 3
+effects = Array[ExtResource("2")]([SubResource("1")])

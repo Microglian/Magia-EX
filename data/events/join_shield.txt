@@ -1,0 +1,13 @@
+title: Behind the Big Shield
+kind: join
+---
+A shield as large as a door is standing in the road. After a while it turns out that somebody is holding it.
+Shield Soldier | A-ah! Magical girls! I wasn't hiding! This is the correct way to use it!
+s3_brawn | You stood in front of the bus stop all night, right? There are burns all over this thing.
+Shield Soldier | There were people at the bus stop.
+? Ask for help
+= soldier soldier_shield
+Shield Soldier | I'm not good at shooting. But I'm very good at being in the way!
+? Ask to learn the stance
+= boost target defence 12
+Feet apart, weight low, think about lunch. It works.

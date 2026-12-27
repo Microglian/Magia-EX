@@ -1,0 +1,18 @@
+title: The House With the Lights On
+areas: 2, 3
+---
+Every window in the street is dark except one. Behind it a table is laid for six. The soup is still steaming. There is nobody there.
+A shadow on the wall is still moving its spoon.
+s3_brains | ...That is not a ghoul. It does not match anything. I d-don't want to say what I think it matches.
+@s2_lead | Stay behind me. All of you.
+@s1_lead | We are touching nothing. We are going out in the order in which we came in.
+? Leave at once, quietly
+= tickets 1
+Nobody speaks until the corner. When they look back, the window is dark as well.
+? Take what lies on the sixth plate
+= random_item 3
+= hurt all 18
+It is cold enough to burn. All the spoons stop at the same time.
+? Put out the light
+= fight elite
+The light goes out. Then something large stands up from the table.

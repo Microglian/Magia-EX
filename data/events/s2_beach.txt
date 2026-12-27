@@ -1,0 +1,14 @@
+title: The Swimsuit Episode Is Postponed
+leads: s2_lead
+---
+The coast road is closed, because there is a sea monster at the beach. A group of tourists in straw hats is looking at it, disappointed.
+s2_airhead | Senpai, Senpai! The shaved ice shop's still ooopen!
+s2_lead | Then there's nothing we can do. The mission is important, but it'll melt.
+? Shaved ice for everyone
+cost 20
+= heal all 25
+= boost all start_ex 5
+Strawberry, melon, blue. Nobody knows what flavour blue is. All five tongues are examined.
+? Help with the watermelon splitting
+= boost target attack 9
+Blindfolded, she raises the stick. Everybody shouts a different direction. The sea monster is moved back by about forty metres.

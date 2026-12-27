@@ -1,0 +1,16 @@
+title: The Hiyorizaka Shopping Street
+leads: s3_hero
+---
+Everybody in the shopping street knows Koharu. This makes it impossible to cross in less than an hour.
+Greengrocer | Koharu-chan! Take a radish! Take two, you're growing!
+Butcher | You fell over yesterday, didn't you? The whole street heard. Croquettes, on the house!
+s3_hero | Thank you! Thank you! I'll carry that for you! Oh, and that too!
+? Accept everything
+= heal all 30
+= random_item 1
+Eleven bags. Not one of them can be refused, because all of them come with a story.
+? Help them put up the shutters before the battle
+= money 50
+= boost lead defence 5
+Greengrocer | We'll open again tomorrow at nine. So you come back tomorrow at nine. Understand?
+s3_hero | ...Yes. I promise.

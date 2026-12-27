@@ -1,0 +1,12 @@
+title: Radio Exercises
+kind: camp
+---
+At half past six the old loudspeaker on the hill comes to life. Piano. A voice that has been cheerful for ninety years.
+Loudspeaker | Arms up from the front, and stretch your back! One, two, three, four!
+@s1_lead | Properly. From the fingertips.
+@s2_lead | ...Five more minutes. I'll do the breathing part.
+@s3_hero | If we get all the stamps, we win a pencil!
+? Do both sets
+= boost all speed 1
+= boost all defence 3
+The neighbours lean out of their windows and join in. By the end there are sixty people on the hill.

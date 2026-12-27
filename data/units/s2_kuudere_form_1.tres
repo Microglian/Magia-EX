@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "s2_kuudere_form_1"
+name_key = "UNIT_S2_KUUDERE_FORM_1"
+character_id = "s2_kuudere"
+school = "s2"
+rarity = 5
+element = 2
+max_hp = 112
+attack = 47
+magic = 20
+defence = 20
+resistance = 22
+speed = 132
+move = 7
+take_off_cost = 13
+ai_id = "hunter"
+ability_ids = PackedStringArray("mio_blade", "mio_mizukiri", "mio_mukokyu", "mio_nagi", "mio_ex")
+passive_ids = PackedStringArray("mio_watch")

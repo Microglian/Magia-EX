@@ -120,6 +120,7 @@ The overall loop:
 - The player chooses which protagonist to start as. At first, 3 protagonists are available, and more are unlocked through gameplay.
 - [Proposal] The first three are protagonists 1, 2 and 3, because the brief numbers them in that order and protagonist 3's route is meant for learning. The game suggests protagonist 3 to new players. See Q3.
 - The run starts with the chosen protagonist plus **two random magical girls from the same school**, drawn from those the player has unlocked. These two are always different characters from each other. [Proposal] They are also never another form of the protagonist.
+- [Proposal] The run starts with 10 tickets and ¥60, so that the first pulls come before the first battle.
 - The choice of protagonist affects what can happen. Examples: her personal nemesis can show up, and characters from her school are more likely to appear.
 
 ### During a run
@@ -129,6 +130,17 @@ The overall loop:
 - Tickets accumulate and are spent on the [in-run gacha](#11-gacha). They last for that run only.
 - **Defeated magical girls are retired for the run** unless the player finds a way to revive them. Other magical girls (forms) of the same character can still be deployed if the player has them.
 - Dialogue scenes happen during runs. They are like filler episodes and typically change nothing permanently.
+
+How it works [Proposal]:
+
+- **HP carries over between battles.** Everyone recovers 15% of maximum HP after a victory, and at least 40% after a boss. Mana, cooldowns and the EX gauge start fresh each time.
+- Each victory gives tickets, money and a choice of one item out of three. Elite battles and bosses give better ones. In a rescue, each civilian who is safe at the end gives one more ticket.
+- Each girl wears up to 3 pieces of equipment, which can be changed at any time outside battles and scenes. She can learn 2 extra abilities. A third replaces the oldest.
+- At most 2 soldiers fight in each battle. The others wait in reserve. Soldiers who fall are gone for good.
+- At a camp there is time for one thing: rest (45% HP), train (Attack and Magic +8% for one girl) or talk. Talks are quiet scenes with small lasting gifts.
+- A duplicate gives a constellation for the run: main stats +8%, up to 6 times. It also brings her back if she was defeated.
+- No event is seen twice in a run.
+- Each protagonist's run has its own rules. Reika sees the whole map, chooses from four rewards, and her team recovers 20%. Mahiru's tickets depend on luck, up to 2 more or fewer. Koharu's team recovers 28%, and starts with a talisman that revives and an onigiri.
 
 ### Map and pacing [Proposal]
 
@@ -146,6 +158,10 @@ The overall loop:
 | Shop | Spend run money on items and equipment |
 | Rescue | A battle with civilians to protect |
 | Reinforcements | Soldiers or a lone operative may join |
+
+Each area has its own places and enemies: the town at dusk (streets and a shrine), the drowned district (rooftops and a harbour) and the witch's domain, where her thread has taken over the city. The bosses are the Hell Colossus, the Mother of Ghouls and the Thread Witch. A camp always comes just before the boss, no route has more than two elite battles in an area, and two never follow each other.
+
+Battlefields are put together from hand-made pieces, sometimes with a river or a wall across the middle to give flight a use.
 
 ### Ending a run
 
@@ -240,7 +256,7 @@ Use few enough elements that a new player remembers them. A starting set is Flam
 
 ### Deployment and defeat
 
-- [Proposal] Up to 5 magical girls are deployed at once, chosen from everyone recruited in the run. Soldiers use separate slots.
+- [Proposal] Up to 5 magical girls are deployed at once, chosen from everyone recruited in the run. Up to 2 soldiers fight as well, in separate slots.
 - **Two forms of the same character can never be in the team at once.**
 - Reading used here: *team* means the girls deployed in a battle. The run's roster may hold several forms of one character, because the brief says that after one form is defeated, another form of her can still be deployed. [Proposal] Not in that same battle, only from the next one. See Q11.
 - [Proposal] When a girl reaches 0 HP her transformation breaks. She drops to her civilian form and is evacuated, so nobody appears to die through ordinary play. If it was her last form, allies react with real fear for her.
@@ -442,6 +458,16 @@ The terrifying spawn of hell. [Proposal] Designs avoid cute or cool: wrong anato
 ### Nemeses
 
 A protagonist's personal nemesis can show up in her runs. [Proposal] Each protagonist has one, usually a witch, whose story develops in the manga and who grows stronger across encounters.
+
+### Enemies in the game so far [Proposal]
+
+The user has not yet approved these designs. See `ENEMY-10` in the task list.
+
+- **Ghouls:** Crawling; Bile; Swollen (slow and heavy); Long-armed (fast, attacks from 2 cells away); Bowing (an office worker whose endless apology weakens people, and who throws business cards); and Humming (its lullaby heals the others).
+- **Demons:** Winged; Eyes (flies, and its stare holds people in place); Stilt (3 cells tall, hooks people and drags them closer); and Mouths (floods the ground around it one turn after marking it).
+- **The Hell Colossus** ends area 1. It marks almost the whole ground before striking.
+- **The Mother of Ghouls** ends area 2. She gives birth to more ghouls for as long as she lives.
+- **The Thread Witch** is the target of the mission. She treats everyone as her dolls and corrects their posture. "Everyone in Line" marks one whole altitude and cuts it a turn later, so the girls must change height. She changes form twice as she loses HP: first she calls puppets, then she unravels, faster and angrier, with giant shears that cut a whole column.
 
 ## 11. Gacha
 

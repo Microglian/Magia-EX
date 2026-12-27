@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 0
+power = 190
+stat = 0
+
+[resource]
+script = ExtResource("1")
+id = "demon_flood"
+name_key = "ABILITY_DEMON_FLOOD"
+aim = 0
+shape = 7
+reach = 4
+cooldown = 2
+winds_up = true
+effects = Array[ExtResource("2")]([SubResource("1")])
