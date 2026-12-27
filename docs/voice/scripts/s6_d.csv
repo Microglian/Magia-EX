@@ -1,0 +1,52 @@
+id,japanese,reading,english,delivery
+s6_d_form_1_transform_01,星環の、籠原まゆ、ログイン〜。……よし、ふとんごと、変身できた。まゆ、やっぱり天才〜。,星環＝せいかん、籠原＝かごはら、変身＝へんしん、天才＝てんさい,"Kagohara Mayu of Seikan, logging in~ ...Good, I managed to transform, futon and all. Mayu really is a genius~",From under a blanket. Very satisfied.
+s6_d_form_1_transform_02,変身、自動化しといたよぉ。,変身＝へんしん、自動化＝じどうか,I've automated my transformation.,Yawning.
+s6_d_form_1_battle_start_01,三分で終わらせて、ふとんに帰ろ〜。……あ、ふとん、ここだった。,三分＝さんぷん、終わらせて＝おわらせて、帰ろ＝かえろ,"Let's finish this in three minutes and go back to the futon~ ...Oh, the futon's right here.",Cosy.
+s6_d_form_1_battle_start_02,うわ、めんどくさいの来たぁ……。……ん？ 待って。この動き、おもしろい。もっと見せて。,来た＝きた、待って＝まって、動き＝うごき、見せて＝みせて,"Ugh, here comes a tiresome one... ...Hm? Wait. That movement's interesting. Show me more.","The mumble vanishes at ""wait"". Quick, bright, awake."
+s6_d_form_1_turn_start_01,まゆの番〜？,番＝ばん,Mayu's turn~?,Peeping out.
+s6_d_form_1_turn_start_02,はいはーい、処理しまーす。,処理＝しょり,"Yes, yes, processing.",Drowsy clerk.
+s6_d_form_1_move_01,丸太郎、すすめ〜。,丸太郎＝まるたろう,"Go, Marutarō~",To her cleaning robot. She does not move a muscle.
+s6_d_form_1_attack_01,ぽちっと。,,"And, click.",One finger.
+s6_d_form_1_attack_02,送信〜。,送信＝そうしん,Send~,"Lazy, deadly."
+s6_d_form_1_skill_1_01,余ったぶん、貯めとくね。……ちゃんと、利子つけるよぉ。,余った＝あまった、貯め＝ため、利子＝りし,I'll save what's left over. ...With proper interest.,"A kindly banker in pyjamas. ""Tametoku ne"" is the skill's name."
+s6_d_form_1_skill_2_01,これをこうして、こう。はい、変換〜。,変換＝へんかん,"You take this, do this, and this. There, Henkan~",Kneading something invisible.
+s6_d_form_1_skill_3_01,同じこと二回やるの、やだ。自動化！,同じ＝おなじ、二回＝にかい、自動化＝じどうか,I hate doing the same thing twice. Jidōka!,Her one true passion. Sharp on the last word.
+s6_d_form_1_ex_ready_01,貯金、満タン。……ふふ、使うときが、いちばん気持ちいいんだよねぇ。,貯金＝ちょきん、満タン＝まんたん、使う＝つかう、気持ち＝きもち,"The piggy bank's full. ...Fufu, spending it is the best part.","A tiny, wicked giggle."
+s6_d_form_1_ex_01,四十時間かけて、作ったんだ。みんなが、五秒、楽できるやつ。,四十時間＝よんじゅうじかん、作った＝つくった、五秒＝ごびょう、楽＝らく,It took me forty hours to make. Something that saves everybody five seconds.,"Quiet pride. This is how she says ""I love you all""."
+s6_d_form_1_ex_02,完全自動！ おやすみ、世界〜……すぅ。,完全＝かんぜん、自動＝じどう、世界＝せかい,"Kanzen Jidō! Oyasumi, Sekai~ ...suu.",Asleep before the last sound ends.
+s6_d_form_1_kill_01,削除、完了〜。,削除＝さくじょ、完了＝かんりょう,Deleted~,Closing a window.
+s6_d_form_1_hit_01,ふぎゃ。,,Fugya.,Like a stepped-on cat.
+s6_d_form_1_hit_02,いったぁい……！ 今の、報告しとくからね……！,今＝いま、報告＝ほうこく,Owww! I'm reporting that one!,"Muffled by cushions, truly hurt."
+s6_d_form_1_low_hp_01,電池、赤い……。でも、ここで落ちたら……みんなの分、消えちゃう……。,電池＝でんち、赤い＝あかい、落ちたら＝おちたら、分＝ぶん、消え＝きえ,My battery's in the red... But if I go down now... everyone's savings will vanish...,She has stopped sounding sleepy.
+s6_d_form_1_healed_01,はわぁ……あったかぁい……。だめになるぅ……。,,Hawaa... so warm... I'm going to melt...,"Total bliss, as in a kotatsu."
+s6_d_form_1_ally_down_01,おつかれさまぁ。毛布、かけとくね。……まゆの、いちばん、いいやつ。,毛布＝もうふ,Good work. I'll put a blanket over you. ...It's Mayu's very best one.,She has never lent it to anyone.
+s6_d_form_1_ally_last_form_01,そっち行く！ 今行く！ 走る、まゆ、走るから！ だから、切れないで……つながってて……！,行く＝いく、今＝いま、走る＝はしる、切れないで＝きれないで,"I'm coming over there! I'm coming now! I'll run, Mayu will run! So don't cut out... stay connected!","She throws off the blanket and runs on her own feet, breathless and stumbling."
+s6_d_form_1_defeated_01,寝落ち、しまぁす……。……本日の、まゆは、終了……。,寝落ち＝ねおち、本日＝ほんじつ、終了＝しゅうりょう,Falling asleep at my desk... Today's Mayu... has ended...,Pulling the blanket up.
+s6_d_form_1_defeated_last_01,さむい……。こたつ……みんなの、いる……こたつに、帰りたい……。,帰り＝かえり,I'm cold... The kotatsu... I want to go back to the kotatsu... where everyone is...,She does not ask for her own room.
+s6_d_form_1_revived_01,おはよぉ……。……えっ、二度寝、だめ？,二度寝＝にどね,"Morning... ...Eh, I can't go back to sleep?",Hopeful.
+s6_d_form_1_victory_01,勝った〜。じゃ、解散〜……の前に、みんなで、こたつ、寄ってく？,勝った＝かった、解散＝かいさん、前＝まえ、寄って＝よって,"We won~ Then, dismissed~ ...But first, does everyone want to stop by the kotatsu?",Carefully casual. She has already switched it on.
+s6_d_form_1_victory_02,つかれたぁ……。一年ぶん、動いた……。……でも、今の処理、見た？ すっごい、きれいだったよね！？,一年＝いちねん、動いた＝うごいた、今＝いま、処理＝しょり、見た＝みた,I'm so tired... I moved a whole year's worth... ...But did you see that sequence? Wasn't it beautiful?!,From dead to shining in one breath.
+s6_d_form_1_gacha_01,星環学園一年、籠原まゆでーす。……えっ、呼ばれたら、行かなきゃだめなの？ リモートじゃ、だめ？,星環＝せいかん、一年＝いちねん、籠原＝かごはら、呼ばれたら＝よばれたら、行かなきゃ＝いかなきゃ,"I'm Kagohara Mayu, first year at Seikan Academy. ...Eh, I have to come when I'm called? Can't I do it remotely?",A tablet on a cleaning robot is speaking.
+s6_d_form_1_constellation_01,星、増えた〜。間接照明に、しよっと。,星＝ほし、増えた＝ふえた、間接＝かんせつ、照明＝しょうめい,One more star~ I'll use it as mood lighting.,Room improvement.
+s6_d_form_1_upgrade_01,更新、きたぁ。……ボタンの場所、変えてないよね？ よし。,更新＝こうしん、場所＝ばしょ、変えて＝かえて,"An update! ...You didn't move the buttons, did you? Good.","Suspicion, then approval."
+s6_d_civilian_home_first_01,まゆだよぉ。画面ごしに、失礼しまーす。……あ、丸太郎、そこ、段差。……あぁー。,画面＝がめん、失礼＝しつれい、丸太郎＝まるたろう、段差＝だんさ,"I'm Mayu. Excuse me for using a screen. ...Ah, Marutarō, there's a step there. ...Aah.",Crash. The picture is now sideways.
+s6_d_civilian_home_morning_01,おはよぉ……。まゆ、今から寝るとこ……。朝って、まぶしいよねぇ……。,今＝いま、寝る＝ねる、朝＝あさ,"Morning... Mayu's just about to go to bed... Mornings are so bright, aren't they...",Worked all night to save someone five seconds.
+s6_d_civilian_home_day_01,この部屋、ふとんから出ないで、お茶も出るし、窓も開くよ。……すごいでしょ？ 帰らなくて、いいよ？,部屋＝へや、出ないで＝でないで、茶＝ちゃ、出る＝でる、窓＝まど、開く＝あく、帰らなくて＝かえらなくて,"In this room you can get tea and open the window without leaving the futon. ...Isn't it great? You don't have to go home, you know?","Proud host. The last sentence is a little lonely, a little greedy."
+s6_d_civilian_home_evening_01,今日は、二十三歩も歩いた。……新記録。ほめて。,今日＝きょう、二十三歩＝にじゅうさんぽ、歩いた＝あるいた、新記録＝しんきろく,Today I walked twenty-three whole steps. ...A new record. Praise me.,Waiting with closed eyes.
+s6_d_civilian_home_night_01,夜は、いちばん静かで、いちばん、はかどるの。……ふふ、内緒だよ。まゆ、ほんとは、働き者なんだぁ。,夜＝よる、静か＝しずか、内緒＝ないしょ、働き者＝はたらきもの,"Night's the quietest, and the best for getting things done. ...Fufu, it's a secret. Mayu's really a hard worker.",Keys tapping. Clear and content.
+s6_d_civilian_home_spring_01,お花見なら、部屋の天井に映しといたよぉ。……え、本物？ ……むぅ。……丸太郎に、乗せてくれるなら。,花見＝はなみ、部屋＝へや、天井＝てんじょう、映し＝うつし、本物＝ほんもの、丸太郎＝まるたろう、乗せて＝のせて,"If it's hanami you want, I've got it projected on my ceiling. ...Eh, the real thing? ...Mmh. ...If I can ride on Marutarō.",Negotiated defeat.
+s6_d_civilian_home_summer_01,冷房、二十六度。毛布、二枚。……これが、人類の、到達点だよぉ。,冷房＝れいぼう、二十六度＝にじゅうろくど、毛布＝もうふ、二枚＝にまい、人類＝じんるい、到達点＝とうたつてん,Air conditioning at twenty-six degrees. Two blankets. ...This is the summit of human achievement.,A philosopher.
+s6_d_civilian_home_autumn_01,学園祭は、アバターで接客したの。「ごきげんよう……あ、ごめん、今ポテチ食べてた」って。……大人気だった。,学園祭＝がくえんさい、接客＝せっきゃく、今＝いま、食べてた＝たべてた、大人気＝だいにんき,"At the school festival, I served customers with my avatar. ""How do you do... Ah, sorry, I was eating crisps."" ...It was a huge hit.",The noble phrase is said in exactly the same sleepy voice.
+s6_d_civilian_home_winter_01,部室のこたつまで、歩いてきたよ。……だって、まゆの部屋のこたつには、みんなの足、入ってないもん。,部室＝ぶしつ、歩いて＝あるいて、部屋＝へや、足＝あし、入って＝はいって,I walked all the way to the clubroom's kotatsu. ...'Cause the one in Mayu's room hasn't got everyone's feet in it.,"Muffled. The real reason, at last."
+s6_d_civilian_home_touch_01,んー？ 起きてるよぉ。,起きてる＝おきてる,Mm? I'm awake.,She was not.
+s6_d_civilian_home_touch_02,フード、とっちゃやだぁ。……髪、ぼさぼさだもん。……え、とかしてくれるの？ ……じゃあ、いいよぉ。,髪＝かみ,"Don't take my hood down. ...My hair's a mess. ...Eh, you'll comb it? ...Then okay.",Purring by the end.
+s6_d_civilian_about_self_01,みんな、まゆのこと「なまけもの」って言うけど、ちがうよ。楽するために、本気なの。……みんなにも、楽してほしいし。,言う＝いう、楽＝らく、本気＝ほんき,"Everyone says Mayu's lazy, but that's not it. I'm serious about taking it easy. ...And I want everyone else to take it easy, too.",Wide awake. Clear voice.
+s6_d_civilian_about_lead_01,ひとはちゃんの「エラー」、まゆ、毎晩、見てるの。……どこも壊れてないよ。だから、なんにも、直さないの。,毎晩＝まいばん、見てる＝みてる、壊れて＝こわれて、直さない＝なおさない,"Every night, Mayu looks at Hitoha-chan's ""errors"". ...There's nothing broken anywhere. So I don't fix a thing.",Very gentle.
+s6_d_civilian_about_b_01,ふつみちゃんの戸籍、いい出来なんだぁ。本籍、「地球」にしてって言われたときは、止めたけど。,戸籍＝こせき、出来＝でき、本籍＝ほんせき、地球＝ちきゅう、言われた＝いわれた、止めた＝とめた,"Futsumi-chan's family register came out really well. When she asked me to put ""Earth"" as her registered address, though, I stopped her.",Craftsman's pride.
+s6_d_civilian_about_c_01,まきちゃん、二人いるから、一人、うちに置いてってくれないかなぁ。……お菓子、取ってもらうの。,二人＝ふたり、一人＝ひとり、置いて＝おいて、菓子＝かし、取って＝とって,"There are two of Maki-chan, so I wish she'd leave one at my place. ...To pass me the snacks.",A serious request.
+s6_d_civilian_about_e_01,らせんさんの発明に、停止ボタンつけるの、まゆの仕事。……ばれてないよ。赤く塗って、「自爆」って書いといたから。,発明＝はつめい、停止＝ていし、仕事＝しごと、赤く＝あかく、塗って＝ぬって、自爆＝じばく、書い＝かい,"Putting stop buttons on Rasen-san's inventions is Mayu's job. ...She hasn't noticed. I painted them red, and wrote ""self-destruct"" on them.",A perfect crime.
+s6_d_civilian_run_start_01,えぇ、歩くのぉ……？ ……丸太郎、二人乗りに、改造しといたよ。……五人乗りも、あるよ。,歩く＝あるく、丸太郎＝まるたろう、二人乗り＝ふたりのり、改造＝かいぞう、五人乗り＝ごにんのり,"Ehh, we have to walk? ...I've modified Marutarō to carry two. ...There's a five-seat version, too.","Reluctance, then a week of hidden work."
+s6_d_civilian_run_win_01,ふぁぁ……いい冒険だったぁ。今度は、ふとんで行けるように、しとくね。,冒険＝ぼうけん、今度＝こんど、行ける＝いける,Fuaa... that was a good adventure. I'll make sure we can go by futon next time.,"She said ""next time""."
+s6_d_civilian_run_loss_01,むずかしい問題ほど、寝ると、解けるんだよ。……ほんとだよ。だから、みんな、まゆの部屋、おいで。,問題＝もんだい、寝る＝ねる、解ける＝とける、部屋＝へや,"The harder the problem, the better it's solved by sleeping. ...It's true. So come to Mayu's room, everybody.",Lifts the edge of the blanket.
+s6_d_civilian_camp_01,キャンプって、外で寝るだけでしょ？ 寝るのは、得意〜。……虫？ ……帰る。,外＝そと、寝る＝ねる、得意＝とくい、虫＝むし、帰る＝かえる,"Camping's just sleeping outdoors, right? I'm good at sleeping~ ...Insects? ...I'm going home.",Three seconds of enthusiasm.
+s6_d_civilian_memory_01,まゆを、保存するの？ ……容量、大きいよ？ 毛布も、あるし。……でも、消さないでね。ぜったい、だよぉ。,保存＝ほぞん、容量＝ようりょう、大きい＝おおきい、毛布＝もうふ、消さない＝けさない,"You're going to save Mayu? ...I take up a lot of space, you know? There are the blankets, too. ...But don't delete me. Promise.",Jokes that thin out into a small voice.

@@ -292,7 +292,7 @@ Every character needs: ID, name in kanji and romaji, school, year, archetype, fi
 
 ### Naming
 
-Schools 1 to 4 and their characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
+Schools 1 to 5 and their characters have approved names, listed in [characters/README.md](characters/README.md). The other characters, the other schools and the country have none yet. Documents use IDs such as `S1-LEAD` until the user approves names. File names always use IDs. Do not treat any invented name as canon before then. See Q6.
 
 ## 8. Schools and protagonists
 
@@ -382,7 +382,7 @@ Every school is a magical girl training school. Each has its own uniform, its ow
 - **Image:** draws many students who want to contribute to the war effort beyond their work as magical girls. As well as fighting witches and such, they help with all sorts of military tasks, such as training, logistics and planning.
 - **`S5-LEAD`, protagonist 5:** level-headed, patriotic, a charismatic leader who runs her team like a well-oiled machine.
 - **Four more members** (`S5-B` to `S5-E`).
-- [Proposal] The school is Sōrei National Defence High School (蒼嶺防衛高校), and the team is the Special Duty Seventh Platoon: five specialists whom other platoons found impossible to work with. Full sheets are in [characters/](characters/README.md), with a second option for each of the four:
+- The school is Sōrei National Defence High School (蒼嶺防衛高校), and the team is the Special Duty Seventh Platoon: five specialists whom other platoons found impossible to work with. Full sheets are in [characters/](characters/README.md):
   - Lead: Higano Tsukasa, calm and adored by every soldier, whose patriotism is a deep and serious love of the country's people, rice fields and station lunches. Flame, commands soldiers and marks targets.
   - `S5-B`: Yonekura Minori, a merchant quartermaster who traded one pencil up to a truck. Wind, drops supplies, heals and swaps units' places.
   - `S5-C`: Kitō Nodoka, a sweet, soft-spoken demon instructor who truly thinks a hundred laps are fun. Light, promotes soldiers and sends enemies to where they are waiting.
@@ -399,7 +399,13 @@ Every school is a magical girl training school. Each has its own uniform, its ow
   - [Proposal] Her comedy comes from taking words literally, reporting her own feelings as malfunctions, and solving everyday school problems with excessive precision. Her vulnerable moments come when a feeling will not fit her calculations.
   - [Proposal] Her civilian form is her ordinary school self in uniform, with small signs of being artificial. Losing all her forms puts her in the same genuine danger as any other girl.
   - [Proposal] On this route, long combos are her calculations made visible. As her story develops, her best results come from teammates she could not predict.
-- **Four more members** (`S6-B` to `S6-E`). Undecided.
+- **Four more members** (`S6-B` to `S6-E`).
+- [Proposal] The school is Seikan Academy (星環学園), a white ring floating over the bay whose plaque gives a completion date forty years from now. The team is the After-School Robot Research Club. Full sheets are in [characters/](characters/README.md), with a second option for each of the four:
+  - Lead: Shikina Hitoha, built by nine generations of the school's robot club as the friend they wished for. She could use magic from the day she first wished for something, which was to keep the clubroom open. She keeps a numbered list of her feelings as "errors". Thunder, long chains.
+  - `S6-B`: Yamada Futsumi, an alien who insists she is a perfectly normal Earthling, while everyone kindly pretends to believe it. Dark, gates that redirect attacks.
+  - `S6-C`: Tokitō Maki, who can go back ten minutes and uses it to catch the bus. Wind, resets cooldowns and repeats actions.
+  - `S6-D`: Kagohara Mayu, a shut-in genius who attends by cleaning robot and works forty hours to save five seconds. Water, stores and converts Charge.
+  - `S6-E`: Kudō Rasen, a mad scientist devoted to drills, combining robots and cannons that fire once. Flame, spends everything in one shot.
 - **Gameplay:** resource management and combos. This is the route for players who like coming up with complex plans on the fly and executing them deftly, in the way combo-loving "Jimmy" card game players do.
 - [Proposal] Mechanics: a shared **Charge** resource that abilities create, convert and spend; cooldown resets; abilities that change after being used; gates that redirect attacks through space; and payoffs for long chains in one turn.
 
@@ -554,7 +560,7 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | --- | --- | --- |
 | Q3 | Which three protagonists are available at first? | Protagonists 1, 2 and 3 |
 | Q5 | Is on-screen text English in fan-subtitle style? Is a Japanese text option wanted too? | English with honorifics, built so Japanese text can be added |
-| Q6 | What are the names of the country, schools 5 and 6, and their characters? | Use IDs until names are approved |
+| Q6 | What are the names of the country, school 6 and its characters? | Use IDs until names are approved |
 | Q7 | Where does magic come from, what do witches want, and how are witches, demons and ghouls related? | Leave unexplained in any writing |
 | Q8 | Is the game free of real-money purchases and fully offline? | Yes to both |
 | Q9 | Does the run end if the protagonist is defeated? | No |
@@ -562,7 +568,7 @@ Ordered by how much work depends on them. Use the working assumption until the u
 | Q11 | Can another form of a defeated character join later in the same battle? | No, only from the next battle |
 | Q12 | How are new magical girls unlocked as possible starting units, and can the in-run gacha drop girls not yet unlocked? | First out-of-run copy unlocks her. The in-run gacha can drop units not yet unlocked |
 | Q14 | How large should the cast be at release? | 5 per school plus 6 lone operatives, 36 characters, about 50 units |
-| Q15 | What are the personalities of the 8 undecided team members in schools 5 and 6? | None yet. Agents propose, the user approves |
+| Q15 | What are the personalities of the 4 undecided team members in school 6? | None yet. Agents propose, the user approves |
 
 ## 17. Glossary
 
