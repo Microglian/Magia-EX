@@ -1,0 +1,18 @@
+title: The Girl With the Toast
+leads: s2_lead
+---
+Somebody is running towards the corner with toast in her mouth. Mahiru can hear the footsteps. In Koigaura everybody can.
+s2_lead | Ahh... it's one of those. Three, two, one.
+? Step forward and catch her
+= boost lead start_ex 15
+= hurt lead 5
+Girl With Toast | Mmph!
+s2_lead | Careful. Oh, you changed your hairpin. It's cute.
+The girl walks into a wall. Then into the next one.
+? Step aside
+= heal lead 30
+The girl flies past, crosses the road, and collides with a different transfer student. Two cherry trees begin to shed their petals.
+? Take the toast
+= heal all 15
+= tickets 1
+It was very good toast. The girl still has her mouth open.

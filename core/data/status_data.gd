@@ -12,6 +12,8 @@ extends Resource
 @export var blocks_move: bool = false
 ## The bearer loses her turn.
 @export var blocks_turn: bool = false
+## Ends as soon as the bearer is hurt.
+@export var ends_when_hurt: bool = false
 ## Cancels the next enemy spell that hits the bearer, then ends.
 @export var nullifies_spell: bool = false
 ## Computer-controlled opponents able to attack the bearer choose her first.

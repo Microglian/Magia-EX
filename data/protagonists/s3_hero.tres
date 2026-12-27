@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ProtagonistData" format=3]
+
+[ext_resource type="Script" path="res://core/data/protagonist_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "s3_hero"
+unit_id = "s3_hero_form_1"
+school = "s3"
+about_key = "LEAD_ABOUT_S3_HERO"
+school_name_key = "SCHOOL_S3"
+route_key = "LEAD_ROUTE_S3_HERO"
+order = 2
+is_recommended = true
+recovery_percent = 28
+schoolmate_weight = 2
+start_items = PackedStringArray("spell_paper", "onigiri")

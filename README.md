@@ -2,10 +2,12 @@
 
 A single-player roguelite gacha tactics RPG about magical girls who fly around a three-dimensional grid, fighting witches, demons and their monsters. Made in Godot for Windows, Linux and Android.
 
-The project is at the prototype stage.
+A whole run can be played, from choosing a protagonist to the last boss. Many pictures are still simple stand-ins, and progress between runs is not made yet.
 
 - [Concept document](docs/CONCEPT.md): the shared vision
 - [Task list](TASKS.md): what needs doing, in order
+- [Content guide](docs/CONTENT_GUIDE.md): how to add events, items, girls and enemies
+- [Art guide](docs/ART_GUIDE.md): how to add pictures
 - [Rules for agents](CLAUDE.md)
 
 ## Open and run the game

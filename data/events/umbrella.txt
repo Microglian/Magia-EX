@@ -1,0 +1,17 @@
+title: One Umbrella
+---
+It rains without warning. There is one umbrella in the stand outside the shuttered shop, with a tag on it that says "Please return it when it is sunny".
+@s2_lead | Ahh. There's one umbrella, and it's raining. I know this one. I know it very well.
+@s1_lead | Two to an umbrella at most, shoulders dry, in order of student number. Any objections?
+@s3_hero | We can all fit if we squeeze!
+? Two go ahead under it, close together
+= boost lead start_ex 12
+= boost weakest start_ex 12
+Neither of them says anything the whole way. Both of them are wet on the outer shoulder.
+? Wait for the rain to stop
+= heal all 20
+The rain on the shutter, the smell of wet asphalt, and somebody's head slowly coming down on somebody's shoulder.
+? Run!
+= boost all speed 1
+= hurt all 4
+Everyone is soaked. Everyone is laughing. The rain stops the moment they arrive.

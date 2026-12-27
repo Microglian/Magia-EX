@@ -1,0 +1,14 @@
+title: Interview on the Street
+---
+A television crew comes running over the rubble. The presenter's hair has not moved.
+Presenter | Live from the scene! One word for the viewers at home, please! What kind of girl is your leader?
+@s3_hero | M-me? Um! I'm, uh, hello Mama! I'm eating properly!
+@s1_lead | There is a prescribed statement. It has eleven paragraphs. Paragraph one.
+@s2_lead | You've been running all day too, haven't you? Your voice is a little tired. Please rest after this.
+The presenter forgets her next question.
+? Talk about the team
+= boost all start_ex 6
+Somewhere in the city a whole shopping street is watching, and cheering so loudly that the windows shake.
+? Ask viewers to stay in the shelters
+= money 60
+The mayor's office sends a letter of thanks. It arrives by drone, slightly singed.

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 0
+power = 95
+stat = 0
+
+[resource]
+script = ExtResource("1")
+id = "mio_mizukiri"
+name_key = "ABILITY_MIO_MIZUKIRI"
+attack_range = 4
+shape = 10
+reach = 3
+chain_count = 3
+mana_cost = 20
+effects = Array[ExtResource("2")]([SubResource("1")])

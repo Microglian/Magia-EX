@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://core/data/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "grimoire_page"
+name_key = "ITEM_GRIMOIRE_PAGE"
+rarity = 2
+weight = 10
+stat_percent = Dictionary[String, int]({
+"magic": 14
+})
+stat_add = Dictionary[String, int]({
+"max_mana": 6
+})

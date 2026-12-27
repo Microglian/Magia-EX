@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "demon_maw"
+name_key = "UNIT_DEMON_MAW"
+family = 3
+form_id = "base"
+rarity = 1
+element = 2
+movement = 1
+body = Vector3i(2, 2, 2)
+max_hp = 420
+attack = 52
+magic = 30
+defence = 30
+resistance = 30
+speed = 84
+move = 4
+ai_id = "swarm"
+character_id = "demon_maw"
+ability_ids = PackedStringArray("demon_chew", "demon_flood")
+passive_ids = PackedStringArray()

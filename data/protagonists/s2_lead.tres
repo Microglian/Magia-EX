@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ProtagonistData" format=3]
+
+[ext_resource type="Script" path="res://core/data/protagonist_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "s2_lead"
+unit_id = "s2_lead_form_1"
+school = "s2"
+about_key = "LEAD_ABOUT_S2_LEAD"
+school_name_key = "SCHOOL_S2"
+route_key = "LEAD_ROUTE_S2_LEAD"
+order = 1
+ticket_luck = 2

@@ -6,6 +6,16 @@ extends RefCounted
 const SKIN: String = "#ffe3d3"
 ## Hair, dress, accent and hair length for each girl.
 const GIRLS: Dictionary[String, Array] = {
+	"s1_lead": ["#2c4a86", "#f6f8ff", "#7ab8ee", 226],
+	"s1_president": ["#f2b52c", "#3a2d2a", "#f08a1c", 176],
+	"s1_c": ["#2a2036", "#4a2a68", "#c02a48", 108],
+	"s1_d": ["#cfe0cf", "#eef4ff", "#a9b86a", 236],
+	"s1_e": ["#a8794e", "#f2efdc", "#74843a", 92],
+	"s2_lead": ["#f79ac0", "#fff4f8", "#e0608f", 160],
+	"s2_tsundere": ["#d9402c", "#3a1f28", "#e8372a", 200],
+	"s2_kuudere": ["#24477e", "#eaf3ff", "#2b74b8", 90],
+	"s2_airhead": ["#e8c08a", "#fff6e2", "#ee5a68", 150],
+	"s2_bookworm": ["#1f1a24", "#3a1a26", "#9c1c3a", 232],
 	"s3_hero": ["#f0a04a", "#fff6ea", "#ff8a2b", 118],
 	"s3_lancer": ["#2f2745", "#efeaff", "#7a4de0", 210],
 	"s3_brains": ["#7fd6dc", "#f1fdff", "#2fa9c4", 104],
@@ -21,7 +31,7 @@ static func accent(unit: UnitData) -> Color:
 
 
 static func draw(unit: UnitData, is_back: bool) -> Image:
-	var body: String
+	var body: String = PlaceholderOthers.draw(unit.id, is_back)
 	match unit.id:
 		"ghoul_crawler":
 			body = _crawler(is_back)
@@ -31,7 +41,7 @@ static func draw(unit: UnitData, is_back: bool) -> Image:
 			body = _stalker(is_back)
 		"demon_colossus":
 			body = _colossus(is_back)
-		_:
+		_ when body == "":
 			body = _girl(GIRLS.get(unit.character_id, DEFAULT_GIRL), is_back)
 	var image := Image.new()
 	image.load_svg_from_string(

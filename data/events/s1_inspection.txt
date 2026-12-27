@@ -1,0 +1,18 @@
+title: Article 31, Paragraph 4
+leads: s1_lead
+---
+Reika inspects the team before every departure. The team has been informed of this many times.
+s1_lead | One missing tie. One pair of indoor shoes, worn outdoors. One person asleep in line, standing up.
+s1_president | Rei-chan! I changed one thing today! Find it, find it!
+s1_lead | ...The left earring. It is article 31, paragraph 4. Would you be so very kind as to remove it, President Zaizen?
+s1_d | Reika-chan's getting politer... run awaaay...
+? Correct everything, properly
+= boost all defence 5
+Forty minutes. The buttons shine. So does something in Reika's eyes.
+? Overlook it, just today
+= heal all 20
+= boost lead start_ex 10
+She closes the rulebook. Her hand trembles slightly. It is, in its way, the bravest thing she has done this week.
+? Record it and discuss it afterwards
+= tickets 2
+The record is forty pages long. Ran has asked for a signed copy.

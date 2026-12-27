@@ -1,0 +1,19 @@
+title: A Shop Selling Sweets for Ten Yen
+leads: s1_lead
+---
+An old sweet shop stands at the corner. Reika is walking past it at precisely the speed of someone who has never seen it before.
+Shop Grandmother | Oh, it's you, dear. The usual?
+s1_lead | You must be mistaking me for another person.
+Shop Grandmother | Kinako sticks, two. Plum squid, one. And you always say sorry to somebody called Article Eighty-eight.
+? Buy the usual
+cost 5
+= heal lead 50
+= boost lead magic 5
+She eats it in the alley, with a handkerchief on her knees. It is delicious. She is overcome with guilt. It is delicious.
+? Buy enough for the whole team
+cost 20
+= heal all 30
+s1_lead | This is a... tactical supply. Kindly dispose of the evidence.
+? Walk past, with dignity
+= boost lead resistance 6
+Eleven steps. On the twelfth she looks back. The grandmother is waving a kinako stick.

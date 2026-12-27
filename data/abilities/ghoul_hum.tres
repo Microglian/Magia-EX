@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 1
+power = 90
+stat = 1
+
+[resource]
+script = ExtResource("1")
+id = "ghoul_hum"
+name_key = "ABILITY_GHOUL_HUM"
+affects = 1
+is_spell = true
+attack_range = 5
+mana_cost = 20
+effects = Array[ExtResource("2")]([SubResource("1")])

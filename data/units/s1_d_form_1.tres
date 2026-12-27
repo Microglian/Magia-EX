@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "s1_d_form_1"
+name_key = "UNIT_S1_D_FORM_1"
+character_id = "s1_d"
+school = "s1"
+rarity = 4
+element = 2
+max_hp = 130
+attack = 14
+magic = 42
+defence = 22
+resistance = 40
+speed = 96
+move = 5
+take_off_cost = 12
+ai_id = "caster"
+ability_ids = PackedStringArray("utata_moon", "utata_shizuku", "utata_yumemi", "utata_masayume", "utata_ex")
+passive_ids = PackedStringArray("utata_nap")

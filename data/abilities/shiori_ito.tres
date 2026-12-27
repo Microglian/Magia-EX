@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 3
+status_id = "rooted"
+turns = 2
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+kind = 3
+status_id = "weakened"
+turns = 2
+
+[resource]
+script = ExtResource("1")
+id = "shiori_ito"
+name_key = "ABILITY_SHIORI_ITO"
+is_spell = true
+attack_range = 6
+mana_cost = 20
+cooldown = 1
+effects = Array[ExtResource("2")]([SubResource("1"), SubResource("2")])

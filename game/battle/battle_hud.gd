@@ -89,8 +89,12 @@ func show_timeline(battle: Battle) -> void:
 
 func show_objective(battle: Battle) -> void:
 	var words: String = tr("OBJECTIVE_%s" % BattleObjective.Kind.find_key(battle.objective_kind))
+	var target: String = ""
+	for unit: BattleUnit in battle.units:
+		if unit.is_target:
+			target = tr(unit.data.name_key)
 	_objective.text = "%s\n%s" % [
-		words.format({"rounds": battle.objective_rounds}),
+		words.format({"rounds": battle.objective_rounds, "target": target}),
 		tr("UI_ROUND").format({"round": battle.timeline.round_number()}),
 	]
 

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "ghoul_clerk"
+name_key = "UNIT_GHOUL_CLERK"
+family = 2
+form_id = "base"
+rarity = 1
+movement = 1
+element = 6
+max_hp = 110
+attack = 16
+magic = 44
+defence = 14
+resistance = 26
+speed = 90
+move = 4
+ai_id = "caster"
+character_id = "ghoul_clerk"
+ability_ids = PackedStringArray("ghoul_card", "ghoul_bow")
+passive_ids = PackedStringArray()

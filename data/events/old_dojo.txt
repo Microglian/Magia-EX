@@ -1,0 +1,18 @@
+title: The Dojo Without Students
+---
+A tiny old woman is sweeping a dojo floor that is already clean. The signboard has room for a hundred names. All of them have been painted over.
+Old Woman | You stand badly. All of you. It hurts to look at.
+s3_lancer | She's right. ...May we ask for a lesson?
+@s1_lead | My posture has been praised by the headmistress in writing.
+Old Woman | Your knees are praying. Again.
+? Ask for a lesson with the sword
+= hurt target 15
+= boost target attack 9
+One hour later she cannot lift her arms. The old woman nods, once.
+? Ask for a lesson in breathing
+= boost target max_mana 8
+Sitting, breathing, and being hit with a broom whenever a thought appears.
+? Help her with the cleaning
+= heal all 15
+= money 25
+Old Woman | Your knees are still bad. But the corners are clean. Eat something before you go.

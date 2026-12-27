@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PassiveData" format=3]
+
+[ext_resource type="Script" path="res://core/data/passive_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 1
+power = 20
+stat = 1
+to = 1
+
+[resource]
+script = ExtResource("1")
+id = "utata_nap"
+name_key = "PASSIVE_UTATA_NAP"
+trigger = 0
+effects = Array[ExtResource("2")]([SubResource("1")])

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "civilian_3"
+name_key = "UNIT_CIVILIAN_3"
+family = 5
+form_id = "base"
+rarity = 1
+movement = 1
+max_hp = 75
+attack = 1
+magic = 1
+defence = 22
+resistance = 16
+speed = 90
+move = 4
+ai_id = "civilian"
+character_id = "civilian_3"
+ability_ids = PackedStringArray()
+passive_ids = PackedStringArray()

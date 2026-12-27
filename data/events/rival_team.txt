@@ -1,0 +1,17 @@
+title: A Team From Another School
+areas: 1, 2
+---
+Four magical girls are already standing on the roof with the wind behind them. They have clearly been holding the pose for some time.
+Unknown Leader | You are late! This district is ours, and the monster is ours too! If you object, face us!
+@s1_lead | Your application for this district was not filed. I looked. I always look.
+@s3_hero | Great, there are more of us! Shall we go together?
+Unknown Leader | T-together? That isn't, we practised this, you're meant to say "What did you say?!"
+? What did you say?!
+= hurt target 12
+= tickets 3
+A splendid match. At the end everyone lies on the roof and looks at the clouds. "You're not bad." "Neither are you."
+? Share your bentos with them
+cost 20
+= heal all 25
+= money 40
+They had forgotten to bring lunch. That was why they were in a bad mood.

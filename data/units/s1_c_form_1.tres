@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "s1_c_form_1"
+name_key = "UNIT_S1_C_FORM_1"
+character_id = "s1_c"
+school = "s1"
+rarity = 4
+element = 6
+max_hp = 114
+attack = 18
+magic = 50
+defence = 20
+resistance = 30
+speed = 94
+move = 5
+take_off_cost = 14
+ai_id = "caster"
+ability_ids = PackedStringArray("hana_quill", "hana_kusabi", "hana_yogen", "hana_wana", "hana_ex")
+passive_ids = PackedStringArray("hana_foretold")

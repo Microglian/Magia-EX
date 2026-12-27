@@ -1,0 +1,20 @@
+title: Babanuki, Round Nine
+leads: s3_hero
+needs: s3_heart
+---
+While they wait for the all-clear, somebody has taken out a pack of cards. That was a mistake.
+s3_heart | Ufufu. One more round.
+s3_hero | Nagomi-senpai, it's been eight rounds...
+s3_heart | One more, dear.
+Her smile has not changed since round three. The room has become colder by several degrees.
+? Lose on purpose
+= heal all 25
+s3_heart | Koharu-chan. You looked at the card, and then you took it.
+Nobody will ever do this again.
+? Play seriously
+= boost s3_heart magic 9
+She loses for the ninth time. She folds her hands, breathes out, and heals everybody present with frightening force.
+? Hide the cards
+= tickets 1
+= boost all speed 1
+They run. She is right behind them, walking.

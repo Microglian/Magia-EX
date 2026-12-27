@@ -6,6 +6,7 @@
 script = ExtResource("1_7knpx")
 id = "s3_hero_form_1"
 name_key = "UNIT_S3_HERO_FORM_1"
+school = "s3"
 character_id = "s3_hero"
 rarity = 5
 element = 5

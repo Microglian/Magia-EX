@@ -1,0 +1,16 @@
+title: The Bridge Built Overnight
+kind: join
+---
+There was no bridge here yesterday. Now there is one, and an engineer is lying on it, stroking the railing.
+Engineer | Thirty-one tonnes. She'll hold thirty-one tonnes. I told them twenty, so nobody worries.
+Anti-air Gunner | He's been talking to it since four o'clock. I shoot things that fly. Please take one of us away.
+? Take the engineer
+= soldier soldier_engineer
+Engineer | I'll come back for you. I'm talking to the bridge.
+? Take the gunner
+= soldier soldier_antiair
+Anti-air Gunner | Thank you. Thank you very much. Let's go, quickly.
+? Train with both of them
+= train_soldiers 1
+= boost all resistance 4
+Everybody learns how to carry a sandbag. It is all in the knees.

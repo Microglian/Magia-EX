@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://core/data/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "lunch_box"
+name_key = "ITEM_LUNCH_BOX"
+rarity = 1
+weight = 10
+stat_percent = Dictionary[String, int]({
+"max_hp": 10
+})

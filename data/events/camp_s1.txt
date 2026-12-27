@@ -1,0 +1,16 @@
+title: The Sleeping Arrangements
+kind: camp
+leads: s1_lead
+---
+s1_lead | I have prepared a plan of the tents. Each place is marked with a name and a number.
+s1_president | Rejected! Pillow fight decides it!
+s1_c | Ku, ku, ku... The stars have already named the victor of this feather-born war.
+s1_e | Can I quote you on that? How do you spell "feather-born"?
+s1_d | I'm already asleeep...
+? Follow the plan
+= heal all 25
+= boost lead start_ex 10
+Lights out at ten. At eleven, all of them are in the same tent.
+? Pillow fight
+= boost all start_ex 10
+Reika throws only one pillow. It is an extremely accurate pillow.

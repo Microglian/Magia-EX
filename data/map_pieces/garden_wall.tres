@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="MapPieceData" format=3]
+
+[ext_resource type="Script" path="res://core/data/map_piece_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "garden_wall"
+themes = PackedStringArray()
+weight = 5
+rows = PackedStringArray("0000", "2222", "0000", "0000")

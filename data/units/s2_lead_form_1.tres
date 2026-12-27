@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "s2_lead_form_1"
+name_key = "UNIT_S2_LEAD_FORM_1"
+character_id = "s2_lead"
+school = "s2"
+rarity = 5
+element = 3
+max_hp = 162
+attack = 42
+magic = 36
+defence = 26
+resistance = 42
+speed = 100
+move = 5
+take_off_cost = 14
+ai_id = "allround"
+ability_ids = PackedStringArray("mahiru_ribbon", "mahiru_senpu", "mahiru_nakatta", "mahiru_dakko", "mahiru_ex")
+passive_ids = PackedStringArray("mahiru_nap")

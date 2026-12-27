@@ -1,0 +1,22 @@
+title: The Vending Machine at the End of the Road
+---
+There is one vending machine on the empty road, humming. Every label is blank. The price is written by hand.
+@s1_lead | An unlabelled product. The seller's name is missing as well. I am perfectly calm.
+@s2_lead | Something warm would be nice... My hands are cold, you see. Will you hold them?
+s3_brains | A-ah, um, blank cans, that is the third type of urban legend, the third! There are at least fourteen reports, and in nine of them the drink was corn soup!
+? Buy one can
+cost 10
+= heal target 40
+Corn soup. It is very good corn soup.
+? Buy one for everybody
+cost 30
+= heal all 25
+= boost all start_ex 5
+Corn soup, sweet red bean, corn soup, corn soup, and something that is still moving a little. Nobody admits to having drunk that one.
+? Put a coin in and take nothing
+cost 5
+= random_item 1
+The machine is silent for a moment. Then something that is not a can rolls out.
+? Bow and walk on
+= boost lead resistance 4
+The machine bows back. This is not something that vending machines do.

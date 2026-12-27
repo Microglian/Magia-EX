@@ -1,0 +1,20 @@
+title: Himeka and the Shop Window
+leads: s3_hero
+needs: s3_brawn
+---
+Himeka has stopped walking. In the window there is a white dress with three layers of frills.
+s3_brawn | I wasn't looking! It's just, you know! The stitching! The stitching's good for the price!
+s3_hero | It would look so cute on you, Hime-chan.
+s3_brawn | Cu
+s3_brawn | It's too small in the shoulders. It always is. Come on, let's go, we've got monsters.
+? Buy the lace ribbon beside it
+cost 30
+= item ribbon_red
+= boost s3_brawn defence 10
+She says that it would get dirty. She ties it on the inside of her gauntlet, where only she can see it.
+? Tell her that she can sew a better one
+= boost s3_brawn max_hp 10
+s3_brawn | ...Yeah. Yeah, I can. The hem on that one's machine-made anyway!
+? Everyone goes in to try something on
+= heal all 25
+Tsugumi vanishes inside a hat. Nagomi is mistaken for the owner, and sells two coats.

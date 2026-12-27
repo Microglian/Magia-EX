@@ -1,0 +1,14 @@
+title: The Second Rifle Squad
+kind: join
+---
+A soldier is sitting against a wall, mending a boot with wire. His squad was relieved an hour ago. He did not leave.
+Soldier | My daughter has a poster of you people on her wall. I can't very well go home and tell her that I left early.
+@s3_hero | Then let's go home together. All of us!
+@s1_lead | You will require a signature. ...There. You are now under my command, and you are forbidden to die.
+? Ask him to come along
+= soldier soldier_rifle
+Soldier | Second Rifle Squad, reporting. That's me. I'm the squad.
+? Send him home with a signed picture
+= tickets 1
+= heal all 10
+He holds it with both hands, like a certificate.

@@ -1,0 +1,21 @@
+title: The Last Melon Bread
+leads: s3_hero
+---
+There is one melon bread left on the shelf. Two hands reach it at the same moment.
+s3_hero | Ah.
+s3_brawn | Ah.
+Both of them slowly take up fighting stances. The shopkeeper puts away the glasses.
+s3_lancer | Cut it in half.
+s3_hero | Sae-chan. You don't understand. It's the *last* one.
+? Settle it with rock, paper, scissors
+= heal lead 40
+= boost lead start_ex 10
+Thirty-one draws. The next customer has started to keep a score.
+? Give it to the child in the queue behind
+= heal all 20
+s3_hero | ...It's fine! It's completely fine! I'm not looking at it at all!
+s3_heart | There, there, Koharu-chan. I baked some this morning. I had a feeling.
+? Buy flour, and make some together
+cost 25
+= heal all 35
+Eight are perfect. One is shaped like a bear. One is not bread any more.

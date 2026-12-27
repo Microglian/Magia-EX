@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "demon_mother"
+name_key = "UNIT_DEMON_MOTHER"
+family = 3
+form_id = "base"
+rarity = 1
+element = 6
+movement = 1
+body = Vector3i(2, 3, 2)
+max_hp = 860
+attack = 56
+magic = 54
+defence = 95
+resistance = 90
+speed = 88
+move = 3
+ai_id = "caster"
+weak_spot = Array[Vector3i]([Vector3i(0, 2, 0), Vector3i(1, 2, 0), Vector3i(0, 2, 1), Vector3i(1, 2, 1)])
+character_id = "demon_mother"
+ability_ids = PackedStringArray("mother_claw", "mother_wail", "mother_birth")
+passive_ids = PackedStringArray()

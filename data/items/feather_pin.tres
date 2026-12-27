@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://core/data/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "feather_pin"
+name_key = "ITEM_FEATHER_PIN"
+rarity = 1
+weight = 10
+stat_add = Dictionary[String, int]({
+"take_off_cost": -3
+})

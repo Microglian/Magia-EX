@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="RunRules" format=3]
+
+[ext_resource type="Script" path="res://core/data/run_rules.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+reward_rarity = Array[Vector3i]([Vector3i(60, 33, 7), Vector3i(0, 70, 30), Vector3i(50, 40, 10), Vector3i(0, 30, 70)])
+id = "rules"
+areas = 3
+steps = 7
+start_tickets = 10
+start_money = 60
+team_size = 5
+soldiers_in_battle = 2
+tickets = PackedInt32Array(2, 3, 2, 5)
+money = PackedInt32Array(30, 60, 30, 100)
+ticket_per_civilian = 1
+boss_recovery_percent = 40
+enemy_hp = PackedInt32Array(-20, 35, 85)
+enemy_attack = PackedInt32Array(-15, 14, 37)
+enemy_hp_per_step = 4
+enemy_attack_per_step = 3
+camp_rest_percent = 45
+camp_training = 8
+ticket_price = 30
+tickets_in_shop = 2
+item_prices = PackedInt32Array(35, 70, 140)
+items_in_shop = 5
+heal_price = 40
+heal_percent = 35
+revive_price = 110
+revive_percent = 50
+constellation_percent = 8
+most_constellations = 6
+soldier_rank_percent = 20

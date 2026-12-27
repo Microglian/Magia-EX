@@ -1,0 +1,19 @@
+title: Fortunes, Under the Bridge
+---
+A woman with a paper lantern sits under the bridge. Her sign says that she tells fortunes, and that complaints will not be accepted.
+Fortune Teller | One of you will slip on something round. One of you will be praised. One of you is about to spend money.
+s3_brains | She's right, the third one is already happening...! N-no, wait, please tell me everything about the round thing!
+@s2_lead | Is love in there somewhere?
+Fortune Teller | It is behind you. Four of it.
+? Ask about battles
+cost 30
+= boost lead start_ex 20
+Fortune Teller | You will hesitate. When you do, go. That is all.
+? Ask about money
+cost 20
+= money 45
+A coin is lying exactly where she points. Then another. Then an unfortunate frog.
+? Say that fate is something you make yourself
+= boost lead attack 3
+= boost lead magic 3
+Fortune Teller | ...I've waited thirty years for somebody to say that properly. No charge.

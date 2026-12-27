@@ -1,0 +1,19 @@
+title: Another School's Training Ground
+---
+The training ground belongs to some other school, and the gate is open. A target the size of a bus turns towards the team by itself.
+Notice Board | Guests are welcome. Please put back anything you destroy.
+@s1_lead | "Please put back anything you destroy." What a splendid rule. We ought to adopt it.
+s3_brawn | It's huge! It's looking at us! Can I hit it? I'm going to hit it!
+? Everyone hits it once
+= boost all attack 3
+= boost all magic 3
+= hurt all 8
+It hits back. That was on the second page of the notice.
+? One girl fights it seriously
+= boost target attack 6
+= boost target magic 6
+= hurt target 18
+She comes out covered in dust and grinning.
+? Study how it was built
+= item strategy_notes
+The blueprints were in a box marked "Homework". There is a red circle around a mistake, and a smiling flower next to the corrected part.

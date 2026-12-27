@@ -6,6 +6,7 @@
 script = ExtResource("1_mhc0y")
 id = "s3_heart_form_1"
 name_key = "UNIT_S3_HEART_FORM_1"
+school = "s3"
 character_id = "s3_heart"
 element = 3
 max_hp = 120

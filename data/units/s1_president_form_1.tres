@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "s1_president_form_1"
+name_key = "UNIT_S1_PRESIDENT_FORM_1"
+character_id = "s1_president"
+school = "s1"
+rarity = 5
+element = 4
+max_hp = 130
+attack = 24
+magic = 44
+defence = 22
+resistance = 28
+speed = 112
+move = 5
+take_off_cost = 14
+ai_id = "allround"
+ability_ids = PackedStringArray("ran_fan", "ran_kimagure", "ran_oban", "ran_henko", "ran_ex")
+passive_ids = PackedStringArray("ran_surprise")

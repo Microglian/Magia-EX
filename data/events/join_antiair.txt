@@ -1,0 +1,15 @@
+title: Watching the Sky
+kind: join
+areas: 2, 3
+---
+On the roof an anti-air soldier has been looking at the sky for eleven hours. Beside her is a row of empty canned coffee, sorted by brand.
+Anti-air Soldier | Two crows. One kite, the paper kind. One demon. I counted the demon twice because I hit it twice.
+@s2_lead | You have pretty eyes. They've been working hard, haven't they?
+Anti-air Soldier | ...Three crows.
+? Ask her to cover you
+= soldier soldier_antiair
+Anti-air Soldier | Anything that flies and isn't you. Understood.
+? Keep watch for her, so that she can sleep
+= boost all start_ex 6
+= heal all 10
+She is asleep before they have finished offering.

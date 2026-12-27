@@ -1,0 +1,14 @@
+title: Curry, As Always
+kind: camp
+leads: s3_hero
+---
+There is a rule that camp food is curry. Nobody remembers who made the rule. Nobody has ever broken it.
+s3_hero | Seconds! No, thirds!
+s3_brawn | I'm on my fourth.
+s3_lancer | This is not a competition.
+s3_heart | Sae-chan, dear, your bowl is empty as well. That is your fourth too, isn't it?
+s3_lancer | ...
+? One more spoonful for everyone
+= heal all 25
+= boost all max_hp 3
+The pot is so clean that it does not need washing.

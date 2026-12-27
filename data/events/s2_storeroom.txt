@@ -1,0 +1,17 @@
+title: The Store Room Locks Itself
+leads: s2_lead
+---
+They only went in to fetch a rope. The door closes by itself, slowly, with a click. Outside, someone puts up a notice that says "Oyakusoku in progress".
+s2_tsundere | D-don't come any closer! It's only because it's narrow! It has nothing to do with you!
+s2_kuudere | ...The watch is broken again.
+s2_bookworm | Three... four... five...
+s2_lead | It's warm in here. I could fall asleep.
+? Wait for somebody to come
+= heal all 25
+Twenty minutes later the door opens, exactly as somebody was about to say something important.
+? Break the door
+= boost all attack 4
+Outside there is another door. The school has thought of this.
+? Look for the rope
+= random_item 2
+There is no rope. There has never been a rope. There is this, however.

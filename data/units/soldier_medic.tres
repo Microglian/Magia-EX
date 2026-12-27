@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "soldier_medic"
+name_key = "UNIT_SOLDIER_MEDIC"
+family = 1
+form_id = "base"
+rarity = 1
+movement = 1
+max_hp = 90
+attack = 20
+magic = 30
+defence = 18
+resistance = 20
+speed = 100
+move = 5
+ai_id = "healer"
+character_id = "soldier_medic"
+ability_ids = PackedStringArray("soldier_pistol", "soldier_aid")
+passive_ids = PackedStringArray()

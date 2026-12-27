@@ -68,9 +68,6 @@ ABILITY_NAGOMI_TEATE,Soyokaze no Teate
 ABILITY_NAGOMI_OIKAZE,Oikaze
 ABILITY_NAGOMI_OKAERINASAI,Okaerinasai
 ABILITY_NAGOMI_EX,Haru Arashi: Hana no Utage
-TITLE_CHOOSE,Choose a battle
-TITLE_CONTROLS,"Drag to look around. Pinch or use the wheel to zoom. Tap a cell to choose it, and tap it again to confirm.
-Keyboard: arrows, R and F to fly up and down, Q and E to turn the view, Tab for abilities, Enter to confirm."
 UI_ROUND,Round {round}
 UI_NOW,Now
 UI_HP,HP
@@ -90,6 +87,7 @@ UI_CONFIRM,Confirm
 UI_CANCEL,Cancel
 UI_TURN_SHAPE,Turn area
 UI_BACK,Back
+UI_PHASE,{name} changes form
 UI_VICTORY,Mission complete
 UI_LOSS,Mission failed
 UI_DEFEAT,Defeat
@@ -110,9 +108,9 @@ TIP_RIGHT,Turn the view right
 TIP_TILT,Change the viewing angle
 TIP_LEAVE,Leave the battle
 OBJECTIVE_DEFEAT_ALL,Defeat all enemies
-OBJECTIVE_DEFEAT_TARGET,Defeat the Hell Colossus
+OBJECTIVE_DEFEAT_TARGET,Defeat {target}
 OBJECTIVE_SURVIVE,Survive {rounds} rounds
-HINT_WALK,"Choose where to walk. Press Fly to cross obstacles or gain altitude. Enemies can attack the striped cells."
+HINT_WALK,Choose where to walk. Press Fly to cross obstacles or gain altitude. Enemies can attack the striped cells.
 HINT_WALK_ONLY,Choose where to walk. She has too little mana to fly. Enemies can attack the striped cells.
 HINT_FLY,"Choose where to fly, then an altitude. Staying in the air costs mana every turn."
 HINT_TAKE_OFF,Taking off costs {cost} mana.
@@ -135,8 +133,8 @@ Speed {speed}  Move {move}"
 INFO_FLYING,In the air
 INFO_CAN_FLY,"On the ground, takes off for {cost} mana"
 INFO_GROUNDED,Walks on surfaces
-INFO_WEAK_SPOT,"Weak spot: the top. Attack it from the same altitude or above."
-INFO_WINDING_UP,"Next turn: {ability} strikes the marked cells"
+INFO_WEAK_SPOT,Weak spot: the top. Attack it from the same altitude or above.
+INFO_WINDING_UP,Next turn: {ability} strikes the marked cells
 INFO_INTENT,Next action: {ability}
 INFO_INTENT_TARGET,"Next action: {ability}, aimed at {target}"
 INFO_INTENT_MOVE,Next action: moves closer
@@ -187,7 +185,7 @@ STAT_DEFENCE,Defence
 STAT_RESISTANCE,Resistance
 STAT_SPEED,Speed
 STAT_MOVE,Move
-STAT_MAX_HP,maximum HP
+STAT_MAX_HP,Maximum HP
 EFFECT_DAMAGE,Damage: {power}% of {stat}
 EFFECT_DAMAGE_BY_HEIGHT,"Damage: {power}% of {stat}, and {height}% more for each cell she is above the target"
 EFFECT_HEAL,Healing: {power}% of {stat}
@@ -231,10 +229,361 @@ DETAIL_DAMAGE,loses {power}% HP each turn
 NOTE_QUICK,She can still act afterwards.
 NOTE_WINDS_UP,Strikes the marked cells when the next turn starts.
 NOTE_ONCE,Once per battle.
-NOTE_COOLDOWN,Waits {turns} turns after use.
+NOTE_COOLDOWN,Turns to wait after use: {turns}.
 NOTE_NO_SIGHT,Ignores walls.
 ABILITY_KOHARU_EX_KANJI,暁光・はじまりの朝
 ABILITY_SAE_EX_KANJI,奥義・鳴神落とし
 ABILITY_TSUGUMI_EX_KANJI,全観測・大瀑布
 ABILITY_HIMEKA_EX_KANJI,紅蓮・百花繚乱
 ABILITY_NAGOMI_EX_KANJI,春嵐・花の宴
+STATUS_ASLEEP,Asleep
+STATUS_EXHAUSTED,Out of Breath
+STATUS_CALM,Nagi
+ABILITY_REIKA_STRIKE,Sabre
+ABILITY_REIKA_ISSEN,Kiritsu no Issen
+ABILITY_REIKA_JOUBUN,Sakusen Yōkō: Dai Ichi Jō
+ABILITY_REIKA_ZESEI,Zesei Kankoku
+ABILITY_REIKA_EX,Kōsoku Zenjō: Issei Shikkō
+ABILITY_REIKA_EX_KANJI,校則全条・一斉執行
+PASSIVE_REIKA_ORDER,According to Procedure
+UNIT_S1_LEAD_FORM_1,Kokonoe Reika
+ABILITY_RAN_FAN,Golden Fan
+ABILITY_RAN_KIMAGURE,Kimagure Ikazuchi
+ABILITY_RAN_OBAN,Ōbanburumai
+ABILITY_RAN_HENKO,Yotei Henkō
+ABILITY_RAN_EX,Kogane Ōarashi: Bureikō
+ABILITY_RAN_EX_KANJI,黄金大嵐・無礼講
+PASSIVE_RAN_SURPRISE,Nothing Boring Allowed
+UNIT_S1_PRESIDENT_FORM_1,Zaizen Ran
+ABILITY_HANA_QUILL,Quill Scythe
+ABILITY_HANA_KUSABI,Kokuu no Kusabi
+ABILITY_HANA_YOGEN,Kokugen no Yogen
+ABILITY_HANA_WANA,Inga no Wana
+ABILITY_HANA_EX,Shūen Yogen: Kokuyoku Sōsō
+ABILITY_HANA_EX_KANJI,終焉預言・黒翼葬送
+PASSIVE_HANA_FORETOLD,All Is Foretold
+UNIT_S1_C_FORM_1,Tanaka Hana
+ABILITY_UTATA_MOON,Crescent Moon
+ABILITY_UTATA_SHIZUKU,Madoromi no Shizuku
+ABILITY_UTATA_YUMEMI,Yumemi
+ABILITY_UTATA_MASAYUME,Masayume
+ABILITY_UTATA_EX,Mangetsu: Yumewatari
+ABILITY_UTATA_EX_KANJI,満月・夢渡り
+PASSIVE_UTATA_NAP,A Good Dream
+UNIT_S1_D_FORM_1,Tsukiyono Utata
+ABILITY_FUMI_CAMERA,Winged Camera
+ABILITY_FUMI_GEKISHA,Gekisha
+ABILITY_FUMI_GOGAI,Gōgai
+ABILITY_FUMI_TOTSUGEKI,Totsugeki Shuzai
+ABILITY_FUMI_EX,Ichimen Toppu: Daibakuro
+ABILITY_FUMI_EX_KANJI,一面トップ・大暴露
+PASSIVE_FUMI_SCOOP,The Scoop Comes First
+UNIT_S1_E_FORM_1,Kazamatsuri Fumi
+ABILITY_MAHIRU_RIBBON,Long Ribbons
+ABILITY_MAHIRU_SENPU,Momoiro Senpū
+ABILITY_MAHIRU_NAKATTA,Nakatta Koto ni
+ABILITY_MAHIRU_DAKKO,Ohimesama Dakko
+ABILITY_MAHIRU_EX,Zenbu Nakatta Koto ni: Tōgenkyō
+ABILITY_MAHIRU_EX_KANJI,全部なかったことに・桃源郷
+PASSIVE_MAHIRU_NAP,Five More Minutes
+UNIT_S2_LEAD_FORM_1,Momose Mahiru
+ABILITY_KARIN_SWORDS,Twin Red Swords
+ABILITY_KARIN_HIBANA,Hibana Chirashi
+ABILITY_KARIN_SUNAO,Sunao ni Narenai Honoo
+ABILITY_KARIN_TATE,Ijippari no Tate
+ABILITY_KARIN_EX,Hiiro Ranbu: Honne Bakuhatsu
+ABILITY_KARIN_EX_KANJI,緋色乱舞・本音爆発
+PASSIVE_KARIN_FLUSTERED,It Is Not What You Think
+UNIT_S2_TSUNDERE_FORM_1,Hiyama Karin
+ABILITY_MIO_BLADE,Water Blades
+ABILITY_MIO_MIZUKIRI,Mizukiri
+ABILITY_MIO_MUKOKYU,Mukokyū
+ABILITY_MIO_NAGI,Nagi
+ABILITY_MIO_EX,Sōkai Issen
+ABILITY_MIO_EX_KANJI,蒼海一線
+PASSIVE_MIO_WATCH,The Watch Is Broken
+UNIT_S2_KUUDERE_FORM_1,Hayase Mio
+ABILITY_KURUMI_WAND,Sweet Wand
+ABILITY_KURUMI_KUJI,Kirakira Kuji
+ABILITY_KURUMI_AMAAMA,Ama-ama no Omajinai
+ABILITY_KURUMI_KORONJA,Koronjatta
+ABILITY_KURUMI_EX,Daikichi: Okashi no Kuni
+ABILITY_KURUMI_EX_KANJI,大吉・おかしの国
+PASSIVE_KURUMI_LUCK,Impossible Luck
+UNIT_S2_AIRHEAD_FORM_1,Watanuki Kurumi
+ABILITY_SHIORI_RIBBON,Red Bookmarks
+ABILITY_SHIORI_KAGE,Kage no Pēji
+ABILITY_SHIORI_ITO,Akai Ito
+ABILITY_SHIORI_YOHAKU,Shitto no Yohaku
+ABILITY_SHIORI_EX,Saishū Pēji: Futari dake no Ketsumatsu
+ABILITY_SHIORI_EX_KANJI,最終頁・ふたりだけの結末
+PASSIVE_SHIORI_WATCHING,Always Watching
+UNIT_S2_BOOKWORM_FORM_1,Yoimachi Shiori
+ABILITY_COMMON_HEAL,Iyashi no Hikari
+ABILITY_COMMON_BLINK,Shunkan Idō
+ABILITY_COMMON_BARRIER,Kekkai
+ABILITY_COMMON_ORDER,Shūchū Kōgeki
+ABILITY_COMMON_GALE,Toppū
+ABILITY_SOLDIER_BASH,Shield Bash
+ABILITY_SOLDIER_WALL,Hold the Line
+ABILITY_SOLDIER_FLAK,Anti-air Rocket
+ABILITY_SOLDIER_AID,First Aid
+ABILITY_SOLDIER_PISTOL,Sidearm
+ABILITY_SOLDIER_SANDBAGS,Sandbags
+UNIT_SOLDIER_SHIELD,Shield Soldier
+UNIT_SOLDIER_ANTIAIR,Anti-air Soldier
+UNIT_SOLDIER_MEDIC,Medic
+UNIT_SOLDIER_ENGINEER,Engineer
+UNIT_CIVILIAN_1,Office Worker
+UNIT_CIVILIAN_2,Grandmother
+UNIT_CIVILIAN_3,Schoolchild
+ABILITY_GHOUL_SLAM,Heavy Slam
+ABILITY_GHOUL_LASH,Long Arm
+ABILITY_GHOUL_BOW,Endless Apology
+ABILITY_GHOUL_CARD,Thrown Card
+ABILITY_GHOUL_HUM,Lullaby Without a Tune
+ABILITY_GHOUL_DRONE,Drone
+UNIT_GHOUL_HULK,Swollen Ghoul
+UNIT_GHOUL_REACHER,Long-armed Ghoul
+UNIT_GHOUL_CLERK,Bowing Ghoul
+UNIT_GHOUL_HUMMER,Humming Ghoul
+ABILITY_DEMON_GAZE,Unblinking Gaze
+ABILITY_DEMON_STARE,Fixed Stare
+UNIT_DEMON_EYE,Demon of Eyes
+ABILITY_DEMON_HOOK,Hook
+ABILITY_DEMON_TREAD,Tread
+UNIT_DEMON_STILT,Stilt Demon
+ABILITY_DEMON_CHEW,Chew
+ABILITY_DEMON_FLOOD,Black Bile Flood
+UNIT_DEMON_MAW,Demon of Mouths
+ABILITY_MOTHER_CLAW,Embrace
+ABILITY_MOTHER_BIRTH,Come Out and Play
+ABILITY_MOTHER_WAIL,Wail
+UNIT_DEMON_MOTHER,Mother of Ghouls
+ABILITY_WITCH_NEEDLE,Needle
+ABILITY_WITCH_BIND,Tidy Yourself Up
+ABILITY_WITCH_SWEEP,Everyone in Line
+ABILITY_WITCH_PUPPET,A Better Daughter
+ABILITY_WITCH_SHEARS,Cut the Thread
+ABILITY_PUPPET_CUT,Scissors
+UNIT_PUPPET_THREAD,Thread Puppet
+UNIT_WITCH_THREAD,The Thread Witch
+UNIT_WITCH_THREAD_2,The Thread Witch
+UNIT_WITCH_THREAD_3,"The Thread Witch, Unravelled"
+ITEM_HAIRPIN,Weighted Hairpin
+ITEM_WOODEN_BEADS,Wooden Prayer Beads
+ITEM_KNIT_GLOVES,Hand-knitted Gloves
+ITEM_PAPER_CHARM,Paper Charm
+ITEM_LUNCH_BOX,Three-tier Bento Box
+ITEM_RUNNING_SHOES,Club Running Shoes
+ITEM_RAMUNE,Bottle of Ramune
+ITEM_HAND_WARMER,Pocket Hand Warmer
+ITEM_RIBBON_RED,Matching Ribbon
+ITEM_FEATHER_PIN,Feather Pin
+ITEM_KOTE,Kendo Gauntlets
+ITEM_GRIMOIRE_PAGE,Loose Grimoire Page
+ITEM_OMAMORI_HEALTH,Good Health Omamori
+ITEM_OMAMORI_TRAVEL,Safe Travels Omamori
+ITEM_WIND_CHIME,Wind Chime
+ITEM_STOPWATCH,Sports Festival Stopwatch
+ITEM_THERMOS,Thermos of Amazake
+ITEM_STRATEGY_NOTES,Notes on the Enemy
+ITEM_VICTORY_HEADBAND,Hissatsu Headband
+ITEM_SPARRING_DUMMY,Lucky Daruma
+ITEM_PENLIGHT,Penlight
+ITEM_KNEE_PADS,Volleyball Knee Pads
+ITEM_METEOR_BLADE,Meteor Iron Hilt
+ITEM_MOON_MIRROR,Moon-viewing Mirror
+ITEM_PHOENIX_FEATHER,Phoenix Feather
+ITEM_TENGU_GETA,Tengu Geta
+ITEM_FESTIVAL_MASK,Kitsune Mask
+ITEM_BARRIER_CORE,Barrier Tower Core
+ITEM_EX_BROOCH,Transformation Brooch
+ITEM_RED_THREAD,Red Thread of Fate
+PASSIVE_ITEM_MENDING,Good Health
+PASSIVE_ITEM_STUDY,Taking Notes
+PASSIVE_ITEM_SPIRIT,Fighting Spirit
+PASSIVE_ITEM_DARUMA,"Fall Seven Times, Rise Eight"
+PASSIVE_ITEM_CHEER,Cheering On
+PASSIVE_ITEM_MOMENTUM,Momentum
+PASSIVE_ITEM_PHOENIX,Embers
+PASSIVE_ITEM_TRICK,Fox Trick
+PASSIVE_ITEM_BOND,Red Thread
+ITEM_ONIGIRI,Onigiri
+ITEM_TEA_SET,Tea for Everyone
+ITEM_YAKUZEN,Medicinal Hot Pot
+ITEM_SPELL_PAPER,Restoration Talisman
+ITEM_STAR_TEAR,Tear of a Star
+ITEM_COIN_PURSE,Coin Purse
+ITEM_ENVELOPE,Thick Envelope
+ITEM_TICKET_STUB,Bundle of Tickets
+ITEM_PROTEIN,Strange-flavoured Protein
+ITEM_CANDY,Black Sesame Candy
+ITEM_SCROLL_HEAL,Scroll: Iyashi no Hikari
+ITEM_SCROLL_BLINK,Scroll: Shunkan Idō
+ITEM_SCROLL_BARRIER,Scroll: Kekkai
+ITEM_SCROLL_ORDER,Scroll: Shūchū Kōgeki
+ITEM_SCROLL_GALE,Scroll: Toppū
+ITEM_MIRROR_SHARD,Mirror of Another Self
+MAP_BOSS_MOTHER,The Drained Reservoir
+MAP_BOSS_WITCH,The Hall of Ten Thousand Threads
+LEAD_ABOUT_S1_LEAD,Head of the student morals committee. Everything will be done according to procedure. Her student council president has other ideas.
+SCHOOL_S1,Hōmeikan Girls' Academy
+LEAD_ROUTE_S1_LEAD,"Sees the kinds of every place ahead, and has one more reward to choose from. Weaker powers, better plans."
+LEAD_ABOUT_S2_LEAD,"Sleepy, soft-hearted and weak to cute girls. She joined the team because everybody in it was pretty."
+SCHOOL_S2,Koigaura High School
+LEAD_ROUTE_S2_LEAD,Strong girls with strong drawbacks. The tickets from each battle depend on luck.
+LEAD_ABOUT_S3_HERO,"She cannot walk past anyone in trouble. Today she is late again, because she stopped to help."
+SCHOOL_S3,Hiyorizaka High School
+LEAD_ROUTE_S3_HERO,"Everyone recovers more after each battle, and the journey begins with a Restoration Talisman. Good for learning."
+PLACE_STREET_1,The Shopping Street
+PLACE_STREET_2,The Station Square
+PLACE_STREET_3,The Quiet Crossing
+PLACE_SHRINE_1,The Shrine Steps
+PLACE_SHRINE_2,The Fox Shrine
+PLACE_SHRINE_3,The Bamboo Path
+PLACE_ROOFTOPS_1,The Rooftops
+PLACE_ROOFTOPS_2,The Sky-rail Roof
+PLACE_ROOFTOPS_3,The Tower Terrace
+PLACE_HARBOR_1,The Container Yard
+PLACE_HARBOR_2,The Night Harbour
+PLACE_HARBOR_3,The Old Pier
+PLACE_CORRUPTED_1,The Threaded Street
+PLACE_CORRUPTED_2,The Silent Block
+PLACE_CORRUPTED_3,The Unravelled District
+TITLE_NEW_RUN,New run
+TITLE_CONTINUE,Continue the run
+TITLE_PRACTICE,Practice battles
+TITLE_NEW_RUN_YES,"Yes, start a new run"
+TITLE_NEW_RUN_QUESTION,The saved run will be lost. Start a new one?
+RUN_SUSPEND,Save and quit
+RUN_CLOSE,Back
+RUN_AREA,Area {area} of {areas}: {name}
+RUN_MONEY,¥ {amount}
+RUN_TICKETS,Tickets {amount}
+RUN_TEAM,Team and bag
+RUN_GACHA,Gacha
+RUN_RETIRED,Defeated
+AREA_1,The Town at Dusk
+AREA_2,The Drowned District
+AREA_3,The Witch's Domain
+LEAD_TITLE,Who will lead?
+LEAD_HINT,Two of her schoolmates join her at the start.
+LEAD_RECOMMENDED,Recommended for a first run
+ROUTE_TITLE,Where to next?
+ROUTE_HINT,Tap one of the shining places.
+PLACE_KIND_BATTLE,Battle
+PLACE_KIND_ELITE,Strong enemies
+PLACE_KIND_RESCUE,Rescue
+PLACE_KIND_BOSS,Boss
+PLACE_KIND_EVENT,Event
+PLACE_KIND_CAMP,Camp
+PLACE_KIND_SHOP,Shop
+PLACE_KIND_JOIN,Soldiers
+ENCOUNTER_BATTLE,Battle
+ENCOUNTER_ELITE,Strong enemies
+ENCOUNTER_RESCUE,Rescue
+ENCOUNTER_BOSS,Boss battle
+DEPLOY_CHOOSE,Choose up to {most} girls
+DEPLOY_SOLDIERS,Soldiers fighting with you
+DEPLOY_ENEMIES,Enemies
+DEPLOY_CIVILIANS,{count} people need protection. Each one who is safe at the end gives a ticket.
+DEPLOY_START,Transform!
+REWARD_SAVED,People saved {saved} of {all}
+REWARD_RETIRED,{name} is defeated and can't fight for now.
+REWARD_LAST_FORM,{name} has lost her last transformation. She can't fight unless someone brings it back.
+REWARD_CHOOSE,Choose one
+REWARD_NOTHING,Take nothing
+SCENE_LOG,Log
+SCENE_SKIP,Skip
+SCENE_NEXT,Next
+SCENE_END,Continue
+CAMP_TITLE,Camp
+CAMP_HINT,There is time for one thing.
+CAMP_REST,Rest
+CAMP_REST_HINT,Everyone recovers {amount}% of maximum HP.
+CAMP_TRAIN,Train
+CAMP_TRAIN_HINT,One girl gets Attack +{amount}% and Magic +{amount}% until the end of the run.
+CAMP_TALK,Talk
+CAMP_TALK_HINT,Spend the evening together.
+SHOP_TITLE,Shop
+SHOP_HINT,Tap something to buy it.
+SHOP_TICKET,Gacha ticket
+SHOP_TICKET_HINT,One pull.
+SHOP_HEAL,A warm meal
+SHOP_HEAL_HINT,Everyone recovers {amount}% of maximum HP.
+SHOP_REVIVE,Miracle candle
+SHOP_REVIVE_HINT,A defeated girl returns with {amount}% HP.
+SHOP_SOLD,Sold out
+SHOP_LEAVE,Leave the shop
+PICK_GIRL,Who?
+PICK_RETIRED,Who will return?
+END_WON,The witch is defeated
+END_LOST,The night goes on
+END_WON_HINT,"The threads fall like rain, and the lights of the town come back on."
+END_LOST_HINT,Nobody is left to fight. The witch still waits.
+END_BATTLES,Battles won: {amount}
+END_ENEMIES,Enemies defeated: {amount}
+END_SAVED,People saved: {amount}
+END_PULLS,Gacha pulls: {amount}
+END_LEAVE,To the title
+GACHA_TITLE,Gacha
+GACHA_GUARANTEE,A magical girl comes within {count} pulls
+GACHA_PULL,Pull ×{count}
+GACHA_WHAT,★ to ★★★ are items. ★★★★ and ★★★★★ are magical girls. Tickets are only for this run.
+GACHA_NEW,Joins the team!
+GACHA_AGAIN,Constellation +1
+TEAM_BAG,Bag
+TEAM_BAG_EMPTY,The bag is empty.
+TEAM_GEAR,Equipment
+TEAM_EMPTY_SLOT,Empty
+TEAM_ABILITIES,Abilities
+TEAM_CONSTELLATION,Constellation {count}: main stats +{amount}%
+TEAM_HINT,Tap an item to equip or use it. Tap worn equipment to take it off.
+TEAM_HINT_SLOT,Tap the equipment that {item} should replace.
+TEAM_HINT_LATER,Equipment can't be changed right now.
+TEAM_USE_ON,Who gets {item}?
+WHO_ALL,Everyone
+WHO_LEAD,The leader
+WHO_WEAKEST,The most hurt girl
+WHO_TARGET,One girl you choose
+RESULT_COST,Costs ¥ {amount}
+RESULT_TICKETS,Tickets {sign}{amount}
+RESULT_MONEY,¥ {sign}{amount}
+RESULT_HEAL,{who}: HP +{amount}%
+RESULT_HURT,{who}: HP −{amount}%
+RESULT_REVIVE,{who}: returns with {amount}% HP
+RESULT_BOOST,{who}: {stat}
+RESULT_LEARN,{who}: learns {name} ({details})
+RESULT_CONSTELLATION,{who}: Constellation +1
+RESULT_ITEM,Gets {name}
+RESULT_RANDOM_ITEM,One {stars} item
+RESULT_GIRL,A {stars} magical girl joins
+RESULT_SOLDIER,{name} joins
+RESULT_TRAIN_SOLDIERS,All soldiers get stronger
+RESULT_FIGHT_BATTLE,Leads to a battle
+RESULT_FIGHT_ELITE,Leads to a battle with strong enemies
+RESULT_FIGHT_RESCUE,Leads to a rescue
+RESULT_FIGHT_ANY,A battle begins!
+DONE_LEARN,{who} learned {name}
+DONE_JOINED,{name} joins the team!
+TRIGGER_TURN_STARTED,At the start of her turn: {effects}
+TRIGGER_ALLY_MOVED,When an ally moves: {effects}
+TRIGGER_ALLY_MOVED_NEAR,When an ally stops within {within} cells: {effects}
+TRIGGER_SPELL_CAST,When anyone uses a spell: {effects}
+CAUSED_ALLY_MOVED,{effect} for that ally
+CAUSED_SPELL_CAST,{effect} for the one who used it
+CAUSED_WAS_HIT,{effect} for the attacker
+CAUSED_DEFEATED_OPPONENT,{effect} for that enemy
+TRIGGER_WAS_HIT,When she is hit: {effects}
+TRIGGER_DEFEATED_OPPONENT,When she defeats an enemy: {effects}
+STAT_MAX_MANA,Maximum mana
+STAT_MANA_REGEN,Mana each turn
+STAT_TAKE_OFF_COST,Take-off cost
+STAT_START_EX,EX at the start
+STAT_START_SHIELD,Shield at the start
+WHEN_TARGET_IS_IN_THE_AIR,{effect} against targets in the air
+DETAIL_ENDS_WHEN_HURT,ends when hurt
+ERROR_NOBODY,Choose at least one girl.
+ERROR_TOO_MANY,Too many girls are chosen.
+ERROR_RETIRED,A defeated girl can't fight.

@@ -1,0 +1,19 @@
+title: The Night Stalls Are Open
+---
+Monsters were seen two streets away. The summer festival has moved its stalls two streets over, and is carrying on.
+Stall Owner | Magical girls get one free try! But the prizes are only for those who win, understood?
+@s3_hero | Shooting range! I've never once hit anything at a shooting range!
+@s1_lead | Buying food while on duty is... article 88 covers it. I shall merely observe. From close by.
+@s2_lead | You tied your sash differently today, didn't you, miss? It suits you.
+? Try the goldfish scooping
+= random_item 1
+= random_item 1
+The paper net tears at once. The stall owner looks at her face, and hands over two prizes anyway.
+? Buy yakisoba for everyone
+cost 30
+= heal all 30
+Seven portions, extra ginger. For ten minutes nobody talks about the mission.
+? Try the big prize wheel
+cost 25
+= tickets 2
+The bell rings. The stall owner rings it a second time, because it feels good.

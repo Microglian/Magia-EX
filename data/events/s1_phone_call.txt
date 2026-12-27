@@ -1,0 +1,18 @@
+title: A Suggestion From the President
+leads: s1_lead
+---
+s1_president | Change of plans! We go through the amusement park instead!
+s1_lead | President Zaizen. The route was approved. It was stamped. Twice.
+s1_president | They can read a stamped route too, you know? So who'd expect the teacups?
+Reika turns to the relevant page. There is no article on teacups. She becomes very still.
+? Keep to the approved route
+= money 40
+= boost lead defence 6
+They arrive at the planned time, to the second. Reika allows herself one small nod.
+? The teacups
+= hurt all 8
+= random_item 2
+The enemy did not expect the teacups. Neither did anyone's stomach.
+? Draw up a procedure for unexpected amusement parks
+= boost all start_ex 6
+It takes nine minutes, has four appendices, and works perfectly.

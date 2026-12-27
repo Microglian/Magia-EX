@@ -1,0 +1,22 @@
+title: Sae's Second Plan
+leads: s3_hero
+needs: s3_lancer
+---
+s3_hero | All right! We go in through the front, and we'll manage somehow after that!
+s3_lancer | "Manage somehow" is not a plan.
+s3_hero | Then what do you think, Sae-chan?
+s3_lancer | The front door has three of them behind it. The drainpipe has none. I looked, twenty minutes ago.
+s3_hero | So you'd already thought of it! Sae-chan's kindness!
+s3_lancer | It is a precaution.
+? Koharu's plan
+= boost s3_hero attack 6
+= boost s3_hero magic 6
+= hurt all 5
+The door flies off its hinges. There were four of them. They managed somehow.
+? Sae's plan
+= boost s3_lancer attack 9
+= boost s3_lancer start_ex 10
+Not one of them noticed anything. Sae does not smile, in a way that is easy to notice.
+? Both, at the same time
+= tickets 2
+Koharu knocks at the front as loudly as she can. By the time anyone answers, it is finished.

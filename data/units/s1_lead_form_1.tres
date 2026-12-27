@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://core/data/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "s1_lead_form_1"
+name_key = "UNIT_S1_LEAD_FORM_1"
+character_id = "s1_lead"
+school = "s1"
+rarity = 5
+element = 5
+max_hp = 146
+attack = 38
+magic = 44
+defence = 30
+resistance = 32
+speed = 104
+move = 5
+take_off_cost = 15
+ai_id = "caster"
+ability_ids = PackedStringArray("reika_strike", "reika_issen", "reika_joubun", "reika_zesei", "reika_ex")
+passive_ids = PackedStringArray("reika_order")

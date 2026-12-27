@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3]
+
+[ext_resource type="Script" path="res://core/data/ability_data.gd" id="1"]
+[ext_resource type="Script" path="res://core/data/effect_data.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+kind = 8
+power = 18
+gauge = 0
+
+[resource]
+script = ExtResource("1")
+id = "ran_oban"
+name_key = "ABILITY_RAN_OBAN"
+aim = 0
+affects = 1
+is_spell = true
+shape = 7
+reach = 4
+mana_cost = 30
+cooldown = 2
+effects = Array[ExtResource("2")]([SubResource("1")])
