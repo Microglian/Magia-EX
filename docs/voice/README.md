@@ -35,4 +35,5 @@ Add `--only s1` for one school, or `--only s1_lead` for one character. Do not ed
 - Write to the character's pronoun, sentence endings and names for others. See the table in [`docs/characters/README.md`](../characters/README.md).
 - An ally losing one form is a concern. An ally with **no forms left** is at real risk of death, and the lines must show it.
 - `reading` is for names, unusual words and words with several readings, written `word＝reading` and separated by `、`.
+- `【停止】` in Tokitō Maki's lines is not spoken. She freezes there: the actor stops dead, leaves about a second of silence, and goes on as if nothing had happened.
 - For another version of a line, add a slot with the next number to `slots.csv`.

@@ -10,7 +10,7 @@ One sheet per character, named by ID. The fields come from section 7 of the [con
 
 | ID | Name | Year | Pronoun | Element | Role | Colour |
 | --- | --- | --- | --- | --- | --- | --- |
-| [S3-HERO](S3-HERO.md) | 明日見こはる, Asumi Koharu | 2 | わたし | Light | All-rounder, undoes mistakes | Sunrise orange |
+| [S3-HERO](S3-HERO.md) | 明日見こはる, Asumi Koharu | 2 | わたし | Light | All-rounder | Sunrise orange |
 | [S3-LANCER](S3-LANCER.md) | 鳴瀬冴, Naruse Sae | 2 | 私 (*watashi*) | Thunder | Single-target attacker | Violet |
 | [S3-BRAINS](S3-BRAINS.md) | 水無瀬つぐみ, Minase Tsugumi | 1 | ボク | Water | Weakens and delays enemies | Aqua |
 | [S3-BRAWN](S3-BRAWN.md) | 熊谷ひめか, Kumagai Himeka | 2 | あたし | Flame | Protector, moves enemies | Crimson |

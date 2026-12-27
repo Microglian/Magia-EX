@@ -411,6 +411,16 @@ Depends on: ART-03, AUDIO-01, STORY-03, META-03, UI-03
 
 ## M5 Content
 
+### ABIL-02: Decide on the shelved rewind ability
+Depends on: BATTLE-03
+
+The user shelved Koharu's third skill, もう一度の鐘 (*Mō Ichido no Kane*), as probably too powerful. Once per battle it returned all allies to the HP, statuses and places they had before the last turn, and brought back those defeated in it. It is no longer in `ability_ids` in `data/units/s3_hero_form_1.tres`. The ability file `data/abilities/koharu_kane.tres`, the `REWIND` effect and its test are kept, unused.
+
+- [ ] Ask the user whether Koharu should get a weaker version, a different third skill, or none. Do not bring the ability back without the user's decision
+- [ ] Her voice line `s3_hero_form_1_skill_3_01` calls the bell by name and is marked on hold. Update it to suit the decision
+- [ ] If the ability is dropped for good, remove the ability file, the `REWIND` effect, its texts and its test
+- **Done when:** the user has decided, and Koharu's sheet, data and line agree
+
 ### Design and writing (can begin at any time)
 
 ### CHAR-15: Write school 6's character sheets
@@ -418,7 +428,7 @@ Depends on: none
 
 Schools 1 to 5 are finished and show the approach the user approved: see `docs/characters/` and `docs/voice/`. For every school, propose all five girls together with their draft voice scripts, get the user's approval, then remove the [Proposal] marks and record the names in Concept 7 and 8 and Q6. Follow the writing rules in Concept 2: no traumatic pasts, and sharp characters must stay likeable.
 
-The five sheets and scripts are written. The user approved Mayu and Rasen, and set two rules for the whole game: no aliens, and no time travel (stopping time is fine). Futsumi and Maki were rewritten to follow them. Hitoha, the new Futsumi and Maki, the school's name and its background, who built the android and how she can use magic still need the user's approval.
+The five sheets and scripts are written. The user approved Mayu and Rasen, and set two rules for the whole game: no aliens, and no time travel (stopping time is fine). Futsumi and Maki were rewritten to follow them. Maki's time stop costs mana, and she freezes later for as long as she gained, as the user asked. Hitoha, the new Futsumi and Maki, the school's name and its background, who built the android and how she can use magic still need the user's approval.
 
 - [ ] Get the user's decision on Hitoha, the new Futsumi and Maki, and the school, and make the changes they ask for
 - [ ] After approval, remove the [Proposal] marks in `docs/characters/`, update Concept 7 and 8, and close Q15 and the character part of Q6
