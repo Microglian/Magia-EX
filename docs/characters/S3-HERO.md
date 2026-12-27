@@ -39,7 +39,8 @@ Pronoun わたし. Casual and bright: 〜だよ, 〜だね, 〜しよう！ Poli
 - **Look:** hair grows to shoulder length and turns bright orange-gold at the tips. A white short-sleeved dress with a layered knee-length skirt shading from white to sunrise orange, a short orange capelet, gold trim, a large ribbon at the back, white gloves, white boots with small gold wings. The sun clip becomes a sunburst ornament.
 - **Weapon:** a long white staff with a glowing glass lantern hanging from its curved head.
 - **Role:** all-rounder, Light. The easiest unit to understand.
-- **Abilities:** 灯火弾 (*Tomoshibi-dan*), a simple ranged attack. 陽だまりの守り (*Hidamari no Mamori*), a shield for one ally. もう一度の鐘 (*Mō Ichido no Kane*), once per battle, returns all allies to the condition and places they were in before the last turn. This is restorative magic and not time travel; enemies keep the damage they have taken.
+- **Abilities:** 灯火弾 (*Tomoshibi-dan*), a simple ranged attack. 陽だまりの守り (*Hidamari no Mamori*), a shield for one ally.
+- **On hold:** もう一度の鐘 (*Mō Ichido no Kane*), which returned all allies to how they were before the last turn. The user has shelved it, as it is probably too powerful. See ABIL-02 in `TASKS.md`.
 - **EX technique:** 暁光・はじまりの朝 (*Gyōkō: Hajimari no Asa*). A sunrise that damages every enemy in a large area and heals allies in it.
 
 ### form_2, later: 【宵を照らす星】 (*Yoi o Terasu Hoshi*, Star That Lights the Evening)
